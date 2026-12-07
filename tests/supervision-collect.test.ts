@@ -37,15 +37,17 @@ test("noms de pays : français et anglais, sans doublon", () => {
 
 test("requêtes : pays + termes de l'objectif en deux langues, mots-clés et entités par petits groupes, plafond respecté", () => {
   const base = buildQueries(snapshot());
-  assert.equal(base.length, 2, "une requête française, une anglaise (même nom de pays : pas de doublon de pays)");
-  assert.ok(base.every((q) => q.query.includes("Nigeria") && q.query.endsWith("when:14d")));
+  assert.equal(base.length, 4, "nom du pays puis gentilés et villes, chacun en français et en anglais");
+  assert.ok(base.slice(0, 2).every((q) => q.query.includes("Nigeria")) && base.every((q) => q.query.endsWith("when:14d")));
+  assert.ok(base[2].query.includes("nigerian") && base[2].query.includes("abuja"));
   assert.ok(base[0].url.startsWith("https://news.google.com/rss/search?q=") && base[0].url.includes("hl=fr"));
   assert.ok(base[1].url.includes("hl=en-US"));
   const rich = buildQueries(snapshot({ keywords: ["Boko Haram", "ISWAP", "enlèvement", "pipeline", "bandits"], entities: ["Maiduguri"] }));
-  assert.ok(rich.length > base.length && rich.length <= 10);
+  assert.ok(rich.length > base.length && rich.length <= 16);
   assert.ok(rich.some((q) => q.query.includes('"Boko Haram"')), "un terme à espace est entre guillemets");
   const many = buildQueries(snapshot({ keywords: Array.from({ length: 80 }, (_, i) => `mot${i}`) }, ["NGA", "SDN", "MLI", "NER"]));
-  assert.ok(many.length <= 10);
+  assert.ok(many.length <= 16);
+  for (const name of ["Nigeria", "Sudan", "Mali", "Niger "]) assert.ok(many.some((q) => q.query.includes(name.trim())), name);
   assert.ok(many.every((q) => q.query.length <= 500));
   assert.deepEqual(buildQueries({ ...snapshot(), scope: { ...snapshot().scope, primaryZone: { kind: "circle", lat: 0, lon: 0, radiusKm: 50 } } }), []);
   assert.deepEqual(buildQueries(snapshot({}, ["XXX"])), []);

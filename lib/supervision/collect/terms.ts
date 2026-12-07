@@ -48,7 +48,7 @@ export const ARMED_GROUPS: readonly string[] = ["boko haram", "iswap", "lakurawa
 
 /** Expressions qui contiennent un mot de l'objectif mais changent de sujet (« food security » n'est pas de la sécurité armée). */
 export const OFFTOPIC_PHRASES: Record<string, readonly string[]> = {
-  securite: ["food security", "sécurité alimentaire", "social security", "sécurité sociale", "cyber security", "cybersecurity", "cybersécurité", "energy security", "sécurité énergétique", "water security", "job security"],
+  securite: ["food security", "sécurité alimentaire", "social security", "sécurité sociale", "cyber security", "cybersecurity", "cybersécurité", "energy security", "sécurité énergétique", "water security", "job security", "u 17", "u 20", "world cup", "coupe du monde"],
 };
 
 /** Thème de repli quand le texte n'en désigne aucun : celui de l'objectif. */

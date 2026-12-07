@@ -21,6 +21,7 @@ export interface StoredMatch {
   hidden_at: string | null;
   title: string;
   excerpt: string | null;
+  source_name?: string | null;
 }
 
 export interface MatchFields {
@@ -45,7 +46,7 @@ const sameTerms = (a: readonly string[], b: readonly string[]) => a.length === b
 export function reevaluate(stored: readonly StoredMatch[], snapshot: ScopeSnapshot): Reevaluation {
   const plan: Reevaluation = { hide: [], restore: [], refresh: [] };
   for (const row of stored) {
-    const verdict = matchItem({ title: row.title, excerpt: row.excerpt }, snapshot);
+    const verdict = matchItem({ title: row.title, excerpt: row.excerpt, source: row.source_name ?? null }, snapshot);
     if (!verdict.matched) {
       if (row.hidden_at === null) plan.hide.push({ itemId: row.item_id, reason: verdict.reason });
       continue;
@@ -71,7 +72,7 @@ const missingColumn = (error: { code?: string; message?: string }) => error.code
 export async function loadStoredMatches(db: Db, supervisionId: string): Promise<{ available: boolean; rows: StoredMatch[] }> {
   const { data, error } = await db
     .from("sv_matches")
-    .select("item_id, score, reason, terms, theme, hidden_at, sv_items(title, excerpt)")
+    .select("item_id, score, reason, terms, theme, hidden_at, sv_items(title, excerpt, source_name)")
     .eq("supervision_id", supervisionId)
     .order("matched_at", { ascending: false })
     .limit(STORED_LIMIT);
@@ -79,8 +80,8 @@ export async function loadStoredMatches(db: Db, supervisionId: string): Promise<
     if (missingColumn(error)) return { available: false, rows: [] };
     throw new StoreError(`Lecture des rattachements : ${error.message}`, error);
   }
-  const rows = ((data ?? []) as unknown as { item_id: string; score: number; reason: string; terms: string[] | null; theme: string; hidden_at: string | null; sv_items: { title: string; excerpt: string | null } | null }[]).flatMap((row) =>
-    row.sv_items ? [{ item_id: row.item_id, score: row.score, reason: row.reason, terms: row.terms ?? [], theme: row.theme, hidden_at: row.hidden_at, title: row.sv_items.title, excerpt: row.sv_items.excerpt }] : [],
+  const rows = ((data ?? []) as unknown as { item_id: string; score: number; reason: string; terms: string[] | null; theme: string; hidden_at: string | null; sv_items: { title: string; excerpt: string | null; source_name?: string | null } | null }[]).flatMap((row) =>
+    row.sv_items ? [{ item_id: row.item_id, score: row.score, reason: row.reason, terms: row.terms ?? [], theme: row.theme, hidden_at: row.hidden_at, title: row.sv_items.title, excerpt: row.sv_items.excerpt, source_name: row.sv_items.source_name ?? null }] : [],
   );
   return { available: true, rows };
 }

@@ -3,6 +3,7 @@
 
 import { COUNTRY_CODES } from "../../countryCodes";
 import type { ScopeSnapshot } from "../core/majorChange";
+import { COUNTRY_PROFILES } from "./countries";
 import { OBJECTIVE_TERMS, countryName, type Lang } from "./terms";
 
 export interface SearchQuery {
@@ -13,7 +14,9 @@ export interface SearchQuery {
 
 /** Ancienneté demandée à Google : plus longue que l'intervalle entre deux passages, pour ne rien manquer. */
 export const DEFAULT_DAYS = 14;
-const MAX_QUERIES = 10;
+const MAX_QUERIES = 16;
+/** Gentilés et villes ajoutés à la recherche (au plus). */
+const MARKERS_IN_QUERY = 6;
 const MAX_QUERY_CHARS = 500;
 const USER_TERM_CHUNK = 4;
 
@@ -46,10 +49,11 @@ function chunks<T>(values: readonly T[], size: number): T[][] {
 }
 
 /**
- * Requêtes d'une Supervision, de la plus large à la plus fine :
- *  1. pays + termes de l'objectif, en français puis en anglais ;
- *  2. pays + mots-clés de l'utilisateur, par petits groupes ;
- *  3. pays + entités (lieux, groupes) de l'utilisateur, par petits groupes.
+ * Requêtes d'une Supervision. Chaque pays est servi à tour de rôle, pour qu'aucun ne soit oublié quand le plafond est atteint :
+ *  1. pays + termes de l'objectif, en français puis en anglais (les homonymes connus sont exclus de la recherche) ;
+ *  2. gentilés et villes du pays + termes de l'objectif (articles qui ne citent pas le nom du pays) ;
+ *  3. pays + mots-clés de l'utilisateur, dans les deux langues ;
+ *  4. pays + entités (lieux, groupes) de l'utilisateur, dans les deux langues.
  * Zone « cercle » : pas encore prise en charge (elle viendra avec le périmètre dessiné) : aucune requête.
  */
 export function buildQueries(snapshot: ScopeSnapshot, days: number = DEFAULT_DAYS): SearchQuery[] {
@@ -61,16 +65,26 @@ export function buildQueries(snapshot: ScopeSnapshot, days: number = DEFAULT_DAY
     const full = `${query} when:${days}d`;
     if (full.length <= MAX_QUERY_CHARS && out.length < MAX_QUERIES && !out.some((entry) => entry.query === full)) out.push({ query: full, lang, url: googleNewsUrl(full, lang) });
   };
-
-  for (const iso3 of zone.codes) {
+  const countries = zone.codes.flatMap((iso3) => {
     const names = countryNames(iso3);
-    if (!names) continue;
-    for (const lang of ["fr", "en"] as Lang[]) {
-      const place = lang === "fr" ? names.fr : names.en;
-      if (objective) add(`${queryTerm(place)} ${group(objective[lang])}`, lang);
+    return names ? [{ names, profile: COUNTRY_PROFILES[iso3] ?? {} }] : [];
+  });
+  const langs: Lang[] = ["fr", "en"];
+  const excluded = (masks: readonly string[] | undefined, lang: Lang) =>
+    (masks ?? []).filter((mask) => (lang === "fr" ? /^(etat|delta|fleuve) /.test(mask) : /state|delta|river/.test(mask))).slice(0, 3).map((mask) => ` -${queryTerm(mask)}`).join("");
+
+  for (const { names, profile } of countries) {
+    for (const lang of langs) {
+      if (objective) add(`${queryTerm(lang === "fr" ? names.fr : names.en)} ${group(objective[lang])}${profile.ambiguous ? excluded(profile.masks, lang) : ""}`, lang);
     }
-    for (const chunk of chunks(snapshot.scope.keywords, USER_TERM_CHUNK)) add(`${queryTerm(names.fr)} ${group(chunk)}`, "fr");
-    for (const chunk of chunks(snapshot.scope.entities, USER_TERM_CHUNK)) add(`${queryTerm(names.fr)} ${group(chunk)}`, "fr");
+  }
+  for (const { profile } of countries) {
+    if (objective && profile.markers) for (const lang of langs) add(`${group(profile.markers.slice(0, MARKERS_IN_QUERY))} ${group(objective[lang])}`, lang);
+  }
+  for (const terms of [snapshot.scope.keywords, snapshot.scope.entities]) {
+    for (const chunk of chunks(terms, USER_TERM_CHUNK)) {
+      for (const { names } of countries) for (const lang of langs) add(`${queryTerm(lang === "fr" ? names.fr : names.en)} ${group(chunk)}`, lang);
+    }
   }
   return out;
 }
