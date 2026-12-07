@@ -291,6 +291,8 @@ test("budget IA : 20 réservations simultanées de 0,10 $ sous un plafond de 1 $
       }),
     ),
   );
+  // Une requête perdue en route doit se lire comme telle, et non comme un plafond mal tenu.
+  assert.deepEqual(results.flatMap((r) => (r.error ? [`${r.status} ${r.error.message}`] : [])), [], "aucune réservation en erreur de transport");
   const accepted = results.filter((r) => (r.data as { ok: boolean }).ok).length;
   assert.equal(accepted, 10, `acceptées : ${accepted}`);
   assert.ok(results.filter((r) => !(r.data as { ok: boolean }).ok).every((r) => (r.data as { code: string }).code === "budget_exceeded"));

@@ -23,6 +23,9 @@ export function normalizeUrl(raw: string | undefined | null): string | null {
   }
 }
 
+/** Ordre du tableau : du plus récent au plus ancien, départagé par l'identifiant pour être toujours le même. */
+export const byRecency = (a: BoardEvent, b: BoardEvent) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id);
+
 function better(a: BoardEvent, b: BoardEvent): BoardEvent {
   // Un article analysé l'emporte sur un signalement ; à égalité, le plus repris, puis le plus récent.
   if ((a.kind === "article") !== (b.kind === "article")) return a.kind === "article" ? a : b;

@@ -5,7 +5,7 @@
 import { adminDb, type Db } from "../core/store";
 import type { ScopeSnapshot } from "../core/majorChange";
 import type { BoardEvent } from "../dashboard/fixtures";
-import { dedupeEvents } from "./dedupe";
+import { byRecency, dedupeEvents } from "./dedupe";
 import { groupStories } from "./stories";
 import { briefToEvent, eventToEvent, matchCountry, matchToEvent, type BriefRow, type CountryMatch, type EventRow, type MatchRow } from "./mapping";
 
@@ -91,6 +91,7 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
       .or(`countries.ov.{${codes}},place_country.in.(${frenchNames})`)
       .gte("published_at", since.toISOString())
       .order("published_at", { ascending: false })
+      .order("id", { ascending: true })
       .limit(ARTICLE_LIMIT),
     client
       .from("conflict_events")
@@ -98,6 +99,9 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
       .in("country", eventNames)
       .gte("event_date", since.toISOString().slice(0, 10))
       .order("event_date", { ascending: false })
+      // Des centaines de signalements partagent la même date : sans départage, l'ordre (donc le représentant d'un doublon, donc
+      // l'identifiant d'une alerte) pouvait changer d'un chargement à l'autre.
+      .order("id", { ascending: true })
       .limit(SIGNAL_LIMIT),
     supervisionId ? readMatches(client, supervisionId) : Promise.resolve({ data: [] as unknown[], error: null as { code?: string; message?: string } | null }),
   ]);
@@ -110,7 +114,7 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
   const publicationEvents = matchRows.flatMap((row) => matchToEvent(row, placeLabel) ?? []).filter((event) => Date.parse(event.at) >= since.getTime());
   const articleRows = (articles.data ?? []) as unknown as BriefRow[];
   const signalRows = (signals.data ?? []) as unknown as EventRow[];
-  const sorted = [...articleRows.map(briefToEvent), ...signalRows.map(eventToEvent), ...publicationEvents].sort((a, b) => b.at.localeCompare(a.at));
+  const sorted = [...articleRows.map(briefToEvent), ...signalRows.map(eventToEvent), ...publicationEvents].sort(byRecency);
   const deduped = dedupeEvents(sorted);
   const merged = deduped.merged;
   // Même histoire racontée par plusieurs médias (titres très proches, 72 h) : regroupée sous la publication la plus ancienne.
