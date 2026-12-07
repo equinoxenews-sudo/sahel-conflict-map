@@ -9,7 +9,7 @@ import { formatDate } from "@/lib/approche/formatters";
 import { DefenseModuleSchema, EconomyModuleSchema, IssuesModuleSchema, OutlookModuleSchema, OverviewModuleSchema, RelationsModuleSchema, type Modules } from "@/lib/approche/modules";
 import type { CountryData } from "@/lib/approche/schema";
 import { tabHref, type ApprocheTab } from "@/lib/approche/tabs";
-import { claimViews, metricViews, pendingObservations, relationViews, sourceViewMap } from "@/lib/approche/view";
+import { claimViews, conflictViews, metricViews, pendingObservations, relationViews, sourceViewMap } from "@/lib/approche/view";
 import { zoneHomeHref } from "@/lib/homeZones";
 import { getZone } from "@/lib/zones";
 import { DemoBanner, PreviewBanner } from "./DemoBanner";
@@ -50,6 +50,7 @@ export default function ApprocheCountryPage({ data, iso2, tab, map, modules }: A
   const zone = getZone(data.zoneSlug);
   const basePath = `/zones/${data.zoneSlug}/approche/pays/${data.slug}`;
   const metrics = metricViews(data);
+  const conflicts = conflictViews(data);
   const vintages = electricityVintages(metrics);
   const panels = complementPanels(data, metrics);
   const complements = (name: ApprocheTab): ComplementPanel[] => panels.filter((panel) => panel.tab === name);
@@ -101,9 +102,9 @@ export default function ApprocheCountryPage({ data, iso2, tab, map, modules }: A
 
         <div key={tab} className={styles.tabPanel}>
           {tab !== "overview" ? <TabBanner {...BANNERS[tab]} asset={bannerAsset} demoActive={demoActive} /> : null}
-          {tab === "overview" ? <OverviewTab defenseHref={tabHref(basePath, "defense")} metrics={metrics} pending={pendingKeys} map={map} module={modules.overview ?? OverviewModuleSchema.parse({})} sources={sources} complements={complements("overview")} /> : null}
+          {tab === "overview" ? <OverviewTab defenseHref={tabHref(basePath, "defense")} metrics={metrics} conflicts={conflicts} pending={pendingKeys} map={map} module={modules.overview ?? OverviewModuleSchema.parse({})} sources={sources} complements={complements("overview")} /> : null}
           {tab === "relations" ? <RelationsTab metrics={metrics} pending={pendingKeys} relations={relationViews(data)} map={(modules.relations ?? RelationsModuleSchema.parse({})).map} presenceMap={(modules.relations ?? RelationsModuleSchema.parse({})).presenceMap} sources={sources} complements={complements("relations")} /> : null}
-          {tab === "economy" ? <EconomyTab metrics={metrics} module={modules.economy ?? EconomyModuleSchema.parse({})} sources={sources} media={media} demoActive={demoActive} vintages={vintages} complements={complements("economy")} /> : null}
+          {tab === "economy" ? <EconomyTab metrics={metrics} conflicts={conflicts} module={modules.economy ?? EconomyModuleSchema.parse({})} sources={sources} media={media} demoActive={demoActive} vintages={vintages} complements={complements("economy")} /> : null}
           {tab === "defense" ? <DefenseTab defense={modules.defense ?? DefenseModuleSchema.parse({})} metrics={metrics} sources={sources} media={media} demoActive={demoActive} complements={complements("defense")} /> : null}
           {tab === "issues" ? <IssuesTab issues={modules.issues ?? IssuesModuleSchema.parse({})} metrics={metrics} sources={sources} media={media} demoActive={demoActive} complements={complements("issues")} /> : null}
           {tab === "outlook" ? <OutlookTab outlook={modules.outlook ?? OutlookModuleSchema.parse({})} metrics={metrics} sources={sources} media={media} demoActive={demoActive} /> : null}
@@ -122,6 +123,12 @@ export default function ApprocheCountryPage({ data, iso2, tab, map, modules }: A
             <span className={styles.provLabel}>Valeurs en attente de vérification</span>
             <strong>{pending.length}</strong>
           </div>
+          {conflicts.size > 0 ? (
+            <div>
+              <span className={styles.provLabel}>Valeurs aux sources contradictoires</span>
+              <strong>{conflicts.size}</strong>
+            </div>
+          ) : null}
           {data.documentationLevel ? (
             <div>
               <span className={styles.provLabel}>Niveau documentaire</span>
