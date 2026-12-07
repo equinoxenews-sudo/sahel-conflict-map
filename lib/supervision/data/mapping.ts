@@ -10,6 +10,7 @@
 // probable »…) est un jugement de probabilité de l'IA de rédaction, pas une recoupe de sources indépendantes : il est affiché tel quel
 // à côté du statut, jamais traduit en « corroboré » ni en « contesté » (ces deux statuts attendent une vraie comparaison des sources).
 
+import { severityOfTitle } from "./severity";
 import { COUNTRY_CODES } from "../../countryCodes";
 import { COUNTRY_TO_ISO3 } from "../../countryToIso3";
 import type { BoardEvent, Priority, Verification } from "../dashboard/fixtures";
@@ -248,7 +249,7 @@ export function matchToEvent(row: MatchRow, placeLabel: string): BoardEvent | nu
     title: item.title,
     summary: item.excerpt ?? undefined,
     theme: (BOARD_THEMES as readonly string[]).includes(row.theme) ? (row.theme as BoardTheme) : "securite",
-    priority: "information",
+    priority: severityOfTitle(item.title).priority,
     verification: "signalement",
     at: new Date(item.published_at).toISOString(),
     place: geo ? row.place_name! : placeLabel,

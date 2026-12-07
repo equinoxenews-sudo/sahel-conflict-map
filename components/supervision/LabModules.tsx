@@ -73,11 +73,14 @@ function RealSummaryBody({ band, events, data }: BodyProps) {
   const critical = count(events, "critique");
   const important = count(events, "importante");
   const articles = events.filter((e) => e.kind === "article").length;
-  const signals = events.length - articles;
+  const press = events.filter((e) => e.kind === "publication").length;
+  const signals = events.length - articles - press;
+  const recent = (at: string) => (data?.latest && Date.parse(data.latest) - Date.parse(at) <= 7 * 86_400_000 ? 0 : 1);
   const rank = { critique: 0, importante: 1, information: 2 } as const;
   const notable = events
     .filter((e) => e.priority !== "information")
-    .sort((a, b) => rank[a.priority] - rank[b.priority] || b.at.localeCompare(a.at))
+    // Les sept derniers jours d'abord, puis la priorité : un fait ancien ne masque pas la situation en cours.
+    .sort((a, b) => recent(a.at) - recent(b.at) || rank[a.priority] - rank[b.priority] || b.at.localeCompare(a.at))
     .slice(0, band === "expanded" ? 6 : 3);
   const themes = topCounts(events.map((e) => THEME_LABEL[e.theme]), 3);
   // Seuls les articles ont de vrais lieux : le « lieu » d'un signalement est le pays, ce qui écraserait tout le classement.
@@ -89,7 +92,7 @@ function RealSummaryBody({ band, events, data }: BodyProps) {
   return (
     <div className={styles.stack}>
       <p className={styles.lead}>
-        {events.length} éléments sur la période : {articles} article{articles > 1 ? "s" : ""} analysé{articles > 1 ? "s" : ""} et {signals} signalement{signals > 1 ? "s" : ""} médiatique{signals > 1 ? "s" : ""}, dont {critical} de priorité critique et {important} importante{important > 1 ? "s" : ""}.
+        {events.length} éléments sur la période : {articles} article{articles > 1 ? "s" : ""} analysé{articles > 1 ? "s" : ""}, {press} sujet{press > 1 ? "s" : ""} de presse et {signals} signalement{signals > 1 ? "s" : ""} médiatique{signals > 1 ? "s" : ""}, dont {critical} de priorité critique et {important} importante{important > 1 ? "s" : ""}.
       </p>
       {themes.length ? <p>Thèmes les plus présents : {themes.map((t) => `${t.label} (${t.n})`).join(", ")}.</p> : null}
       {places.length ? <p>Lieux les plus cités dans les articles : {places.map((t) => `${t.label} (${t.n})`).join(", ")}.</p> : null}
@@ -261,6 +264,7 @@ function FeedBody({ band, events }: BodyProps) {
               <Chip priority={e.priority} /> {VERIFICATION_LABELS[e.verification]} · {formatDay(e.at)}
               {band === "expanded" ? ` · ${e.place} · ${e.publications} publication${e.publications > 1 ? "s" : ""}${e.domains?.length ? ` · ${e.domains[0]}` : ""}` : ""}
               {e.story ? ` · même histoire reprise par ${e.story.members.length} autre${e.story.members.length > 1 ? "s" : ""}` : ""}
+              {e.story?.tolls ? ` · bilans annoncés : ${e.story.tolls.min} à ${e.story.tolls.max} morts` : ""}
             </span>
           ) : null}
         </li>

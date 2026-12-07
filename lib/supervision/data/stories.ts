@@ -9,10 +9,11 @@
 //    ont déjà leur propre traitement ;
 //  - deux publications ne sont regroupées que si elles sont proches dans le temps (fenêtre de 72 h) ;
 //  - le regroupement n'est PAS une preuve : plusieurs médias qui reprennent une même dépêche ne forment pas autant de sources
-//    indépendantes (cahier des charges, section 4). Il n'augmente jamais la vérification ni la priorité.
+//    indépendantes (cahier des charges, section 4). Il n'augmente jamais la vérification ; l'événement garde en revanche la priorité la plus haute de ses récits.
 // Le représentant d'une histoire est la publication la plus ANCIENNE (à égalité, la plus petite référence) : il ne change pas quand une
 // reprise plus tardive arrive, ce qui garde stables les notes attachées à cette publication.
 
+import { BROAD_AREAS, areasOfTitle, isViolent, severityOfTitle } from "./severity";
 import type { BoardEvent, StoryMember } from "../dashboard/fixtures";
 
 export const STORY_WINDOW_HOURS = 72;
@@ -80,6 +81,33 @@ export interface StoriesResult {
   grouped: number;
 }
 
+const PRIORITY_RANK = { critique: 0, importante: 1, information: 2 } as const;
+
+/** Ce qui permet de reconnaître un même incident violent sous des titres différents (ou dans deux langues). */
+interface Incident {
+  violent: boolean;
+  areas: Set<string>;
+  tolls: Set<number>;
+}
+
+const incidentOf = (title: string): Incident => {
+  const { deaths, exact } = severityOfTitle(title);
+  return { violent: isViolent(title), areas: new Set(areasOfTitle(title)), tolls: new Set(deaths !== null && exact ? [deaths] : []) };
+};
+
+/**
+ * Même incident : deux récits violents proches dans le temps qui nomment la même zone, ou annoncent le même bilan d'au moins dix morts
+ * sans nommer des zones différentes. Deux attaques distinctes dans la même zone en trois jours peuvent être réunies : le détail
+ * montre chaque titre, et le regroupement est annoncé comme tel.
+ */
+function sameIncident(event: Incident, story: Incident): boolean {
+  if (!event.violent || !story.violent) return false;
+  if ([...event.areas].some((area) => story.areas.has(area))) return true;
+  const sameToll = [...event.tolls].some((toll) => toll >= 10 && story.tolls.has(toll));
+  const vague = (areas: Set<string>) => [...areas].every((area) => BROAD_AREAS.includes(area));
+  return sameToll && (vague(event.areas) || vague(story.areas));
+}
+
 const memberOf = (event: BoardEvent): StoryMember => ({ id: event.id, title: event.title, source: event.domains?.[0] ?? null, url: event.url, at: event.at });
 
 /**
@@ -95,9 +123,10 @@ export function groupStories(events: readonly BoardEvent[]): StoriesResult {
 
   // Du plus ancien au plus récent : la première publication d'une histoire en est le représentant.
   const ascending = [...candidates].sort((a, b) => a.at.localeCompare(b.at) || a.id.localeCompare(b.id));
-  const stories: { rep: BoardEvent; members: BoardEvent[] }[] = [];
+  const stories: { rep: BoardEvent; members: BoardEvent[]; incident: Incident }[] = [];
   for (const event of ascending) {
     const own = tokens.get(event.id) ?? [];
+    const incident = incidentOf(event.title);
     let best: { story: (typeof stories)[number]; score: number } | null = null;
     for (const story of stories) {
       // La publication doit être proche (dans le temps) d'au moins un membre, et ressembler à un membre ET, de loin, au représentant.
@@ -112,21 +141,32 @@ export function groupStories(events: readonly BoardEvent[]): StoriesResult {
       if (toRep < STORY_THRESHOLD * 0.6) continue;
       if (!best || top > best.score) best = { story, score: top };
     }
-    if (best) best.story.members.push(event);
-    else stories.push({ rep: event, members: [] });
+    const target =
+      best?.story ??
+      stories.find((story) => sameIncident(incident, story.incident) && [story.rep, ...story.members].some((member) => Math.abs(Date.parse(event.at) - Date.parse(member.at)) <= windowMs));
+    if (target) {
+      target.members.push(event);
+      target.incident.violent ||= incident.violent;
+      for (const area of incident.areas) target.incident.areas.add(area);
+      for (const toll of incident.tolls) target.incident.tolls.add(toll);
+    } else stories.push({ rep: event, members: [], incident });
   }
 
   const replacement = new Map<string, BoardEvent>();
   const absorbed = new Set<string>();
-  for (const { rep, members } of stories) {
+  for (const { rep, members, incident } of stories) {
     if (members.length === 0) continue;
     const located = [rep, ...members].find((entry) => entry.geo && entry.lat !== undefined && entry.lon !== undefined);
     const geoFromStory = located && located !== rep && !rep.geo ? located : null;
+    const tolls = [...incident.tolls];
+    const range = tolls.length > 1 ? { tolls: { min: Math.min(...tolls), max: Math.max(...tolls) } } : {};
     replacement.set(rep.id, {
       ...rep,
+      // Un incident garde la priorité la plus haute de ses récits : un bilan qui s'alourdit fait remonter l'alerte.
+      priority: [rep, ...members].reduce((top, entry) => (PRIORITY_RANK[entry.priority] < PRIORITY_RANK[top] ? entry.priority : top), rep.priority),
       publications: 1 + members.length,
       domains: [...new Set([rep, ...members].flatMap((entry) => entry.domains ?? []))],
-      story: { members: members.map(memberOf) },
+      story: { members: members.map(memberOf), ...range },
       ...(geoFromStory ? { place: geoFromStory.place, lat: geoFromStory.lat, lon: geoFromStory.lon, geo: geoFromStory.geo, storyGeo: true } : {}),
     });
     for (const member of members) absorbed.add(member.id);

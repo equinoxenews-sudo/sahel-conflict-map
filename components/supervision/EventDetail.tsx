@@ -1,5 +1,6 @@
 "use client";
 
+import { SEVERITY_RULES } from "@/lib/supervision/data/severity";
 import { createContext, useContext } from "react";
 import { GEONAMES_ATTRIBUTION } from "@/lib/supervision/geo/gazetteer";
 import { PRIORITY_LABELS, VERIFICATION_LABELS, type BoardEvent } from "@/lib/supervision/dashboard/fixtures";
@@ -31,7 +32,7 @@ function verificationNote(event: BoardEvent): string {
 }
 
 function priorityNote(event: BoardEvent): string {
-  if (event.kind === "publication") return "Pas de classement de priorité : le tri par IA n'est pas activé, toutes les publications sont au niveau information.";
+  if (event.kind === "publication") return `D'après le bilan annoncé dans le titre, sans IA : critique à partir de ${SEVERITY_RULES.criticalDeaths} morts, importante à partir de ${SEVERITY_RULES.importantDeaths} morts ou ${SEVERITY_RULES.importantAbducted} enlevés. La priorité attire l'attention ; elle ne confirme rien.`;
   if (event.kind === "signal") return `Violent et très repris : critique à partir de ${SIGNAL_CRITICAL_MENTIONS} mentions, importante à partir de ${SIGNAL_IMPORTANT_MENTIONS} ; sinon information.`;
   if (event.kind === "article") return "Importance « haute » de l'analyse ; critique seulement si l'événement est violent (affrontement, frappe, attentat). Règle provisoire.";
   return "";
@@ -87,7 +88,8 @@ export default function EventDetailPanel({ event, onClose }: { event: BoardEvent
           {event.story && event.story.members.length > 0 ? (
             <>
               <h4 className={styles.h4}>Même histoire, {event.story.members.length} autre{event.story.members.length > 1 ? "s" : ""} publication{event.story.members.length > 1 ? "s" : ""}</h4>
-              <p className={styles.muted}>Titres très proches publiés à moins de 72 h d&apos;écart. Plusieurs médias qui reprennent une même information ne forment pas autant de sources indépendantes : le regroupement ne change ni la vérification ni la priorité.</p>
+              {event.story.tolls ? <p>Bilans annoncés par ces titres : de {event.story.tolls.min} à {event.story.tolls.max} morts. Aucun n&apos;est retenu comme le bon.</p> : null}
+              <p className={styles.muted}>Titres proches, ou même zone et même type de violence, à moins de 72 h d&apos;écart : des faits distincts peuvent avoir été réunis. Plusieurs médias qui reprennent une même information ne forment pas autant de sources indépendantes : le regroupement ne change pas la vérification.</p>
               <ul style={{ margin: 0, paddingLeft: 18, display: "flex", flexDirection: "column", gap: 4 }}>
                 {event.story.members.map((member) => (
                   <li key={member.id}>

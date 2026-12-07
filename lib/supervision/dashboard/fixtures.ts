@@ -42,7 +42,7 @@ export interface BoardEvent {
   /** Nombre d'entrées regroupées avec celle-ci (même publication citée plusieurs fois) ; absent si aucune. */
   merged?: number;
   /** Autres publications de presse qui racontent la MÊME histoire (regroupées sous celle-ci, la plus ancienne) ; absent si aucune. Jamais une preuve indépendante. */
-  story?: { members: StoryMember[] };
+  story?: { members: StoryMember[]; /** Bilans annoncés par les titres regroupés, quand ils diffèrent. */ tolls?: { min: number; max: number } };
   /** Le lieu de cet événement vient d une autre publication du même récit (celle-ci n en donnait pas). */
   storyGeo?: boolean;
   /** Pourquoi cet élément est rattaché à la Supervision (publications collectées) ; absent sinon. */
