@@ -118,6 +118,13 @@ export function publishedObservations(data: CountryData): Observation[] {
   return data.observations.filter((observation) => observation.status === "verified" && observation.value !== null && !observation.sourceIds.some((id) => blocked.has(id)));
 }
 
+/** Observations aux sources contradictoires, consultables avec un avertissement : jamais rangées parmi les valeurs vérifiées. */
+export function conflictingObservations(data: CountryData): Observation[] {
+  if (!isVisible(data)) return [];
+  const blocked = new Set(data.sources.filter(isBlockedSource).map((source) => source.id));
+  return data.observations.filter((observation) => observation.status === "conflicting" && observation.value !== null && !observation.sourceIds.some((id) => blocked.has(id)));
+}
+
 /** Relations affichables : vérifiées et issues de sources autorisées. */
 export function publishedRelationships(data: CountryData): Relationship[] {
   if (!isVisible(data)) return [];

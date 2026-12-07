@@ -28,7 +28,7 @@ export default function ComplementPanels({ panels }: ComplementPanelsProps) {
                 label={row.label}
                 metric={row.metric}
                 missing="À vérifier sur la source officielle"
-                badge={row.metric ? "Vérifié" : "À vérifier"}
+                badge={row.metric ? (row.metric.conflicting ? undefined : "Vérifié") : "À vérifier"}
               />
             ))}
           </div>

@@ -1,6 +1,7 @@
 import { formatDate, formatUnit, formatValue } from "./formatters";
+import { periodYear, recentMeasures, staleYear, subjectOf } from "./freshness";
 import { isOtherSourceOf } from "./measures";
-import { isVisible, publishedObservations, publishedRelationships } from "./sourceRegistry";
+import { conflictingObservations, isVisible, publishedObservations, publishedRelationships } from "./sourceRegistry";
 import type { CountryData, Observation, SourceRecord } from "./schema";
 
 // Données prêtes à afficher : tout le texte (valeur, unité, période, sources) est mis en forme ici, côté serveur, à partir des
@@ -59,6 +60,12 @@ export interface MetricView {
   others: OtherMeasure[];
   /** Valeurs des périodes précédentes pour la courbe, de la plus ancienne à la plus récente. */
   series: { period: string; value: number }[];
+  /** Valeur ancienne : affichée comme historique, avec les mesures récentes documentées sur le même sujet (jamais substituées). */
+  stale?: { year: number; recent: OtherMeasure[] };
+  /** Mesures aux sources contradictoires sur le même sujet. `samePeriod` : l'une porte sur la même année que la valeur affichée. */
+  disputes?: { samePeriod: boolean; measures: OtherMeasure[] };
+  /** Observation au statut « conflicting » : consultable, jamais présentée comme vérifiée. */
+  conflicting?: boolean;
 }
 
 const KIND_LABELS: Record<Observation["dataKind"], string> = {
@@ -98,52 +105,85 @@ export function comparableGap(base: Observation, other: Observation): string | n
   return new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2, signDisplay: "exceptZero" }).format(gap);
 }
 
-/** Observations publiées d'une fiche, indexées par clé, avec leurs sources. Une fiche non publiée ne donne rien. */
-export function metricViews(data: CountryData): Map<string, MetricView> {
+function measureView(other: Observation, anchor: Observation, sources: Map<string, SourceRecord>): OtherMeasure {
+  const source = sources.get(other.sourceIds[0]);
+  return {
+    label: other.label ?? "",
+    value: formatValue(other),
+    unit: formatUnit(other),
+    period: other.referencePeriod,
+    scope: other.geographicScope,
+    publisher: source?.publisher ?? "",
+    kind: KIND_LABELS[other.dataKind],
+    methodology: other.methodology,
+    uncertainty: other.uncertainty ?? null,
+    sourceTitle: source?.title ?? "",
+    sourceUrl: source?.canonicalUrl ?? "",
+    gapPercent: comparableGap(anchor, other),
+  };
+}
+
+function baseView(observation: Observation, sources: Map<string, SourceRecord>): MetricView {
+  return {
+    key: observation.key,
+    label: observation.label ?? "",
+    raw: typeof observation.value === "number" ? observation.value : null,
+    value: formatValue(observation),
+    unit: formatUnit(observation),
+    period: observation.referencePeriod,
+    scope: observation.geographicScope,
+    methodology: observation.methodology,
+    kind: KIND_LABELS[observation.dataKind],
+    verifiedAt: observation.verifiedAt ? formatDate(observation.verifiedAt) : "non vérifiée",
+    validFrom: observation.validFrom ? formatDate(observation.validFrom) : null,
+    uncertainty: observation.uncertainty ?? null,
+    sources: observation.sourceIds.flatMap((id) => (sources.has(id) ? [sourceView(sources.get(id) as SourceRecord)] : [])),
+    others: [],
+    series: observation.history,
+  };
+}
+
+/**
+ * Observations publiées d'une fiche, indexées par clé, avec leurs sources. Une fiche non publiée ne donne rien.
+ * `now` : année de référence pour juger l'ancienneté d'une mesure (année du rendu par défaut).
+ */
+export function metricViews(data: CountryData, now: number = new Date().getFullYear()): Map<string, MetricView> {
   const published = publishedObservations(data);
+  const disputed = conflictingObservations(data);
   const sources = new Map(data.sources.map((source) => [source.id, source]));
   const views = new Map<string, MetricView>();
   for (const observation of published) {
-    const others = published
+    const view = baseView(observation, sources);
+    view.others = published
       // « Autres sources » : même sujet, mais lu dans une autre source. Deux mesures d'une même source (production et consommation d'un même
       // bilan, branches d'un même tableau) sont des notions distinctes, pas deux versions d'une même valeur.
       .filter((other) => isOtherSourceOf(observation, other))
-      .map((other): OtherMeasure => {
-        const source = sources.get(other.sourceIds[0]);
-        return {
-          label: other.label ?? "",
-          value: formatValue(other),
-          unit: formatUnit(other),
-          period: other.referencePeriod,
-          scope: other.geographicScope,
-          publisher: source?.publisher ?? "",
-          kind: KIND_LABELS[other.dataKind],
-          methodology: other.methodology,
-          uncertainty: other.uncertainty ?? null,
-          sourceTitle: source?.title ?? "",
-          sourceUrl: source?.canonicalUrl ?? "",
-          gapPercent: comparableGap(observation, other),
-        };
-      });
-    views.set(observation.key, {
-      key: observation.key,
-      label: observation.label ?? "",
-      raw: typeof observation.value === "number" ? observation.value : null,
-      value: formatValue(observation),
-      unit: formatUnit(observation),
-      period: observation.referencePeriod,
-      scope: observation.geographicScope,
-      methodology: observation.methodology,
-      kind: KIND_LABELS[observation.dataKind],
-      verifiedAt: formatDate(observation.verifiedAt),
-      validFrom: observation.validFrom ? formatDate(observation.validFrom) : null,
-      uncertainty: observation.uncertainty ?? null,
-      sources: observation.sourceIds.flatMap((id) => (sources.has(id) ? [sourceView(sources.get(id) as SourceRecord)] : [])),
-      others,
-      series: observation.history,
-    });
+      .map((other) => measureView(other, observation, sources));
+
+    const year = staleYear(observation, now);
+    if (year !== null) view.stale = { year, recent: recentMeasures(observation, published, now).map((other) => ({ ...measureView(other, observation, sources), gapPercent: null })) };
+
+    const subject = typeof observation.value === "number" ? subjectOf(observation) : null;
+    const conflicts = subject ? disputed.filter((other) => subjectOf(other) === subject) : [];
+    if (conflicts.length > 0) {
+      view.disputes = {
+        samePeriod: conflicts.some((other) => periodYear(other.referencePeriod) === periodYear(observation.referencePeriod)),
+        // Aucun écart chiffré face à une valeur contestée : on montre la divergence, on ne la mesure pas.
+        measures: conflicts.map((other) => ({ ...measureView(other, observation, sources), gapPercent: null })),
+      };
+    }
+    views.set(observation.key, view);
   }
   return views;
+}
+
+/**
+ * Observations aux sources contradictoires, indexées par clé. Gardées à part des valeurs publiées : aucun graphique, calcul ni
+ * badge ne doit les prendre pour des faits (pas de valeur brute ni de courbe).
+ */
+export function conflictViews(data: CountryData): Map<string, MetricView> {
+  const sources = new Map(data.sources.map((source) => [source.id, source]));
+  return new Map(conflictingObservations(data).map((observation) => [observation.key, { ...baseView(observation, sources), raw: null, series: [], conflicting: true }]));
 }
 
 /** Affirmations vérifiées, dans l'ordre du fichier, avec leurs sources. */

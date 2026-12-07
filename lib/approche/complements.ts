@@ -4,7 +4,7 @@ import { isOtherSourceOf } from "./measures";
 import { isBlockedSource, isVisible } from "./sourceRegistry";
 import type { CountryData, Observation } from "./schema";
 import type { ApprocheTab } from "./tabs";
-import { metricViews, type MetricView } from "./view";
+import { conflictViews, metricViews, type MetricView } from "./view";
 
 // Données complémentaires : les observations que ni une tuile, ni un graphique, ni un module n'affichent sont rangées par rubrique dans
 // leur onglet naturel, en panneaux dépliables. Aucun code propre à un pays : la rubrique vient du champ `theme` de l'observation, à défaut
@@ -52,7 +52,7 @@ export type Placement =
   /** Dans le volet « Autres sources » de la tuile qui porte le même sujet (`topic`). */
   | { kind: "drawer"; topic: string }
   /** Dans un panneau dépliable de son onglet. */
-  | { kind: "panel"; theme: string; tab: ApprocheTab; pending: boolean }
+  | { kind: "panel"; theme: string; tab: ApprocheTab; pending: boolean; conflicting?: boolean }
   /** Non affichée, avec la raison. */
   | { kind: "hidden"; reason: string };
 
@@ -130,8 +130,11 @@ export function classifyObservations(data: CountryData): Map<string, Placement> 
       continue;
     }
     if (!published.has(observation.id)) {
-      // Une valeur en attente de vérification reste visible comme « à vérifier » ; refusée, périmée ou contestée, elle n'est pas servie.
-      if (observation.status === "pending" && theme && observation.label) placements.set(observation.id, { kind: "panel", theme: theme.id, tab: theme.tab, pending: true });
+      // Une valeur en attente de vérification reste visible comme « à vérifier », une valeur aux sources contradictoires comme telle,
+      // jamais comme un fait ; refusée ou périmée, elle n'est pas servie.
+      const conflicting = observation.status === "conflicting" && observation.value !== null && !observation.sourceIds.some((id) => blocked.has(id));
+      if (conflicting && theme && observation.label) placements.set(observation.id, { kind: "panel", theme: theme.id, tab: theme.tab, pending: false, conflicting: true });
+      else if (observation.status === "pending" && theme && observation.label) placements.set(observation.id, { kind: "panel", theme: theme.id, tab: theme.tab, pending: true });
       else placements.set(observation.id, { kind: "hidden", reason: `statut « ${observation.status} »${observation.value === null ? ", sans valeur" : ""}` });
       continue;
     }
@@ -172,6 +175,7 @@ export interface ComplementPanel {
 export function complementPanels(data: CountryData, metrics: Map<string, MetricView> = metricViews(data)): ComplementPanel[] {
   if (!isVisible(data)) return [];
   const placements = classifyObservations(data);
+  const conflicts = conflictViews(data);
   const byTheme = new Map<string, ComplementRow[]>();
   const merged = new Set<string>();
 
@@ -180,6 +184,11 @@ export function complementPanels(data: CountryData, metrics: Map<string, MetricV
     if (!placement || placement.kind !== "panel" || merged.has(observation.id)) continue;
     const rows = byTheme.get(placement.theme) ?? [];
     byTheme.set(placement.theme, rows);
+    if (placement.conflicting) {
+      const disputed = conflicts.get(observation.key);
+      if (disputed) rows.push({ id: observation.id, label: observation.label ?? observation.key, metric: disputed });
+      continue;
+    }
     if (placement.pending) {
       rows.push({ id: observation.id, label: observation.label ?? observation.key, metric: null });
       continue;

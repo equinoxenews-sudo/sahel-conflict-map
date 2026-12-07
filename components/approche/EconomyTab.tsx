@@ -15,6 +15,8 @@ import styles from "./Approche.module.css";
 
 interface EconomyTabProps {
   metrics: Map<string, MetricView>;
+  /** Valeurs aux sources contradictoires, à part : consultables dans les tuiles, jamais utilisées pour un graphique. */
+  conflicts: Map<string, MetricView>;
   module: EconomyModule;
   sources: SourceMap;
   media: MediaMap;
@@ -27,8 +29,9 @@ interface EconomyTabProps {
 
 const DONUT_COLORS = ["#e0b44c", "#3d9be9", "#35b779", "#d94a4a", "#9b6be8", "#e87932", "#6fd3d3", "#c05fa8", "#8f9baa", "#b4c85a"];
 
-export default function EconomyTab({ metrics, module, sources, media, demoActive, vintages, complements }: EconomyTabProps) {
+export default function EconomyTab({ metrics, conflicts, module, sources, media, demoActive, vintages, complements }: EconomyTabProps) {
   const get = (key: string) => metrics.get(key) ?? null;
+  const tile = (key: string) => get(key) ?? conflicts.get(key) ?? null;
   const branches = VALUE_ADDED_BRANCHES.flatMap((code) => {
     const share = get(`economy.value_added_share.${code}`);
     const amount = get(`economy.value_added.${code}`);
@@ -51,12 +54,12 @@ export default function EconomyTab({ metrics, module, sources, media, demoActive
           Chiffres clés de l&apos;économie
         </h2>
         <KpiGrid>
-          <MetricCard label="PIB nominal" metric={get("economy.gdp_nominal_usd")} />
-          <MetricCard label="PIB par habitant" metric={get("economy.gdp_per_capita_usd")} />
-          <MetricCard label="Croissance du PIB réel" metric={get("economy.gdp_growth")} />
-          <MetricCard label="Dette publique (% du PIB)" metric={get("economy.public_debt_gdp")} />
-          <MetricCard label="Inflation (IPC)" metric={get("economy.inflation_cpi")} />
-          <MetricCard label="Chômage (estimation OIT)" metric={get("labour.unemployment_ilo")} />
+          <MetricCard label="PIB nominal" metric={tile("economy.gdp_nominal_usd")} />
+          <MetricCard label="PIB par habitant" metric={tile("economy.gdp_per_capita_usd")} />
+          <MetricCard label="Croissance du PIB réel" metric={tile("economy.gdp_growth")} />
+          <MetricCard label="Dette publique (% du PIB)" metric={tile("economy.public_debt_gdp")} />
+          <MetricCard label="Inflation (IPC)" metric={tile("economy.inflation_cpi")} />
+          <MetricCard label="Chômage (estimation OIT)" metric={tile("labour.unemployment_ilo")} />
         </KpiGrid>
       </section>
 

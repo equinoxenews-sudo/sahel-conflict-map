@@ -57,10 +57,10 @@ test("les fiches déjà enregistrées passent le contrôle d'import sans erreur 
     );
   }
   // Une observation non vérifiée n'est jamais présentée comme un chiffre établi : la population 2026 de la Guinée (17,52 M, écart
-  // non expliqué avec la série Banque mondiale 2025) est « conflicting » et reste donc masquée.
+  // non expliqué avec la série Banque mondiale 2025) est « conflicting » : consultable avec son avertissement, plus masquée
+  // (correction d'affichage demandée par Nicolas ; voir tests/approche-affichage.test.ts).
   const guinea = analyzeCountry(read("GIN"), "GIN.json", ctx());
-  assert.deepEqual(guinea.hidden.map((item) => item.key), ["demography.population_2026_wb_country"]);
-  assert.match(guinea.hidden[0].reason, /conflicting/);
+  assert.deepEqual(guinea.hidden.map((item) => item.key), []);
 });
 
 test("le contrôle refuse chaque famille d'anomalie, avec un message par pays", () => {

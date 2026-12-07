@@ -2930,3 +2930,30 @@ button.tile:hover {
     justify-content: flex-end;
   }
 }
+
+/* ---- Valeurs anciennes ou aux sources contradictoires ---- */
+.tileStale .tileValue {
+  color: var(--text-secondary);
+}
+
+.tileValue .freshNote {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+.tileMeta {
+  flex-wrap: wrap;
+}
+
+.drawerAlert {
+  margin: 0 0 10px;
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  border: 1px solid var(--accent-gold-bright);
+  border-radius: 8px;
+}
