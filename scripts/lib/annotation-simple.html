@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annoter 50 titres</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #0b1220; color: #eef2f8; margin: 0 auto; max-width: 640px; padding: 20px 18px; line-height: 1.5; }
+  .bar { height: 6px; background: #1d2a44; border-radius: 3px; overflow: hidden; } .bar i { display: block; height: 100%; background: #d9a944; }
+  .n { color: #93a4c3; font-size: 14px; margin: 8px 0 18px; }
+  .goal { background: #16223a; border-radius: 10px; padding: 10px 14px; font-size: 15px; }
+  .goal b { color: #d9a944; }
+  h1 { font-size: 24px; line-height: 1.35; margin: 20px 0 6px; }
+  .orig { color: #7f90ae; font-size: 13px; margin-bottom: 20px; }
+  .q { margin: 18px 0; } .q p { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  button { font-size: 17px; padding: 14px 6px; border-radius: 12px; border: 1px solid #34466b; background: #1b2942; color: #eef2f8; cursor: pointer; }
+  button[aria-pressed="true"] { background: #d9a944; border-color: #d9a944; color: #111; font-weight: 700; }
+  .nav { display: flex; justify-content: space-between; margin-top: 28px; }
+  .nav button { padding: 10px 18px; font-size: 15px; }
+  .big { width: 100%; background: #2f7d4f; border-color: #2f7d4f; font-weight: 700; margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="bar"><i id="bar"></i></div>
+<div class="n" id="n"></div>
+<div id="screen"></div>
+<script>
+const items = __DATA__;
+const KEY = "annoter-50";
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const QUESTIONS = [["pays", "Ça parle bien du bon pays ?"], ["sujet", "C'est dans le sujet de la veille ?"], ["important", "Tu voudrais être alerté ?"]];
+const done = (item) => QUESTIONS.every(([name]) => answers[item.id]?.[name]);
+let index = Math.max(0, items.findIndex((item) => !done(item)));
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+function download() {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(answers, null, 1)], { type: "application/json" }));
+  link.download = "mes-reponses.json";
+  link.click();
+}
+function render() {
+  const screen = document.getElementById("screen");
+  screen.replaceChildren();
+  const count = items.filter(done).length;
+  document.getElementById("bar").style.width = (100 * count) / items.length + "%";
+  document.getElementById("n").textContent = `${count} sur ${items.length} terminés`;
+  if (index >= items.length) {
+    screen.append(el("h1", "", count === items.length ? "C'est fini, merci !" : "Il reste des titres sans réponse."));
+    const save = el("button", "big", "Télécharger mes réponses");
+    save.onclick = download;
+    const back = el("button", "big", "Revenir aux titres");
+    back.onclick = () => { index = Math.max(0, items.findIndex((item) => !done(item))); render(); };
+    screen.append(save, back);
+    return;
+  }
+  const item = items[index];
+  const goal = el("div", "goal", "Tu surveilles : ");
+  goal.append(el("b", "", item.goal));
+  screen.append(goal, el("h1", "", item.fr), el("div", "orig", `${item.original}${item.source ? " — " + item.source : ""}`));
+  for (const [name, label] of QUESTIONS) {
+    const q = el("div", "q");
+    q.append(el("p", "", label));
+    const row = el("div", "row");
+    for (const [value, text] of [["oui", "Oui"], ["non", "Non"], ["?", "Je ne sais pas"]]) {
+      const button = el("button", "", text);
+      button.setAttribute("aria-pressed", String(answers[item.id]?.[name] === value));
+      button.onclick = () => {
+        const wasDone = done(item);
+        answers[item.id] = { ...answers[item.id], [name]: value };
+        try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {}
+        render();
+        if (!wasDone && done(item)) setTimeout(() => { index++; render(); window.scrollTo(0, 0); }, 250);
+      };
+      row.append(button);
+    }
+    q.append(row);
+    screen.append(q);
+  }
+  const nav = el("div", "nav");
+  const prev = el("button", "", "← Précédent");
+  prev.onclick = () => { index = Math.max(0, index - 1); render(); };
+  const next = el("button", "", "Suivant →");
+  next.onclick = () => { index++; render(); };
+  const save = el("button", "", "Enregistrer");
+  save.onclick = download;
+  nav.append(prev, save, next);
+  screen.append(nav);
+}
+render();
+</script>
+</body>
+</html>
