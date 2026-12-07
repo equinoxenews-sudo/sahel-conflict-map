@@ -56,7 +56,7 @@ const DESCRIPTIONS: Record<string, string> = {
   "observations.collectedAt": "Date de collecte (AAAA-MM-JJ).",
   "observations.verifiedAt": "Date de vérification humaine ; obligatoire si status = verified.",
   "observations.validFrom": "Début de validité d'un fait (ex. prise de fonctions) quand la source le donne.",
-  "observations.status": "verified (affichable), pending (jamais affichée comme un fait), stale, conflicting, rejected.",
+  "observations.status": "verified (affichable), pending (jamais affichée comme un fait), conflicting (consultable avec un avertissement et ses sources, jamais comme un fait), stale et rejected (non affichées).",
   "observations.dataKind": "observed, calculated (avec calculationFormula), official_statement, editorial_analysis.",
   "observations.calculationFormula": "Formule des valeurs calculées, en clés d'observations (ex. a / b).",
   "observations.uncertainty": "Incertitude connue (révision, marge, estimation), affichée dans la provenance de la valeur.",

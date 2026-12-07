@@ -48,7 +48,7 @@ Les chemins notent `[]` pour une liste. « Obligatoire » = le champ doit figure
 | `observations[].collectedAt` | date AAAA-MM-JJ | **oui** |  |  | Date de collecte (AAAA-MM-JJ). |
 | `observations[].verifiedAt` | date AAAA-MM-JJ ou null | **oui** |  |  | Date de vérification humaine ; obligatoire si status = verified. |
 | `observations[].validFrom` | texte ou null | non |  |  | Début de validité d'un fait (ex. prise de fonctions) quand la source le donne. |
-| `observations[].status` | `verified` · `pending` · `stale` · `conflicting` · `rejected` | **oui** |  |  | verified (affichable), pending (jamais affichée comme un fait), stale, conflicting, rejected. |
+| `observations[].status` | `verified` · `pending` · `stale` · `conflicting` · `rejected` | **oui** |  |  | verified (affichable), pending (jamais affichée comme un fait), conflicting (consultable avec un avertissement et ses sources, jamais comme un fait), stale et rejected (non affichées). |
 | `observations[].dataKind` | `observed` · `calculated` · `official_statement` · `editorial_analysis` | **oui** |  |  | observed, calculated (avec calculationFormula), official_statement, editorial_analysis. |
 | `observations[].calculationFormula` | texte ou null | non |  |  | Formule des valeurs calculées, en clés d'observations (ex. a / b). |
 | `observations[].uncertainty` | texte ou null | non |  |  | Incertitude connue (révision, marge, estimation), affichée dans la provenance de la valeur. |

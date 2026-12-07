@@ -317,7 +317,7 @@
               "conflicting",
               "rejected"
             ],
-            "description": "verified (affichable), pending (jamais affichée comme un fait), stale, conflicting, rejected."
+            "description": "verified (affichable), pending (jamais affichée comme un fait), conflicting (consultable avec un avertissement et ses sources, jamais comme un fait), stale et rejected (non affichées)."
           },
           "dataKind": {
             "type": "string",

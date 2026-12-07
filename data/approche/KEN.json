@@ -79,6 +79,34 @@
       "methodNotes": "Faits et synthèse uniquement ; contenu original non reproduit. Licence de réutilisation des œuvres non établie."
     },
     {
+      "id": "S-KEN-CONST",
+      "publisher": "Kenya Law",
+      "title": "Constitution du Kenya (2010), article 131",
+      "canonicalUrl": "https://kenyalaw.org/akn/ke/act/2010/constitution/eng",
+      "publishedAt": null,
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Kenya Law",
+      "methodNotes": "Faits et synthèse uniquement ; contenu original non reproduit. Licence de réutilisation des œuvres non établie."
+    },
+    {
+      "id": "S-KEN-OPCS",
+      "publisher": "Présidence du Kenya",
+      "title": "Office of the Prime Cabinet Secretary",
+      "canonicalUrl": "https://www.president.go.ke/administration/office-of-the-prime-cabinet-secretary/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence du Kenya",
+      "methodNotes": "Faits et synthèse uniquement ; contenu original non reproduit. Licence de réutilisation des œuvres non établie."
+    },
+    {
       "id": "S-KEN-UNDATA",
       "publisher": "Division de statistique des Nations unies (UNData)",
       "title": "Profil national UNData — Kenya",
@@ -160,6 +188,25 @@
       "dataKind": "official_statement"
     },
     {
+      "id": "ken-obs-3",
+      "countryCode": "KEN",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "William Ruto",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kenya",
+      "methodology": "Article 131(1)(a) de la Constitution : le président est à la fois chef de l’État et chef du gouvernement.",
+      "sourceIds": [
+        "S-KEN-CONST",
+        "S-KEN-PRES"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
       "id": "ken-obs-4",
       "countryCode": "KEN",
       "key": "politics.prime_cabinet_secretary",
@@ -168,12 +215,13 @@
       "unit": null,
       "referencePeriod": "2026-11",
       "geographicScope": "Kenya",
-      "methodology": "Relevé daté d'après P ; périmètre et millésime spécifiés dans la source.",
+      "methodology": "Fonction de Prime Cabinet Secretary, distincte de celle de chef du gouvernement, exercée par le président.",
       "sourceIds": [
+        "S-KEN-OPCS",
         "S-KEN-P"
       ],
       "collectedAt": "2026-11-12",
-      "verifiedAt": "2026-11-12",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "official_statement"
     },

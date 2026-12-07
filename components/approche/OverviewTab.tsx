@@ -1,4 +1,5 @@
 import type { ComplementPanel } from "@/lib/approche/complements";
+import { leaderRows } from "@/lib/approche/display";
 import type { CountryMapData } from "@/components/country-profile/CountryMap";
 import type { OverviewModule } from "@/lib/approche/modules";
 import type { MetricView } from "@/lib/approche/view";
@@ -15,6 +16,8 @@ interface OverviewTabProps {
   /** Adresse de l'onglet Défense, pour la tuile « Effectifs militaires ». */
   defenseHref: string;
   metrics: Map<string, MetricView>;
+  /** Valeurs aux sources contradictoires, à part : consultables dans les tuiles, jamais utilisées pour un calcul. */
+  conflicts: Map<string, MetricView>;
   /** Clés des valeurs en attente de vérification : affichées comme telles, jamais comme un fait. */
   pending: Set<string>;
   map: CountryMapData;
@@ -26,12 +29,15 @@ interface OverviewTabProps {
 
 const NOT_VERIFIED = "À vérifier sur la source officielle";
 
-export default function OverviewTab({ defenseHref, metrics, pending, map, module, sources, complements }: OverviewTabProps) {
-  const get = (key: string) => metrics.get(key) ?? null;
+export default function OverviewTab({ defenseHref, metrics, conflicts, pending, map, module, sources, complements }: OverviewTabProps) {
+  const get = (key: string) => metrics.get(key) ?? conflicts.get(key) ?? null;
   const missingFor = (key: string) => (pending.has(key) ? NOT_VERIFIED : "Donnée non disponible");
   // Superficie : première mesure `geography.area.*` du fichier (la source figure dans la clé : eurostat, uemoa…), à défaut la série
   // Banque mondiale `geography.surface_area` des fichiers automatiques.
   const area = get([...metrics.keys()].find((key) => key.startsWith("geography.area")) ?? "geography.surface_area");
+  const headOfState = get("politics.head_of_state");
+  const government = get("politics.head_of_government");
+  const { stateLabel, governmentLabel } = leaderRows(headOfState, government, pending.has("politics.head_of_government"));
   const population = get("demography.population");
   const density = get("demography.density");
   // Une appartenance n'apparaît que si le fichier la documente (ou la signale à vérifier) : un pays hors UE n'a pas de ligne « Zone euro ».
@@ -99,8 +105,10 @@ export default function OverviewTab({ defenseHref, metrics, pending, map, module
               />
             ) : null}
             <MetricCard variant="row" label="Régime" metric={get("politics.regime")} />
-            <MetricCard variant="row" label="Chef de l'État" metric={get("politics.head_of_state")} icon="landmark" />
-            <MetricCard variant="row" label="Premier ministre" metric={get("politics.head_of_government")} missing={missingFor("politics.head_of_government")} icon="landmark" />
+            <MetricCard variant="row" label={stateLabel} metric={headOfState} missing={missingFor("politics.head_of_state")} icon="landmark" />
+            {governmentLabel ? (
+              <MetricCard variant="row" label={governmentLabel} metric={government} missing={missingFor("politics.head_of_government")} icon="landmark" />
+            ) : null}
             <MetricCard variant="row" label="Langue" metric={get("identity.language")} />
             <MetricCard variant="row" label="Monnaie" metric={get("identity.currency")} />
           </div>

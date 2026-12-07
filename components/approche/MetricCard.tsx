@@ -49,20 +49,37 @@ export default function MetricCard({ label, metric, missing = "Donnée non dispo
   }
 
   const shown = display ?? metric.value;
+  const base = variant === "tile" ? styles.tile : styles.row;
+  const recent = metric.stale?.recent[0];
+  // Sources contradictoires : aucune valeur en tête (ce serait en choisir une) ; elle se lit dans le tiroir, avec les divergences.
+  const spoken = metric.conflicting
+    ? `${label} : sources contradictoires, voir le détail`
+    : `${label} : ${shown} ${metric.unit}${metric.stale ? `, valeur historique de ${metric.stale.year}` : ""}${metric.disputes?.samePeriod ? ", chiffre contesté" : ""}, voir les sources`;
   return (
     <>
-      <button type="button" className={variant === "tile" ? styles.tile : styles.row} onClick={() => dialog.current?.showModal()} aria-haspopup="dialog" aria-label={`${label} : ${shown} ${metric.unit}, voir les sources`}>
+      <button type="button" className={metric.stale ? `${base} ${styles.tileStale}` : base} onClick={() => dialog.current?.showModal()} aria-haspopup="dialog" aria-label={spoken}>
         <span className={styles.tileLabel}>
           <Icon name={iconName} size={15} />
           {label}
         </span>
-        <span className={styles.tileValue}>
-          {shown}
-          {metric.unit ? <small> {metric.unit}</small> : null}
-        </span>
+        {metric.conflicting ? (
+          <span className={styles.missing}>Sources contradictoires</span>
+        ) : (
+          <span className={styles.tileValue}>
+            {shown}
+            {metric.unit ? <small> {metric.unit}</small> : null}
+            {metric.stale ? (
+              <span className={styles.freshNote}>
+                {recent ? `Mesure récente : ${recent.value} ${recent.unit} (${recent.period})` : "Aucune mesure plus récente documentée"}
+              </span>
+            ) : null}
+          </span>
+        )}
         <span className={styles.tileMeta}>
           <span className={styles.period}>{metric.period}</span>
-          {badge ? <span className={styles.statusBadge}>{badge}</span> : null}
+          {metric.conflicting ? <span className={`${styles.statusBadge} ${styles.statusPending}`}>Non vérifié</span> : badge ? <span className={styles.statusBadge}>{badge}</span> : null}
+          {metric.stale ? <span className={`${styles.statusBadge} ${styles.statusPending}`}>Donnée ancienne</span> : null}
+          {metric.disputes?.samePeriod ? <span className={`${styles.statusBadge} ${styles.statusPending}`}>Chiffre contesté</span> : null}
           <span className={styles.spark}>
             <Sparkline series={metric.series} label={label} />
           </span>
