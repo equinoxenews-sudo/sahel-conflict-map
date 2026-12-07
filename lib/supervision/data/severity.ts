@@ -9,13 +9,13 @@ export const SEVERITY_RULES = { criticalDeaths: 20, importantDeaths: 5, importan
 
 const NUMBER_WORDS: Record<string, number> = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, dozen: 12, dozens: 24, scores: 40, deux: 2, trois: 3, quatre: 4, cinq: 5, six_fr: 6, sept: 7, huit: 8, neuf: 9, dix: 10, douzaine: 12, dizaines: 20 };
 const NUM = String.raw`(\d{1,4}(?: \d{3})?|two|three|four|five|six|seven|eight|nine|ten|dozens|dozen|scores|deux|trois|quatre|cinq|sept|huit|neuf|dix|douzaine|dizaines)`;
-const FILL = String.raw`(?:(?:at least|more than|over|about|around|au moins|plus de|pres de) )?`;
+const FILL = String.raw`(?:(?:at least|more than|over|about|around|nearly|almost|au moins|plus de|pres de) )?`;
 const PEOPLE = String.raw`(?:(?:de )?(?:people|persons|residents|civilians|soldiers|villagers|travellers|children|personnes|civils|soldats|villageois|nigerien|nigerian|niger|terrorists|jihadists) )?`;
 
 const DEATH_PATTERNS = [
   new RegExp(String.raw`\b${NUM} ${PEOPLE}(?:(?:are|were|feared|confirmed|reported) )*(?:killed|dead|die|died|morts?|tues?|tuees?)\b`),
   new RegExp(String.raw`\b(?:kills?|killed|killing|tuent|tue) ${FILL}${NUM}\b`),
-  new RegExp(String.raw`\b(?:death toll|toll|bilan|deaths)\b[^.]{0,60}?\b(?:to|at|hits|a|de|monte a) ${FILL}${NUM}\b`),
+  new RegExp(String.raw`\b(?:death toll|toll|bilan|deaths|number of victims)\b[^.]{0,60}?\b(?:to|at|hits|claims|a|de|monte a) ${FILL}${NUM}\b`),
   new RegExp(String.raw`\b${NUM} (?:deaths|dead|morts)\b`),
 ];
 const ABDUCTION_PATTERNS = [

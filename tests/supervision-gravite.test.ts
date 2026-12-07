@@ -14,6 +14,8 @@ test("gravité : un bilan lourd remonte, les maisons et les récapitulatifs ne s
   assert.equal(severityOfTitle("Mali : 349 combattants russes tués en 3 ans").priority, "information");
   assert.equal(severityOfTitle("Nigeria's Tinubu calls for order after attacks").priority, "information");
   assert.equal(severityOfTitle("Dozens killed in attacks on villages").exact, false);
+  assert.equal(severityOfTitle("In Nigeria, the number of victims of armed attacks has risen to 72").deaths, 72);
+  assert.equal(severityOfTitle("Nine members of one family murdered, as Nigeria attack death toll claims nearly 100").deaths, 100);
 });
 
 const publication = (id: number, title: string, day = "07"): BoardEvent => ({ id: `p-${id}`, kind: "publication", title, at: `2026-12-${day}T12:00:00.000Z`, place: "", theme: "securite", priority: severityOfTitle(title).priority, verification: "signalement", publications: 1, domains: [] });
