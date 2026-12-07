@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BWA",
+  "slug": "botswana",
+  "zoneSlug": "afrique",
+  "name": "Botswana",
+  "officialName": "République du Botswana",
+  "publication": "draft",
+  "lastCheckedAt": "2026-11-14",
+  "sources": [
+    {
+      "id": "S-BWA-P",
+      "publisher": "Gouvernement du Botswana",
+      "title": "Leadership",
+      "canonicalUrl": "https://gov.bw/leadership",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Gouvernement du Botswana",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-BWA-W",
+      "publisher": "Banque mondiale",
+      "title": "Botswana | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/botswana",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-BWA-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-BWA-C",
+      "publisher": "Southern African Customs Union",
+      "title": "About SACU",
+      "canonicalUrl": "https://www.sacu.int/about-sacu",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Southern African Customs Union",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-BWA-G",
+      "publisher": "Gouvernement du Botswana",
+      "title": "About Our Country",
+      "canonicalUrl": "https://www.gov.bw/about-our-country?page=1",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Gouvernement du Botswana",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-BWA-B",
+      "publisher": "Commission économique des Nations unies pour l’Europe",
+      "title": "Botswana’s water resources in a transboundary space",
+      "canonicalUrl": "https://unece.org/sites/default/files/2023-11/Session%206%20Roadmap%20to%20Accession.pdf",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Commission économique des Nations unies pour l’Europe",
+      "language": "en",
+      "publishedAt": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "bwa-obs-01",
+      "countryCode": "BWA",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Gaborone",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Botswana",
+      "methodology": "Capitale identifiée sur la page du gouvernement consacrée au pays.",
+      "sourceIds": [
+        "S-BWA-G"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bwa-obs-02",
+      "countryCode": "BWA",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Duma Gideon Boko",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Botswana",
+      "methodology": "Président depuis novembre 2024.",
+      "sourceIds": [
+        "S-BWA-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bwa-obs-03",
+      "countryCode": "BWA",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire à président exécutif",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Botswana",
+      "methodology": "La coalition UDC gouverne depuis l’alternance de 2024.",
+      "sourceIds": [
+        "S-BWA-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bwa-obs-04",
+      "countryCode": "BWA",
+      "key": "politics.vice_president",
+      "label": "Vice-président",
+      "value": "Ndaba Gaolathe",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Botswana",
+      "methodology": "Vice-président et ministre des Finances selon le gouvernement.",
+      "sourceIds": [
+        "S-BWA-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bwa-obs-05",
+      "countryCode": "BWA",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Botswana",
+      "methodology": "Liste officielle SADC.",
+      "sourceIds": [
+        "S-BWA-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bwa-obs-06",
+      "countryCode": "BWA",
+      "key": "institutions.sacu",
+      "label": "Membre de la SACU",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Botswana",
+      "methodology": "Liste officielle SACU.",
+      "sourceIds": [
+        "S-BWA-C"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bwa-obs-07",
+      "countryCode": "BWA",
+      "key": "economy.growth_projection_2026_wb",
+      "label": "Croissance du PIB projetée en 2026",
+      "value": 3.4,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Botswana",
+      "methodology": "Prévision de la Banque mondiale ; ce chiffre n’est pas un résultat constaté.",
+      "sourceIds": [
+        "S-BWA-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "bwa-obs-08",
+      "countryCode": "BWA",
+      "key": "economy.inflation_jun2026_wb",
+      "label": "Inflation, juin 2026",
+      "value": 10.7,
+      "unit": "%",
+      "referencePeriod": "2026-06",
+      "geographicScope": "Botswana",
+      "methodology": "Taux observé au mois de juin, non moyenne annuelle.",
+      "sourceIds": [
+        "S-BWA-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "bwa-obs-09",
+      "countryCode": "BWA",
+      "key": "economy.unemployment_2023_wb",
+      "label": "Chômage, 2023",
+      "value": 27.6,
+      "unit": "%",
+      "referencePeriod": "2023",
+      "geographicScope": "Botswana",
+      "methodology": "Mesure historique présentée dans l’aperçu pays ; ne pas la dater de 2026.",
+      "sourceIds": [
+        "S-BWA-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "bwa-obs-10",
+      "countryCode": "BWA",
+      "key": "economy.extreme_poverty_2023_wb",
+      "label": "Extrême pauvreté, 2023",
+      "value": 13.5,
+      "unit": "%",
+      "referencePeriod": "2023",
+      "geographicScope": "Botswana",
+      "methodology": "Indicateur 2023, définition de pauvreté extrême propre à la Banque mondiale.",
+      "sourceIds": [
+        "S-BWA-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    }
+  ],
+  "claims": [
+    {
+      "id": "bwa-claim-1",
+      "countryCode": "BWA",
+      "statement": "L’élection de 2024 a porté Duma Boko à la présidence après une longue période de domination du Botswana Democratic Party.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-BWA-P",
+        "S-BWA-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bwa-claim-2",
+      "countryCode": "BWA",
+      "statement": "Botswana appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-BWA-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bwa-claim-3",
+      "countryCode": "BWA",
+      "statement": "Botswana appartient à l’union douanière d’Afrique australe (SACU), distincte de la SADC.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-BWA-C"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bwa-claim-4",
+      "countryCode": "BWA",
+      "statement": "Botswana : inflation, juin 2026 — 10,7 % (période 2026-06) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-BWA-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bwa-claim-5",
+      "countryCode": "BWA",
+      "statement": "Le recul des ventes de diamants naturels fragilise exportations et budget ; le secteur privé non minier reste trop étroit.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-BWA-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "bwa-rel-1",
+      "countryCode": "BWA",
+      "targetCode": "NAM",
+      "targetIso2": "NA",
+      "targetName": "Namibie",
+      "relationType": "cooperation",
+      "title": "Coopération sur l’Okavango",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les deux pays participent à la commission qui régule la coopération du bassin de l’Okavango.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-BWA-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "bwa-rel-2",
+      "countryCode": "BWA",
+      "targetCode": "ZAF",
+      "targetIso2": "ZA",
+      "targetName": "Afrique du Sud",
+      "relationType": "cooperation",
+      "title": "Union douanière",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Leur appartenance commune à la SACU structure les flux commerciaux régionaux.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-BWA-C"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "bwa-rel-3",
+      "countryCode": "BWA",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Botswana participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-BWA-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "bwa-strength-1",
+          "title": "Cadre institutionnel reconnu",
+          "summary": "L’alternance de 2024 a été absorbée par les institutions. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-strength-2",
+          "title": "Capital minier et compétences",
+          "summary": "L’activité diamantifère a construit des infrastructures et des capacités administratives. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "bwa-challenge-1",
+          "title": "Recettes liées aux diamants",
+          "summary": "Les finances publiques restent exposées aux prix et aux ventes de pierres naturelles. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-challenge-2",
+          "title": "Chômage et pauvreté",
+          "summary": "Le modèle de croissance a laissé des difficultés sociales importantes. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "bwa-timeline-1",
+          "title": "Alternance présidentielle",
+          "summary": "Duma Boko entre en fonction après la victoire de la coalition UDC.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ],
+          "date": "2024-11-01"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "bwa-sector-1",
+          "title": "Activité diamantifère",
+          "summary": "Les revenus passés des diamants ont financé une partie des infrastructures publiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-sector-2",
+          "title": "Tourisme et nature",
+          "summary": "Les ressources environnementales soutiennent des activités exportatrices de services.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "bwa-resource-1",
+          "title": "Activité diamantifère",
+          "summary": "Les revenus passés des diamants ont financé une partie des infrastructures publiques. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "bwa-issue-1",
+          "title": "Après la rente diamantifère",
+          "summary": "Le recul des ventes de diamants naturels fragilise exportations et budget ; le secteur privé non minier reste trop étroit.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La diversification doit compenser une vulnérabilité devenue structurelle. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La diversification doit compenser une vulnérabilité devenue structurelle.",
+          "indicators": [
+            "Exportations diamantifères et recettes non minières"
+          ],
+          "uncertainties": [
+            "Pour « Après la rente diamantifère », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de exportations diamantifères et recettes non minières."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "bwa-issue-2",
+          "title": "Alternance politique de 2024",
+          "summary": "Duma Boko dirige l’État après l’arrivée au pouvoir de la coalition UDC ; l’exécution des réformes sera décisive.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-P",
+            "S-BWA-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La capacité de livraison conditionne la confiance dans la nouvelle majorité. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La capacité de livraison conditionne la confiance dans la nouvelle majorité.",
+          "indicators": [
+            "Budget voté et mesures de compétitivité"
+          ],
+          "uncertainties": [
+            "Pour « Alternance politique de 2024 », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de budget voté et mesures de compétitivité."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "bwa-issue-3",
+          "title": "Ressources hydriques partagées",
+          "summary": "Les bassins transfrontaliers sont importants pour la sécurité alimentaire et les espaces naturels du Botswana.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-B"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La gestion de l’eau relie adaptation climatique et diplomatie régionale. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La gestion de l’eau relie adaptation climatique et diplomatie régionale.",
+          "indicators": [
+            "Coopération OKACOM et incidents de sécheresse"
+          ],
+          "uncertainties": [
+            "Pour « Ressources hydriques partagées », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de coopération okacom et incidents de sécheresse."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "bwa-opportunity-1",
+          "title": "Activités non minières",
+          "summary": "La mise en place de chaînes d’approvisionnement non minières créerait de nouveaux clients hors du diamant.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-opportunity-2",
+          "title": "Commerce SACU",
+          "summary": "L’accès au marché douanier commun offre un levier aux entreprises capables de respecter les normes et volumes régionaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "bwa-risk-1",
+          "title": "Concurrence des diamants synthétiques",
+          "summary": "La progression des pierres synthétiques pourrait réduire durablement le prix relatif des diamants naturels.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-risk-2",
+          "title": "Inflation importée",
+          "summary": "La volatilité des coûts importés se transmet vite aux prix alimentaires et aux dépenses des ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "bwa-vulnerability-1",
+          "title": "Concentration exportatrice",
+          "summary": "Une chute durable des diamants pèse simultanément sur la balance externe et les recettes.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-vulnerability-2",
+          "title": "Tensions budgétaires",
+          "summary": "Le déficit et la dette limitent la réponse aux ralentissements économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-vulnerability-3",
+          "title": "Vulnérabilité du coût de la vie",
+          "summary": "La hausse des prix réduit les marges des ménages à faible revenu.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "bwa-swot-strengths-1",
+            "title": "Cadre institutionnel reconnu",
+            "summary": "L’alternance de 2024 a été absorbée par les institutions.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          },
+          {
+            "id": "bwa-swot-strengths-2",
+            "title": "Capital minier et compétences",
+            "summary": "L’activité diamantifère a construit des infrastructures et des capacités administratives.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "bwa-swot-weaknesses-1",
+            "title": "Recettes liées aux diamants",
+            "summary": "Les finances publiques restent exposées aux prix et aux ventes de pierres naturelles.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          },
+          {
+            "id": "bwa-swot-weaknesses-2",
+            "title": "Chômage et pauvreté",
+            "summary": "Le modèle de croissance a laissé des difficultés sociales importantes.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "bwa-swot-opportunities-1",
+            "title": "Activités non minières",
+            "summary": "L’investissement privé dans les services et la production peut créer d’autres exportations.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          },
+          {
+            "id": "bwa-swot-opportunities-2",
+            "title": "Commerce SACU",
+            "summary": "Le marché douanier commun peut soutenir l’insertion d’entreprises locales.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "bwa-swot-threats-1",
+            "title": "Concurrence des diamants synthétiques",
+            "summary": "Une substitution durable pèserait sur les exportations traditionnelles.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          },
+          {
+            "id": "bwa-swot-threats-2",
+            "title": "Inflation importée",
+            "summary": "La hausse du carburant et de l’alimentation réduit le pouvoir d’achat.",
+            "tags": [],
+            "sourceIds": [
+              "S-BWA-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "bwa-scenario-1",
+          "title": "Déploiement d’exportations non minières",
+          "summary": "Les entreprises locales compensent une partie de la faiblesse des diamants.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ],
+          "assumptions": [
+            "Accès au crédit et politique industrielle cohérente"
+          ],
+          "triggers": [
+            "Hausse des ventes hors secteur diamantifère"
+          ],
+          "weakSignals": [
+            "Diversification des recettes publiques"
+          ],
+          "consequences": [
+            "Les recettes d’exportation seraient moins corrélées au marché mondial du diamant."
+          ],
+          "limits": [
+            "Le scénario « Déploiement d’exportations non minières » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "bwa-scenario-2",
+          "title": "Choc prolongé sur les diamants",
+          "summary": "La reprise attendue des ventes ne se matérialise pas et réduit les marges fiscales.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ],
+          "assumptions": [
+            "Faiblesse persistante de la demande mondiale"
+          ],
+          "triggers": [
+            "Stocks et exportations diamantifères dégradés"
+          ],
+          "weakSignals": [
+            "Restriction des dépenses de développement"
+          ],
+          "consequences": [
+            "L’État réviserait ses projets d’investissement et renforcerait les mesures de mobilisation fiscale."
+          ],
+          "limits": [
+            "Le scénario « Choc prolongé sur les diamants » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "bwa-scenario-3",
+          "title": "Croissance fragile et chômage élevé",
+          "summary": "Une hausse du PIB n’absorbe pas les nouveaux entrants sur le marché du travail.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ],
+          "assumptions": [
+            "Réformes d’emploi insuffisantes"
+          ],
+          "triggers": [
+            "Chômage des jeunes stable malgré la reprise"
+          ],
+          "weakSignals": [
+            "Déception sociale et pression sur l’exécutif"
+          ],
+          "consequences": [
+            "L’amélioration des indicateurs macroéconomiques resterait insuffisante pour réduire le chômage."
+          ],
+          "limits": [
+            "Le scénario « Croissance fragile et chômage élevé » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "bwa-watch-1",
+          "title": "Déploiement d’exportations non minières",
+          "summary": "Surveiller : diversification des recettes publiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-watch-2",
+          "title": "Choc prolongé sur les diamants",
+          "summary": "Surveiller : restriction des dépenses de développement.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        },
+        {
+          "id": "bwa-watch-3",
+          "title": "Croissance fragile et chômage élevé",
+          "summary": "Surveiller : déception sociale et pression sur l’exécutif.",
+          "tags": [],
+          "sourceIds": [
+            "S-BWA-W"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MOZ",
+  "slug": "mozambique",
+  "zoneSlug": "afrique",
+  "name": "Mozambique",
+  "officialName": "République du Mozambique",
+  "publication": "draft",
+  "lastCheckedAt": "2026-11-14",
+  "sources": [
+    {
+      "id": "S-MOZ-P",
+      "publisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "title": "Présentation du Mozambique",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/mozambique/presentation-du-mozambique",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "language": "fr",
+      "publishedAt": "2026-05-13"
+    },
+    {
+      "id": "S-MOZ-I",
+      "publisher": "Institut national de la statistique du Mozambique",
+      "title": "Anuário Estatístico 2024",
+      "canonicalUrl": "https://www.ine.gov.mz/documents/20119/366649/ANUARIO%20ESTAT%C3%8DSTICO_%202024.pdf/b138faa5-ff0f-839c-6bd8-0c234c1b7a9b?download=true&t=1760443453700&version=1.0",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Institut national de la statistique du Mozambique",
+      "language": "pt",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MOZ-W",
+      "publisher": "Banque mondiale",
+      "title": "Mozambique | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/mozambique",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MOZ-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MOZ-B",
+      "publisher": "Banque africaine de développement",
+      "title": "Nacala Rail and Port Project — Project Brief",
+      "canonicalUrl": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/project_brief_nacala_rail_port_project_multinational_2015.pdf",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque africaine de développement",
+      "language": "en",
+      "publishedAt": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "moz-obs-01",
+      "countryCode": "MOZ",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Maputo",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Mozambique",
+      "methodology": "Capitale identifiée dans l’annuaire statistique national.",
+      "sourceIds": [
+        "S-MOZ-I"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "moz-obs-02",
+      "countryCode": "MOZ",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Daniel Francisco Chapo",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Mozambique",
+      "methodology": "Président investi en janvier 2025.",
+      "sourceIds": [
+        "S-MOZ-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "moz-obs-03",
+      "countryCode": "MOZ",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle multipartite",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Mozambique",
+      "methodology": "Cadre institutionnel formel distinct des contestations postélectorales.",
+      "sourceIds": [
+        "S-MOZ-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "moz-obs-04",
+      "countryCode": "MOZ",
+      "key": "identity.language",
+      "label": "Langue officielle",
+      "value": "Portugais",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Mozambique",
+      "methodology": "Langue reconnue dans les statistiques nationales.",
+      "sourceIds": [
+        "S-MOZ-I"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "moz-obs-05",
+      "countryCode": "MOZ",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Metical (MZN)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Mozambique",
+      "methodology": "Devise nationale ; aucune conversion reprise.",
+      "sourceIds": [
+        "S-MOZ-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "moz-obs-06",
+      "countryCode": "MOZ",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Mozambique",
+      "methodology": "Adhésion SADC.",
+      "sourceIds": [
+        "S-MOZ-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "moz-obs-07",
+      "countryCode": "MOZ",
+      "key": "demography.population_2024_national",
+      "label": "Population selon annuaire national 2024",
+      "value": 33244000,
+      "unit": "habitants",
+      "referencePeriod": "2024",
+      "geographicScope": "Mozambique",
+      "methodology": "L’annuaire indique 33 244 milliers ; peut différer des estimations Banque mondiale.",
+      "sourceIds": [
+        "S-MOZ-I"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "demographie"
+    },
+    {
+      "id": "moz-obs-08",
+      "countryCode": "MOZ",
+      "key": "economy.gdp_growth_projection_2026_wb",
+      "label": "Croissance réelle projetée en 2026",
+      "value": 0.6,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Mozambique",
+      "methodology": "Projection Banque mondiale ; le résultat annuel définitif n’est pas disponible.",
+      "sourceIds": [
+        "S-MOZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "moz-obs-09",
+      "countryCode": "MOZ",
+      "key": "economy.poverty_national_2022_wb",
+      "label": "Taux de pauvreté national, 2022",
+      "value": 62.9,
+      "unit": "%",
+      "referencePeriod": "2022",
+      "geographicScope": "Mozambique",
+      "methodology": "Méthode nationale, enquête ancienne ; ne pas comparer directement aux lignes PPA.",
+      "sourceIds": [
+        "S-MOZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "moz-obs-10",
+      "countryCode": "MOZ",
+      "key": "economy.gdp_growth_q2_2026_yoy_wb",
+      "label": "Croissance réelle, T2 2026 en glissement annuel",
+      "value": 1.7,
+      "unit": "%",
+      "referencePeriod": "2026-Q2",
+      "geographicScope": "Mozambique",
+      "methodology": "Chiffre trimestriel non comparable à une année civile.",
+      "sourceIds": [
+        "S-MOZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "moz-obs-11",
+      "countryCode": "MOZ",
+      "key": "economy.inflation_jul2026_yoy_wb",
+      "label": "Inflation, juillet 2026",
+      "value": 7.5,
+      "unit": "%",
+      "referencePeriod": "2026-07",
+      "geographicScope": "Mozambique",
+      "methodology": "Inflation observée en juillet, non moyenne annuelle.",
+      "sourceIds": [
+        "S-MOZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "moz-obs-12",
+      "countryCode": "MOZ",
+      "key": "demography.urban_share_2024_national",
+      "label": "Population urbaine selon annuaire 2024",
+      "value": 34.9,
+      "unit": "%",
+      "referencePeriod": "2024",
+      "geographicScope": "Mozambique",
+      "methodology": "Part urbaine des habitants selon l’INE, non taux de croissance urbaine.",
+      "sourceIds": [
+        "S-MOZ-I"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "demographie"
+    }
+  ],
+  "claims": [
+    {
+      "id": "moz-claim-1",
+      "countryCode": "MOZ",
+      "statement": "Le Mozambique combine des ressources gazières offshore importantes et une insécurité persistante dans la province de Cabo Delgado.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MOZ-P",
+        "S-MOZ-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "moz-claim-2",
+      "countryCode": "MOZ",
+      "statement": "Mozambique appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MOZ-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "moz-claim-3",
+      "countryCode": "MOZ",
+      "statement": "La Banque mondiale décrit pour Mozambique des risques macroéconomiques et sociaux qui structurent ce dossier.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-MOZ-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "moz-claim-4",
+      "countryCode": "MOZ",
+      "statement": "Mozambique : taux de pauvreté national, 2022 — 62,9 % (période 2022) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MOZ-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "moz-claim-5",
+      "countryCode": "MOZ",
+      "statement": "Les attaques persistantes dans le Nord pèsent sur les populations et le calendrier des grands projets LNG.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-MOZ-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "moz-rel-1",
+      "countryCode": "MOZ",
+      "targetCode": "MWI",
+      "targetIso2": "MW",
+      "targetName": "Malawi",
+      "relationType": "cooperation",
+      "title": "Corridor ferroviaire de Nacala",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Le projet Nacala relie le Malawi au port mozambicain et à ses installations ferroviaires.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MOZ-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "moz-rel-2",
+      "countryCode": "MOZ",
+      "targetCode": "ZAF",
+      "targetIso2": "ZA",
+      "targetName": "Afrique du Sud",
+      "relationType": "cooperation",
+      "title": "Coopération dans la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les deux États coopèrent dans l’espace régional de développement et de commerce SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MOZ-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "moz-rel-3",
+      "countryCode": "MOZ",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Mozambique participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MOZ-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "moz-strength-1",
+          "title": "Gisements gaziers offshore",
+          "summary": "Les ressources gazières offrent une perspective d’exportation de long terme. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-strength-2",
+          "title": "Façade maritime régionale",
+          "summary": "Les ports relient plusieurs arrière-pays enclavés à l’océan Indien. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "moz-challenge-1",
+          "title": "Fragilité budgétaire",
+          "summary": "La dette, les arriérés et le manque de devises contraignent les dépenses publiques. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-challenge-2",
+          "title": "Accès limité aux services",
+          "summary": "Des écarts territoriaux importants se maintiennent malgré les investissements. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "moz-timeline-1",
+          "title": "Investiture de Daniel Chapo",
+          "summary": "Le président élu lors du scrutin contesté de 2024 entre en fonction.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-P"
+          ],
+          "date": "2025-01-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "moz-sector-1",
+          "title": "Gaz offshore",
+          "summary": "Le potentiel gazier pourrait financer des investissements sous condition de transparence.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-sector-2",
+          "title": "Ports et corridors",
+          "summary": "La façade orientale sert d’accès commercial à plusieurs pays de l’intérieur.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "moz-resource-1",
+          "title": "Gaz offshore",
+          "summary": "Le potentiel gazier pourrait financer des investissements sous condition de transparence. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "moz-security-1",
+          "title": "Insécurité à Cabo Delgado",
+          "summary": "La Banque mondiale signale des attaques persistantes contre les communautés du Nord, qui perturbent les déplacements et les investissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "moz-issue-1",
+          "title": "Cabo Delgado et investissements gaziers",
+          "summary": "Les attaques persistantes dans le Nord pèsent sur les populations et le calendrier des grands projets LNG.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La sécurité conditionne l’attractivité des investissements et la stabilisation locale. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La sécurité conditionne l’attractivité des investissements et la stabilisation locale.",
+          "indicators": [
+            "Incidents de sécurité et annonces de reprise des chantiers"
+          ],
+          "uncertainties": [
+            "Pour « Cabo Delgado et investissements gaziers », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de incidents de sécurité et annonces de reprise des chantiers."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "moz-issue-2",
+          "title": "Consolidation des finances",
+          "summary": "Les pénuries de devises, les arriérés et la masse salariale limitent les marges budgétaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Les recettes énergétiques futures ne résolvent pas immédiatement les tensions de trésorerie. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Les recettes énergétiques futures ne résolvent pas immédiatement les tensions de trésorerie.",
+          "indicators": [
+            "Arriérés publiés et évolution des réserves de change"
+          ],
+          "uncertainties": [
+            "Pour « Consolidation des finances », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de arriérés publiés et évolution des réserves de change."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "moz-issue-3",
+          "title": "Corridor de Nacala",
+          "summary": "Le lien ferroviaire et portuaire avec le Malawi structure l’accès maritime de régions enclavées.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-B"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La compétitivité du port dépend du fonctionnement de l’ensemble du corridor. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La compétitivité du port dépend du fonctionnement de l’ensemble du corridor.",
+          "indicators": [
+            "Volumes de fret, disponibilité ferroviaire et temps de passage"
+          ],
+          "uncertainties": [
+            "Pour « Corridor de Nacala », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de volumes de fret, disponibilité ferroviaire et temps de passage."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "moz-opportunity-1",
+          "title": "Reprise encadrée du LNG",
+          "summary": "L’exécution sécurisée des grands projets gaziers favoriserait les sous-traitants nationaux si leurs capacités sont renforcées.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-opportunity-2",
+          "title": "Intégration des corridors",
+          "summary": "Une meilleure circulation sur le corridor de Nacala améliorerait la desserte des zones rurales et des pays voisins.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "moz-risk-1",
+          "title": "Insécurité du Nord",
+          "summary": "Des attaques renouvelées à Cabo Delgado modifieraient les coûts d’assurance, de transport et les calendriers LNG.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-risk-2",
+          "title": "Cyclones et inondations",
+          "summary": "Les pertes dues aux inondations ou cyclones aggraveraient les besoins de financement et d’importation.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "moz-vulnerability-1",
+          "title": "Déplacements sécuritaires",
+          "summary": "La crise de Cabo Delgado accroît les vulnérabilités humaines et économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-vulnerability-2",
+          "title": "Risques climatiques",
+          "summary": "Cyclones et crues affectent régulièrement les régions agricoles et côtières.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-vulnerability-3",
+          "title": "Contraintes de devises",
+          "summary": "Une pénurie de liquidités externes compromet des importations productives.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "moz-swot-strengths-1",
+            "title": "Gisements gaziers offshore",
+            "summary": "Les ressources gazières offrent une perspective d’exportation de long terme.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          },
+          {
+            "id": "moz-swot-strengths-2",
+            "title": "Façade maritime régionale",
+            "summary": "Les ports relient plusieurs arrière-pays enclavés à l’océan Indien.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "moz-swot-weaknesses-1",
+            "title": "Fragilité budgétaire",
+            "summary": "La dette, les arriérés et le manque de devises contraignent les dépenses publiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          },
+          {
+            "id": "moz-swot-weaknesses-2",
+            "title": "Accès limité aux services",
+            "summary": "Des écarts territoriaux importants se maintiennent malgré les investissements.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "moz-swot-opportunities-1",
+            "title": "Reprise encadrée du LNG",
+            "summary": "Une montée en charge sécurisée pourrait apporter des recettes et des sous-traitances locales.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          },
+          {
+            "id": "moz-swot-opportunities-2",
+            "title": "Intégration des corridors",
+            "summary": "L’amélioration ferroviaire favoriserait les flux du Malawi vers les ports.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "moz-swot-threats-1",
+            "title": "Insécurité du Nord",
+            "summary": "La persistance des attaques risque de repousser des projets énergétiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          },
+          {
+            "id": "moz-swot-threats-2",
+            "title": "Cyclones et inondations",
+            "summary": "Les catastrophes climatiques dégradent récoltes et infrastructures.",
+            "tags": [],
+            "sourceIds": [
+              "S-MOZ-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "moz-scenario-1",
+          "title": "Reprise prudente des projets gaziers",
+          "summary": "Le contrôle des risques permet une reprise graduelle des grands chantiers et des services associés.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ],
+          "assumptions": [
+            "Conditions de sécurité stabilisées"
+          ],
+          "triggers": [
+            "Décisions finales de financement et retour des équipes"
+          ],
+          "weakSignals": [
+            "Création de recettes et d’emplois locaux"
+          ],
+          "consequences": [
+            "La chaîne locale de services liés au gaz pourrait augmenter sous condition de sécurité et de contenu local."
+          ],
+          "limits": [
+            "Le scénario « Reprise prudente des projets gaziers » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "moz-scenario-2",
+          "title": "Dégradation sécuritaire dans le Nord",
+          "summary": "Les violences perturbent encore les déplacements et ralentissent les projets structurants.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ],
+          "assumptions": [
+            "Attaques récurrentes et réponse civile insuffisante"
+          ],
+          "triggers": [
+            "Hausse des incidents et nouveaux déplacements"
+          ],
+          "weakSignals": [
+            "Retards et coûts supplémentaires"
+          ],
+          "consequences": [
+            "Les projets énergétiques et les déplacements de population subiraient de nouvelles perturbations."
+          ],
+          "limits": [
+            "Le scénario « Dégradation sécuritaire dans le Nord » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "moz-scenario-3",
+          "title": "Ajustement budgétaire désordonné",
+          "summary": "Des pénuries de devises et des arriérés entraînent une contraction de l’investissement.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ],
+          "assumptions": [
+            "Difficultés de financement et faible collecte fiscale"
+          ],
+          "triggers": [
+            "Arriérés et restrictions d’importation"
+          ],
+          "weakSignals": [
+            "Affaiblissement de la croissance non extractive"
+          ],
+          "consequences": [
+            "Les entreprises manqueraient davantage de liquidités et les dépenses publiques seraient comprimées."
+          ],
+          "limits": [
+            "Le scénario « Ajustement budgétaire désordonné » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "moz-watch-1",
+          "title": "Reprise prudente des projets gaziers",
+          "summary": "Surveiller : création de recettes et d’emplois locaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-watch-2",
+          "title": "Dégradation sécuritaire dans le Nord",
+          "summary": "Surveiller : retards et coûts supplémentaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        },
+        {
+          "id": "moz-watch-3",
+          "title": "Ajustement budgétaire désordonné",
+          "summary": "Surveiller : affaiblissement de la croissance non extractive.",
+          "tags": [],
+          "sourceIds": [
+            "S-MOZ-W"
+          ]
+        }
+      ]
+    }
+  }
+}

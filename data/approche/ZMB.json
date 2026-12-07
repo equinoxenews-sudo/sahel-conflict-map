@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ZMB",
+  "slug": "zambie",
+  "zoneSlug": "afrique",
+  "name": "Zambie",
+  "officialName": "République de Zambie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-11-14",
+  "sources": [
+    {
+      "id": "S-ZMB-P",
+      "publisher": "Présidence de Zambie",
+      "title": "President Hichilema Secures Second Term in Decisive Election Victory",
+      "canonicalUrl": "https://www.sh.gov.zm/president-hakainde-hichilema-secures-second-term-in-decisive-election-victory/",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Présidence de Zambie",
+      "language": "en",
+      "publishedAt": "2026-08-18"
+    },
+    {
+      "id": "S-ZMB-I",
+      "publisher": "Ministère des Affaires étrangères de Zambie",
+      "title": "President Hichilema Sworn in for the Second Term",
+      "canonicalUrl": "https://www.mofaic.gov.zm/?p=4417",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ministère des Affaires étrangères de Zambie",
+      "language": "en",
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "id": "S-ZMB-W",
+      "publisher": "Banque mondiale",
+      "title": "Zambia | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/zambia",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZMB-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZMB-B",
+      "publisher": "Zambezi River Authority",
+      "title": "Background",
+      "canonicalUrl": "https://www.zambezira.org/about-us/background",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Zambezi River Authority",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZMB-E",
+      "publisher": "Banque mondiale",
+      "title": "Zambia–Malawi Interconnector to Power Growth, Jobs, and Regional Energy Trade",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/07/23/world-bank-group-supports-zambia-malawi-interconnector-to-power-growth-jobs-and-re",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": "2026-07-23"
+    }
+  ],
+  "observations": [
+    {
+      "id": "zmb-obs-01",
+      "countryCode": "ZMB",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Lusaka",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zambie",
+      "methodology": "Lieu de la présidence et du gouvernement.",
+      "sourceIds": [
+        "S-ZMB-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "zmb-obs-02",
+      "countryCode": "ZMB",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Hakainde Hichilema",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Zambie",
+      "methodology": "Réélu le 13 août 2026 et investi pour un second mandat le 1er septembre 2026.",
+      "sourceIds": [
+        "S-ZMB-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zmb-obs-03",
+      "countryCode": "ZMB",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle multipartite",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zambie",
+      "methodology": "L’élection présidentielle 2026 a donné lieu à une proclamation officielle.",
+      "sourceIds": [
+        "S-ZMB-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zmb-obs-04",
+      "countryCode": "ZMB",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zambie",
+      "methodology": "Membre SADC.",
+      "sourceIds": [
+        "S-ZMB-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "zmb-obs-05",
+      "countryCode": "ZMB",
+      "key": "politics.presidential_election_2026_votes_hichilema",
+      "label": "Voix en faveur de Hakainde Hichilema, présidentielle 2026",
+      "value": 2965326,
+      "unit": "voix",
+      "referencePeriod": "2026-08-13",
+      "geographicScope": "Zambie",
+      "methodology": "Résultat communiqué le 18 août par la Présidence ; vérifier auprès de la commission électorale en cas de contestation.",
+      "sourceIds": [
+        "S-ZMB-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "politique"
+    },
+    {
+      "id": "zmb-obs-06",
+      "countryCode": "ZMB",
+      "key": "economy.growth_q1_2026_yoy_wb",
+      "label": "Croissance réelle du PIB, T1 2026 (glissement annuel)",
+      "value": 7.7,
+      "unit": "%",
+      "referencePeriod": "2026-Q1",
+      "geographicScope": "Zambie",
+      "methodology": "Croissance du premier trimestre en glissement annuel, distincte de la croissance annuelle.",
+      "sourceIds": [
+        "S-ZMB-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zmb-obs-07",
+      "countryCode": "ZMB",
+      "key": "economy.debt_2025_estimate_wb",
+      "label": "Dette publique estimée, 2025",
+      "value": 93.4,
+      "unit": "% du PIB",
+      "referencePeriod": "2025",
+      "geographicScope": "Zambie",
+      "methodology": "Estimation de ratio de dette, susceptible de révision.",
+      "sourceIds": [
+        "S-ZMB-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zmb-obs-08",
+      "countryCode": "ZMB",
+      "key": "economy.growth_projection_average_2026_2028_wb",
+      "label": "Croissance annuelle moyenne projetée, 2026–2028",
+      "value": 5.2,
+      "unit": "%",
+      "referencePeriod": "2026-2028",
+      "geographicScope": "Zambie",
+      "methodology": "Projection moyenne pluriannuelle ; ne pas afficher comme performance 2026.",
+      "sourceIds": [
+        "S-ZMB-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "zmb-obs-09",
+      "countryCode": "ZMB",
+      "key": "energy.zambia_malawi_interconnector_2026_grant",
+      "label": "Financement IDA approuvé pour interconnexion avec le Malawi",
+      "value": 43,
+      "unit": "millions USD",
+      "referencePeriod": "2026-07",
+      "geographicScope": "Zambie",
+      "methodology": "Montant de la subvention annoncée par la Banque mondiale, pas coût total du projet.",
+      "sourceIds": [
+        "S-ZMB-E"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "energie"
+    },
+    {
+      "id": "zmb-obs-10",
+      "countryCode": "ZMB",
+      "key": "economy.debt_ratio_2023_wb",
+      "label": "Dette publique, 2023",
+      "value": 133.4,
+      "unit": "% du PIB",
+      "referencePeriod": "2023",
+      "geographicScope": "Zambie",
+      "methodology": "Mesure historique de comparaison, distincte de l’estimation 2025.",
+      "sourceIds": [
+        "S-ZMB-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "zmb-claim-1",
+      "countryCode": "ZMB",
+      "statement": "Hakainde Hichilema a été réélu président le 13 août 2026 et a prêté serment pour un second mandat le 1er septembre.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZMB-P",
+        "S-ZMB-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zmb-claim-2",
+      "countryCode": "ZMB",
+      "statement": "Zambie appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZMB-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zmb-claim-3",
+      "countryCode": "ZMB",
+      "statement": "La Banque mondiale décrit pour Zambie des risques macroéconomiques et sociaux qui structurent ce dossier.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-ZMB-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zmb-claim-4",
+      "countryCode": "ZMB",
+      "statement": "Zambie : croissance réelle du pib, t1 2026 (glissement annuel) — 7,7 % (période 2026-Q1) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZMB-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zmb-claim-5",
+      "countryCode": "ZMB",
+      "statement": "La victoire proclamée le 18 août 2026 donne au président un second mandat, avec des attentes sur la création de valeur locale.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-ZMB-P",
+        "S-ZMB-I"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "zmb-rel-1",
+      "countryCode": "ZMB",
+      "targetCode": "ZWE",
+      "targetIso2": "ZW",
+      "targetName": "Zimbabwe",
+      "relationType": "cooperation",
+      "title": "Gestion binationale du Zambèze",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "La Zambie partage avec le Zimbabwe la gouvernance du complexe hydroélectrique de Kariba.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZMB-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "zmb-rel-2",
+      "countryCode": "ZMB",
+      "targetCode": "MWI",
+      "targetIso2": "MW",
+      "targetName": "Malawi",
+      "relationType": "cooperation",
+      "title": "Interconnexion électrique bilatérale",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Le projet d’interconnexion 400 kV vise à élargir le commerce régional d’électricité.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZMB-E"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "zmb-rel-3",
+      "countryCode": "ZMB",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Zambie participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZMB-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "zmb-strength-1",
+          "title": "Potentiel cuivre",
+          "summary": "La mine constitue un atout important pour les recettes d’exportation. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-strength-2",
+          "title": "Reprofilage de la dette",
+          "summary": "Des accords de restructuration réduisent certains risques de financement. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "zmb-challenge-1",
+          "title": "Dépendance hydroélectrique",
+          "summary": "L’électricité reste vulnérable aux variations des précipitations. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-challenge-2",
+          "title": "Pauvreté persistante",
+          "summary": "La croissance n’améliore pas assez vite les conditions de vie des ménages ruraux. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "zmb-timeline-1",
+          "title": "Investiture du second mandat présidentiel",
+          "summary": "La cérémonie suit la proclamation des résultats de l’élection du 13 août 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-I"
+          ],
+          "date": "2026-09-01"
+        },
+        {
+          "id": "zmb-timeline-2",
+          "title": "Réélection présidentielle",
+          "summary": "La Présidence annonce le résultat du scrutin organisé le 13 août.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-P"
+          ],
+          "date": "2026-08-18"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "zmb-sector-1",
+          "title": "Mines de cuivre",
+          "summary": "Les ressources du sous-sol restent la principale base de diversification productive.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-sector-2",
+          "title": "Réseau électrique régional",
+          "summary": "L’interconnexion avec le Malawi doit améliorer l’accès à plusieurs marchés de l’énergie.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-E"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "zmb-resource-1",
+          "title": "Mines de cuivre",
+          "summary": "Les ressources du sous-sol restent la principale base de diversification productive. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "zmb-issue-1",
+          "title": "Second mandat de Hichilema",
+          "summary": "La victoire proclamée le 18 août 2026 donne au président un second mandat, avec des attentes sur la création de valeur locale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-P",
+            "S-ZMB-I"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La légitimité électorale doit être convertie en résultats économiques mesurables. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La légitimité électorale doit être convertie en résultats économiques mesurables.",
+          "indicators": [
+            "Lancement des priorités gouvernementales et exécution budgétaire"
+          ],
+          "uncertainties": [
+            "Pour « Second mandat de Hichilema », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de lancement des priorités gouvernementales et exécution budgétaire."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "zmb-issue-2",
+          "title": "Cuivre et diversification",
+          "summary": "La production minière reste stratégique mais l’économie dépend aussi de sa capacité à transformer localement et à créer des emplois.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Le rythme de diversification détermine la sensibilité aux prix mondiaux. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Le rythme de diversification détermine la sensibilité aux prix mondiaux.",
+          "indicators": [
+            "Tonnages de cuivre, contrats d’investissement et part transformée localement"
+          ],
+          "uncertainties": [
+            "Pour « Cuivre et diversification », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de tonnages de cuivre, contrats d’investissement et part transformée localement."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "zmb-issue-3",
+          "title": "Électricité et sécheresse",
+          "summary": "L’exposition des barrages aux épisodes secs stimule les projets d’interconnexion et la diversification énergétique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W",
+            "S-ZMB-E"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La sécurité énergétique conditionne l’activité minière et industrielle. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La sécurité énergétique conditionne l’activité minière et industrielle.",
+          "indicators": [
+            "Débits hydroélectriques et avancement de la liaison Malawi–Zambie"
+          ],
+          "uncertainties": [
+            "Pour « Électricité et sécheresse », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de débits hydroélectriques et avancement de la liaison malawi–zambie."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "zmb-opportunity-1",
+          "title": "Interconnexion régionale",
+          "summary": "L’acheminement d’électricité supplémentaire depuis les interconnexions permettrait de réduire certains arrêts de production.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-opportunity-2",
+          "title": "Transformation minière",
+          "summary": "Des investissements dans la transformation du cuivre pourraient développer les fournisseurs locaux et les emplois qualifiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "zmb-risk-1",
+          "title": "Sécheresse et énergie",
+          "summary": "La baisse des réserves d’eau du bassin ferait peser une contrainte simultanée sur les récoltes et l’énergie.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-risk-2",
+          "title": "Prix mondiaux du cuivre",
+          "summary": "La concentration des revenus miniers expose les projets nouveaux aux retournements du marché mondial.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "zmb-vulnerability-1",
+          "title": "Choc climatique",
+          "summary": "Une sécheresse combinée à un déficit énergétique menace l’agriculture.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-vulnerability-2",
+          "title": "Dette encore élevée",
+          "summary": "Le ratio de dette 2025 demeure significatif malgré la restructuration.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-vulnerability-3",
+          "title": "Dépendance aux matières premières",
+          "summary": "La cyclicité des cours peut freiner la transformation minière.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "zmb-swot-strengths-1",
+            "title": "Potentiel cuivre",
+            "summary": "La mine constitue un atout important pour les recettes d’exportation.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          },
+          {
+            "id": "zmb-swot-strengths-2",
+            "title": "Reprofilage de la dette",
+            "summary": "Des accords de restructuration réduisent certains risques de financement.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "zmb-swot-weaknesses-1",
+            "title": "Dépendance hydroélectrique",
+            "summary": "L’électricité reste vulnérable aux variations des précipitations.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          },
+          {
+            "id": "zmb-swot-weaknesses-2",
+            "title": "Pauvreté persistante",
+            "summary": "La croissance n’améliore pas assez vite les conditions de vie des ménages ruraux.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "zmb-swot-opportunities-1",
+            "title": "Interconnexion régionale",
+            "summary": "De nouveaux échanges d’électricité pourraient améliorer la fiabilité des réseaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          },
+          {
+            "id": "zmb-swot-opportunities-2",
+            "title": "Transformation minière",
+            "summary": "Des investissements en aval du cuivre élargiraient l’emploi industriel.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "zmb-swot-threats-1",
+            "title": "Sécheresse et énergie",
+            "summary": "Un épisode El Niño ferait reculer la production agricole et hydroélectrique.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          },
+          {
+            "id": "zmb-swot-threats-2",
+            "title": "Prix mondiaux du cuivre",
+            "summary": "Une baisse prolongée de la demande pèserait sur les devises et l’investissement.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZMB-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "zmb-scenario-1",
+          "title": "Accélération industrielle postélectorale",
+          "summary": "La nouvelle mandature mobilise mines et réseau électrique pour attirer la transformation locale.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ],
+          "assumptions": [
+            "Stabilité des investissements et avancement des interconnexions"
+          ],
+          "triggers": [
+            "Mise en service des lignes et nouveaux projets industriels"
+          ],
+          "weakSignals": [
+            "Expansion de la valeur ajoutée nationale"
+          ],
+          "consequences": [
+            "La fiabilité de l’électricité et l’emploi industriel contribueraient à élargir les revenus hors extraction brute."
+          ],
+          "limits": [
+            "Le scénario « Accélération industrielle postélectorale » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "zmb-scenario-2",
+          "title": "Sécheresse et tension sur le réseau",
+          "summary": "La production hydroélectrique recule et oblige à réduire certaines consommations industrielles.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ],
+          "assumptions": [
+            "Pluies insuffisantes dans le bassin du Zambèze"
+          ],
+          "triggers": [
+            "Baisse des volumes de production électrique"
+          ],
+          "weakSignals": [
+            "Ralentissement de l’activité et hausse des coûts"
+          ],
+          "consequences": [
+            "Les importations d’électricité et les réductions de charge deviendraient plus coûteuses."
+          ],
+          "limits": [
+            "Le scénario « Sécheresse et tension sur le réseau » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "zmb-scenario-3",
+          "title": "Réduction de dette sans inclusion",
+          "summary": "L’assainissement macroéconomique se poursuit mais le revenu des ménages modestes progresse lentement.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ],
+          "assumptions": [
+            "Croissance peu intensive en emploi"
+          ],
+          "triggers": [
+            "Stagnation de la pauvreté rurale"
+          ],
+          "weakSignals": [
+            "Mécontentement face aux bénéfices perçus des réformes"
+          ],
+          "consequences": [
+            "Les progrès de dette et d’investissement ne suffiraient pas à réduire rapidement les inégalités rurales."
+          ],
+          "limits": [
+            "Le scénario « Réduction de dette sans inclusion » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "zmb-watch-1",
+          "title": "Accélération industrielle postélectorale",
+          "summary": "Surveiller : expansion de la valeur ajoutée nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-watch-2",
+          "title": "Sécheresse et tension sur le réseau",
+          "summary": "Surveiller : ralentissement de l’activité et hausse des coûts.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        },
+        {
+          "id": "zmb-watch-3",
+          "title": "Réduction de dette sans inclusion",
+          "summary": "Surveiller : mécontentement face aux bénéfices perçus des réformes.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZMB-W"
+          ]
+        }
+      ]
+    }
+  }
+}

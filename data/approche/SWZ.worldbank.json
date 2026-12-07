@@ -1,0 +1,652 @@
+{
+  "countryCode": "SWZ",
+  "fetchedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=SZ",
+      "apiUrl": "https://api.worldbank.org/v2/country/SWZ/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "swz-demography-population-2025",
+      "countryCode": "SWZ",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 1256174,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1136299
+        },
+        {
+          "period": "2015",
+          "value": 1142813
+        },
+        {
+          "period": "2016",
+          "value": 1149507
+        },
+        {
+          "period": "2017",
+          "value": 1158195
+        },
+        {
+          "period": "2018",
+          "value": 1168929
+        },
+        {
+          "period": "2019",
+          "value": 1179874
+        },
+        {
+          "period": "2020",
+          "value": 1192729
+        },
+        {
+          "period": "2021",
+          "value": 1206593
+        },
+        {
+          "period": "2022",
+          "value": 1218917
+        },
+        {
+          "period": "2023",
+          "value": 1230506
+        },
+        {
+          "period": "2024",
+          "value": 1242822
+        },
+        {
+          "period": "2025",
+          "value": 1256174
+        }
+      ]
+    },
+    {
+      "id": "swz-economy-gdp_nominal_usd-2025",
+      "countryCode": "SWZ",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 5160679612.81734,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 4285065665.03168
+        },
+        {
+          "period": "2015",
+          "value": 3908217914.21824
+        },
+        {
+          "period": "2016",
+          "value": 3722306116.72872
+        },
+        {
+          "period": "2017",
+          "value": 4462640651.49219
+        },
+        {
+          "period": "2018",
+          "value": 4643751059.28203
+        },
+        {
+          "period": "2019",
+          "value": 4617018958.69086
+        },
+        {
+          "period": "2020",
+          "value": 4134677809.50096
+        },
+        {
+          "period": "2021",
+          "value": 4807069277.20114
+        },
+        {
+          "period": "2022",
+          "value": 4746660273.50829
+        },
+        {
+          "period": "2023",
+          "value": 4621191261.84214
+        },
+        {
+          "period": "2024",
+          "value": 4858885840.77236
+        },
+        {
+          "period": "2025",
+          "value": 5160679612.81734
+        }
+      ]
+    },
+    {
+      "id": "swz-economy-gdp_per_capita_usd-2025",
+      "countryCode": "SWZ",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 4108.25221093363,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3771.07228381938
+        },
+        {
+          "period": "2015",
+          "value": 3419.82276559528
+        },
+        {
+          "period": "2016",
+          "value": 3238.17611961364
+        },
+        {
+          "period": "2017",
+          "value": 3853.09956569679
+        },
+        {
+          "period": "2018",
+          "value": 3972.65450620357
+        },
+        {
+          "period": "2019",
+          "value": 3913.14577547336
+        },
+        {
+          "period": "2020",
+          "value": 3466.56936278145
+        },
+        {
+          "period": "2021",
+          "value": 3984.00229174306
+        },
+        {
+          "period": "2022",
+          "value": 3894.1620089869
+        },
+        {
+          "period": "2023",
+          "value": 3755.52111232464
+        },
+        {
+          "period": "2024",
+          "value": 3909.55892378182
+        },
+        {
+          "period": "2025",
+          "value": 4108.25221093363
+        }
+      ]
+    },
+    {
+      "id": "swz-economy-gdp_growth-2025",
+      "countryCode": "SWZ",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 4.1939175580556,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 2.05738179246586
+        },
+        {
+          "period": "2015",
+          "value": 1.70425806017289
+        },
+        {
+          "period": "2016",
+          "value": 2.94916821059911
+        },
+        {
+          "period": "2017",
+          "value": 3.52095345987983
+        },
+        {
+          "period": "2018",
+          "value": 0.0653956557843571
+        },
+        {
+          "period": "2019",
+          "value": 6.43186888691574
+        },
+        {
+          "period": "2020",
+          "value": -2.95183453409287
+        },
+        {
+          "period": "2021",
+          "value": 4.23621913615419
+        },
+        {
+          "period": "2022",
+          "value": 0.386070835562705
+        },
+        {
+          "period": "2023",
+          "value": 3.53257662836211
+        },
+        {
+          "period": "2024",
+          "value": 3.03162462475916
+        },
+        {
+          "period": "2025",
+          "value": 4.1939175580556
+        }
+      ]
+    },
+    {
+      "id": "swz-economy-inflation_cpi-2019",
+      "countryCode": "SWZ",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 2.59801620311077,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2019",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2008",
+          "value": 12.6574601863915
+        },
+        {
+          "period": "2009",
+          "value": 7.44823423445753
+        },
+        {
+          "period": "2010",
+          "value": 4.50923691774369
+        },
+        {
+          "period": "2011",
+          "value": 6.10742714590251
+        },
+        {
+          "period": "2012",
+          "value": 8.93964682788211
+        },
+        {
+          "period": "2013",
+          "value": 5.62130623468947
+        },
+        {
+          "period": "2014",
+          "value": 5.68134885776447
+        },
+        {
+          "period": "2015",
+          "value": 4.95124493704919
+        },
+        {
+          "period": "2016",
+          "value": 7.84727459085679
+        },
+        {
+          "period": "2017",
+          "value": 6.22137528933117
+        },
+        {
+          "period": "2018",
+          "value": 4.81506167461512
+        },
+        {
+          "period": "2019",
+          "value": 2.59801620311077
+        }
+      ]
+    },
+    {
+      "id": "swz-labour-unemployment_ilo-2025",
+      "countryCode": "SWZ",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 34.202,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 23.931
+        },
+        {
+          "period": "2015",
+          "value": 23.431
+        },
+        {
+          "period": "2016",
+          "value": 22.718
+        },
+        {
+          "period": "2017",
+          "value": 24.543
+        },
+        {
+          "period": "2018",
+          "value": 26.471
+        },
+        {
+          "period": "2019",
+          "value": 28.222
+        },
+        {
+          "period": "2020",
+          "value": 32.978
+        },
+        {
+          "period": "2021",
+          "value": 34.153
+        },
+        {
+          "period": "2022",
+          "value": 36.472
+        },
+        {
+          "period": "2023",
+          "value": 34.61
+        },
+        {
+          "period": "2024",
+          "value": 34.643
+        },
+        {
+          "period": "2025",
+          "value": 34.202
+        }
+      ]
+    },
+    {
+      "id": "swz-geography-surface_area-2024",
+      "countryCode": "SWZ",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 17364,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 17360
+        },
+        {
+          "period": "2014",
+          "value": 17360
+        },
+        {
+          "period": "2015",
+          "value": 17360
+        },
+        {
+          "period": "2016",
+          "value": 17360
+        },
+        {
+          "period": "2017",
+          "value": 17360
+        },
+        {
+          "period": "2018",
+          "value": 17360
+        },
+        {
+          "period": "2019",
+          "value": 17360
+        },
+        {
+          "period": "2020",
+          "value": 17360
+        },
+        {
+          "period": "2021",
+          "value": 17364
+        },
+        {
+          "period": "2022",
+          "value": 17364
+        },
+        {
+          "period": "2023",
+          "value": 17364
+        },
+        {
+          "period": "2024",
+          "value": 17364
+        }
+      ]
+    },
+    {
+      "id": "swz-research-rd_gdp-2015",
+      "countryCode": "SWZ",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.27807,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2015",
+      "geographicScope": "Eswatini, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2015",
+          "value": 0.27807
+        }
+      ]
+    }
+  ]
+}

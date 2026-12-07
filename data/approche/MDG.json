@@ -1,0 +1,833 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MDG",
+  "slug": "madagascar",
+  "zoneSlug": "afrique",
+  "name": "Madagascar",
+  "officialName": "République de Madagascar",
+  "publication": "draft",
+  "lastCheckedAt": "2026-11-14",
+  "sources": [
+    {
+      "id": "S-MDG-P",
+      "publisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "title": "Présentation de Madagascar",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/presentation-de-madagascar",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "language": "fr",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "S-MDG-W",
+      "publisher": "Banque mondiale",
+      "title": "Madagascar | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/madagascar",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MDG-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MDG-B",
+      "publisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "title": "Madagascar — Relations bilatérales avec la France",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/relations-bilaterales",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "language": "fr",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "S-MDG-I",
+      "publisher": "CIA World Leaders",
+      "title": "Madagascar — World Leaders",
+      "canonicalUrl": "https://www.cia.gov/resources/world-leaders/foreign-governments/madagascar",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "CIA World Leaders",
+      "language": "en",
+      "publishedAt": "2026-08-10"
+    }
+  ],
+  "observations": [
+    {
+      "id": "mdg-obs-01",
+      "countryCode": "MDG",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Antananarivo (Tananarive)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Madagascar",
+      "methodology": "Appellation moderne et usage français du nom de capitale.",
+      "sourceIds": [
+        "S-MDG-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mdg-obs-02",
+      "countryCode": "MDG",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État de transition",
+      "value": "Michaël Randrianirina",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Madagascar",
+      "methodology": "Président de la Refondation depuis le 17 octobre 2025.",
+      "sourceIds": [
+        "S-MDG-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mdg-obs-03",
+      "countryCode": "MDG",
+      "key": "politics.head_of_government",
+      "label": "Premier ministre",
+      "value": "Mamitiana Rajaonarison",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Madagascar",
+      "methodology": "Premier ministre dans le cadre de la transition.",
+      "sourceIds": [
+        "S-MDG-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mdg-obs-04",
+      "countryCode": "MDG",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Présidence de Refondation issue de la transition institutionnelle de 2025",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Madagascar",
+      "methodology": "Le calendrier vers 2027 est annoncé, pas garanti.",
+      "sourceIds": [
+        "S-MDG-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mdg-obs-05",
+      "countryCode": "MDG",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Ariary malgache (MGA)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Madagascar",
+      "methodology": "Devise nationale.",
+      "sourceIds": [
+        "S-MDG-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mdg-obs-06",
+      "countryCode": "MDG",
+      "key": "identity.language",
+      "label": "Langues officielles",
+      "value": "Malgache et français",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Madagascar",
+      "methodology": "Langues officielles selon la fiche pays actualisée en octobre 2026.",
+      "sourceIds": [
+        "S-MDG-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mdg-obs-07",
+      "countryCode": "MDG",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Madagascar",
+      "methodology": "Membre SADC.",
+      "sourceIds": [
+        "S-MDG-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdg-obs-08",
+      "countryCode": "MDG",
+      "key": "demography.population_2024_wb",
+      "label": "Population estimée, 2024",
+      "value": 31900000,
+      "unit": "habitants",
+      "referencePeriod": "2024",
+      "geographicScope": "Madagascar",
+      "methodology": "Arrondi Banque mondiale ; ne pas traiter comme recensement définitif.",
+      "sourceIds": [
+        "S-MDG-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "demographie"
+    },
+    {
+      "id": "mdg-obs-09",
+      "countryCode": "MDG",
+      "key": "economy.poverty_2025_wb",
+      "label": "Pauvreté estimée, 2025",
+      "value": 66.5,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Madagascar",
+      "methodology": "Pauvreté selon définition utilisée sur la page Banque mondiale ; vérifier le seuil avant comparaison.",
+      "sourceIds": [
+        "S-MDG-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "mdg-obs-10",
+      "countryCode": "MDG",
+      "key": "economy.inflation_june2026_wb",
+      "label": "Inflation en juin 2026",
+      "value": 8.6,
+      "unit": "%",
+      "referencePeriod": "2026-06",
+      "geographicScope": "Madagascar",
+      "methodology": "Glissement annuel de juin 2026, non moyenne 2026.",
+      "sourceIds": [
+        "S-MDG-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mdg-claim-1",
+      "countryCode": "MDG",
+      "statement": "Michaël Randrianirina exerce la présidence de la Refondation depuis octobre 2025 ; une transition vers de nouvelles élections a été annoncée.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MDG-P",
+        "S-MDG-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdg-claim-2",
+      "countryCode": "MDG",
+      "statement": "Madagascar appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MDG-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdg-claim-3",
+      "countryCode": "MDG",
+      "statement": "La Banque mondiale décrit pour Madagascar des risques macroéconomiques et sociaux qui structurent ce dossier.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-MDG-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdg-claim-4",
+      "countryCode": "MDG",
+      "statement": "Madagascar : population estimée, 2024 — 31900000 habitants (période 2024) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MDG-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdg-claim-5",
+      "countryCode": "MDG",
+      "statement": "La présidence de transition ouverte en octobre 2025 annonce une nouvelle Constitution et des élections à l’horizon 2027.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-MDG-P"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdg-claim-6",
+      "countryCode": "MDG",
+      "statement": "La liste des dirigeants de Madagascar actualisée en août 2026 confirme Michaël Randrianirina à la présidence et Mamitiana Rajaonarison à la Primature.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MDG-P",
+        "S-MDG-I"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "mdg-rel-1",
+      "countryCode": "MDG",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Partenariat franco-malgache",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "La coopération bilatérale comprend recherche, investissements, projets énergétiques et formation, avec des engagements recensés en 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MDG-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "mdg-rel-2",
+      "countryCode": "MDG",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Madagascar participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MDG-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "mdg-strength-1",
+          "title": "Ressources exportables",
+          "summary": "Vanille, produits miniers et habillement ouvrent plusieurs canaux d’exportation. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        },
+        {
+          "id": "mdg-strength-2",
+          "title": "Écosystèmes remarquables",
+          "summary": "La biodiversité soutient une valeur touristique et scientifique durable. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "mdg-challenge-1",
+          "title": "Pauvreté profonde",
+          "summary": "Les gains de croissance restent faibles par rapport aux besoins des ménages. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        },
+        {
+          "id": "mdg-challenge-2",
+          "title": "Déficit d’infrastructures",
+          "summary": "Les réseaux d’énergie et de transport freinent la production nationale. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "mdg-timeline-1",
+          "title": "Installation de la présidence de Refondation",
+          "summary": "Michaël Randrianirina est investi président après les événements politiques de 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-P"
+          ],
+          "date": "2025-10-17"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "mdg-sector-1",
+          "title": "Exportations agricoles",
+          "summary": "La vanille et d’autres productions génèrent des devises mais sont sensibles aux prix.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        },
+        {
+          "id": "mdg-sector-2",
+          "title": "Économie de services",
+          "summary": "Le tourisme peut soutenir des emplois dans les territoires équipés.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "mdg-resource-1",
+          "title": "Exportations agricoles",
+          "summary": "La vanille et d’autres productions génèrent des devises mais sont sensibles aux prix. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "mdg-issue-1",
+          "title": "Transition de Refondation",
+          "summary": "La présidence de transition ouverte en octobre 2025 annonce une nouvelle Constitution et des élections à l’horizon 2027.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-P"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La crédibilité de la transition dépend du respect des procédures annoncées. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La crédibilité de la transition dépend du respect des procédures annoncées.",
+          "indicators": [
+            "Calendrier juridique, dialogue politique et préparation des scrutins"
+          ],
+          "uncertainties": [
+            "Pour « Transition de Refondation », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de calendrier juridique, dialogue politique et préparation des scrutins."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "mdg-issue-2",
+          "title": "Pauvreté et capital humain",
+          "summary": "La pauvreté estimée à 66,5 % en 2025 et le faible capital humain limitent l’impact des reprises conjoncturelles.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "L’inclusion doit progresser pour éviter un redémarrage économique sans développement. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "L’inclusion doit progresser pour éviter un redémarrage économique sans développement.",
+          "indicators": [
+            "Pauvreté, accès à l’école et production agricole"
+          ],
+          "uncertainties": [
+            "Pour « Pauvreté et capital humain », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de pauvreté, accès à l’école et production agricole."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "mdg-issue-3",
+          "title": "Cyclones et électricité",
+          "summary": "Les épisodes climatiques et la dépendance à la production thermique augmentent les coûts de service et d’importation.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La résilience climatique se joue autant sur les services de base que sur les exportations. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La résilience climatique se joue autant sur les services de base que sur les exportations.",
+          "indicators": [
+            "Vulnérabilité des réseaux et recours aux centrales thermiques"
+          ],
+          "uncertainties": [
+            "Pour « Cyclones et électricité », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de vulnérabilité des réseaux et recours aux centrales thermiques."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "mdg-opportunity-1",
+          "title": "Réformes de la transition",
+          "summary": "Un calendrier politique transparent rendrait plus lisibles les décisions d’investissement public et privé.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        },
+        {
+          "id": "mdg-opportunity-2",
+          "title": "Reconstruction après cyclones",
+          "summary": "Des infrastructures reconstruites selon des normes climatiques réduiraient l’ampleur des dommages futurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "mdg-risk-1",
+          "title": "Calendrier politique incertain",
+          "summary": "Un désaccord prolongé sur les règles de transition limiterait l’horizon de planification des entreprises.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        },
+        {
+          "id": "mdg-risk-2",
+          "title": "Événements climatiques extrêmes",
+          "summary": "Une succession d’événements cycloniques ferait augmenter les dépenses d’urgence au détriment d’autres politiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "mdg-vulnerability-1",
+          "title": "Fragilité institutionnelle",
+          "summary": "La confiance des acteurs économiques dépend du processus de transition.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-P"
+          ]
+        },
+        {
+          "id": "mdg-vulnerability-2",
+          "title": "Risque cyclonique",
+          "summary": "L’archipel est exposé à des épisodes qui endommagent logement et services.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        },
+        {
+          "id": "mdg-vulnerability-3",
+          "title": "Faiblesse du capital humain",
+          "summary": "Les retards éducatifs et sanitaires limitent les gains de productivité.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "mdg-swot-strengths-1",
+            "title": "Ressources exportables",
+            "summary": "Vanille, produits miniers et habillement ouvrent plusieurs canaux d’exportation.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          },
+          {
+            "id": "mdg-swot-strengths-2",
+            "title": "Écosystèmes remarquables",
+            "summary": "La biodiversité soutient une valeur touristique et scientifique durable.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "mdg-swot-weaknesses-1",
+            "title": "Pauvreté profonde",
+            "summary": "Les gains de croissance restent faibles par rapport aux besoins des ménages.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          },
+          {
+            "id": "mdg-swot-weaknesses-2",
+            "title": "Déficit d’infrastructures",
+            "summary": "Les réseaux d’énergie et de transport freinent la production nationale.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "mdg-swot-opportunities-1",
+            "title": "Réformes de la transition",
+            "summary": "Une ouverture des institutions pourrait améliorer la prévisibilité du cadre économique.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          },
+          {
+            "id": "mdg-swot-opportunities-2",
+            "title": "Reconstruction après cyclones",
+            "summary": "Des investissements résilients renforceraient les routes et l’électricité.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "mdg-swot-threats-1",
+            "title": "Calendrier politique incertain",
+            "summary": "Un report de transition ou un déficit de consensus accentuerait les tensions.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          },
+          {
+            "id": "mdg-swot-threats-2",
+            "title": "Événements climatiques extrêmes",
+            "summary": "Des cyclones répétés détruisent les récoltes et les équipements.",
+            "tags": [],
+            "sourceIds": [
+              "S-MDG-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "mdg-scenario-1",
+          "title": "Transition électorale crédible",
+          "summary": "La réforme institutionnelle progresse avec des consultations et un calendrier accepté.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-P"
+          ],
+          "assumptions": [
+            "Accord minimal sur les règles de transition"
+          ],
+          "triggers": [
+            "Publication des textes et dates électorales"
+          ],
+          "weakSignals": [
+            "Retour de la confiance institutionnelle"
+          ],
+          "consequences": [
+            "La lisibilité du calendrier favoriserait une reprise de l’investissement et la continuité des services."
+          ],
+          "limits": [
+            "Le scénario « Transition électorale crédible » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "mdg-scenario-2",
+          "title": "Blocage de la transition",
+          "summary": "La définition du calendrier suscite des contestations et prolonge l’incertitude politique.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-P"
+          ],
+          "assumptions": [
+            "Désaccords persistants sur les règles du jeu"
+          ],
+          "triggers": [
+            "Révisions répétées des échéances"
+          ],
+          "weakSignals": [
+            "Attentisme de l’investissement"
+          ],
+          "consequences": [
+            "Le risque pays demeurerait élevé et certains projets pourraient être différés."
+          ],
+          "limits": [
+            "Le scénario « Blocage de la transition » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "mdg-scenario-3",
+          "title": "Nouvelle série de cyclones",
+          "summary": "Les dommages cumulés réduisent la production agricole et renchérissent les importations.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ],
+          "assumptions": [
+            "Infrastructure exposée aux épisodes extrêmes"
+          ],
+          "triggers": [
+            "Dégradation des réseaux et pertes agricoles"
+          ],
+          "weakSignals": [
+            "Pression accrue sur le budget et les prix"
+          ],
+          "consequences": [
+            "L’urgence de reconstruction absorberait une plus grande part de la capacité budgétaire."
+          ],
+          "limits": [
+            "Le scénario « Nouvelle série de cyclones » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "mdg-watch-1",
+          "title": "Transition électorale crédible",
+          "summary": "Surveiller : retour de la confiance institutionnelle.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-P"
+          ]
+        },
+        {
+          "id": "mdg-watch-2",
+          "title": "Blocage de la transition",
+          "summary": "Surveiller : attentisme de l’investissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-P"
+          ]
+        },
+        {
+          "id": "mdg-watch-3",
+          "title": "Nouvelle série de cyclones",
+          "summary": "Surveiller : pression accrue sur le budget et les prix.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDG-W"
+          ]
+        }
+      ]
+    }
+  }
+}

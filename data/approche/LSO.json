@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LSO",
+  "slug": "lesotho",
+  "zoneSlug": "afrique",
+  "name": "Lesotho",
+  "officialName": "Royaume du Lesotho",
+  "publication": "draft",
+  "lastCheckedAt": "2026-11-14",
+  "sources": [
+    {
+      "id": "S-LSO-P",
+      "publisher": "Gouvernement du Lesotho",
+      "title": "Cabinet",
+      "canonicalUrl": "https://www.gov.ls/cabinet/",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Gouvernement du Lesotho",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-LSO-W",
+      "publisher": "Banque mondiale",
+      "title": "Lesotho | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/lesotho",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-LSO-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-LSO-C",
+      "publisher": "Southern African Customs Union",
+      "title": "About SACU",
+      "canonicalUrl": "https://www.sacu.int/about-sacu",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Southern African Customs Union",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-LSO-B",
+      "publisher": "Lesotho Highlands Development Authority",
+      "title": "Lesotho Highlands Water Project",
+      "canonicalUrl": "https://www.lhda.org.ls/",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Lesotho Highlands Development Authority",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-LSO-D",
+      "publisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "title": "Présentation du Lesotho",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/lesotho/presentation-du-lesotho",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "language": "fr",
+      "publishedAt": "2026-10-27"
+    }
+  ],
+  "observations": [
+    {
+      "id": "lso-obs-01",
+      "countryCode": "LSO",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Maseru",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Lesotho",
+      "methodology": "Capitale nationale.",
+      "sourceIds": [
+        "S-LSO-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lso-obs-02",
+      "countryCode": "LSO",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Letsie III",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Lesotho",
+      "methodology": "Roi dans une monarchie constitutionnelle.",
+      "sourceIds": [
+        "S-LSO-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lso-obs-03",
+      "countryCode": "LSO",
+      "key": "politics.head_of_government",
+      "label": "Premier ministre",
+      "value": "Samuel Ntsokoane Matekane",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Lesotho",
+      "methodology": "Premier ministre depuis 2022.",
+      "sourceIds": [
+        "S-LSO-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lso-obs-04",
+      "countryCode": "LSO",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle parlementaire",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Lesotho",
+      "methodology": "Le souverain n’exerce pas les fonctions quotidiennes de chef du gouvernement.",
+      "sourceIds": [
+        "S-LSO-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lso-obs-05",
+      "countryCode": "LSO",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Loti (LSL), à parité avec le rand sud-africain",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Lesotho",
+      "methodology": "Parité monétaire mentionnée par France Diplomatie.",
+      "sourceIds": [
+        "S-LSO-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lso-obs-06",
+      "countryCode": "LSO",
+      "key": "identity.language",
+      "label": "Langues officielles",
+      "value": "Sésotho et anglais",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Lesotho",
+      "methodology": "Langues officielles.",
+      "sourceIds": [
+        "S-LSO-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lso-obs-07",
+      "countryCode": "LSO",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Lesotho",
+      "methodology": "Membre SADC.",
+      "sourceIds": [
+        "S-LSO-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lso-obs-08",
+      "countryCode": "LSO",
+      "key": "institutions.sacu",
+      "label": "Membre de la SACU",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Lesotho",
+      "methodology": "Union douanière commune avec l’Afrique du Sud.",
+      "sourceIds": [
+        "S-LSO-C"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lso-obs-09",
+      "countryCode": "LSO",
+      "key": "economy.growth_projection_2026_wb",
+      "label": "Croissance du PIB projetée en 2026",
+      "value": 1.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Lesotho",
+      "methodology": "Prévision Banque mondiale, non résultat annuel.",
+      "sourceIds": [
+        "S-LSO-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "lso-obs-10",
+      "countryCode": "LSO",
+      "key": "economy.gni_per_capita_2025_wb",
+      "label": "Revenu national brut par habitant, 2025",
+      "value": 1280,
+      "unit": "USD/habitant",
+      "referencePeriod": "2025",
+      "geographicScope": "Lesotho",
+      "methodology": "RNB/habitant, distinct du PIB/habitant.",
+      "sourceIds": [
+        "S-LSO-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "lso-obs-11",
+      "countryCode": "LSO",
+      "key": "economy.growth_projection_2027_wb",
+      "label": "Croissance réelle projetée, 2027",
+      "value": 1.2,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Lesotho",
+      "methodology": "Projection annuelle Banque mondiale, distincte de 2026.",
+      "sourceIds": [
+        "S-LSO-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    }
+  ],
+  "claims": [
+    {
+      "id": "lso-claim-1",
+      "countryCode": "LSO",
+      "statement": "Le Lesotho est une monarchie constitutionnelle dont le gouvernement est dirigé par Samuel Matekane, tandis que Letsie III est chef de l’État.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-LSO-P",
+        "S-LSO-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lso-claim-2",
+      "countryCode": "LSO",
+      "statement": "Lesotho appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-LSO-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lso-claim-3",
+      "countryCode": "LSO",
+      "statement": "Lesotho appartient à l’union douanière d’Afrique australe (SACU), distincte de la SADC.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-LSO-C"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lso-claim-4",
+      "countryCode": "LSO",
+      "statement": "Lesotho : revenu national brut par habitant, 2025 — 1280 USD/habitant (période 2025) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-LSO-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lso-claim-5",
+      "countryCode": "LSO",
+      "statement": "Le projet Highlands finance des équipements au Lesotho et transfère de l’eau vers le Gauteng.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-LSO-B"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "lso-rel-1",
+      "countryCode": "LSO",
+      "targetCode": "ZAF",
+      "targetIso2": "ZA",
+      "targetName": "Afrique du Sud",
+      "relationType": "cooperation",
+      "title": "Lesotho Highlands Water Project",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Le traité bilatéral de 1986 porte sur le transfert d’eau à l’Afrique du Sud et la production électrique au Lesotho.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-LSO-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "lso-rel-2",
+      "countryCode": "LSO",
+      "targetCode": "SWZ",
+      "targetIso2": "SZ",
+      "targetName": "Eswatini",
+      "relationType": "cooperation",
+      "title": "Marché douanier commun",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les deux monarchies participent à l’union douanière SACU avec l’Afrique du Sud, la Namibie et le Botswana.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-LSO-C"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "lso-rel-3",
+      "countryCode": "LSO",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Lesotho participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-LSO-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "lso-strength-1",
+          "title": "Réservoir hydrique stratégique",
+          "summary": "Les hautes terres fournissent une ressource contractualisée à l’Afrique du Sud. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        },
+        {
+          "id": "lso-strength-2",
+          "title": "Accès à l’union douanière",
+          "summary": "La SACU facilite les échanges avec le voisin sud-africain. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "lso-challenge-1",
+          "title": "Petit marché enclavé",
+          "summary": "L’environnement économique dépend fortement d’un seul voisin. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        },
+        {
+          "id": "lso-challenge-2",
+          "title": "Emploi industriel fragile",
+          "summary": "Le textile et les diamants connaissent une demande fluctuante. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "lso-timeline-1",
+          "title": "Entrée en fonctions de Samuel Matekane",
+          "summary": "Le chef du parti Revolution for Prosperity forme un gouvernement de coalition.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-P"
+          ],
+          "date": "2022-10-28"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "lso-sector-1",
+          "title": "Hydroélectricité et eau",
+          "summary": "Les barrages des hauts plateaux soutiennent les ressources nationales.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-B"
+          ]
+        },
+        {
+          "id": "lso-sector-2",
+          "title": "Savoir-faire textile",
+          "summary": "L’industrie légère fournit des emplois exportateurs malgré sa fragilité.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "lso-resource-1",
+          "title": "Hydroélectricité et eau",
+          "summary": "Les barrages des hauts plateaux soutiennent les ressources nationales. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-B"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "lso-issue-1",
+          "title": "Eau fournie à l’Afrique du Sud",
+          "summary": "Le projet Highlands finance des équipements au Lesotho et transfère de l’eau vers le Gauteng.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-B"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "L’accord de 1986 structure une relation bilatérale économique majeure. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "L’accord de 1986 structure une relation bilatérale économique majeure.",
+          "indicators": [
+            "Achèvement des infrastructures de phase II et versement des redevances"
+          ],
+          "uncertainties": [
+            "Pour « Eau fournie à l’Afrique du Sud », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de achèvement des infrastructures de phase ii et versement des redevances."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "lso-issue-2",
+          "title": "Textile et marché de l’emploi",
+          "summary": "L’industrie du vêtement demeure exposée à la demande extérieure et aux règles d’accès aux marchés.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Une concentration sur quelques marchés rend les gains sociaux vulnérables. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Une concentration sur quelques marchés rend les gains sociaux vulnérables.",
+          "indicators": [
+            "Commandes d’exportation et emplois industriels"
+          ],
+          "uncertainties": [
+            "Pour « Textile et marché de l’emploi », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de commandes d’exportation et emplois industriels."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "lso-issue-3",
+          "title": "Dépendance aux recettes SACU",
+          "summary": "Les revenus douaniers et les transferts externes restent essentiels au financement public.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W",
+            "S-LSO-C"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Les variations de la redistribution régionale peuvent modifier rapidement le budget. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Les variations de la redistribution régionale peuvent modifier rapidement le budget.",
+          "indicators": [
+            "Recettes SACU et dépenses budgétaires"
+          ],
+          "uncertainties": [
+            "Pour « Dépendance aux recettes SACU », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de recettes sacu et dépenses budgétaires."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "lso-opportunity-1",
+          "title": "Achèvement de Polihali",
+          "summary": "Les recettes et équipements de la phase II du projet hydraulique dépendent de la livraison effective des ouvrages.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        },
+        {
+          "id": "lso-opportunity-2",
+          "title": "Compétences industrielles",
+          "summary": "Le développement des compétences et de la qualité peut soutenir l’emploi textile malgré la concurrence internationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "lso-risk-1",
+          "title": "Baisse des recettes SACU",
+          "summary": "Des reversements douaniers inférieurs aux prévisions obligeraient des coupes ou des financements supplémentaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        },
+        {
+          "id": "lso-risk-2",
+          "title": "Ralentissement sud-africain",
+          "summary": "Une moindre activité en Afrique du Sud pèserait sur les exportations, les travailleurs transfrontaliers et les transferts.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "lso-vulnerability-1",
+          "title": "Exposition au voisin sud-africain",
+          "summary": "L’activité commerciale et les transferts dépendent largement de l’Afrique du Sud.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        },
+        {
+          "id": "lso-vulnerability-2",
+          "title": "Besoins sociaux",
+          "summary": "La faiblesse de la croissance limite les progrès contre la pauvreté.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        },
+        {
+          "id": "lso-vulnerability-3",
+          "title": "Volatilité des recettes douanières",
+          "summary": "La formule de redistribution régionale peut peser sur la stabilité budgétaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-C"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "lso-swot-strengths-1",
+            "title": "Réservoir hydrique stratégique",
+            "summary": "Les hautes terres fournissent une ressource contractualisée à l’Afrique du Sud.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          },
+          {
+            "id": "lso-swot-strengths-2",
+            "title": "Accès à l’union douanière",
+            "summary": "La SACU facilite les échanges avec le voisin sud-africain.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "lso-swot-weaknesses-1",
+            "title": "Petit marché enclavé",
+            "summary": "L’environnement économique dépend fortement d’un seul voisin.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          },
+          {
+            "id": "lso-swot-weaknesses-2",
+            "title": "Emploi industriel fragile",
+            "summary": "Le textile et les diamants connaissent une demande fluctuante.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "lso-swot-opportunities-1",
+            "title": "Achèvement de Polihali",
+            "summary": "La phase II pourrait augmenter les redevances et les capacités de production.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          },
+          {
+            "id": "lso-swot-opportunities-2",
+            "title": "Compétences industrielles",
+            "summary": "La montée en gamme textile pourrait stabiliser des emplois qualifiés.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "lso-swot-threats-1",
+            "title": "Baisse des recettes SACU",
+            "summary": "Une diminution des transferts limiterait les dépenses publiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          },
+          {
+            "id": "lso-swot-threats-2",
+            "title": "Ralentissement sud-africain",
+            "summary": "La demande et les envois de fonds sont sensibles à la conjoncture du voisin.",
+            "tags": [],
+            "sourceIds": [
+              "S-LSO-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "lso-scenario-1",
+          "title": "Progression de la phase II hydraulique",
+          "summary": "Les nouvelles infrastructures consolident les recettes de l’eau et les services énergétiques.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-B"
+          ],
+          "assumptions": [
+            "Financement et travaux conduits à terme"
+          ],
+          "triggers": [
+            "Échéances de construction respectées"
+          ],
+          "weakSignals": [
+            "Hausse de l’activité et des redevances"
+          ],
+          "consequences": [
+            "Les redevances et la maintenance soutiendraient le financement des équipements nationaux."
+          ],
+          "limits": [
+            "Le scénario « Progression de la phase II hydraulique » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "lso-scenario-2",
+          "title": "Pression sur le budget public",
+          "summary": "La redistribution SACU ralentit et oblige le gouvernement à revoir les dépenses.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ],
+          "assumptions": [
+            "Ralentissement du commerce régional"
+          ],
+          "triggers": [
+            "Prévisions SACU révisées en baisse"
+          ],
+          "weakSignals": [
+            "Investissements publics réduits"
+          ],
+          "consequences": [
+            "Les programmes d’investissement seraient revus et le déficit risquerait de se creuser."
+          ],
+          "limits": [
+            "Le scénario « Pression sur le budget public » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "lso-scenario-3",
+          "title": "Érosion du textile",
+          "summary": "Des commandes moindres réduisent l’emploi manufacturier et les devises.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ],
+          "assumptions": [
+            "Demande extérieure faible"
+          ],
+          "triggers": [
+            "Annonce de fermetures ou de réductions d’effectifs"
+          ],
+          "weakSignals": [
+            "Hausse du chômage et dépendance accrue"
+          ],
+          "consequences": [
+            "Les revenus d’exportation diminueraient et le chômage manufacturier augmenterait."
+          ],
+          "limits": [
+            "Le scénario « Érosion du textile » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "lso-watch-1",
+          "title": "Progression de la phase II hydraulique",
+          "summary": "Surveiller : hausse de l’activité et des redevances.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-B"
+          ]
+        },
+        {
+          "id": "lso-watch-2",
+          "title": "Pression sur le budget public",
+          "summary": "Surveiller : investissements publics réduits.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        },
+        {
+          "id": "lso-watch-3",
+          "title": "Érosion du textile",
+          "summary": "Surveiller : hausse du chômage et dépendance accrue.",
+          "tags": [],
+          "sourceIds": [
+            "S-LSO-W"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ZAF",
+  "slug": "afrique-du-sud",
+  "zoneSlug": "afrique",
+  "name": "Afrique du Sud",
+  "officialName": "République d’Afrique du Sud",
+  "publication": "draft",
+  "lastCheckedAt": "2026-11-14",
+  "sources": [
+    {
+      "id": "S-ZAF-P",
+      "publisher": "Ambassade d’Afrique du Sud en Italie",
+      "title": "Information on South Africa",
+      "canonicalUrl": "https://dirco.gov.za/rome/information-on-sa/",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ambassade d’Afrique du Sud en Italie",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZAF-G",
+      "publisher": "Gouvernement sud-africain",
+      "title": "South Africa at a glance",
+      "canonicalUrl": "https://www.gov.za/about-sa/south-africa-glance",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Gouvernement sud-africain",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZAF-W",
+      "publisher": "Banque mondiale",
+      "title": "South Africa | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/southafrica",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZAF-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZAF-C",
+      "publisher": "Southern African Customs Union",
+      "title": "About SACU",
+      "canonicalUrl": "https://www.sacu.int/about-sacu",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Southern African Customs Union",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZAF-B",
+      "publisher": "Lesotho Highlands Development Authority",
+      "title": "Lesotho Highlands Water Project",
+      "canonicalUrl": "https://www.lhda.org.ls/",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Lesotho Highlands Development Authority",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZAF-E",
+      "publisher": "Gouvernement sud-africain — SAnews",
+      "title": "IEC declares LGE 2026 Free and Fair",
+      "canonicalUrl": "https://www.sanews.gov.za/south-africa/iec-declares-lge-2026-free-and-fair",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Gouvernement sud-africain — SAnews",
+      "language": "en",
+      "publishedAt": "2026-11-08"
+    }
+  ],
+  "observations": [
+    {
+      "id": "zaf-obs-01",
+      "countryCode": "ZAF",
+      "key": "identity.capital",
+      "label": "Capitales",
+      "value": "Pretoria (administrative), Le Cap (législative), Bloemfontein (judiciaire)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Les trois fonctions capitales sont distinctes ; la Cour constitutionnelle siège à Johannesburg.",
+      "sourceIds": [
+        "S-ZAF-G"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "geographie"
+    },
+    {
+      "id": "zaf-obs-02",
+      "countryCode": "ZAF",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Cyril Ramaphosa",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Président de la République ; exerce également la direction du gouvernement.",
+      "sourceIds": [
+        "S-ZAF-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zaf-obs-03",
+      "countryCode": "ZAF",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Démocratie constitutionnelle multipartite ; gouvernement d’union nationale depuis 2024",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "La coalition gouvernementale résulte de l’absence de majorité absolue aux élections de 2024.",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zaf-obs-04",
+      "countryCode": "ZAF",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Rand sud-africain (ZAR)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Devise nationale, sans conversion implicite.",
+      "sourceIds": [
+        "S-ZAF-G"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "zaf-obs-05",
+      "countryCode": "ZAF",
+      "key": "identity.language",
+      "label": "Langues officielles",
+      "value": "12 langues officielles, dont la langue des signes sud-africaine",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Liste officielle en vigueur ; ne pas réduire à l’anglais.",
+      "sourceIds": [
+        "S-ZAF-G"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "zaf-obs-06",
+      "countryCode": "ZAF",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Adhésion constatée dans la liste des États membres.",
+      "sourceIds": [
+        "S-ZAF-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "zaf-obs-07",
+      "countryCode": "ZAF",
+      "key": "institutions.sacu",
+      "label": "Membre de la SACU",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Union douanière distincte de la SADC.",
+      "sourceIds": [
+        "S-ZAF-C"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "zaf-obs-08",
+      "countryCode": "ZAF",
+      "key": "politics.local_elections_2026_held",
+      "label": "Élections municipales du 4 novembre 2026 tenues",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-11-04",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Les résultats ont été déclarés par l’IEC le 8 novembre 2026 ; éviter de reproduire des chiffres encore susceptibles de correction.",
+      "sourceIds": [
+        "S-ZAF-E"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zaf-obs-09",
+      "countryCode": "ZAF",
+      "key": "economy.gdp_growth_2025_wb",
+      "label": "Croissance réelle du PIB, 2025",
+      "value": 1.1,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Croissance de 2025, non assimilable aux projections 2026.",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zaf-obs-10",
+      "countryCode": "ZAF",
+      "key": "economy.unemployment_q2_2026_wb",
+      "label": "Chômage officiel, T2 2026",
+      "value": 33.6,
+      "unit": "%",
+      "referencePeriod": "2026-Q2",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Définition de chômage utilisée par la source ; non assimilable au taux élargi de 44 %.",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zaf-obs-11",
+      "countryCode": "ZAF",
+      "key": "economy.inflation_2025_wb",
+      "label": "Inflation moyenne annuelle, 2025",
+      "value": 3.2,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Moyenne sur l’année civile, non taux de juillet 2026.",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zaf-obs-12",
+      "countryCode": "ZAF",
+      "key": "economy.unemployment_expanded_q2_2026_wb",
+      "label": "Chômage élargi, T2 2026",
+      "value": 44.0,
+      "unit": "%",
+      "referencePeriod": "2026-Q2",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Inclut les personnes découragées ; ne pas comparer directement au taux officiel.",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zaf-obs-13",
+      "countryCode": "ZAF",
+      "key": "economy.inflation_jul2026_yoy_wb",
+      "label": "Inflation en juillet 2026 (sur un an)",
+      "value": 4.5,
+      "unit": "%",
+      "referencePeriod": "2026-07",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Variation en glissement annuel, non inflation moyenne 2026.",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "zaf-claim-1",
+      "countryCode": "ZAF",
+      "statement": "Le pays fonctionne depuis les élections de 2024 sous un gouvernement d’union nationale présidé par Cyril Ramaphosa.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZAF-P",
+        "S-ZAF-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zaf-claim-2",
+      "countryCode": "ZAF",
+      "statement": "Afrique du Sud appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZAF-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zaf-claim-3",
+      "countryCode": "ZAF",
+      "statement": "Afrique du Sud appartient à l’union douanière d’Afrique australe (SACU), distincte de la SADC.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZAF-C"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zaf-claim-4",
+      "countryCode": "ZAF",
+      "statement": "Afrique du Sud : croissance réelle du pib, 2025 — 1,1 % (période 2025) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zaf-claim-5",
+      "countryCode": "ZAF",
+      "statement": "Avec un chômage officiel à 33,6 % au deuxième trimestre 2026, la reprise économique reste insuffisante pour intégrer les actifs exclus.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-ZAF-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "zaf-rel-1",
+      "countryCode": "ZAF",
+      "targetCode": "LSO",
+      "targetIso2": "LS",
+      "targetName": "Lesotho",
+      "relationType": "cooperation",
+      "title": "Coopération hydrique",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les gouvernements exploitent ensemble le Lesotho Highlands Water Project au bénéfice de l’approvisionnement en eau du Gauteng.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZAF-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "zaf-rel-2",
+      "countryCode": "ZAF",
+      "targetCode": "SWZ",
+      "targetIso2": "SZ",
+      "targetName": "Eswatini",
+      "relationType": "cooperation",
+      "title": "Intégration douanière",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les deux États partagent les règles et flux commerciaux de l’union douanière SACU.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZAF-C"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "zaf-rel-3",
+      "countryCode": "ZAF",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Afrique du Sud participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZAF-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "zaf-strength-1",
+          "title": "Base productive diversifiée",
+          "summary": "Industries, finance et services soutiennent des échanges régionaux à forte valeur. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-strength-2",
+          "title": "Réseaux régionaux",
+          "summary": "La SACU et les corridors transfrontaliers créent une profondeur économique régionale. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "zaf-challenge-1",
+          "title": "Chômage structurel",
+          "summary": "Une part élevée des actifs reste sans emploi malgré les progrès de certaines branches. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-challenge-2",
+          "title": "Services municipaux inégaux",
+          "summary": "Les défaillances locales d’eau et d’infrastructures pèsent sur la vie économique. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "zaf-timeline-1",
+          "title": "Élections sans majorité absolue",
+          "summary": "Les élections conduisent à la constitution d’un gouvernement d’union nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ],
+          "date": "2024-05-29"
+        },
+        {
+          "id": "zaf-timeline-2",
+          "title": "Élections municipales de 2026",
+          "summary": "Le scrutin du 4 novembre a donné lieu à la proclamation des résultats par la commission électorale le 8 novembre.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-E"
+          ],
+          "date": "2026-11-04"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "zaf-sector-1",
+          "title": "Industrie et services",
+          "summary": "La diversité productive couvre mines, industrie, finances et tourisme.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-sector-2",
+          "title": "Corridors régionaux",
+          "summary": "Les ports sud-africains restent centraux dans les échanges de l’Afrique australe.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "zaf-resource-1",
+          "title": "Industrie et services",
+          "summary": "La diversité productive couvre mines, industrie, finances et tourisme. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "zaf-security-1",
+          "title": "Criminalité et sûreté intérieure",
+          "summary": "La criminalité reste un obstacle à la cohésion et à l’activité selon la Banque mondiale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "zaf-issue-1",
+          "title": "Emploi et cohésion",
+          "summary": "Avec un chômage officiel à 33,6 % au deuxième trimestre 2026, la reprise économique reste insuffisante pour intégrer les actifs exclus.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La stabilisation macroéconomique sera politiquement fragile si elle ne crée pas d’emplois. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La stabilisation macroéconomique sera politiquement fragile si elle ne crée pas d’emplois.",
+          "indicators": [
+            "Taux de chômage, emploi des jeunes et progression réelle du revenu des ménages"
+          ],
+          "uncertainties": [
+            "Pour « Emploi et cohésion », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de taux de chômage, emploi des jeunes et progression réelle du revenu des ménages."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "zaf-issue-2",
+          "title": "Électricité, ports et fret",
+          "summary": "L’amélioration de la fourniture d’électricité ne supprime pas les coûts logistiques ni les défaillances locales de services.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Le rythme de remise à niveau des réseaux détermine la compétitivité industrielle. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Le rythme de remise à niveau des réseaux détermine la compétitivité industrielle.",
+          "indicators": [
+            "Pannes électriques, tonnages ferroviaires et performances portuaires"
+          ],
+          "uncertainties": [
+            "Pour « Électricité, ports et fret », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de pannes électriques, tonnages ferroviaires et performances portuaires."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "zaf-issue-3",
+          "title": "Gouvernement d’union nationale",
+          "summary": "Le pouvoir réunit depuis 2024 des partis qui n’avaient pas gouverné ensemble ; les arbitrages de politiques publiques sont décisifs.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La stabilité de la coalition conditionne la continuité des réformes. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La stabilité de la coalition conditionne la continuité des réformes.",
+          "indicators": [
+            "Budget, cohérence des votes de coalition et gestion municipale"
+          ],
+          "uncertainties": [
+            "Pour « Gouvernement d’union nationale », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de budget, cohérence des votes de coalition et gestion municipale."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "zaf-opportunity-1",
+          "title": "Redressement logistique",
+          "summary": "Un gain de fiabilité logistique profiterait d’abord aux exportateurs de biens transformés et aux corridors vers l’intérieur austral.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-opportunity-2",
+          "title": "Réforme énergétique",
+          "summary": "L’élargissement des capacités de transport et d’électricité réduit le risque d’arrêts de production pour les usines.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "zaf-risk-1",
+          "title": "Coût social de l’ajustement",
+          "summary": "Si l’emploi reste déconnecté de la reprise, les ménages pourraient contester plus fortement les arbitrages de dépenses.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-risk-2",
+          "title": "Instabilité de coalition",
+          "summary": "Des négociations prolongées entre partenaires du gouvernement rendraient moins prévisibles les réformes annoncées.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "zaf-vulnerability-1",
+          "title": "Intégration par l’emploi",
+          "summary": "Le maintien d’un chômage massif réduit les bénéfices sociaux de la reprise.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-vulnerability-2",
+          "title": "Dépendance aux infrastructures",
+          "summary": "Des goulets d’étranglement dans les ports et le rail affectent les exportateurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-vulnerability-3",
+          "title": "Cohésion de coalition",
+          "summary": "Les divergences entre partenaires pourraient ralentir la continuité des réformes.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "zaf-swot-strengths-1",
+            "title": "Base productive diversifiée",
+            "summary": "Industries, finance et services soutiennent des échanges régionaux à forte valeur.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          },
+          {
+            "id": "zaf-swot-strengths-2",
+            "title": "Réseaux régionaux",
+            "summary": "La SACU et les corridors transfrontaliers créent une profondeur économique régionale.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "zaf-swot-weaknesses-1",
+            "title": "Chômage structurel",
+            "summary": "Une part élevée des actifs reste sans emploi malgré les progrès de certaines branches.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          },
+          {
+            "id": "zaf-swot-weaknesses-2",
+            "title": "Services municipaux inégaux",
+            "summary": "Les défaillances locales d’eau et d’infrastructures pèsent sur la vie économique.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "zaf-swot-opportunities-1",
+            "title": "Redressement logistique",
+            "summary": "Une hausse de fiabilité des ports et du rail renforcerait les exportations.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          },
+          {
+            "id": "zaf-swot-opportunities-2",
+            "title": "Réforme énergétique",
+            "summary": "Les nouveaux investissements dans le réseau pourraient soutenir la production industrielle.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "zaf-swot-threats-1",
+            "title": "Coût social de l’ajustement",
+            "summary": "Des gains économiques trop concentrés pourraient raviver la contestation.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          },
+          {
+            "id": "zaf-swot-threats-2",
+            "title": "Instabilité de coalition",
+            "summary": "Des désaccords durables entre partenaires ralentiraient les décisions stratégiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZAF-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "zaf-scenario-1",
+          "title": "Relance de l’investissement productif",
+          "summary": "Le rail, les ports et l’électricité gagnent en fiabilité et favorisent l’emploi formel.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ],
+          "assumptions": [
+            "Continuité du programme de réformes"
+          ],
+          "triggers": [
+            "Hausse mesurable du trafic ferroviaire"
+          ],
+          "weakSignals": [
+            "Progression de l’investissement industriel"
+          ],
+          "consequences": [
+            "Les capacités exportatrices et les recrutements industriels progresseraient sans dépendre d’un nouveau cycle d’endettement public."
+          ],
+          "limits": [
+            "Le scénario « Relance de l’investissement productif » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "zaf-scenario-2",
+          "title": "Blocage des compromis budgétaires",
+          "summary": "Des divisions dans la coalition retardent des réformes et réduisent la lisibilité fiscale.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ],
+          "assumptions": [
+            "Conflits persistants dans les votes clés"
+          ],
+          "triggers": [
+            "Multiplication des reports de textes"
+          ],
+          "weakSignals": [
+            "Report d’investissements privés"
+          ],
+          "consequences": [
+            "L’incertitude réglementaire réduirait la visibilité des investissements et retarderait certains projets régionaux."
+          ],
+          "limits": [
+            "Le scénario « Blocage des compromis budgétaires » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "zaf-scenario-3",
+          "title": "Croissance sans réduction du chômage",
+          "summary": "L’activité repart dans quelques secteurs mais les indicateurs sociaux restent dégradés.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ],
+          "assumptions": [
+            "Créations d’emplois inférieures à la croissance démographique active"
+          ],
+          "triggers": [
+            "Écart durable entre croissance et emploi"
+          ],
+          "weakSignals": [
+            "Méfiance accrue envers les institutions"
+          ],
+          "consequences": [
+            "La hausse de production se traduirait par des gains de revenu plus concentrés et des revendications sociales persistantes."
+          ],
+          "limits": [
+            "Le scénario « Croissance sans réduction du chômage » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "zaf-watch-1",
+          "title": "Relance de l’investissement productif",
+          "summary": "Surveiller : progression de l’investissement industriel.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-watch-2",
+          "title": "Blocage des compromis budgétaires",
+          "summary": "Surveiller : report d’investissements privés.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        },
+        {
+          "id": "zaf-watch-3",
+          "title": "Croissance sans réduction du chômage",
+          "summary": "Surveiller : méfiance accrue envers les institutions.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZAF-W"
+          ]
+        }
+      ]
+    }
+  }
+}
