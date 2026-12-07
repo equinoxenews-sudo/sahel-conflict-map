@@ -10,7 +10,7 @@ test("tri IA : les titres sont transmis comme des données, bornés et sans bali
 
 test("tri IA : seules les réponses conformes sont gardées, sans coordonnées ni doublon", () => {
   const verdicts = parseTriage('Voici : [{"n":1,"pays":"oui","sujet":"oui","nature":"fait","lieu":"Sanam","lat":14.2},{"n":1,"pays":"non","sujet":"non","nature":"fait","lieu":null},{"n":2,"pays":"peut-être","sujet":"oui","nature":"fait","lieu":null},{"n":9,"pays":"oui","sujet":"oui","nature":"fait","lieu":null}]', 2);
-  assert.deepEqual(verdicts, [{ index: 0, country: "oui", topic: "oui", nature: "fait", place: "Sanam" }]);
+  assert.deepEqual(verdicts, [{ index: 0, country: "oui", topic: "oui", nature: "fait", place: "Sanam", important: false }]);
   assert.deepEqual(parseTriage("désolé", 2), []);
   assert.deepEqual(parseTriage("[{cassé]", 2), []);
 });
