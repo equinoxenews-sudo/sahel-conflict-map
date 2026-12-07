@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annotation Supervision</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #0b1220; color: #e8edf5; margin: 0 auto; max-width: 720px; padding: 16px 16px 90px; line-height: 1.45; }
+  h1 { font-size: 20px; } h2 { font-size: 16px; margin-top: 28px; }
+  .card { background: #131d30; border: 1px solid #24324d; border-radius: 10px; padding: 12px 14px; margin: 12px 0; }
+  .card.done { border-color: #2f7d4f; }
+  .goal { color: #93a4c3; font-size: 13px; }
+  .title { font-weight: 600; margin: 6px 0; }
+  .q { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; font-size: 14px; }
+  .q span { min-width: 150px; color: #c3cee3; }
+  button { background: #1b2942; color: #e8edf5; border: 1px solid #34466b; border-radius: 8px; padding: 8px 12px; font-size: 14px; cursor: pointer; }
+  button[aria-pressed="true"] { background: #d9a944; border-color: #d9a944; color: #111; font-weight: 700; }
+  footer { position: fixed; left: 0; right: 0; bottom: 0; background: #0b1220; border-top: 1px solid #24324d; padding: 10px; text-align: center; }
+</style>
+</head>
+<body>
+<h1>Annotation à l'aveugle</h1>
+<p>Juge <strong>d'après le titre seul</strong>, avec ton avis d'analyste. En cas de doute, réponds « ? ». Tu peux fermer la page et revenir : tes réponses restent sur cet ordinateur. À la fin, clique sur « Télécharger mes réponses ».</p>
+<h2>1. Les titres</h2>
+<div id="items"></div>
+<h2>2. Même événement ?</h2>
+<p class="goal">Deux titres parlent-ils du même fait précis (et pas seulement du même sujet) ?</p>
+<div id="pairs"></div>
+<footer><span id="count"></span> &nbsp; <button id="save">Télécharger mes réponses</button></footer>
+<script>
+const data = __DATA__;
+const KEY = "annotation-supervision-2026-12";
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const QUESTIONS = [
+  ["pays", "Bon pays ?", [["oui", "Oui"], ["non", "Non"], ["?", "?"]]],
+  ["sujet", "Dans le sujet ?", [["oui", "Oui"], ["non", "Non"], ["?", "?"]]],
+  ["important", "À te signaler vite ?", [["oui", "Oui"], ["non", "Non"], ["?", "?"]]],
+];
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+function question(card, id, [name, label, options], required) {
+  const row = el("div", "q");
+  row.append(el("span", "", label));
+  for (const [value, text] of options) {
+    const button = el("button", "", text);
+    button.setAttribute("aria-pressed", String(answers[id]?.[name] === value));
+    button.onclick = () => {
+      answers[id] = { ...answers[id], [name]: value };
+      try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {}
+      for (const b of row.querySelectorAll("button")) b.setAttribute("aria-pressed", String(b === button));
+      refresh(card, id, required);
+    };
+    row.append(button);
+  }
+  card.append(row);
+}
+function refresh(card, id, required) {
+  card.classList.toggle("done", required.every((name) => answers[id]?.[name]));
+  const items = data.items.filter((i) => QUESTIONS.every(([n]) => answers[i.id]?.[n])).length;
+  const pairs = data.pairs.filter((p) => answers[p.id]?.meme).length;
+  document.getElementById("count").textContent = `${items}/${data.items.length} titres, ${pairs}/${data.pairs.length} paires`;
+}
+data.items.forEach((item, index) => {
+  const card = el("div", "card");
+  card.append(el("div", "goal", `${index + 1}. Veille : ${item.goal}`), el("div", "title", item.title), el("div", "goal", item.source || ""));
+  const required = QUESTIONS.map(([n]) => n);
+  for (const q of QUESTIONS) question(card, item.id, q, required);
+  document.getElementById("items").append(card);
+  refresh(card, item.id, required);
+});
+data.pairs.forEach((pair, index) => {
+  const card = el("div", "card");
+  card.append(el("div", "goal", `${index + 1}. ${pair.veille}`), el("div", "title", "A. " + pair.a), el("div", "title", "B. " + pair.b));
+  question(card, pair.id, ["meme", "Même événement ?", [["oui", "Oui"], ["non", "Non"], ["?", "?"]]], ["meme"]);
+  document.getElementById("pairs").append(card);
+  refresh(card, pair.id, ["meme"]);
+});
+document.getElementById("save").onclick = () => {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(answers, null, 1)], { type: "application/json" }));
+  link.download = "reponses-annotation.json";
+  link.click();
+};
+</script>
+</body>
+</html>
