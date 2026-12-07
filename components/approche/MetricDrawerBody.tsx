@@ -109,9 +109,11 @@ export default function MetricDrawerBody({ metric, shown }: { metric: MetricView
       ) : null}
       {metric.disputes ? (
         <>
-          <h4>Sources contradictoires sur ce sujet</h4>
+          <h4>Divergence signalée sur ce sujet</h4>
           <MeasureList measures={metric.disputes.measures} />
-          <p className={styles.drawerNote}>Ces chiffres ne sont pas vérifiés et divergent d&apos;une source à l&apos;autre : aucun n&apos;est retenu comme le bon.</p>
+          <p className={styles.drawerNote}>
+            Divergence relevée dans la fiche, non vérifiée. Les définitions, les périodes et les méthodes peuvent différer : ces chiffres ne sont pas forcément comparables et aucun n&apos;est retenu comme le bon.
+          </p>
         </>
       ) : null}
       {metric.others.length > 0 ? (

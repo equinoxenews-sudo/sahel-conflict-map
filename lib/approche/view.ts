@@ -1,6 +1,6 @@
 import { formatDate, formatUnit, formatValue } from "./formatters";
-import { periodYear, recentMeasures, staleYear, subjectOf } from "./freshness";
-import { isOtherSourceOf } from "./measures";
+import { isForecast, periodYear, recentMeasures, staleYear, subjectOf } from "./freshness";
+import { isOtherSourceOf, normalizeScope, sameQuantity } from "./measures";
 import { conflictingObservations, isVisible, publishedObservations, publishedRelationships } from "./sourceRegistry";
 import type { CountryData, Observation, SourceRecord } from "./schema";
 
@@ -62,7 +62,7 @@ export interface MetricView {
   series: { period: string; value: number }[];
   /** Valeur ancienne : affichée comme historique, avec les mesures récentes documentées sur le même sujet (jamais substituées). */
   stale?: { year: number; recent: OtherMeasure[] };
-  /** Mesures aux sources contradictoires sur le même sujet. `samePeriod` : l'une porte sur la même année que la valeur affichée. */
+  /** Divergences signalées par la fiche sur la même grandeur. `samePeriod` : l'une porte sur la même année que la valeur affichée. */
   disputes?: { samePeriod: boolean; measures: OtherMeasure[] };
   /** Observation au statut « conflicting » : consultable, jamais présentée comme vérifiée. */
   conflicting?: boolean;
@@ -89,8 +89,6 @@ function sourceView(source: SourceRecord): SourceView {
     notes: source.methodNotes ?? null,
   };
 }
-
-const normalizeScope = (text: string) => text.trim().toLowerCase();
 
 /**
  * Écart relatif entre deux mesures du même sujet, en %, SEULEMENT si elles sont comparables : deux nombres, même unité et même
@@ -163,8 +161,11 @@ export function metricViews(data: CountryData, now: number = new Date().getFullY
     const year = staleYear(observation, now);
     if (year !== null) view.stale = { year, recent: recentMeasures(observation, published, now).map((other) => ({ ...measureView(other, observation, sources), gapPercent: null })) };
 
-    const subject = typeof observation.value === "number" ? subjectOf(observation) : null;
-    const conflicts = subject ? disputed.filter((other) => subjectOf(other) === subject) : [];
+    // Jamais de contradiction déduite d'un écart de chiffres : seul le statut « conflicting » posé par la fiche en crée une.
+    const subject = subjectOf(observation);
+    const conflicts = subject
+      ? disputed.filter((other) => subjectOf(other) === subject && sameQuantity(observation, other, data.name) && isForecast(other, now) === isForecast(observation, now))
+      : [];
     if (conflicts.length > 0) {
       view.disputes = {
         samePeriod: conflicts.some((other) => periodYear(other.referencePeriod) === periodYear(observation.referencePeriod)),

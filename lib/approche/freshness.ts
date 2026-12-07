@@ -6,11 +6,18 @@ import type { Observation } from "./schema";
 // Règle générique (aucun pays ni aucune série en particulier) : seul l'âge du millésime compte. Une mesure plus récente documentée
 // sur le même sujet est montrée à côté, avec sa propre définition ; elle ne remplace jamais la série.
 
-/** Âge (en années) à partir duquel une mesure est « ancienne » : plus court pour ce qui bouge vite. */
-export const STALE_AFTER_FAST = 3;
-export const STALE_AFTER_SLOW = 4;
-
-const FAST_SUBJECTS = new Set(["population", "gdp", "gdp_per_capita", "growth", "inflation", "unemployment", "public_debt"]);
+/** Réglages de fraîcheur, en années. C'est le seul endroit à modifier pour changer les seuils. */
+export const FRESHNESS_RULES = {
+  /** Âge à partir duquel une mesure d'un sujet qui bouge vite est « ancienne ». */
+  fastAfterYears: 3,
+  /** Âge à partir duquel les autres mesures chiffrées sont « anciennes ». */
+  slowAfterYears: 4,
+  /** Âge maximal d'une mesure présentée comme « récente » à côté d'une valeur ancienne. */
+  recentMaxAgeYears: 2,
+  /** Sujets qui bougent vite. */
+  fastSubjects: ["population", "gdp", "gdp_per_capita", "growth", "inflation", "unemployment", "public_debt"] as readonly string[],
+};
+export type FreshnessRules = typeof FRESHNESS_RULES;
 
 /** Préfixes de clés qui désignent le même sujet qu'une tuile (même grandeur, quelle que soit la source). */
 const SUBJECT_PREFIXES: readonly [prefix: string, subject: string][] = [
@@ -44,19 +51,19 @@ export function isForecast(observation: Pick<Observation, "key" | "referencePeri
 }
 
 /** Millésime d'une mesure chiffrée devenue ancienne, sinon null. La géographie, les institutions et la vie politique ne « vieillissent » pas. */
-export function staleYear(observation: Observation, now: number): number | null {
+export function staleYear(observation: Observation, now: number, rules: FreshnessRules = FRESHNESS_RULES): number | null {
   if (typeof observation.value !== "number" || /^(geography|institutions|politics|identity)\./.test(observation.key)) return null;
   const year = periodYear(observation.referencePeriod);
   if (year === null) return null;
   const subject = subjectOf(observation);
-  return now - year >= (subject && FAST_SUBJECTS.has(subject) ? STALE_AFTER_FAST : STALE_AFTER_SLOW) ? year : null;
+  return now - year >= (subject && rules.fastSubjects.includes(subject) ? rules.fastAfterYears : rules.slowAfterYears) ? year : null;
 }
 
 /**
  * Mesures récentes documentées sur le même sujet qu'une valeur ancienne : constatées (ni projection ni objectif), dans une unité de
- * même famille, d'un millésime plus récent que la série et vieux de deux ans au plus. De la plus récente à la plus ancienne.
+ * même famille, d'un millésime plus récent que la série et pas trop vieux (`recentMaxAgeYears`). De la plus récente à la plus ancienne.
  */
-export function recentMeasures(anchor: Observation, candidates: readonly Observation[], now: number): Observation[] {
+export function recentMeasures(anchor: Observation, candidates: readonly Observation[], now: number, rules: FreshnessRules = FRESHNESS_RULES): Observation[] {
   const subject = subjectOf(anchor);
   const anchorYear = periodYear(anchor.referencePeriod);
   if (!subject || anchorYear === null) return [];
@@ -71,7 +78,7 @@ export function recentMeasures(anchor: Observation, candidates: readonly Observa
         !isForecast(other, now) &&
         year !== null &&
         year > anchorYear &&
-        now - year <= 2
+        now - year <= rules.recentMaxAgeYears
       );
     })
     .sort((a, b) => b.referencePeriod.localeCompare(a.referencePeriod));

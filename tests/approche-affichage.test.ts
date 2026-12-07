@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { classifyObservations, complementPanels } from "../lib/approche/complements";
 import { defenseSections, leaderRows } from "../lib/approche/display";
-import { periodYear, recentMeasures, staleYear } from "../lib/approche/freshness";
+import { FRESHNESS_RULES, periodYear, recentMeasures, staleYear } from "../lib/approche/freshness";
 import { DefenseModuleSchema } from "../lib/approche/modules";
 import { COUNTRY_FILES } from "../lib/approche/registry.generated";
 import { loadApprocheCountry } from "../lib/approche/repository";
@@ -53,6 +53,30 @@ test("fraîcheur : âge du millésime, seuil plus court pour ce qui bouge vite",
   assert.equal(staleYear(observation({ key: "research.rd_gdp", referencePeriod: "2023" }), NOW), null);
   assert.equal(staleYear(observation({ key: "research.rd_gdp", referencePeriod: "2022" }), NOW), 2022);
   assert.equal(staleYear(observation({ key: "geography.surface_area", referencePeriod: "2011" }), NOW), null);
+});
+
+test("fraîcheur : seuils de 3 et 4 ans, modifiables en un seul endroit", () => {
+  assert.deepEqual([FRESHNESS_RULES.fastAfterYears, FRESHNESS_RULES.slowAfterYears, FRESHNESS_RULES.recentMaxAgeYears], [3, 4, 2]);
+  const old = observation({ referencePeriod: "2023" });
+  assert.equal(staleYear(old, NOW, { ...FRESHNESS_RULES, fastAfterYears: 5 }), null);
+  assert.equal(staleYear(old, NOW, { ...FRESHNESS_RULES, fastSubjects: [] }), null);
+  const recent = observation({ id: "o-2", key: "economy.inflation_local", referencePeriod: "2024", sourceIds: ["S2"] });
+  assert.equal(recentMeasures(observation(), [recent], NOW).length, 1);
+  assert.equal(recentMeasures(observation(), [recent], NOW, { ...FRESHNESS_RULES, recentMaxAgeYears: 1 }).length, 0);
+});
+
+test("contradictions : jamais déduites d'un écart, ni rattachées à une autre grandeur, un autre périmètre ou une projection", () => {
+  const series = observation({ key: "economy.gdp_growth", value: 3.1, referencePeriod: "2025" });
+  const other = (overrides: Partial<Observation>) => observation({ id: "o-2", key: "economy.growth_other", value: -12, referencePeriod: "2025", sourceIds: ["S2"], status: "conflicting", ...overrides });
+  const disputesOf = (item: Observation) => metricViews(country([series, item]), NOW).get("economy.gdp_growth")?.disputes;
+  // Deux méthodes, deux résultats, aucune divergence signalée par la fiche : « autres sources », jamais une contradiction.
+  assert.equal(disputesOf(other({ status: "verified", methodology: "Autre méthode." })), undefined);
+  assert.equal(disputesOf(other({ unit: "points" })), undefined);
+  assert.equal(disputesOf(other({ geographicScope: "Zone urbaine" })), undefined);
+  assert.equal(disputesOf(other({ key: "economy.growth_projection_2025" })), undefined);
+  assert.equal(disputesOf(other({}))?.samePeriod, true);
+  // Écartée de la tuile, la valeur reste consultable à part.
+  assert.equal(conflictViews(country([series, other({ geographicScope: "Zone urbaine" })])).size, 1);
 });
 
 test("fraîcheur : la mesure récente est montrée à côté, sans remplacer la série ni calculer d'écart", () => {
@@ -117,6 +141,13 @@ test("fiches publiées : chaque valeur contradictoire est consultable, aucune n'
   assert.ok(seen >= 4);
 });
 
+test("fiches publiées : la croissance contestée du Soudan garde son signalement, sans devenir une valeur vérifiée", () => {
+  const sudan = published.find((data) => data.countryCode === "SDN") as CountryData;
+  const growth = metricViews(sudan, NOW).get("economy.gdp_growth");
+  assert.equal(growth?.disputes?.samePeriod, true);
+  assert.equal(growth?.disputes?.measures[0].gapPercent, null);
+});
+
 test("fiches publiées : toute sécurité intérieure documentée a sa section", () => {
   for (const data of published) {
     const defense = data.modules.defense;
@@ -143,7 +174,7 @@ test("fiches publiées : toute valeur ancienne est signalée, avec son millésim
     for (const view of metricViews(data, NOW).values()) {
       if (view.raw === null || !/^(economy\.(gdp_nominal_usd|gdp_per_capita_usd|gdp_growth|inflation_cpi)|labour\.unemployment_ilo)$/.test(view.key)) continue;
       const year = periodYear(view.period) as number;
-      if (NOW - year >= 3) {
+      if (NOW - year >= FRESHNESS_RULES.fastAfterYears) {
         flagged++;
         assert.equal(view.stale?.year, year, `${data.countryCode} ${view.key}`);
       } else assert.equal(view.stale, undefined, `${data.countryCode} ${view.key}`);
