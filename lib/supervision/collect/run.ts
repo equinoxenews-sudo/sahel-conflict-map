@@ -22,6 +22,26 @@ export const MAX_AGE_DAYS = 30;
 const MAX_MATCHED_PER_RUN = 600;
 const FETCH_CONCURRENCY = 3;
 const CHUNK = 150;
+/** Les filtres « in » partent dans l'adresse de la requête : au-delà, la base la refuse (les liens Google Actualités sont très longs). */
+const MAX_FILTER_CHARS = 6000;
+
+/** Paquets d'adresses bornés en LONGUEUR totale (et en nombre). Une adresse plus longue que la borne part seule. */
+export function chunksByLength(values: readonly string[], maxChars: number = MAX_FILTER_CHARS, maxCount: number = CHUNK): string[][] {
+  const out: string[][] = [];
+  let size = 0;
+  for (const value of values) {
+    const length = encodeURIComponent(value).length + 3;
+    const last = out[out.length - 1];
+    if (!last || last.length >= maxCount || size + length > maxChars) {
+      out.push([value]);
+      size = length;
+    } else {
+      last.push(value);
+      size += length;
+    }
+  }
+  return out;
+}
 
 export interface CollectStats {
   queries: number;
@@ -183,7 +203,7 @@ export async function collectForSupervision(
     // 3. Rangement idempotent : publications (partagées), puis rattachements (propres à la Supervision).
     const canonicals = kept.map((entry) => entry.row.url_canonical);
     const known = new Set<string>();
-    for (const part of chunks(canonicals, CHUNK)) {
+    for (const part of chunksByLength(canonicals)) {
       const { data, error } = await db.from("sv_items").select("url_canonical").in("url_canonical", part);
       if (error) throw new StoreError(`Lecture des publications : ${error.message}`, error);
       for (const row of (data ?? []) as { url_canonical: string }[]) known.add(row.url_canonical);
@@ -196,7 +216,7 @@ export async function collectForSupervision(
     stats.newItems = fresh.length;
 
     const idByCanonical = new Map<string, string>();
-    for (const part of chunks(canonicals, CHUNK)) {
+    for (const part of chunksByLength(canonicals)) {
       const { data, error } = await db.from("sv_items").select("id, url_canonical").in("url_canonical", part);
       if (error) throw new StoreError(`Lecture des publications : ${error.message}`, error);
       for (const row of (data ?? []) as { id: string; url_canonical: string }[]) idByCanonical.set(row.url_canonical, row.id);

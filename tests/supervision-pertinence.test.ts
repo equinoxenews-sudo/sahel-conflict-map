@@ -5,6 +5,7 @@ import { citesCountry } from "../lib/supervision/collect/countries";
 import { matchItem } from "../lib/supervision/collect/match";
 import { buildQueries, countryNames } from "../lib/supervision/collect/queries";
 import { initialScope } from "../lib/supervision/core/scope";
+import { chunksByLength } from "../lib/supervision/collect/run";
 
 // Pertinence géographique : cas réels relevés le 07/12/2026, puis le corpus annoté (titre, éditeur, « concerne le pays »).
 
@@ -55,4 +56,12 @@ test("recherches : chaque pays est servi, les homonymes sont exclus, les mots-cl
   const base = scope("CIV");
   const withKeyword = buildQueries({ ...base, scope: { ...base.scope, keywords: ["orpaillage"] } }).filter((q) => q.query.includes("orpaillage"));
   assert.deepEqual(withKeyword.map((q) => q.lang), ["fr", "en"]);
+});
+
+test("lectures en base : les paquets d'adresses restent assez courts, sans en perdre aucune", () => {
+  const urls = Array.from({ length: 200 }, (_, i) => `https://news.google.com/rss/articles/${"A".repeat(300)}${i}`);
+  const parts = chunksByLength(urls);
+  assert.deepEqual(parts.flat(), urls);
+  assert.ok(parts.every((part) => part.reduce((size, url) => size + encodeURIComponent(url).length + 3, 0) <= 6000));
+  assert.deepEqual(chunksByLength(["x".repeat(9000), "y"]).map((part) => part.length), [1, 1]);
 });
