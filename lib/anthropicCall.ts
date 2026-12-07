@@ -13,6 +13,8 @@ export interface AnthropicCallOptions {
   prompt: string;
   maxTokens: number;
   timeoutMs?: number;
+  /** Pour un simple classement : sans réflexion préalable, qui consommerait la limite de sortie avant la réponse. */
+  noThinking?: boolean;
   /** Appelé avant chaque pause de reprise (journal du traitement). */
   onRetry?: (status: number, kind: string, pauseMs: number) => void;
 }
@@ -25,7 +27,7 @@ export async function callAnthropic(options: AnthropicCallOptions): Promise<{ te
     const res = await fetch(API_URL, {
       method: "POST",
       headers: { "x-api-key": options.apiKey, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-      body: JSON.stringify({ model: options.model, max_tokens: options.maxTokens, messages: [{ role: "user", content: wellFormed(options.prompt) }] }),
+      body: JSON.stringify({ model: options.model, max_tokens: options.maxTokens, ...(options.noThinking ? { thinking: { type: "disabled" } } : {}), messages: [{ role: "user", content: wellFormed(options.prompt) }] }),
       signal: AbortSignal.timeout(options.timeoutMs ?? 120_000),
     });
     if (res.ok) {

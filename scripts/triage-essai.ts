@@ -15,7 +15,7 @@ const PRICE = { input: 0.1, output: 0.5 };
 const MAX_CAP = 10;
 
 const SCENARIOS: Record<string, { country: string; objective: string }> = {
-  NER: { country: "Niger (la République du Niger)", objective: "Sécurité et conflits" },
+  NER: { country: "Niger (la République du Niger ; dans la presse nigériane, « Niger » seul avec des bandits ou des villages désigne souvent l'État du Niger, au Nigeria)", objective: "Sécurité et conflits" },
   NGA: { country: "Nigeria", objective: "Sécurité et conflits" },
   SDN: { country: "Soudan", objective: "Humanitaire et santé" },
 };
@@ -46,7 +46,7 @@ async function main() {
       console.log("Plafond atteint : arrêt.");
       break;
     }
-    const { text, usage } = await callAnthropic({ apiKey, model: TRIAGE_MODEL, maxTokens: 3000, prompt: triagePrompt({ ...SCENARIOS[batch.pays], titles: batch.rows.map((row) => row.titre) }) });
+    const { text, usage } = await callAnthropic({ apiKey, model: TRIAGE_MODEL, maxTokens: 3000, noThinking: true, prompt: triagePrompt({ ...SCENARIOS[batch.pays], titles: batch.rows.map((row) => row.titre) }) });
     spent += (usage.inputTokens * PRICE.input + usage.outputTokens * PRICE.output) / 1_000_000;
     const verdicts = parseTriage(text, batch.rows.length);
     batch.rows.forEach((row, i) => results.push({ ...row, verdict: verdicts.find((v) => v.index === i) ?? null }));
@@ -60,6 +60,7 @@ async function main() {
     const doubt = set.filter((row) => row.verdict!.country === "doute").length;
     console.log(`${pays} : ${set.length} triés ; bon pays ${kept.length}, justes ${good} (précision ${kept.length ? Math.round((100 * good) / kept.length) : 0} %, retrouvés ${wanted ? Math.round((100 * good) / wanted) : 0} %) ; doute ${doubt} ; opinions ${set.filter((row) => row.verdict!.nature === "opinion").length} ; hors sujet ${set.filter((row) => row.verdict!.topic === "non").length}`);
   }
+  console.log(`Titres sans verdict : ${results.filter((row) => !row.verdict).length} sur ${rows.length}.`);
   writeFileSync("triage-essai-resultats.json", JSON.stringify(results, null, 1));
   console.log(`Dépense : ${spent.toFixed(4)} $. Détail dans triage-essai-resultats.json.`);
 }
