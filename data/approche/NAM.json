@@ -6,7 +6,7 @@
   "name": "Namibie",
   "officialName": "République de Namibie",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-NAM-P",
@@ -89,6 +89,62 @@
       "reuse": "citation_only",
       "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
       "originalPublisher": "Commission économique des Nations unies pour l’Europe",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-PM-2026",
+      "publisher": "Gouvernement namibien / Public Service Commission",
+      "title": "Présentation officielle du Premier ministre, mars 2026",
+      "canonicalUrl": "https://www.oshanarc.gov.na/web/psc",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement namibien / Public Service Commission",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-CPI-202610",
+      "publisher": "Namibia Statistics Agency",
+      "title": "Namibia CPI – October 2026",
+      "canonicalUrl": "https://nsa.org.na/statistics/product/ncpi/releases/ncpi-october-2026",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Namibia Statistics Agency",
+      "language": "en",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "id": "S-NAM-LFS-2023",
+      "publisher": "Namibia Statistics Agency",
+      "title": "NaLMIS – unemployment 2023, définition stricte 19e CIST",
+      "canonicalUrl": "https://lmisportal.nsa.org.na/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Chômage officiel 36,9 % en 2023, d’après le recensement de 2023 et la définition stricte selon la 19e CIST. Source primaire : NSA.",
+      "originalPublisher": "Namibia Statistics Agency",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-WB-ILOEST",
+      "publisher": "Banque mondiale (données modélisées OIT/ILOSTAT)",
+      "title": "Unemployment, total (% of labour force), modeled ILO estimate – Namibia",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NA",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Série internationale estimée/modélisée par l’OIT (ILOEST), diffusée par la Banque mondiale. Les valeurs 2025 sont des estimations modélisées, non le recensement NSA 2023.",
+      "originalPublisher": "Banque mondiale (données modélisées OIT/ILOSTAT)",
       "language": "en",
       "publishedAt": null
     }
@@ -246,18 +302,18 @@
     {
       "id": "nam-obs-09",
       "countryCode": "NAM",
-      "key": "economy.unemployment_wb_definition",
-      "label": "Chômage selon définition Banque mondiale",
+      "key": "economy.unemployment_official_nsa_strict_2023",
+      "label": "Chômage officiel (NSA, définition stricte, recensement 2023)",
       "value": 36.9,
       "unit": "%",
-      "referencePeriod": "2025-2026",
+      "referencePeriod": "2023",
       "geographicScope": "Namibie",
-      "methodology": "Part de la population active hors travail pour autoconsommation ; la page ne précise pas de date unique.",
+      "methodology": "36,9 % selon le recensement namibien 2023, calcul national NSA conforme aux standards de la 19e Conférence internationale des statisticiens du travail : chômeurs / population active; travaux de subsistance traités selon la nouvelle méthodologie. NE PAS comparer directement au 19,3 % de la série modélisée OIT/Banque mondiale de 2025 : période, source et construction statistique diffèrent.",
       "sourceIds": [
-        "S-NAM-W"
+        "S-NAM-LFS-2023"
       ],
-      "collectedAt": "2026-11-14",
-      "verifiedAt": "2026-11-14",
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "observed",
       "theme": "conjoncture"
@@ -299,6 +355,63 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "geographie"
+    },
+    {
+      "id": "nam-v11-1",
+      "countryCode": "NAM",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Tjitunga Elijah Ngurare",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Namibie",
+      "methodology": "Premier ministre nommé par la présidente Netumbo Nandi-Ndaitwah en mars 2025 ; titulaire toujours identifié en mars 2026 sur un site institutionnel namibien. La présidente demeure chef de l’État.",
+      "sourceIds": [
+        "S-NAM-PM-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "nam-v11-2",
+      "countryCode": "NAM",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 5.6,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Namibie",
+      "methodology": "Variation annuelle de l’indice des prix à la consommation national; valeur publiée le 5 novembre 2026.",
+      "sourceIds": [
+        "S-NAM-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "nam-v11-3",
+      "countryCode": "NAM",
+      "key": "economy.unemployment_modelled_ilo_2025_wb",
+      "label": "Chômage modélisé OIT/Banque mondiale (2025)",
+      "value": 19.3,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Namibie",
+      "methodology": "Environ 19,3 %, estimation modélisée internationale OIT (ILOEST) reprise par la Banque mondiale (2025). Ce n’est pas le taux officiel issu du recensement NSA de 2023 (36,9 %). Les bases et les millésimes diffèrent; aucune évolution ni divergence statistique en pourcentage ne doit être calculée entre eux.",
+      "sourceIds": [
+        "S-NAM-WB-ILOEST"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
     }
   ],
   "claims": [

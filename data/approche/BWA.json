@@ -6,7 +6,7 @@
   "name": "Botswana",
   "officialName": "République du Botswana",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-BWA-P",
@@ -89,6 +89,34 @@
       "reuse": "citation_only",
       "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
       "originalPublisher": "Commission économique des Nations unies pour l’Europe",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-BWA-EXEC",
+      "publisher": "Gouvernement du Botswana",
+      "title": "Office of the President – coordination of government business",
+      "canonicalUrl": "https://gov.bw/ministries/office-president",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement du Botswana",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-BWA-CPI-202610",
+      "publisher": "Bank of Botswana",
+      "title": "Inflation eased to 7.6 percent in October 2026",
+      "canonicalUrl": "https://www.bankofbotswana.bw/news/inflation-eased-76-percent-october-2026",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Bank of Botswana",
       "language": "en",
       "publishedAt": null
     }
@@ -235,7 +263,7 @@
       "unit": "%",
       "referencePeriod": "2026-06",
       "geographicScope": "Botswana",
-      "methodology": "Taux observé au mois de juin, non moyenne annuelle.",
+      "methodology": "Taux d’inflation annuel en juin 2026 de 10,7 %, comme le confirme la Banque du Botswana. L’observation d’octobre 2026 (7,6 %) est distincte.",
       "sourceIds": [
         "S-BWA-W"
       ],
@@ -282,6 +310,83 @@
       "status": "verified",
       "dataKind": "observed",
       "theme": "developpement"
+    },
+    {
+      "id": "bwa-v11-1",
+      "countryCode": "BWA",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Duma Gideon Boko",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Botswana",
+      "methodology": "Le président dirige l’exécutif et les affaires gouvernementales ; le Botswana ne dispose pas de Premier ministre distinct.",
+      "sourceIds": [
+        "S-BWA-P",
+        "S-BWA-EXEC"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bwa-v11-2",
+      "countryCode": "BWA",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Pula botswanais (BWP)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Botswana",
+      "methodology": "Monnaie nationale ; distinction entre le pula et le thebe (centième).",
+      "sourceIds": [
+        "S-BWA-G"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bwa-v11-3",
+      "countryCode": "BWA",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Anglais (langue officielle) ; setswana (langue nationale)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Botswana",
+      "methodology": "Ne pas qualifier le setswana de seule langue officielle : le gouvernement distingue anglais officiel et setswana national.",
+      "sourceIds": [
+        "S-BWA-G"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bwa-v11-4",
+      "countryCode": "BWA",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 7.6,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Botswana",
+      "methodology": "Glissement annuel du CPI national. Ne pas confondre avec 10,7 % en juin 2026, conservé dans une observation distincte.",
+      "sourceIds": [
+        "S-BWA-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
     }
   ],
   "claims": [

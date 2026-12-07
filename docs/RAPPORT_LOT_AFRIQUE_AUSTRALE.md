@@ -52,3 +52,26 @@
 | SWZ | parliament.gov.sz/about/pm ; dfat.gov.au | pas de réponse |
 | ZMB | mofaic.gov.zm ; sh.gov.zm | pas de réponse ; certificat |
 | ZWE | zimfa.gov.zw | certificat auto-signé |
+
+## V1.1 corrective, importée le 07/12/2026 (brouillon)
+
+### Contrôles
+- Archive : empreintes 12/12 conformes au manifeste ; les dix fichiers du dépôt sont identiques à ceux livrés ; `publication` reste `draft`.
+- Import : 0 erreur Zod, 0 collision. Six onglets valides pour les dix pays. 606 tests réussis, TypeScript sans erreur.
+- La branche a d'abord repris `main` (moteur d'affichage corrigé, correction du Kenya).
+- Adresses des sources : 21 n'ont pas répondu depuis ce poste (certificats, délais, refus des robots). Vérifiée ensuite dans le navigateur : inflation de la Zambie, 6,4 % en novembre 2026, conforme. Le lien de l'inflation du Malawi reste injoignable ; le chiffre de 18,6 % est repris par la presse locale.
+
+### Réglé par la V1.1
+- Premier ministre en Namibie (Ngurare) et au Mozambique (Levi) ; chef du gouvernement renseigné dans les régimes présidentiels.
+- Monnaie et langue ajoutées (Botswana, Zambie, Malawi, Eswatini) ; langues du Zimbabwe.
+- Inflation récente et datée pour les dix pays. Zimbabwe et Eswatini : la série ancienne reste affichée comme « Donnée ancienne » avec la mesure récente.
+- Namibie : les deux taux de chômage ont leur définition et leur millésime ; ils ne sont pas présentés comme contradictoires.
+
+### À corriger par ChatGPT (non modifié)
+1. Les nouvelles observations d'inflation et de chômage n'ont pas de `topic` (`inflation`, `unemployment`) : elles s'affichent dans un panneau à part au lieu du volet « Autres sources » de la tuile.
+2. Namibie : `economy.unemployment_modelled_ilo_2025_wb` (19,3 %) répète la série automatique déjà affichée.
+3. Malawi : donner l'adresse exacte et joignable du bulletin d'octobre.
+4. Eswatini et Madagascar : remplacer les sources indirectes de l'inflation par les sources primaires si possible.
+
+### Défaut du moteur (à corriger côté site)
+- Zimbabwe : la tuile affiche « Mesure récente : 4,3 % (2026-11) » sans dire qu'il s'agit des prix en ZiG, alors qu'une mesure en USD (3,4 %) existe pour le même mois. Le libellé doit apparaître dans la tuile.

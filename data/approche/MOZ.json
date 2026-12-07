@@ -6,7 +6,7 @@
   "name": "Mozambique",
   "officialName": "République du Mozambique",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-MOZ-P",
@@ -76,6 +76,48 @@
       "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
       "originalPublisher": "Banque africaine de développement",
       "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MOZ-PRIM-2026",
+      "publisher": "Gouvernement du Mozambique",
+      "title": "Informação geral – Primeiro-Ministro",
+      "canonicalUrl": "https://portaldogoverno.gov.mz/informacao-geral/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement du Mozambique",
+      "language": "pt",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MOZ-PRIM-ACT-2026",
+      "publisher": "Gouvernement du Mozambique",
+      "title": "Activité officielle de la Première ministre, décembre 2026",
+      "canonicalUrl": "https://portaldogoverno.gov.mz/novas-autoridades-reguladoras-chamadas-a-proteger-os-interesses-economicos-nacionais/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement du Mozambique",
+      "language": "pt",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "S-MOZ-CPI-202610",
+      "publisher": "Instituto Nacional de Estatística de Moçambique",
+      "title": "IPC nacional – Outubro de 2026",
+      "canonicalUrl": "https://www.ine.gov.mz/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Instituto Nacional de Estatística de Moçambique",
+      "language": "pt",
       "publishedAt": null
     }
   ],
@@ -304,6 +346,45 @@
       "status": "verified",
       "dataKind": "observed",
       "theme": "demographie"
+    },
+    {
+      "id": "moz-v11-1",
+      "countryCode": "MOZ",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Maria Benvinda Delfina Levi",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mozambique",
+      "methodology": "Première ministre (Primeira-Ministra) du Mozambique ; nom complet donné par le portail gouvernemental. À distinguer du président de la République Daniel Chapo.",
+      "sourceIds": [
+        "S-MOZ-PRIM-2026",
+        "S-MOZ-PRIM-ACT-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "moz-v11-2",
+      "countryCode": "MOZ",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 6.32,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Mozambique",
+      "methodology": "Inflation homologue nationale: 6,32 %; variation mensuelle 0,48 % et variation cumulée 5,50 % relèvent d’autres méthodes et ne sont pas substituables.",
+      "sourceIds": [
+        "S-MOZ-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
     }
   ],
   "claims": [

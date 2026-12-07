@@ -6,7 +6,7 @@
   "name": "Malawi",
   "officialName": "République du Malawi",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-MWI-P",
@@ -77,6 +77,34 @@
       "originalPublisher": "Banque mondiale",
       "language": "en",
       "publishedAt": "2026-07-23"
+    },
+    {
+      "id": "S-MWI-ID-2026",
+      "publisher": "Gouvernement du Malawi",
+      "title": "Informations officielles – langue et monnaie",
+      "canonicalUrl": "https://www.malawi.gov.mw/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement du Malawi",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MWI-CPI-202610",
+      "publisher": "National Statistical Office of Malawi",
+      "title": "Consumer Price Index – October 2026",
+      "canonicalUrl": "https://nsomalawi.mw/report-type/consumer-price-index/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "National Statistical Office of Malawi",
+      "language": "en",
+      "publishedAt": null
     }
   ],
   "observations": [
@@ -202,7 +230,7 @@
       "unit": "%",
       "referencePeriod": "2026",
       "geographicScope": "Malawi",
-      "methodology": "Prévision, non constat annuel.",
+      "methodology": "Projection annuelle Banque mondiale datant de l’ancienne fiche. Elle ne remplace pas l’inflation ponctuelle de 18,6 % observée en octobre 2026 (NSO).",
       "sourceIds": [
         "S-MWI-W"
       ],
@@ -268,6 +296,82 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "projections"
+    },
+    {
+      "id": "mwi-v11-1",
+      "countryCode": "MWI",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Arthur Peter Mutharika",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Malawi",
+      "methodology": "La Présidence du Malawi exerce constitutionnellement les fonctions de chef de l’État et du gouvernement ; pas de Premier ministre distinct.",
+      "sourceIds": [
+        "S-MWI-P"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-v11-2",
+      "countryCode": "MWI",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Kwacha malawite (MWK)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Monnaie officielle du Malawi ; distinguer du kwacha de Zambie (ZMW).",
+      "sourceIds": [
+        "S-MWI-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-v11-3",
+      "countryCode": "MWI",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Anglais (officiel) ; chichewa (langue courante)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Le portail du Gouvernement indique English comme langue officielle et Chichewa comme common language.",
+      "sourceIds": [
+        "S-MWI-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-v11-4",
+      "countryCode": "MWI",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 18.6,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Malawi",
+      "methodology": "Taux d’inflation annuel national en octobre 2026, contre 19,4 % en septembre; ne pas mélanger avec la projection de moyenne annuelle 2026.",
+      "sourceIds": [
+        "S-MWI-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
     }
   ],
   "claims": [

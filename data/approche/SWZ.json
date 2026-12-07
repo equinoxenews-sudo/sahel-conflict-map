@@ -6,7 +6,7 @@
   "name": "Eswatini",
   "officialName": "Royaume d’Eswatini",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-SWZ-P",
@@ -77,6 +77,34 @@
       "originalPublisher": "Southern African Customs Union",
       "language": "en",
       "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-ID-2026",
+      "publisher": "Parlement d’Eswatini",
+      "title": "Parliament FAQs – official languages and currency",
+      "canonicalUrl": "https://parliament.gov.sz/about/faqs/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Parlement d’Eswatini",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-CPI-202610",
+      "publisher": "Times of Eswatini (donnée du Central Statistical Office)",
+      "title": "October 2026 CPI – 3.4 %",
+      "canonicalUrl": "https://times.co.sz/48660/business/fuel-utilities-push-inflation-up-to-3-4/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Times of Eswatini (donnée du Central Statistical Office)",
+      "language": "en",
+      "publishedAt": "2026-11-16"
     }
   ],
   "observations": [
@@ -278,7 +306,7 @@
       "unit": "%",
       "referencePeriod": "2026-07",
       "geographicScope": "Eswatini",
-      "methodology": "Glissement annuel à fin juillet, non moyenne annuelle.",
+      "methodology": "Inflation annuelle de juillet 2026 de 2,5 % ; conserve son millésime et sa source. Un chiffre national plus récent pour octobre 2026 (3,4 %) est fourni séparément et ne remplace pas une série annuelle.",
       "sourceIds": [
         "S-SWZ-W"
       ],
@@ -303,6 +331,63 @@
       ],
       "collectedAt": "2026-11-14",
       "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "swz-v11-1",
+      "countryCode": "SWZ",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Lilangeni (SZL), pluriel emalangeni ; à parité avec le rand",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Monnaie du royaume d’Eswatini ; taux de parité statutaire avec le rand sud-africain.",
+      "sourceIds": [
+        "S-SWZ-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "swz-v11-2",
+      "countryCode": "SWZ",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "SiSwati et anglais (langues officielles)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Les deux langues officielles sont citées sur le site du Parlement.",
+      "sourceIds": [
+        "S-SWZ-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "swz-v11-3",
+      "countryCode": "SWZ",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 3.4,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Eswatini",
+      "methodology": "Inflation globale annuelle d’octobre 2026, donnée du CSO reprise par le journal; source indirecte, rechercher le communiqué statistique original lors de la relecture.",
+      "sourceIds": [
+        "S-SWZ-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "observed",
       "theme": "conjoncture"

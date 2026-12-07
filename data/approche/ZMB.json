@@ -6,7 +6,7 @@
   "name": "Zambie",
   "officialName": "République de Zambie",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-ZMB-P",
@@ -91,6 +91,48 @@
       "originalPublisher": "Banque mondiale",
       "language": "en",
       "publishedAt": "2026-07-23"
+    },
+    {
+      "id": "S-ZMB-EXEC",
+      "publisher": "Gouvernement de la Zambie",
+      "title": "About Zambia – administration provinciale de Luapula",
+      "canonicalUrl": "https://www.lua.gov.zm/about-us-2/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement de la Zambie",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZMB-ID-2026",
+      "publisher": "Ministère du Tourisme de Zambie",
+      "title": "Travel Information – monnaie et langue",
+      "canonicalUrl": "https://www.mot.gov.zm/?page_id=781",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Ministère du Tourisme de Zambie",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZMB-CPI-202611",
+      "publisher": "Zambia Statistics Agency",
+      "title": "Annual inflation – November 2026",
+      "canonicalUrl": "https://www.zamstats.gov.zm/annual-inflation-increased-to-6-4/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Zambia Statistics Agency",
+      "language": "en",
+      "publishedAt": null
     }
   ],
   "observations": [
@@ -279,6 +321,83 @@
       ],
       "collectedAt": "2026-11-14",
       "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zmb-v11-1",
+      "countryCode": "ZMB",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Hakainde Hichilema",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Zambie",
+      "methodology": "Régime présidentiel : le président est chef de l’État et du gouvernement ; ne pas créer de poste distinct de Premier ministre.",
+      "sourceIds": [
+        "S-ZMB-P",
+        "S-ZMB-EXEC"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zmb-v11-2",
+      "countryCode": "ZMB",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Kwacha zambien (ZMW)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zambie",
+      "methodology": "Devise nationale, sans conversion de taux de change.",
+      "sourceIds": [
+        "S-ZMB-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zmb-v11-3",
+      "countryCode": "ZMB",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Anglais (langue officielle) ; nombreuses langues nationales",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zambie",
+      "methodology": "L’anglais est la langue officielle ; langues zambiennes également parlées, notamment le bemba, le nyanja et le tonga.",
+      "sourceIds": [
+        "S-ZMB-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zmb-v11-4",
+      "countryCode": "ZMB",
+      "key": "economy.inflation_yoy_nov2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-11",
+      "value": 6.4,
+      "unit": "%",
+      "referencePeriod": "2026-11",
+      "geographicScope": "Zambie",
+      "methodology": "Variation annuelle de l’IPC national pour novembre 2026; statistique nationale, distincte d’une projection du PIB.",
+      "sourceIds": [
+        "S-ZMB-CPI-202611"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "observed",
       "theme": "conjoncture"

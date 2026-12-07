@@ -6,7 +6,7 @@
   "name": "Madagascar",
   "officialName": "République de Madagascar",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-MDG-P",
@@ -77,6 +77,34 @@
       "originalPublisher": "CIA World Leaders",
       "language": "en",
       "publishedAt": "2026-08-10"
+    },
+    {
+      "id": "S-MDG-PRIM-2026",
+      "publisher": "Primature de Madagascar",
+      "title": "Biographie du Premier ministre – Rajaonarison Mamitiana",
+      "canonicalUrl": "https://app.primature.gov.mg/premier-ministre/biographie?lang=fr",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Primature de Madagascar",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MDG-CPI-202609",
+      "publisher": "FEWS NET (données de l’INSTAT Madagascar)",
+      "title": "Perspectives sur la sécurité alimentaire – octobre 2026",
+      "canonicalUrl": "https://fews.net/fr/southern-africa/madagascar/perspectives-sur-la-securite-alimentaire/octobre-2026",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "FEWS NET (données de l’INSTAT Madagascar)",
+      "language": "fr",
+      "publishedAt": null
     }
   ],
   "observations": [
@@ -122,16 +150,16 @@
       "countryCode": "MDG",
       "key": "politics.head_of_government",
       "label": "Premier ministre",
-      "value": "Mamitiana Rajaonarison",
+      "value": "Mamitiana Jeannot Ruffin Rajaonarison",
       "unit": null,
-      "referencePeriod": "2026-11",
+      "referencePeriod": "2026-12",
       "geographicScope": "Madagascar",
-      "methodology": "Premier ministre dans le cadre de la transition.",
+      "methodology": "Premier ministre de la Refondation nommé le 15 mars 2026 ; orthographe et noms complets issus de la Primature malgache.",
       "sourceIds": [
-        "S-MDG-P"
+        "S-MDG-PRIM-2026"
       ],
-      "collectedAt": "2026-11-14",
-      "verifiedAt": "2026-11-14",
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "politique"
@@ -263,6 +291,25 @@
       ],
       "collectedAt": "2026-11-14",
       "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "mdg-v11-1",
+      "countryCode": "MDG",
+      "key": "economy.inflation_yoy_sep2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-09",
+      "value": 8.6,
+      "unit": "%",
+      "referencePeriod": "2026-09",
+      "geographicScope": "Madagascar",
+      "methodology": "Donnée INSTAT rapportée par FEWS NET : inflation globale en glissement annuel de septembre 2026. Vérifier le bulletin INSTAT avant diffusion commerciale.",
+      "sourceIds": [
+        "S-MDG-CPI-202609"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "observed",
       "theme": "conjoncture"

@@ -6,7 +6,7 @@
   "name": "Zimbabwe",
   "officialName": "République du Zimbabwe",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-ZWE-P",
@@ -103,6 +103,34 @@
       "reuse": "citation_only",
       "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
       "originalPublisher": "Zambezi River Authority",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-LANG-2026",
+      "publisher": "WIPO Lex",
+      "title": "Constitution du Zimbabwe, article 6 – langues reconnues",
+      "canonicalUrl": "https://www.wipo.int/wipolex/en/text/500640",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "WIPO Lex",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-RBZ-202611",
+      "publisher": "Reserve Bank of Zimbabwe",
+      "title": "Inflation ZWG et USD – novembre 2026",
+      "canonicalUrl": "https://www.rbz.co.zw/index.php/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Reserve Bank of Zimbabwe",
       "language": "en",
       "publishedAt": null
     }
@@ -248,7 +276,7 @@
       "unit": "%",
       "referencePeriod": "2026-08",
       "geographicScope": "Zimbabwe",
-      "methodology": "Inflation en monnaie locale selon la source, non mesure de toutes les monnaies en circulation.",
+      "methodology": "Mesure ZiG d’août 2026, 2,9 %, conservée pour l’historique ; le chiffre plus récent de novembre 2026 est 4,25 % (RBZ) pour la même monnaie. Ne pas confondre avec la valeur Banque mondiale 104,7 % en 2022, issue d’un environnement monétaire différent.",
       "sourceIds": [
         "S-ZWE-W"
       ],
@@ -311,6 +339,82 @@
       ],
       "collectedAt": "2026-11-14",
       "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zwe-v11-1",
+      "countryCode": "ZWE",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Emmerson D. Mnangagwa",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Le président est également chef du gouvernement dans le régime présidentiel zimbabwéen, sans fonction distincte de Premier ministre.",
+      "sourceIds": [
+        "S-ZWE-D"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-v11-2",
+      "countryCode": "ZWE",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "16 langues officiellement reconnues, dont shona, ndébélé, anglais et langue des signes",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Article 6 de la Constitution : l’énumération comporte 16 langues, dont le shona, le ndébélé et l’anglais. Il ne faut pas réduire le pays à une seule langue.",
+      "sourceIds": [
+        "S-ZWE-LANG-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-v11-3",
+      "countryCode": "ZWE",
+      "key": "economy.inflation_zig_nov2026_rbz",
+      "label": "Inflation (glissement annuel, ZiG), 2026-11",
+      "value": 4.25,
+      "unit": "%",
+      "referencePeriod": "2026-11",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Inflation annuelle des prix exprimés en ZiG/ZWG en novembre 2026. Ne pas confondre avec la série USD ou les mesures pré-ZiG de 2022.",
+      "sourceIds": [
+        "S-ZWE-RBZ-202611"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zwe-v11-4",
+      "countryCode": "ZWE",
+      "key": "economy.inflation_usd_nov2026_rbz",
+      "label": "Inflation sur prix exprimés en USD, novembre 2026",
+      "value": 3.41,
+      "unit": "%",
+      "referencePeriod": "2026-11",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Inflation annuelle du panier libellé en dollars américains (USD), distinct du panier libellé en ZiG (4,25 %). La série globale Banque mondiale pour 2022 n’est pas directement comparable.",
+      "sourceIds": [
+        "S-ZWE-RBZ-202611"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "observed",
       "theme": "conjoncture"

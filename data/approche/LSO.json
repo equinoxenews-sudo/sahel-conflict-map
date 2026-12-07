@@ -6,7 +6,7 @@
   "name": "Lesotho",
   "officialName": "Royaume du Lesotho",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-LSO-P",
@@ -91,6 +91,20 @@
       "originalPublisher": "Ministère français de l’Europe et des Affaires étrangères",
       "language": "fr",
       "publishedAt": "2026-10-27"
+    },
+    {
+      "id": "S-LSO-CPI-202610",
+      "publisher": "Bureau of Statistics (Lesotho)",
+      "title": "Key indicators – Inflation October 2026",
+      "canonicalUrl": "https://www.bos.gov.ls/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Bureau of Statistics (Lesotho)",
+      "language": "en",
+      "publishedAt": null
     }
   ],
   "observations": [
@@ -299,6 +313,25 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "projections"
+    },
+    {
+      "id": "lso-v11-1",
+      "countryCode": "LSO",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 3.5,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Lesotho",
+      "methodology": "Inflation annuelle indiquée pour octobre 2026 sur le portail statistique national. Ne pas remplacer une éventuelle série annuelle avec ce chiffre mensuel.",
+      "sourceIds": [
+        "S-LSO-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
     }
   ],
   "claims": [

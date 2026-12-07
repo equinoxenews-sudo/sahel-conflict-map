@@ -6,7 +6,7 @@
   "name": "Afrique du Sud",
   "officialName": "République d’Afrique du Sud",
   "publication": "draft",
-  "lastCheckedAt": "2026-11-14",
+  "lastCheckedAt": "2026-12-07",
   "sources": [
     {
       "id": "S-ZAF-P",
@@ -105,6 +105,34 @@
       "originalPublisher": "Gouvernement sud-africain — SAnews",
       "language": "en",
       "publishedAt": "2026-11-08"
+    },
+    {
+      "id": "S-ZAF-EXEC",
+      "publisher": "Gouvernement d’Afrique du Sud",
+      "title": "Executive Authority (President, Cabinet and Deputy Ministers)",
+      "canonicalUrl": "https://www.gov.za/about-government/government-system/executive-authority-president-cabinet-and-deputy-ministers",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement d’Afrique du Sud",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZAF-CPI-202610",
+      "publisher": "Statistics South Africa",
+      "title": "CPI – October 2026",
+      "canonicalUrl": "https://www.statssa.gov.za/?p=20108",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Statistics South Africa",
+      "language": "en",
+      "publishedAt": "2026-11-18"
     }
   ],
   "observations": [
@@ -349,6 +377,44 @@
       ],
       "collectedAt": "2026-11-14",
       "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zaf-v11-1",
+      "countryCode": "ZAF",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Cyril Ramaphosa",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "La Constitution et le gouvernement sud-africain confient au président les fonctions de chef de l’État et du gouvernement ; aucun poste de Premier ministre national distinct.",
+      "sourceIds": [
+        "S-ZAF-EXEC"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zaf-v11-2",
+      "countryCode": "ZAF",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 5.2,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Afrique du Sud",
+      "methodology": "Glissement annuel de l’IPC national, tous ménages urbains; publication du 18 novembre 2026.",
+      "sourceIds": [
+        "S-ZAF-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "observed",
       "theme": "conjoncture"
