@@ -27,9 +27,9 @@ const dateFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "sh
 type Filter = AlertStatus;
 const FILTERS: { key: Filter; label: string }[] = [
   { key: "new", label: "À traiter" },
-  { key: "kept", label: "Conservées" },
+  { key: "kept", label: "Pertinentes" },
   { key: "read", label: "Lues" },
-  { key: "hidden", label: "Masquées" },
+  { key: "hidden", label: "Pas pertinentes" },
 ];
 
 const STATE_NOTICE: Record<string, string> = {
@@ -161,8 +161,8 @@ export default function AlertsPanel({ band, events }: { band: Band; events: Boar
                     {editable ? (
                       <>
                         {status !== "read" ? <button type="button" className={styles.linkBtn} disabled={busy} onClick={() => void decide("read", [alert], "Alerte marquée lue.")}>marquer lue</button> : null}
-                        {status !== "kept" ? <button type="button" className={styles.linkBtn} disabled={busy} onClick={() => void decide("kept", [alert], "Alerte conservée.")}>conserver</button> : null}
-                        {status !== "hidden" ? <button type="button" className={styles.linkBtn} disabled={busy} onClick={() => void decide("hidden", [alert], "Alerte masquée (elle reste dans « Masquées »).")}>masquer</button> : null}
+                        {status !== "kept" ? <button type="button" className={styles.linkBtn} disabled={busy} onClick={() => void decide("kept", [alert], "Noté : pertinente. Le tri en tiendra compte pour les prochains titres.")}>👍 pertinente</button> : null}
+                        {status !== "hidden" ? <button type="button" className={styles.linkBtn} disabled={busy} onClick={() => void decide("hidden", [alert], "Noté : pas pertinente. Le tri en tiendra compte pour les prochains titres.")}>👎 pas pertinente</button> : null}
                         {status !== "new" ? <button type="button" className={styles.linkBtn} disabled={busy} onClick={() => void decide("new", [alert], "Alerte rétablie à traiter.")}>rétablir</button> : null}
                       </>
                     ) : null}

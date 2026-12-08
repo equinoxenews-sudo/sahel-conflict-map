@@ -69,10 +69,24 @@ function countryLabel(snapshot: ScopeSnapshot): string {
     .join(" ou ");
 }
 
+/** Dernières alertes que le lecteur a jugées, avec leur titre. Une lecture impossible n'empêche pas le tri. */
+export async function loadFeedback(db: Db, supervisionId: string): Promise<{ wanted: string[]; unwanted: string[] }> {
+  const empty = { wanted: [], unwanted: [] };
+  const { data, error } = await db.from("sv_alert_states").select("event_ref, status").eq("supervision_id", supervisionId).in("status", ["kept", "hidden"]).order("updated_at", { ascending: false }).limit(40);
+  if (error) return empty;
+  const rows = ((data ?? []) as { event_ref: string; status: string }[]).filter((row) => row.event_ref.startsWith("p-"));
+  if (rows.length === 0) return empty;
+  const items = await db.from("sv_items").select("id, title").in("id", rows.map((row) => row.event_ref.slice(2)));
+  if (items.error) return empty;
+  const titles = new Map(((items.data ?? []) as { id: string; title: string }[]).map((item) => [item.id, item.title]));
+  const of = (status: string) => rows.filter((row) => row.status === status).flatMap((row) => titles.get(row.event_ref.slice(2)) ?? []);
+  return { wanted: of("kept"), unwanted: of("hidden") };
+}
+
 export async function triageTitles(
   items: readonly { id: string; title: string }[],
   snapshot: ScopeSnapshot,
-  context: { ownerId: string; supervisionId: string; runId: string },
+  context: { ownerId: string; supervisionId: string; runId: string; feedback?: { wanted: string[]; unwanted: string[] } },
   config: TriageConfig,
   db: Db,
   deps: TriageDeps = {},
@@ -82,7 +96,8 @@ export async function triageTitles(
   const verdicts = new Map<string, TriageVerdict>();
   let costUsd = 0;
   const list = items.slice(0, MAX_TITLES_PER_RUN);
-  const objective = OBJECTIVES.find((entry) => entry.key === snapshot.scope.objective)?.label ?? snapshot.scope.objective;
+  const label = OBJECTIVES.find((entry) => entry.key === snapshot.scope.objective)?.label ?? snapshot.scope.objective;
+  const objective = snapshot.scope.objective === "securite" ? `${label} (violences, opérations, forces armées, armement et coopération militaire ; pas les cérémonies ni l'informatique)` : label;
 
   for (let start = 0; start < list.length; start += TRIAGE_BATCH) {
     const batch = list.slice(start, start + TRIAGE_BATCH);
@@ -97,7 +112,7 @@ export async function triageTitles(
       let usage = { inputTokens: 0, outputTokens: 0 };
       let ok = false;
       try {
-        const response = await call({ apiKey: config.apiKey, model: TRIAGE_MODEL, maxTokens: MAX_OUTPUT_TOKENS, noThinking: true, timeoutMs: 30_000, prompt: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, titles: batch.map((item) => item.title) }) });
+        const response = await call({ apiKey: config.apiKey, model: TRIAGE_MODEL, maxTokens: MAX_OUTPUT_TOKENS, noThinking: true, timeoutMs: 30_000, prompt: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, feedback: context.feedback, titles: batch.map((item) => item.title) }) });
         usage = response.usage;
         ok = true;
         for (const verdict of parseTriage(response.text, batch.length)) verdicts.set(batch[verdict.index].id, verdict);

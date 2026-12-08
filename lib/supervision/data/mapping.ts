@@ -244,6 +244,8 @@ const BOARD_THEMES: readonly BoardTheme[] = ["conflits", "securite", "politique"
 function priorityOfPublication(title: string, ai: MatchRow | null): BoardEvent["priority"] {
   const byToll = severityOfTitle(title).priority;
   if (!ai) return byToll;
+  // Une tribune ou une analyse n'alerte jamais, quel que soit le chiffre qu'elle cite.
+  if (ai.ai_nature && ai.ai_nature !== "fait") return "information";
   if (ai.ai_important) return byToll === "critique" ? "critique" : "importante";
   return byToll === "critique" ? "importante" : "information";
 }

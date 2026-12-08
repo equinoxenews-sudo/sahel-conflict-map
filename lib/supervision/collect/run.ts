@@ -13,7 +13,7 @@ import { GEO_SOURCE, candidateKeys, locate, type Located, type PlaceRow } from "
 import { StoreError, adminDb, callRpc, getScopeSnapshot, getSupervision, type Db, type FailureCode } from "../core/store";
 import { matchItem, type MatchResult } from "./match";
 import { THEME_OF_OBJECTIVE, themeOfText } from "./terms";
-import { keeps, triageConfig, triageKey, triageTitles, type TriageConfig, type TriageDeps } from "../triage/run";
+import { keeps, loadFeedback, triageConfig, triageKey, triageTitles, type TriageConfig, type TriageDeps } from "../triage/run";
 import { applyReevaluation, loadStoredMatches, reevaluate } from "./reevaluate";
 import { normalizeFeedItem, type ItemRow } from "./normalize";
 import { buildQueries, type SearchQuery } from "./queries";
@@ -205,7 +205,7 @@ export async function collectForSupervision(
       const todo = [...candidates.values()]
         .filter((entry) => !entry.verdict.reason.startsWith("Exclu") && (!userTerms || entry.verdict.matched) && !judged.has(entry.row.url_canonical))
         .sort((a, b) => Number(b.verdict.matched) - Number(a.verdict.matched) || b.row.published_at.localeCompare(a.row.published_at));
-      const outcome = await triageTitles(todo.map((entry) => ({ id: entry.row.url_canonical, title: entry.row.title })), snapshot, { ownerId, supervisionId, runId }, config, db, { call: options.deps?.call, now });
+      const outcome = await triageTitles(todo.map((entry) => ({ id: entry.row.url_canonical, title: entry.row.title })), snapshot, { ownerId, supervisionId, runId, feedback: await loadFeedback(db, supervisionId) }, config, db, { call: options.deps?.call, now });
       stats.aiJudged = outcome.verdicts.size;
       stats.aiCostUsd = Number(outcome.costUsd.toFixed(5));
       stats.aiStopped = outcome.stopped;
