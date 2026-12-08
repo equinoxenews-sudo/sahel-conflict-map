@@ -22,9 +22,20 @@ export interface CreateInput {
   name: string;
   country: string;
   objective: ObjectiveKey;
+  /** Présent seulement s'il y en a plusieurs. */
+  objectives?: ObjectiveKey[];
 }
 
 export type CreateValidation = { ok: true; value: CreateInput } | { ok: false; errors: string[] };
+
+/** Objectifs envoyés par le navigateur (liste `objectives`, ou ancien champ `objective`), dans l'ordre du catalogue ; vide si l'un est inconnu. */
+export function readObjectives(body: Record<string, unknown>): ObjectiveKey[] {
+  const raw = Array.isArray(body.objectives) ? body.objectives : [body.objective];
+  if (raw.some((key) => !OBJECTIVES.some((entry) => entry.key === key))) return [];
+  return OBJECTIVES.map((entry) => entry.key).filter((key) => raw.includes(key));
+}
+
+export const objectiveLabels = (keys: readonly string[]): string => keys.map((key) => OBJECTIVES.find((entry) => entry.key === key)?.label ?? key).join(", ");
 
 /** Valide ce que le navigateur envoie à la création : rien n'est supposé, tout est borné. */
 export function validateCreateInput(raw: unknown): CreateValidation {
@@ -34,14 +45,15 @@ export function validateCreateInput(raw: unknown): CreateValidation {
   if (name.length < NAME_MIN || name.length > NAME_MAX) errors.push(`Le nom doit faire de ${NAME_MIN} à ${NAME_MAX} caractères.`);
   const country = typeof body.country === "string" ? body.country.trim().toUpperCase() : "";
   if (!COUNTRY_CODES.some((entry) => entry.iso3 === country)) errors.push("Pays inconnu.");
-  const objective = OBJECTIVES.find((entry) => entry.key === body.objective)?.key;
+  const objectives = readObjectives(body);
+  const objective = objectives[0];
   if (!objective) errors.push("Objectif inconnu.");
-  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { name, country, objective } };
+  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { name, country, objective, ...(objectives.length > 1 ? { objectives } : {}) } };
 }
 
 export function initialScope(input: CreateInput): ScopeSnapshot {
   return {
-    scope: { primaryZone: { kind: "countries", codes: [input.country] }, objective: input.objective, countries: [input.country], sources: [], keywords: [], entities: [] },
+    scope: { primaryZone: { kind: "countries", codes: [input.country] }, objective: input.objective, ...(input.objectives ? { objectives: input.objectives } : {}), countries: [input.country], sources: [], keywords: [], entities: [] },
     estimate: { volumePerMonth: null, volumeConfidence: "unknown", aiCostUsdPerMonth: null, costConfidence: "unknown" },
   };
 }

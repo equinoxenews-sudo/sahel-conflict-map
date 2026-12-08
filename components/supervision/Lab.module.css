@@ -718,3 +718,83 @@
     padding-block: 6px;
   }
 }
+
+/* --- Consultation : on lit d'abord, les réglages sont ailleurs --- */
+.canvas[data-view] .frameActions .iconBtn {
+  opacity: 0.6;
+}
+.canvas[data-view] .frame {
+  font-size: 13.5px;
+}
+
+/* --- Synthèse rédigée --- */
+.synthesis {
+  max-width: 68ch;
+  margin: 0 auto;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+.synthesis p {
+  margin: 0 0 12px;
+}
+.synthesis h5 {
+  margin: 18px 0 8px;
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--lab-gold);
+}
+.synthesis ul,
+.synthesis ol {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+.synthesis li {
+  margin-bottom: 6px;
+}
+.synthesis a {
+  color: inherit;
+}
+.synthesis summary {
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+.synthesisTitle {
+  margin: 4px 0 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.35;
+}
+.synthesis .ref {
+  display: inline-block;
+  min-width: 16px;
+  margin-left: 2px;
+  padding: 0 4px;
+  border: 1px solid var(--lab-border);
+  border-radius: 4px;
+  font-size: 10px;
+  line-height: 15px;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: 2px;
+  color: var(--lab-muted);
+}
+.goldBtn {
+  align-self: flex-start;
+  padding: 8px 14px;
+  border: 1px solid var(--lab-gold);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--lab-gold);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.goldBtn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.toolbar[hidden] {
+  display: none;
+}

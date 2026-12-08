@@ -2,7 +2,7 @@
 // Module PUR : il construit des adresses, il n'appelle rien.
 
 import { COUNTRY_CODES } from "../../countryCodes";
-import type { ScopeSnapshot } from "../core/majorChange";
+import { objectivesOf, type ScopeSnapshot } from "../core/majorChange";
 import { COUNTRY_PROFILES } from "./countries";
 import { OBJECTIVE_TERMS, countryName, type Lang } from "./terms";
 
@@ -15,6 +15,8 @@ export interface SearchQuery {
 /** Ancienneté demandée à Google : plus longue que l'intervalle entre deux passages, pour ne rien manquer. */
 export const DEFAULT_DAYS = 14;
 const MAX_QUERIES = 16;
+/** Avec plusieurs objectifs : un peu plus de recherches, toujours bornées. */
+const MAX_QUERIES_MULTI = 24;
 /** Gentilés et villes ajoutés à la recherche (au plus). */
 const MARKERS_IN_QUERY = 6;
 const MAX_QUERY_CHARS = 500;
@@ -59,11 +61,12 @@ function chunks<T>(values: readonly T[], size: number): T[][] {
 export function buildQueries(snapshot: ScopeSnapshot, days: number = DEFAULT_DAYS): SearchQuery[] {
   const zone = snapshot.scope.primaryZone;
   if (zone.kind !== "countries") return [];
-  const objective = OBJECTIVE_TERMS[snapshot.scope.objective];
+  const objectives = objectivesOf(snapshot.scope).flatMap((key) => OBJECTIVE_TERMS[key] ?? []);
   const out: SearchQuery[] = [];
+  const cap = objectives.length > 1 ? MAX_QUERIES_MULTI : MAX_QUERIES;
   const add = (query: string, lang: Lang) => {
     const full = `${query} when:${days}d`;
-    if (full.length <= MAX_QUERY_CHARS && out.length < MAX_QUERIES && !out.some((entry) => entry.query === full)) out.push({ query: full, lang, url: googleNewsUrl(full, lang) });
+    if (full.length <= MAX_QUERY_CHARS && out.length < cap && !out.some((entry) => entry.query === full)) out.push({ query: full, lang, url: googleNewsUrl(full, lang) });
   };
   const countries = zone.codes.flatMap((iso3) => {
     const names = countryNames(iso3);
@@ -74,12 +77,12 @@ export function buildQueries(snapshot: ScopeSnapshot, days: number = DEFAULT_DAY
     (masks ?? []).filter((mask) => (lang === "fr" ? /^(etat|delta|fleuve) /.test(mask) : /state|delta|river/.test(mask))).slice(0, 3).map((mask) => ` -${queryTerm(mask)}`).join("");
 
   for (const { names, profile } of countries) {
-    for (const lang of langs) {
-      if (objective) add(`${queryTerm(lang === "fr" ? names.fr : names.en)} ${group(objective[lang])}${profile.ambiguous ? excluded(profile.masks, lang) : ""}`, lang);
+    for (const objective of objectives) {
+      for (const lang of langs) add(`${queryTerm(lang === "fr" ? names.fr : names.en)} ${group(objective[lang])}${profile.ambiguous ? excluded(profile.masks, lang) : ""}`, lang);
     }
   }
   for (const { profile } of countries) {
-    if (objective && profile.markers) for (const lang of langs) add(`${group(profile.markers.slice(0, MARKERS_IN_QUERY))} ${group(objective[lang])}`, lang);
+    if (profile.markers) for (const objective of objectives) for (const lang of langs) add(`${group(profile.markers.slice(0, MARKERS_IN_QUERY))} ${group(objective[lang])}`, lang);
   }
   for (const terms of [snapshot.scope.keywords, snapshot.scope.entities]) {
     for (const chunk of chunks(terms, USER_TERM_CHUNK)) {

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { BoardEvent } from "@/lib/supervision/dashboard/fixtures";
 import { extractArea, type DataContext } from "@/lib/supervision/dashboard/geo";
-import { emptyState, parseState, type LabState } from "@/lib/supervision/dashboard/state";
+import { defaultState, emptyState, parseState, type LabState } from "@/lib/supervision/dashboard/state";
 import CollectPanel from "./CollectPanel";
 import ExportPanel from "./ExportPanel";
 import NotificationsPanel from "./NotificationsPanel";
@@ -135,7 +135,7 @@ export default function SupervisionBoard({ id }: { id: string }) {
     );
   }
   const changeState = (state: string) => setLoaded((current) => (current ? { ...current, supervision: { ...current.supervision, state } } : current));
-  return <Editor supervision={loaded.supervision} initialRevision={loaded.dashboard.revision} initialState={loaded.dashboard.state ?? emptyState()} data={data} onRetryData={retryData} onRefreshData={refreshData} onSupervisionState={changeState} />;
+  return <Editor supervision={loaded.supervision} initialRevision={loaded.dashboard.revision} initialState={loaded.dashboard.state ?? defaultState()} data={data} onRetryData={retryData} onRefreshData={refreshData} onSupervisionState={changeState} />;
 }
 
 const NO_EVENTS: BoardEvent[] = [];
@@ -146,7 +146,8 @@ function Editor({ supervision, initialRevision, initialState, data, onRetryData,
   const events = useMemo(() => (data.status === "ready" ? data.payload.events : NO_EVENTS), [data]);
   const context = useMemo(() => (data.status === "ready" ? data.context : NO_DATA), [data]);
   const [shell, setShell] = useState<{ key: number; state: LabState }>({ key: 0, state: initialState });
-  const [status, setStatus] = useState<ShellStatus>({ kind: "saved", at: 0, message: initialRevision > 0 ? "Version enregistrée chargée" : "Tableau vierge : rien d'enregistré pour l'instant" });
+  const [status, setStatus] = useState<ShellStatus>({ kind: "saved", at: 0, message: initialRevision > 0 ? "Version enregistrée chargée" : "Disposition recommandée" });
+  const [settings, setSettings] = useState(false);
   const [conflict, setConflict] = useState<Conflict | null>(null);
   const [history, setHistory] = useState<{ revision: number; savedAt: string }[] | null>(null);
   const readOnlyState = supervision.state === "read_only_grace" || supervision.state === "pending_deletion";
@@ -312,20 +313,57 @@ function Editor({ supervision, initialRevision, initialState, data, onRetryData,
     }
   };
 
+  const lifecycle = (
+    <LifecyclePanel
+      id={supervision.id}
+      state={supervision.state}
+      onStateChange={(state) => {
+        onSupervisionState(state);
+        onRefreshData();
+      }}
+    />
+  );
+  const active = supervision.state === "active";
+
   const banner = (
     <>
-      <LifecyclePanel
-        id={supervision.id}
-        state={supervision.state}
-        onStateChange={(state) => {
-          onSupervisionState(state);
-          onRefreshData();
-        }}
-      />
-      <ScopePanel id={supervision.id} onSaved={onRefreshData} />
+      {active ? null : lifecycle}
+      {settings ? (
+        <section className={styles.settings} aria-label="Réglages">
+          <h2>Réglages</h2>
+          {active ? lifecycle : null}
+          <ScopePanel id={supervision.id} onSaved={onRefreshData} />
+          <ExportPanel id={supervision.id} state={supervision.state} />
+          <NotificationsPanel id={supervision.id} state={supervision.state} />
+          <DataNotice data={data} />
+          <p className={styles.muted}>
+            <button type="button" className={styles.linkish} onClick={toggleHistory}>
+              {history ? "Masquer l'historique" : "Historique des enregistrements du tableau"}
+            </button>
+          </p>
+          {history ? (
+            <div className={styles.history}>
+              {history.length === 0 ? (
+                "Aucun enregistrement pour l'instant."
+              ) : (
+                <>
+                  Les {history.length} dernières versions enregistrées. Restaurer une version l&apos;enregistre comme une nouvelle révision (rien n&apos;est perdu).
+                  <ul>
+                    {history.map((entry) => (
+                      <li key={entry.revision}>
+                        <span>Révision {entry.revision}</span>
+                        <span className={styles.muted}>{timeFormat.format(new Date(entry.savedAt))}</span>
+                        <button type="button" onClick={() => void restore(entry.revision)} style={{ cursor: "pointer" }}>Restaurer</button>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </div>
+          ) : null}
+        </section>
+      ) : null}
       <CollectPanel key={supervision.state} id={supervision.id} onCollected={onRefreshData} blocked={supervision.state === "paused" ? "En pause : reprends la Supervision pour collecter." : supervision.state === "initializing" ? "Initialisation en cours." : null} />
-      <ExportPanel id={supervision.id} state={supervision.state} />
-      <NotificationsPanel id={supervision.id} state={supervision.state} />
       {conflict ? (
         <div className={styles.notice} role="alert">
           <strong>Ce tableau a été modifié ailleurs (autre onglet ou autre appareil). Rien n&apos;a été écrasé.</strong>
@@ -334,31 +372,6 @@ function Editor({ supervision, initialRevision, initialState, data, onRetryData,
         </div>
       ) : null}
       {supervision.state === "read_only_grace" || supervision.state === "pending_deletion" ? <div className={styles.notice} role="status"><strong>Cette Supervision est en lecture seule.</strong></div> : null}
-      <p className={styles.muted} style={{ marginBottom: 8 }}>
-        <button type="button" onClick={toggleHistory} style={{ background: "none", border: 0, color: "var(--accent-gold-bright, #e0b44c)", cursor: "pointer", padding: 0, fontSize: 13 }}>
-          {history ? "Masquer l'historique" : "Historique des enregistrements"}
-        </button>
-      </p>
-      {history ? (
-        <div className={styles.history}>
-          {history.length === 0 ? (
-            "Aucun enregistrement pour l'instant."
-          ) : (
-            <>
-              Les {history.length} dernières versions enregistrées. Restaurer une version l&apos;enregistre comme une nouvelle révision (rien n&apos;est perdu).
-              <ul>
-                {history.map((entry) => (
-                  <li key={entry.revision}>
-                    <span>Révision {entry.revision}</span>
-                    <span className={styles.muted}>{timeFormat.format(new Date(entry.savedAt))}</span>
-                    <button type="button" onClick={() => void restore(entry.revision)} style={{ cursor: "pointer" }}>Restaurer</button>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
-        </div>
-      ) : null}
     </>
   );
 
@@ -369,8 +382,11 @@ function Editor({ supervision, initialRevision, initialState, data, onRetryData,
           <Link href="/mon-espace/supervision" className={styles.back}>← Mes Supervisions</Link>
           <h1>{supervision.name}</h1>
           <span className={styles.badge} data-state={supervision.state}>{STATE_LABELS[supervision.state] ?? supervision.state}</span>
+          <button type="button" className={styles.settingsBtn} aria-expanded={settings} onClick={() => setSettings((open) => !open)}>
+            ⚙ {settings ? "Fermer les réglages" : "Réglages"}
+          </button>
         </div>
-        <DataNotice data={data} onRetry={onRetryData} />
+        <DataStatus data={data} onRetry={onRetryData} />
       </div>
       <NotesScopeContext.Provider value={notesScope}>
       <AlertsScopeContext.Provider value={alertsScope}>
@@ -392,7 +408,8 @@ function Editor({ supervision, initialRevision, initialState, data, onRetryData,
   );
 }
 
-function DataNotice({ data, onRetry }: { data: DataState; onRetry: () => void }) {
+/** Sous le titre : seulement ce qui demande l'attention (chargement, panne). */
+function DataStatus({ data, onRetry }: { data: DataState; onRetry: () => void }) {
   if (data.status === "loading") return <p className={styles.muted}>Chargement des événements du périmètre…</p>;
   if (data.status === "error") {
     return (
@@ -402,6 +419,12 @@ function DataNotice({ data, onRetry }: { data: DataState; onRetry: () => void })
       </p>
     );
   }
+  return null;
+}
+
+/** Dans les réglages : ce que couvre la veille et ce que le tri a mis de côté. */
+function DataNotice({ data }: { data: DataState }) {
+  if (data.status !== "ready") return null;
   const { payload } = data;
   const { coverage } = payload;
   const where = payload.countries.map((country) => country.name).join(", ") || "aucun pays";

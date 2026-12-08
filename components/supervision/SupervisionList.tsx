@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { COUNTRY_CODES } from "@/lib/countryCodes";
 import { OBJECTIVES, NAME_MAX, NAME_MIN } from "@/lib/supervision/core/scope";
+import { ObjectiveChoice } from "./ScopePanel";
 import styles from "./Supervision.module.css";
 
 export const STATE_LABELS: Record<string, string> = {
@@ -38,7 +39,7 @@ export default function SupervisionList() {
   const [error, setError] = useState<string | null>(null);
   const [name, setName] = useState("");
   const [country, setCountry] = useState("BEN");
-  const [objective, setObjective] = useState<string>("securite");
+  const [objectives, setObjectives] = useState<string[]>(["securite"]);
   const [creating, setCreating] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
 
@@ -65,7 +66,7 @@ export default function SupervisionList() {
     setCreating(true);
     setFormError(null);
     try {
-      const response = await fetch("/api/supervision", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name, country, objective }) });
+      const response = await fetch("/api/supervision", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name, country, objectives }) });
       const body = await response.json();
       if (!response.ok) {
         setFormError(body.code === "draft_limit_reached" ? "Trop de brouillons : ouvre-en un ou supprime-en un avant d'en créer un autre." : (body.errors?.join(" ") ?? body.error ?? "Création impossible."));
@@ -111,7 +112,7 @@ export default function SupervisionList() {
 
       <form className={styles.form} onSubmit={create}>
         <h2>Nouvelle Supervision</h2>
-        <p className={styles.muted}>Créée en brouillon : elle ne consomme aucun crédit. Tu construis son tableau de bord tout de suite ; l&apos;activation (collecte dédiée) viendra avec le moteur de veille.</p>
+        <p className={styles.muted}>Créée en brouillon, avec un tableau de bord déjà prêt. Active-la pour lancer la première collecte.</p>
         <label className={styles.field}>
           <span>Nom</span>
           <input value={name} onChange={(event) => setName(event.target.value)} minLength={NAME_MIN} maxLength={NAME_MAX} required placeholder="Ex. Nord Bénin" />
@@ -124,14 +125,7 @@ export default function SupervisionList() {
             ))}
           </select>
         </label>
-        <label className={styles.field}>
-          <span>Objectif de la veille</span>
-          <select value={objective} onChange={(event) => setObjective(event.target.value)}>
-            {OBJECTIVES.map((entry) => (
-              <option key={entry.key} value={entry.key}>{entry.label}</option>
-            ))}
-          </select>
-        </label>
+        <ObjectiveChoice options={OBJECTIVES} selected={objectives} onChange={setObjectives} />
         {formError ? <p className={styles.error} role="alert">{formError}</p> : null}
         <button type="submit" className={styles.primary} disabled={creating || name.trim().length < NAME_MIN}>
           {creating ? "Création…" : "Créer et ouvrir le tableau de bord"}

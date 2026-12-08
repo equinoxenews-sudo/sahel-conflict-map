@@ -6,7 +6,7 @@ import { createHash } from "node:crypto";
 import { callAnthropic } from "../../anthropicCall";
 import { countryName } from "../collect/terms";
 import { COUNTRY_CODES } from "../../countryCodes";
-import type { ScopeSnapshot } from "../core/majorChange";
+import { objectivesOf, type ScopeSnapshot } from "../core/majorChange";
 import { OBJECTIVES } from "../core/scope";
 import { callRpc, type Db } from "../core/store";
 import { monthStartUtc } from "../core/budget";
@@ -37,7 +37,7 @@ export function triageConfig(env: Record<string, string | undefined> = process.e
 export function triageKey(snapshot: ScopeSnapshot): string {
   const zone = snapshot.scope.primaryZone;
   const codes = zone.kind === "countries" ? [...zone.codes].sort() : [];
-  return createHash("sha256").update(JSON.stringify([codes, snapshot.scope.objective, snapshot.scope.alertBrief?.trim() || DEFAULT_ALERT_BRIEF])).digest("hex").slice(0, 16);
+  return createHash("sha256").update(JSON.stringify([codes, [...objectivesOf(snapshot.scope)].sort().join("+"), snapshot.scope.alertBrief?.trim() || DEFAULT_ALERT_BRIEF])).digest("hex").slice(0, 16);
 }
 
 export const keeps = (verdict: TriageVerdict) => verdict.country === "oui" && verdict.topic === "oui";
@@ -96,8 +96,12 @@ export async function triageTitles(
   const verdicts = new Map<string, TriageVerdict>();
   let costUsd = 0;
   const list = items.slice(0, MAX_TITLES_PER_RUN);
-  const label = OBJECTIVES.find((entry) => entry.key === snapshot.scope.objective)?.label ?? snapshot.scope.objective;
-  const objective = snapshot.scope.objective === "securite" ? `${label} (violences, opérations, forces armées, armement et coopération militaire ; pas les cérémonies ni l'informatique)` : label;
+  const objective = objectivesOf(snapshot.scope)
+    .map((key) => {
+      const label = OBJECTIVES.find((entry) => entry.key === key)?.label ?? key;
+      return key === "securite" ? `${label} (violences, opérations, forces armées, armement et coopération militaire ; pas les cérémonies ni l'informatique)` : label;
+    })
+    .join(" ; ou ");
 
   for (let start = 0; start < list.length; start += TRIAGE_BATCH) {
     const batch = list.slice(start, start + TRIAGE_BATCH);

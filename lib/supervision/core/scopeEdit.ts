@@ -1,6 +1,6 @@
 import { COUNTRY_CODES } from "../../countryCodes";
-import type { ScopeSnapshot } from "./majorChange";
-import { OBJECTIVES } from "./scope";
+import { objectivesOf, type ScopeSnapshot } from "./majorChange";
+import { readObjectives } from "./scope";
 
 // Supervision V1, Lot 5 : modification du périmètre par l'utilisateur (pays, objectif, mots-clés, entités, exclusions).
 // Module PUR et testé : il valide et normalise ce que le navigateur envoie, sans rien supposer. Le serveur reste maître de la décision
@@ -21,6 +21,7 @@ export interface ScopeEdit {
   /** Codes ISO 3 des pays de la zone (au moins un). */
   countries: string[];
   objective: string;
+  objectives?: string[];
   keywords: string[];
   entities: string[];
   exclusions: string[];
@@ -79,7 +80,8 @@ export function validateScopeEdit(raw: unknown): ScopeEditValidation {
     if (countries.length > COUNTRIES_MAX) errors.push(`${COUNTRIES_MAX} pays au maximum.`);
   }
 
-  const objective = OBJECTIVES.find((entry) => entry.key === body.objective)?.key;
+  const objectives = readObjectives(body);
+  const objective = objectives[0];
   if (!objective) errors.push("Objectif inconnu.");
 
   const keywords = cleanTerms(body.keywords, "Mots-clés", errors);
@@ -89,7 +91,7 @@ export function validateScopeEdit(raw: unknown): ScopeEditValidation {
   const alertBrief = typeof body.alertBrief === "string" ? body.alertBrief.replace(/[\u0000-\u001f\u007f<>]/g, " ").replace(/\s+/g, " ").trim() : "";
   if (alertBrief.length > ALERT_BRIEF_MAX) errors.push(`Critère d'alerte : ${ALERT_BRIEF_MAX} caractères au maximum.`);
 
-  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { countries, objective, keywords, entities, exclusions, alertBrief } };
+  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { countries, objective, objectives, keywords, entities, exclusions, alertBrief } };
 }
 
 /** Ce que l'écran affiche d'un périmètre existant (les listes absentes d'anciennes versions valent « vide »). */
@@ -98,12 +100,16 @@ export function editOf(snapshot: ScopeSnapshot): ScopeEdit {
   return {
     countries: zone.kind === "countries" ? [...zone.codes] : [...snapshot.scope.countries],
     objective: snapshot.scope.objective,
+    objectives: [...objectivesOf(snapshot.scope)],
     keywords: [...snapshot.scope.keywords],
     entities: [...snapshot.scope.entities],
     exclusions: [...(snapshot.scope.exclusions ?? [])],
     alertBrief: snapshot.scope.alertBrief ?? "",
   };
 }
+
+/** La liste n'est suivie que si elle contient l'objectif principal ; sinon seul celui-ci compte. */
+const objectiveList = (edit: ScopeEdit): string[] => (edit.objectives?.includes(edit.objective) ? edit.objectives : [edit.objective]);
 
 /** Périmètre résultant : on remplace ce que l'écran gère, on conserve le reste (sources, estimation de volume et de coût). */
 export function applyScopeEdit(current: ScopeSnapshot, edit: ScopeEdit): ScopeSnapshot {
@@ -113,6 +119,7 @@ export function applyScopeEdit(current: ScopeSnapshot, edit: ScopeEdit): ScopeSn
       primaryZone: { kind: "countries", codes: [...edit.countries] },
       countries: [...edit.countries],
       objective: edit.objective,
+      objectives: objectiveList(edit),
       keywords: [...edit.keywords],
       entities: [...edit.entities],
       exclusions: [...edit.exclusions],
@@ -127,5 +134,5 @@ const sameList = (a: readonly string[], b: readonly string[]) => a.length === b.
 /** Vrai si l'édition ne change rien (même ordre, même graphie) : le serveur n'enregistre alors AUCUNE nouvelle version. */
 export function isUnchanged(current: ScopeSnapshot, edit: ScopeEdit): boolean {
   const before = editOf(current);
-  return before.objective === edit.objective && sameList(before.countries, edit.countries) && sameList(before.keywords, edit.keywords) && sameList(before.entities, edit.entities) && sameList(before.exclusions, edit.exclusions) && (edit.alertBrief === undefined || before.alertBrief === edit.alertBrief);
+  return sameList(objectiveList(before), objectiveList(edit)) && sameList(before.countries, edit.countries) && sameList(before.keywords, edit.keywords) && sameList(before.entities, edit.entities) && sameList(before.exclusions, edit.exclusions) && (edit.alertBrief === undefined || before.alertBrief === edit.alertBrief);
 }

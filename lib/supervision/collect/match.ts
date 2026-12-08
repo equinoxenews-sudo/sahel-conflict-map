@@ -9,7 +9,7 @@
 //  4. avec le vocabulaire par défaut d'un objectif à « faits » (sécurité), un mot de SUJET seul ne suffit pas : il faut un fait ou un
 //     groupe armé, et les expressions hors-sujet (« food security ») sont écartées. Les mots-clés choisis par l'utilisateur priment.
 
-import type { ScopeSnapshot } from "../core/majorChange";
+import { objectivesOf, type ScopeSnapshot } from "../core/majorChange";
 import { ARMED_GROUPS, FACT_TERMS, OBJECTIVE_TERMS, OFFTOPIC_PHRASES, THEME_OF_OBJECTIVE, containsTerm, fold, themeOfText, type ThemeKey } from "./terms";
 import { countryNames } from "./queries";
 import { citesCountry, type Citation } from "./countries";
@@ -44,7 +44,16 @@ export function zoneCitation(item: MatchInput, snapshot: ScopeSnapshot): Citatio
   return verdicts.find((v) => v.verdict === "sure") ?? verdicts.find((v) => v.verdict === "uncertain") ?? verdicts.find((v) => v.verdict === "no" && v.homonym !== null) ?? { verdict: "no", homonym: null };
 }
 
+const REJECTION_RANK = { uncertain: 0, topic: 1, other: 2 } as const;
+
+/** Plusieurs objectifs : il suffit qu'un seul retienne la publication ; sinon on garde le refus le plus proche d'une correspondance. */
 export function matchItem(item: MatchInput, snapshot: ScopeSnapshot, exclusions: readonly string[] = []): MatchResult {
+  const results = objectivesOf(snapshot.scope).map((objective) => matchObjective(item, { ...snapshot, scope: { ...snapshot.scope, objective, objectives: undefined } }, exclusions));
+  const matched = results.filter((result) => result.matched).sort((a, b) => b.score - a.score);
+  return matched[0] ?? [...results].sort((a, b) => REJECTION_RANK[a.rejection ?? "other"] - REJECTION_RANK[b.rejection ?? "other"])[0];
+}
+
+function matchObjective(item: MatchInput, snapshot: ScopeSnapshot, exclusions: readonly string[]): MatchResult {
   const text = fold(`${item.title} ${item.excerpt ?? ""}`);
   const fallback = THEME_OF_OBJECTIVE[snapshot.scope.objective] ?? "securite";
   const reject = (reason: string, terms: string[] = [], rejection: "topic" | "uncertain" | "other" = "other"): MatchResult => ({ matched: false, score: 0, reason, terms, theme: fallback, rejection });

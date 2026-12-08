@@ -17,7 +17,7 @@ export interface ModuleDef {
 }
 
 export const MODULES: readonly ModuleDef[] = [
-  { kind: "summary", label: "Résumé exécutif", description: "Situation, faits marquants, limites", defaultW: 6, defaultH: 5, minW: 3, minH: 3, group: "visualisation" },
+  { kind: "summary", label: "Synthèse", description: "Situation rédigée, sources, limites", defaultW: 6, defaultH: 5, minW: 3, minH: 3, group: "visualisation" },
   { kind: "map", label: "Carte", description: "Événements géolocalisés", defaultW: 6, defaultH: 6, minW: 3, minH: 3, group: "visualisation" },
   { kind: "feed", label: "Flux d'informations", description: "Publications et événements", defaultW: 4, defaultH: 6, minW: 3, minH: 3, group: "visualisation" },
   { kind: "timeline", label: "Chronologie", description: "Faits dans leur succession", defaultW: 6, defaultH: 4, minW: 3, minH: 3, group: "visualisation" },

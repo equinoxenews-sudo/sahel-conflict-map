@@ -10,6 +10,7 @@ import styles from "./Supervision.module.css";
 interface ScopeView {
   countries: string[];
   objective: string;
+  objectives?: string[];
   keywords: string[];
   entities: string[];
   exclusions: string[];
@@ -87,6 +88,29 @@ function TagEditor({ label, help, values, onChange, limits, disabled, placeholde
   );
 }
 
+/** Objectifs de la veille : un ou plusieurs, jamais aucun. */
+export function ObjectiveChoice({ options, selected, disabled = false, onChange }: { options: readonly { key: string; label: string }[]; selected: readonly string[]; disabled?: boolean; onChange: (keys: string[]) => void }) {
+  return (
+    <fieldset className={styles.choices}>
+      <legend>Objectifs de la veille (un ou plusieurs)</legend>
+      {options.map((entry) => {
+        const checked = selected.includes(entry.key);
+        return (
+          <label key={entry.key} data-checked={checked || undefined}>
+            <input
+              type="checkbox"
+              checked={checked}
+              disabled={disabled || (checked && selected.length === 1)}
+              onChange={() => onChange(options.map((option) => option.key).filter((key) => (key === entry.key ? !checked : selected.includes(key))))}
+            />
+            {entry.label}
+          </label>
+        );
+      })}
+    </fieldset>
+  );
+}
+
 export default function ScopePanel({ id, onSaved }: { id: string; onSaved: () => void }) {
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const [draft, setDraft] = useState<ScopeView | null>(null);
@@ -121,7 +145,7 @@ export default function ScopePanel({ id, onSaved }: { id: string; onSaved: () =>
 
   const dirty = !sameScope(loaded.scope, draft);
   const locked = loaded.pending || loaded.state === "read_only_grace" || loaded.state === "pending_deletion";
-  const objectiveLabel = loaded.objectives.find((entry) => entry.key === loaded.scope.objective)?.label ?? loaded.scope.objective;
+  const objectiveLabel = (loaded.scope.objectives ?? [loaded.scope.objective]).map((key) => loaded.objectives.find((entry) => entry.key === key)?.label ?? key).join(", ");
   const summary = [
     loaded.scope.countries.map(countryName).join(", "),
     objectiveLabel,
@@ -204,14 +228,12 @@ export default function ScopePanel({ id, onSaved }: { id: string; onSaved: () =>
             </div>
           </div>
 
-          <label className={styles.field}>
-            <span>Objectif de la veille</span>
-            <select value={draft.objective} disabled={locked} onChange={(event) => setDraft({ ...draft, objective: event.target.value })}>
-              {loaded.objectives.map((entry) => (
-                <option key={entry.key} value={entry.key}>{entry.label}</option>
-              ))}
-            </select>
-          </label>
+          <ObjectiveChoice
+            options={loaded.objectives}
+            selected={draft.objectives ?? [draft.objective]}
+            disabled={locked}
+            onChange={(objectives) => setDraft({ ...draft, objectives, objective: objectives[0] })}
+          />
 
           <TagEditor
             label="Mots-clés"

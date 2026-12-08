@@ -105,7 +105,7 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
 
   const last = runs?.find((run) => run.status !== "running") ?? null;
   return (
-    <div className={styles.history} style={{ marginBottom: 8 }}>
+    <div className={styles.collectBar}>
       <div style={{ display: "flex", flexWrap: "wrap", gap: "6px 12px", alignItems: "center" }}>
         <button type="button" className={styles.primary} onClick={() => void collect()} disabled={busy || !ready || blocked !== null}>
           {busy ? "Collecte en cours…" : "Actualiser la collecte"}
@@ -116,7 +116,7 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
             : !ready
             ? "Collecte non installée dans cette base."
             : last
-              ? `Dernière collecte : ${timeFormat.format(new Date(last.started_at))} — ${describe(last)}`
+              ? `Dernière collecte : ${timeFormat.format(new Date(last.started_at))} · ${last.status === "failed" ? "échec" : `${last.stats?.newMatches ?? 0} nouvelle(s)`}`
               : "Aucune collecte pour l'instant : les modules n'affichent que l'échantillon public."}
         </span>
         {runs && runs.length > 0 ? (
@@ -126,7 +126,7 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
         ) : null}
       </div>
       {message ? <p className={styles.muted} role="status" style={{ marginTop: 6 }}>{message}</p> : null}
-      <p className={styles.muted} style={{ marginTop: 6 }}>Recherche gratuite dans la presse publique (Google Actualités). Les publications sont rattachées par des règles écrites ; quand le tri par IA est activé, il juge aussi chaque titre nouveau, et son coût figure dans le journal.</p>
+      {open ? <p className={styles.muted} style={{ marginTop: 6 }}>Recherche gratuite dans la presse publique (Google Actualités). Les publications sont rattachées par des règles écrites ; quand le tri par IA est activé, il juge aussi chaque titre nouveau, et son coût figure dans le journal.</p> : null}
       {open && runs ? (
         <ul style={{ listStyle: "none", margin: "6px 0 0", padding: 0, display: "flex", flexDirection: "column", gap: 4, fontSize: 13 }}>
           {runs.map((run) => (

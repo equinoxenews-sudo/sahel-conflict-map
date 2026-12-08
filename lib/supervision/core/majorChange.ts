@@ -17,6 +17,8 @@ export interface ScopeDefinition {
   primaryZone: ScopeZone;
   /** Clé de l'objectif de veille (taxonomie fermée choisie par l'interface : « securite », « economie », « diplomatie »…). */
   objective: string;
+  /** Plusieurs objectifs de veille (le premier est aussi `objective`) ; absent ou vide : un seul. */
+  objectives?: string[];
   countries: string[];
   sources: string[];
   keywords: string[];
@@ -127,7 +129,7 @@ export function classifyScopeChange(reference: ScopeSnapshot, next: ScopeSnapsho
   const warnings: EstimateWarning[] = [];
 
   if (zoneReplaced(reference.scope.primaryZone, next.scope.primaryZone)) reasons.push("zone_replaced");
-  if (norm(reference.scope.objective) !== norm(next.scope.objective)) reasons.push("objective_changed");
+  if (objectivesOf(reference.scope).map(norm).sort().join() !== objectivesOf(next.scope).map(norm).sort().join()) reasons.push("objective_changed");
 
   const volumeIncrease = increase(reference.estimate.volumePerMonth, next.estimate.volumePerMonth, reference.estimate.volumeConfidence, next.estimate.volumeConfidence);
   const costIncrease = increase(reference.estimate.aiCostUsdPerMonth, next.estimate.aiCostUsdPerMonth, reference.estimate.costConfidence, next.estimate.costConfidence);
@@ -152,4 +154,9 @@ export function classifyScopeChange(reference: ScopeSnapshot, next: ScopeSnapsho
   }
 
   return { major: reasons.length > 0, reasons, warnings, volumeIncrease, costIncrease };
+}
+
+/** Objectifs d'un périmètre, qu'il en ait un ou plusieurs. */
+export function objectivesOf(scope: { objective: string; objectives?: string[] }): string[] {
+  return scope.objectives && scope.objectives.length > 0 ? scope.objectives : [scope.objective];
 }

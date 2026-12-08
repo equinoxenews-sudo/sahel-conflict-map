@@ -3,7 +3,7 @@
 import { memo, useEffect, useMemo, useRef, useState } from "react";
 import { applyFilters, type BoardEvent } from "@/lib/supervision/dashboard/fixtures";
 import type { DataContext } from "@/lib/supervision/dashboard/geo";
-import { BAND_LABELS, bandFor } from "@/lib/supervision/dashboard/layout";
+import { bandFor } from "@/lib/supervision/dashboard/layout";
 import { effectiveFilters, THEMES, type Filters, type WidgetConfig } from "@/lib/supervision/dashboard/state";
 import { ModuleBody } from "./LabModules";
 import styles from "./Lab.module.css";
@@ -127,13 +127,12 @@ function LabFrameView({ widget, globals, events, data, now, editable, selected, 
         </div>
       </header>
 
-      <div className={styles.frameSub}>
-        <span>{filters.periodDays} j · {themeLabel}</span>
-        <span className={styles.badge}>{widget.follow ? (overridesGlobal ? "filtre local prioritaire" : "suit les filtres globaux") : "filtres propres"}</span>
-        <span className={styles.badge} title="Rendu adaptatif d'après les dimensions du module">
-          {BAND_LABELS[band]} · {size.w}×{size.h}
-        </span>
-      </div>
+      {editable && !fullscreen ? (
+        <div className={styles.frameSub}>
+          <span>{filters.periodDays} j · {themeLabel}</span>
+          <span className={styles.badge}>{widget.follow ? (overridesGlobal ? "filtre local prioritaire" : "suit les filtres globaux") : "filtres propres"}</span>
+        </div>
+      ) : null}
 
       <div className={styles.frameBody} data-stale={stale || undefined}>
         {stale ? <p className={styles.staleNote}>Données de plus de 48 h : ce n&apos;est pas la situation actuelle.</p> : null}        {widget.demoState === "loading" ? (

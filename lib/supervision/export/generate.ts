@@ -1,7 +1,8 @@
 import { listAlertStates } from "../alerts/store";
 import { isState, capabilities } from "../core/lifecycle";
 import { listNotes } from "../core/notesStore";
-import { OBJECTIVES } from "../core/scope";
+import { objectiveLabels } from "../core/scope";
+import { objectivesOf } from "../core/majorChange";
 import { adminDb, getScopeSnapshot, getSupervision, type Db } from "../core/store";
 import { loadBoardData } from "../data/board";
 import { renderPdf } from "./pdf";
@@ -46,7 +47,7 @@ export async function generateSupervisionReport(ownerId: string, supervisionId: 
   }
   const notes = options.includeNotes ? ((await listNotes(ownerId, supervisionId, {}, client)) ?? []) : null;
 
-  const objective = OBJECTIVES.find((entry) => entry.key === snapshot.scope.objective)?.label ?? snapshot.scope.objective;
+  const objective = objectiveLabels(objectivesOf(snapshot.scope));
   const report = buildReport({
     supervision: { name: supervision.name, state: supervision.state },
     scope: { countries: data.countries.map((country) => country.name), objective, keywords: snapshot.scope.keywords, entities: snapshot.scope.entities, exclusions: snapshot.scope.exclusions ?? [] },

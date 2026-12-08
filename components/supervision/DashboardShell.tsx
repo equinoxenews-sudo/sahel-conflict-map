@@ -12,6 +12,7 @@ import {
   PERIODS,
   THEMES,
   addWidget,
+  defaultState,
   duplicateWidget,
   effectiveFilters,
   emptyState,
@@ -87,7 +88,7 @@ export default function DashboardShell({ initialState, onStateChange, status, ba
   const fallbackEvents = useMemo(() => fakeEvents(now), [now]);
   const events = eventsProp ?? fallbackEvents;
   const [openEvent, setOpenEvent] = useState<BoardEvent | null>(null);
-  const [editMode, setEditMode] = useState(true);
+  const [editMode, setEditMode] = useState(samples);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [fullscreenId, setFullscreenId] = useState<string | null>(null);
   const [libraryOpen, setLibraryOpen] = useState(true);
@@ -207,7 +208,13 @@ export default function DashboardShell({ initialState, onStateChange, status, ba
       <div className={styles.shell}>
         <div className={styles.toolbar}>
           <div className={styles.toolGroup}>
-            <strong className={styles.engineTag}>{badge}</strong>
+            {samples ? <strong className={styles.engineTag}>{badge}</strong> : (
+              <button type="button" className={styles.btn} aria-pressed={editMode} onClick={() => { setEditMode((on) => !on); setSelectedId(null); }}>
+                {editMode ? "Terminer" : "Personnaliser le tableau"}
+              </button>
+            )}
+            {samples ? (
+            <>
             <div className={styles.segment} role="group" aria-label="Mode">
               <button type="button" aria-pressed={editMode} className={editMode ? styles.active : undefined} onClick={() => setEditMode(true)}>Édition</button>
               <button type="button" aria-pressed={!editMode} className={!editMode ? styles.active : undefined} onClick={() => { setEditMode(false); setSelectedId(null); }}>Consultation</button>
@@ -220,14 +227,17 @@ export default function DashboardShell({ initialState, onStateChange, status, ba
               ))}
             </div>
             <span className={`${styles.muted} ${styles.simOnly}`}>{width} px · {cols} colonne{cols > 1 ? "s" : ""} · disposition « {breakpoint === "desktop" ? "bureau" : breakpoint === "tablet" ? "tablette" : "téléphone"} »</span>
+            </>
+            ) : null}
           </div>
           <div className={styles.toolGroup}>
             <GlobalFilters filters={state.globals} onChange={(patch) => change((current) => setGlobals(current, patch))} />
           </div>
         </div>
 
-        <div className={styles.toolbar}>
+        <div className={styles.toolbar} hidden={!samples && !editable && (status.kind === "saved" || status.kind === "pending" || status.kind === "saving")}>
           <div className={styles.toolGroup}>
+            {!samples && editable ? <button type="button" className={styles.btn} onClick={() => { change(() => defaultState()); setSelectedId(null); }}>Disposition recommandée</button> : null}
             <span className={styles.muted} role="status" data-status={status.kind}>{statusText(status)}</span>
             {onReload ? <button type="button" className={styles.btn} onClick={onReload}>{reloadLabel}</button> : null}
             {samples ? (
@@ -245,11 +255,11 @@ export default function DashboardShell({ initialState, onStateChange, status, ba
         {editable ? (
           <section className={styles.library} aria-label="Bibliothèque de modules">
             <button type="button" className={styles.libraryToggle} aria-expanded={libraryOpen} onClick={() => setLibraryOpen((open) => !open)}>
-              Modules {libraryOpen ? "▴" : "▾"}
+              Ajouter un module {libraryOpen ? "▴" : "▾"}
             </button>
             {libraryOpen ? (
               <div className={styles.chips}>
-                {MODULES.map((m) => (
+                {MODULES.filter((m) => samples || m.kind !== "assistant").map((m) => (
                   <button
                     key={m.kind}
                     type="button"
@@ -279,11 +289,11 @@ export default function DashboardShell({ initialState, onStateChange, status, ba
 
         <div className={styles.work}>
           <div className={styles.canvasOuter}>
-            <div ref={canvasRef} className={styles.canvas} style={{ maxWidth: SIM_WIDTH[simulated] }} data-bp={breakpoint}>
+            <div ref={canvasRef} className={styles.canvas} style={{ maxWidth: SIM_WIDTH[simulated] }} data-view={editable ? undefined : ""} data-bp={breakpoint}>
               {empty ? (
                 <div className={styles.emptyBoard}>
                   <h2>Tableau vierge</h2>
-                  <p>Une nouvelle Supervision commence sans module. Ajoutez-en depuis le bandeau ci-dessus (clic ou glisser-déposer), ou chargez l&apos;exemple.</p>
+                  <p>Clique sur « Personnaliser le tableau » pour ajouter des modules{samples ? ", ou chargez l'exemple" : " ou reprendre la disposition recommandée"}.</p>
                 </div>
               ) : null}
               {/* La grille n'est montée qu'une fois la largeur mesurée : sinon un téléphone afficherait d'abord 12 colonnes. */}
@@ -354,12 +364,12 @@ export default function DashboardShell({ initialState, onStateChange, status, ba
                   <p className={styles.note}>Le filtre local explicite prévaut sur le filtre global.</p>
                 ) : null}
               </fieldset>
-              <label className={styles.field}>
+              {samples ? <label className={styles.field}>
                 <span>État simulé</span>
                 <select value={shown.demoState} onChange={(event) => actions.update(shown.id, { demoState: event.target.value as (typeof DEMO_STATES)[number]["key"] })}>
                   {DEMO_STATES.map((s) => (<option key={s.key} value={s.key}>{s.label}</option>))}
                 </select>
-              </label>
+              </label> : null}
               <fieldset className={styles.fieldset}>
                 <legend>Position et taille (clavier, tactile)</legend>
                 <div className={styles.pad} role="group" aria-label="Déplacer">
@@ -398,7 +408,7 @@ export default function DashboardShell({ initialState, onStateChange, status, ba
 function GlobalFilters({ filters, onChange }: { filters: Filters; onChange: (patch: Partial<Filters>) => void }) {
   return (
     <div className={styles.globals} role="group" aria-label="Filtres globaux">
-      <span className={styles.muted}>Filtres globaux</span>
+      <span className={styles.muted}>Afficher</span>
       <select aria-label="Période globale" value={filters.periodDays} onChange={(event) => onChange({ periodDays: Number(event.target.value) })}>
         {PERIODS.map((p) => (<option key={p} value={p}>{p} jours</option>))}
       </select>

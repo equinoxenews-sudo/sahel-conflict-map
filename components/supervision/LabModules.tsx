@@ -5,6 +5,7 @@ import { GEONAMES_ATTRIBUTION } from "@/lib/supervision/geo/gazetteer";
 import { useOpenEvent } from "./EventDetail";
 import AlertsPanel, { useAlertsScope } from "./AlertsPanel";
 import NotesPanel, { useNotesScope } from "./NotesPanel";
+import SynthesisPanel from "./SynthesisPanel";
 import { PRIORITY_LABELS, VERIFICATION_LABELS, type BoardEvent, type Priority } from "@/lib/supervision/dashboard/fixtures";
 import { fitProjection, ringsToPath, type DataContext } from "@/lib/supervision/dashboard/geo";
 import type { Band } from "@/lib/supervision/dashboard/layout";
@@ -68,7 +69,7 @@ function topCounts(values: string[], limit: number): { label: string; n: number 
   return [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, limit).map(([label, n]) => ({ label, n }));
 }
 
-/** Résumé CALCULÉ (comptages et faits marquants), sans IA : aucun coût, rien d'inventé. Une vraie synthèse rédigée viendra avec le budget IA. */
+/** Résumé CALCULÉ (comptages et faits marquants), sans IA : montré tant qu'aucune synthèse n'a été rédigée. */
 function RealSummaryBody({ band, events, data }: BodyProps) {
   const critical = count(events, "critique");
   const important = count(events, "importante");
@@ -124,6 +125,10 @@ function RealSummaryBody({ band, events, data }: BodyProps) {
 
 function SummaryBody(props: BodyProps) {
   const { band, events } = props;
+  const scope = useAlertsScope();
+  if (scope?.supervisionId) {
+    return <SynthesisPanel supervisionId={scope.supervisionId} readOnly={scope.readOnly} band={band} fallback={events.length === 0 ? <Empty /> : <RealSummaryBody {...props} />} />;
+  }
   if (events.length === 0) return <Empty />;
   if (props.data) return <RealSummaryBody {...props} />;
   const critical = count(events, "critique");
@@ -290,7 +295,8 @@ function TimelineBody({ band, events, now }: BodyProps) {
         <ul className={styles.list}>
           {events.slice(0, 6).map((e) => (
             <li key={e.id}>
-              <strong>{formatDay(e.at)}</strong> — <EventLink event={e} />
+              <span className={styles.meta}>{formatDay(e.at)}</span>
+              <EventLink event={e} />
             </li>
           ))}
         </ul>
@@ -301,7 +307,8 @@ function TimelineBody({ band, events, now }: BodyProps) {
     <ul className={styles.list}>
       {events.slice(0, band === "compact" ? 4 : 8).map((e) => (
         <li key={e.id}>
-          <strong>{formatDay(e.at)}</strong> {band === "standard" ? <>— <EventLink event={e} /></> : ""}
+          <span className={styles.meta}>{formatDay(e.at)}</span>
+          {band === "standard" ? <EventLink event={e} /> : null}
         </li>
       ))}
     </ul>
@@ -361,7 +368,7 @@ function StatsBody({ band, events }: BodyProps) {
         <div className={styles.bars}>
           {byTheme.map(({ t, n }) => (
             <div key={t} className={styles.barRow}>
-              <span>{t}</span>
+              <span>{THEME_LABEL[t]}</span>
               <div><i style={{ width: `${(n / max) * 100}%` }} /></div>
               <em>{n}</em>
             </div>
@@ -372,7 +379,8 @@ function StatsBody({ band, events }: BodyProps) {
   );
 }
 
-function AssistantBody({ band }: BodyProps) {
+function AssistantBody({ band, data }: BodyProps) {
+  if (data) return <p className={styles.muted}>L&apos;assistant n&apos;est pas encore disponible.</p>;
   return (
     <div className={styles.stack}>
       {band !== "compact" ? (

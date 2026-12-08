@@ -140,6 +140,30 @@ export function effectiveFilters(widget: WidgetConfig, globals: Filters): { filt
   return { filters, overridesGlobal };
 }
 
+// --- Disposition recommandée -----------------------------------------------------------------------------------------
+
+/** Tableau prérempli d'une Supervision (décision du 07/12/2026) : la synthèse et les alertes d'abord, les filtres globaux actifs. */
+export function defaultState(): LabState {
+  const modules: [ModuleKind, number, number, number, number][] = [
+    ["summary", 0, 0, 8, 10],
+    ["alerts", 8, 0, 4, 10],
+    ["map", 0, 10, 6, 6],
+    ["feed", 6, 10, 6, 6],
+    ["timeline", 0, 16, 6, 5],
+    ["stats", 6, 16, 3, 5],
+    ["notes", 9, 16, 3, 5],
+  ];
+  const widgets: Record<string, WidgetConfig> = {};
+  const desktop: Placement[] = [];
+  modules.forEach(([kind, x, y, w, h], index) => {
+    const id = `m${index + 1}`;
+    widgets[id] = { id, kind, title: moduleDef(kind).label, follow: true, local: {}, demoState: "normal" };
+    desktop.push({ id, x, y, w, h });
+  });
+  const stacked = (width: number): Placement[] => desktop.map((p, index) => ({ id: p.id, x: 0, y: desktop.slice(0, index).reduce((sum, other) => sum + other.h, 0), w: width, h: p.h }));
+  return { version: 1, nextId: modules.length + 1, widgets, layouts: { desktop, tablet: stacked(COLUMNS.tablet), mobile: stacked(COLUMNS.mobile) }, globals: { ...DEFAULT_FILTERS } };
+}
+
 // --- Disposition d'exemple ---------------------------------------------------------------------------------------------
 
 /** Un tableau d'exemple pour la démonstration (le tableau d'une nouvelle Supervision, lui, est vierge : cahier des charges F02). */
@@ -193,7 +217,7 @@ export function parseState(text: string | null): LabState | null {
       const w = value as Partial<WidgetConfig> | null;
       if (!w || w.id !== id || !isModuleKind(w.kind) || typeof w.title !== "string" || typeof w.follow !== "boolean") return null;
       const demoState = DEMO_STATES.some((s) => s.key === w.demoState) ? (w.demoState as DemoState) : "normal";
-      widgets[id] = { id, kind: w.kind, title: w.title.slice(0, 80), follow: w.follow, local: w.local && typeof w.local === "object" ? { ...w.local } : {}, demoState };
+      widgets[id] = { id, kind: w.kind, title: w.title === "Résumé exécutif" ? "Synthèse" : w.title.slice(0, 80), follow: w.follow, local: w.local && typeof w.local === "object" ? { ...w.local } : {}, demoState };
     }
     const desktop = parsePlacements(raw.layouts.desktop, COLUMNS.desktop, widgets);
     if (!desktop) return null;
