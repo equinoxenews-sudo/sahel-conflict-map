@@ -46,7 +46,7 @@ const ACTIONS_BY_STATE: Record<string, Action[]> = {
 };
 
 const STATE_TEXT: Record<string, string> = {
-  draft: "Brouillon : tu peux cadrer le périmètre et lancer des collectes d'essai (gratuites, sans IA). L'activation lance la collecte régulière.",
+  draft: "Brouillon : tu peux cadrer le périmètre et lancer des collectes d'essai. L'activation lance la collecte régulière.",
   initializing: "Initialisation en cours : la première collecte est en train de remplir le tableau.",
   active: "Active : la Supervision est collectée régulièrement.",
   paused: "En pause : aucune collecte ni notification. Le tableau reste consultable et modifiable.",

@@ -126,7 +126,7 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
         ) : null}
       </div>
       {message ? <p className={styles.muted} role="status" style={{ marginTop: 6 }}>{message}</p> : null}
-      <p className={styles.muted} style={{ marginTop: 6 }}>Recherche dans la presse publique (Google Actualités), sans IA : aucun coût. Les publications sont rattachées selon des règles écrites, pas par un modèle.</p>
+      <p className={styles.muted} style={{ marginTop: 6 }}>Recherche gratuite dans la presse publique (Google Actualités). Les publications sont rattachées par des règles écrites ; quand le tri par IA est activé, il juge aussi chaque titre nouveau, et son coût figure dans le journal.</p>
       {open && runs ? (
         <ul style={{ listStyle: "none", margin: "6px 0 0", padding: 0, display: "flex", flexDirection: "column", gap: 4, fontSize: 13 }}>
           {runs.map((run) => (

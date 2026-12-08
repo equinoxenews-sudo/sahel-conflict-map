@@ -44,6 +44,8 @@ interface BoardPayload {
   countries: { iso3: string; name: string }[];
   coverage: { articles: number; signals: number; publications: number; merged: number; grouped?: number; earliest: string | null; latest: string | null; truncated: boolean; method: string };
   sample: boolean;
+  /** Publications écartées par le tri IA, consultables à part. */
+  aside?: BoardEvent[];
 }
 
 type DataState = { status: "loading" } | { status: "error" } | { status: "ready"; payload: BoardPayload; context: DataContext };
@@ -403,7 +405,9 @@ function DataNotice({ data, onRetry }: { data: DataState; onRetry: () => void })
   const { payload } = data;
   const { coverage } = payload;
   const where = payload.countries.map((country) => country.name).join(", ") || "aucun pays";
+  const aside = payload.aside ?? [];
   return (
+    <>
     <p className={styles.muted}>
       {payload.sample ? "Échantillon de données publiques du site. " : ""}
       {where} : {coverage.articles} article{coverage.articles > 1 ? "s" : ""} analysé{coverage.articles > 1 ? "s" : ""} et {coverage.signals} signalement{coverage.signals > 1 ? "s" : ""} médiatique{coverage.signals > 1 ? "s" : ""}{coverage.publications > 0 ? ` et ${coverage.publications} publication${coverage.publications > 1 ? "s" : ""} de presse collectée${coverage.publications > 1 ? "s" : ""}` : ""}
@@ -413,5 +417,19 @@ function DataNotice({ data, onRetry }: { data: DataState; onRetry: () => void })
       {coverage.truncated ? " Attention : la lecture est limitée, tout n'est pas affiché." : ""}{" "}
       <span title={coverage.method} style={{ textDecoration: "underline dotted", cursor: "help" }}>Comment sont rattachés les éléments ?</span>
     </p>
+    {aside.length > 0 ? (
+      <details className={styles.muted}>
+        <summary style={{ cursor: "pointer" }}>{aside.length} publication{aside.length > 1 ? "s" : ""} mise{aside.length > 1 ? "s" : ""} à part par le tri IA (retenue{aside.length > 1 ? "s" : ""} par les règles)</summary>
+        <ul>
+          {aside.map((event) => (
+            <li key={event.id}>
+              {event.url ? <a href={event.url} target="_blank" rel="noopener noreferrer">{event.title}</a> : event.title}
+              {" — "}{dayFormat.format(new Date(event.at))}
+            </li>
+          ))}
+        </ul>
+      </details>
+    ) : null}
+    </>
   );
 }
