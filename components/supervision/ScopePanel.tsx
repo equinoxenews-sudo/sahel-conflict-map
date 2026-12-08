@@ -13,6 +13,7 @@ interface ScopeView {
   keywords: string[];
   entities: string[];
   exclusions: string[];
+  alertBrief: string;
 }
 
 interface Loaded {
@@ -239,6 +240,17 @@ export default function ScopePanel({ id, onSaved }: { id: string; onSaved: () =>
             disabled={locked}
             placeholder="Ex. football, mercato"
           />
+          <label className={styles.field}>
+            <span>Qu&apos;est-ce qui doit t&apos;alerter ?</span>
+            <textarea
+              rows={3}
+              maxLength={400}
+              disabled={locked}
+              value={draft.alertBrief}
+              placeholder="Alerte-moi sur les changements de situation : décisions politiques, diplomatie, bascule militaire, attaques de grande ampleur. Pas les incidents isolés ni les suites."
+              onChange={(event) => setDraft({ ...draft, alertBrief: event.target.value })}
+            />
+          </label>
 
           {draft.keywords.length === 0 && draft.entities.length === 0 ? (
             <p className={styles.muted}>Sans mot-clé ni entité, c&apos;est le vocabulaire général de l&apos;objectif qui s&apos;applique (pour la sécurité : la publication doit rapporter un fait, attaque, enlèvement, bilan…).</p>

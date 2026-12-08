@@ -11,7 +11,9 @@ import { COUNTRY_CODES } from "../../countryCodes";
 import { fetchFeed as realFetchFeed, type FeedItem } from "../../rss";
 import { GEO_SOURCE, candidateKeys, locate, type Located, type PlaceRow } from "../geo/gazetteer";
 import { StoreError, adminDb, callRpc, getScopeSnapshot, getSupervision, type Db, type FailureCode } from "../core/store";
-import { matchItem } from "./match";
+import { matchItem, type MatchResult } from "./match";
+import { THEME_OF_OBJECTIVE, themeOfText } from "./terms";
+import { keeps, triageConfig, triageKey, triageTitles, type TriageConfig, type TriageDeps } from "../triage/run";
 import { applyReevaluation, loadStoredMatches, reevaluate } from "./reevaluate";
 import { normalizeFeedItem, type ItemRow } from "./normalize";
 import { buildQueries, type SearchQuery } from "./queries";
@@ -67,6 +69,13 @@ export interface CollectStats {
   /** Faux si la colonne de masquage n'existe pas dans cette base : aucune ré-évaluation. */
   reevaluationAvailable: boolean;
   truncated: boolean;
+  /** Tri par IA de ce passage : titres jugés, retenus en plus des règles, mis à part, coût en dollars. */
+  aiJudged: number;
+  aiAdded: number;
+  aiAside: number;
+  aiCostUsd: number;
+  /** Pourquoi le tri s'est arrêté, sinon null (ou tri éteint). */
+  aiStopped: string | null;
 }
 
 export type CollectOutcome =
@@ -77,6 +86,9 @@ export interface CollectDeps {
   db?: Db;
   fetchFeed?: (url: string) => Promise<FeedItem[]>;
   now?: Date;
+  /** Tri par IA : null = éteint. Par défaut éteint quand le flux est simulé : un test ne doit jamais appeler le fournisseur. */
+  triage?: TriageConfig | null;
+  call?: TriageDeps["call"];
 }
 
 async function mapPool<T, R>(items: readonly T[], limit: number, fn: (item: T) => Promise<R>): Promise<R[]> {
@@ -150,10 +162,12 @@ export async function collectForSupervision(
 
     // 1. Recherche : un flux en panne donne une liste vide (fetchFeed ne lève pas) ; on compte les requêtes sans aucun résultat.
     const feeds = await mapPool(queries, FETCH_CONCURRENCY, (query) => fetchFeed(query.url));
-    const stats: CollectStats = { queries: queries.length, failedQueries: feeds.filter((items) => items.length === 0).length, fetched: 0, skipped: {}, rejected: 0, rejectedTopic: 0, uncertain: 0, matched: 0, newItems: 0, newMatches: 0, located: 0, locationAvailable: false, hidden: 0, restored: 0, reevaluationAvailable: false, truncated: false };
+    const stats: CollectStats = { queries: queries.length, failedQueries: feeds.filter((items) => items.length === 0).length, fetched: 0, skipped: {}, rejected: 0, rejectedTopic: 0, uncertain: 0, matched: 0, newItems: 0, newMatches: 0, located: 0, locationAvailable: false, hidden: 0, restored: 0, reevaluationAvailable: false, truncated: false, aiJudged: 0, aiAdded: 0, aiAside: 0, aiCostUsd: 0, aiStopped: null };
 
     // 2. Normalisation, dédoublonnage par adresse canonique, correspondance.
-    const matched = new Map<string, { row: ItemRow; score: number; reason: string; terms: string[]; theme: string }>();
+    type Ai = { ai_key: string; ai_keep: boolean; ai_important: boolean; ai_nature: string };
+    const matched = new Map<string, { row: ItemRow; score: number; reason: string; terms: string[]; theme: string; ai?: Ai; hidden?: boolean }>();
+    const candidates = new Map<string, { row: ItemRow; verdict: MatchResult }>();
     // Une même publication remonte souvent par plusieurs recherches : « fetched » compte les remontées, le reste compte chaque publication UNE fois.
     const seen = new Set<string>();
     for (const items of feeds) {
@@ -168,8 +182,9 @@ export async function collectForSupervision(
           stats.skipped[normalized.reason] = (stats.skipped[normalized.reason] ?? 0) + 1;
           continue;
         }
-        if (matched.has(normalized.row.url_canonical)) continue;
+        if (candidates.has(normalized.row.url_canonical)) continue;
         const verdict = matchItem({ title: normalized.row.title, excerpt: normalized.row.excerpt, source: normalized.row.source_name }, snapshot);
+        candidates.set(normalized.row.url_canonical, { row: normalized.row, verdict });
         if (!verdict.matched) {
           stats.rejected++;
           if (verdict.rejection === "topic") stats.rejectedTopic++;
@@ -179,12 +194,46 @@ export async function collectForSupervision(
         matched.set(normalized.row.url_canonical, { row: normalized.row, score: verdict.score, reason: verdict.reason, terms: verdict.terms, theme: verdict.theme });
       }
     }
+    // 2a. Tri par IA des titres pas encore jugés pour ce périmètre. Une exclusion de l'utilisateur n'est jamais soumise ; avec des
+    // mots-clés ou des entités choisis, l'IA ne fait que juger ce qui les cite.
+    const config = options.deps?.triage !== undefined ? options.deps.triage : options.deps?.fetchFeed ? null : triageConfig();
+    if (config && !(await db.from("sv_matches").select("ai_key").limit(1)).error) {
+      const key = triageKey(snapshot);
+      const { data: judgedRows } = await db.from("sv_matches").select("sv_items(url_canonical)").eq("supervision_id", supervisionId).eq("ai_key", key).limit(5000);
+      const judged = new Set(((judgedRows ?? []) as unknown as { sv_items: { url_canonical: string } | null }[]).flatMap((row) => row.sv_items?.url_canonical ?? []));
+      const userTerms = snapshot.scope.keywords.length + snapshot.scope.entities.length > 0;
+      const todo = [...candidates.values()]
+        .filter((entry) => !entry.verdict.reason.startsWith("Exclu") && (!userTerms || entry.verdict.matched) && !judged.has(entry.row.url_canonical))
+        .sort((a, b) => Number(b.verdict.matched) - Number(a.verdict.matched) || b.row.published_at.localeCompare(a.row.published_at));
+      const outcome = await triageTitles(todo.map((entry) => ({ id: entry.row.url_canonical, title: entry.row.title })), snapshot, { ownerId, supervisionId, runId }, config, db, { call: options.deps?.call, now });
+      stats.aiJudged = outcome.verdicts.size;
+      stats.aiCostUsd = Number(outcome.costUsd.toFixed(5));
+      stats.aiStopped = outcome.stopped;
+      const fallback = THEME_OF_OBJECTIVE[snapshot.scope.objective] ?? "securite";
+      for (const [canonical, verdict] of outcome.verdicts) {
+        const entry = candidates.get(canonical)!;
+        const ai: Ai = { ai_key: key, ai_keep: keeps(verdict), ai_important: verdict.important, ai_nature: verdict.nature };
+        const byRules = matched.get(canonical);
+        if (byRules) {
+          byRules.ai = ai;
+          if (!ai.ai_keep) stats.aiAside++;
+          continue;
+        }
+        if (ai.ai_keep) stats.aiAdded++;
+        matched.set(canonical, {
+          row: entry.row, score: 0, terms: [], ai, hidden: !ai.ai_keep,
+          theme: themeOfText(entry.row.title, entry.row.excerpt, fallback),
+          reason: ai.ai_keep ? "Retenue par le tri IA (les règles ne la reconnaissaient pas)" : "Écartée par les règles et par le tri IA",
+        });
+      }
+    }
+
     let kept = [...matched.values()].sort((a, b) => b.row.published_at.localeCompare(a.row.published_at));
     if (kept.length > MAX_MATCHED_PER_RUN) {
       kept = kept.slice(0, MAX_MATCHED_PER_RUN);
       stats.truncated = true;
     }
-    stats.matched = kept.length;
+    stats.matched = kept.filter((entry) => !entry.hidden).length;
 
     // 2b. Localisation d'après les noms de lieux du texte (dictionnaire GeoNames, sans IA) : aucun lieu reconnu ou lieu ambigu = pas de position.
     const zone = snapshot.scope.primaryZone;
@@ -237,7 +286,7 @@ export async function collectForSupervision(
     };
     const links = kept.flatMap((entry) => {
       const itemId = idByCanonical.get(entry.row.url_canonical);
-      return itemId && !alreadyMatched.has(itemId) ? [{ supervision_id: supervisionId, item_id: itemId, score: entry.score, reason: entry.reason, terms: entry.terms, theme: entry.theme, matched_at: now.toISOString(), ...geoFields(entry) }] : [];
+      return itemId && !alreadyMatched.has(itemId) ? [{ supervision_id: supervisionId, item_id: itemId, score: entry.score, reason: entry.reason, terms: entry.terms, theme: entry.theme, matched_at: now.toISOString(), ...geoFields(entry), ...(entry.ai ?? {}), ...(entry.hidden ? { hidden_at: now.toISOString(), hidden_reason: entry.reason } : {}) }] : [];
     });
     for (const part of chunks(links, CHUNK)) {
       const { error } = await db.from("sv_matches").upsert(part, { onConflict: "supervision_id,item_id", ignoreDuplicates: true });
@@ -258,7 +307,18 @@ export async function collectForSupervision(
         if (failed?.error) throw new StoreError("Mise à jour des positions : " + failed.error.message, failed.error);
       }
     }
-    stats.newMatches = links.length;
+    stats.newMatches = links.filter((link) => !("hidden_at" in link)).length;
+
+    // Rattachements déjà connus qui viennent d'être jugés : on enregistre le verdict.
+    const rejudged = kept.flatMap((entry) => {
+      const itemId = idByCanonical.get(entry.row.url_canonical);
+      return itemId && entry.ai && alreadyMatched.has(itemId) ? [{ itemId, ai: entry.ai }] : [];
+    });
+    for (const part of chunks(rejudged, 20)) {
+      const results = await Promise.all(part.map(({ itemId, ai }) => db.from("sv_matches").update(ai).eq("supervision_id", supervisionId).eq("item_id", itemId)));
+      const failed = results.find((result) => result.error);
+      if (failed?.error) throw new StoreError("Enregistrement du tri : " + failed.error.message, failed.error);
+    }
 
     // 3b. Ré-évaluation des rattachements déjà en base avec le périmètre COURANT : un rattachement qui ne correspond plus est masqué
     // (jamais supprimé), un masqué qui correspond de nouveau est rétabli. Sans cela, changer de mots-clés ou corriger une règle
@@ -266,7 +326,7 @@ export async function collectForSupervision(
     const stored = await loadStoredMatches(db, supervisionId);
     stats.reevaluationAvailable = stored.available;
     if (stored.available) {
-      const plan = reevaluate(stored.rows, snapshot);
+      const plan = reevaluate(stored.rows, snapshot, triageKey(snapshot));
       await applyReevaluation(plan, supervisionId, now, db);
       stats.hidden = plan.hide.length;
       stats.restored = plan.restore.length;

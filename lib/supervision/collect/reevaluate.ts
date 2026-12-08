@@ -22,6 +22,8 @@ export interface StoredMatch {
   title: string;
   excerpt: string | null;
   source_name?: string | null;
+  ai_key?: string | null;
+  ai_keep?: boolean | null;
 }
 
 export interface MatchFields {
@@ -43,10 +45,12 @@ export interface Reevaluation {
 const sameTerms = (a: readonly string[], b: readonly string[]) => a.length === b.length && a.every((term, index) => term === b[index]);
 
 /** Décide, pour chaque rattachement connu, s'il reste, est masqué ou rétabli. Pur : même entrée, même sortie. */
-export function reevaluate(stored: readonly StoredMatch[], snapshot: ScopeSnapshot): Reevaluation {
+export function reevaluate(stored: readonly StoredMatch[], snapshot: ScopeSnapshot, aiKey: string | null = null): Reevaluation {
   const plan: Reevaluation = { hide: [], restore: [], refresh: [] };
   for (const row of stored) {
     const verdict = matchItem({ title: row.title, excerpt: row.excerpt, source: row.source_name ?? null }, snapshot);
+    // Retenue par le tri IA pour CE périmètre : les règles seules ne la retirent pas (une exclusion de l'utilisateur, si).
+    if (!verdict.matched && aiKey !== null && row.ai_keep === true && row.ai_key === aiKey && !verdict.reason.startsWith("Exclu")) continue;
     if (!verdict.matched) {
       if (row.hidden_at === null) plan.hide.push({ itemId: row.item_id, reason: verdict.reason });
       continue;
@@ -70,18 +74,16 @@ const missingColumn = (error: { code?: string; message?: string }) => error.code
  * dans cette base (script supabase/supervision-lot5-reevaluation.sql pas exécuté) : la collecte continue alors sans ré-évaluer.
  */
 export async function loadStoredMatches(db: Db, supervisionId: string): Promise<{ available: boolean; rows: StoredMatch[] }> {
-  const { data, error } = await db
-    .from("sv_matches")
-    .select("item_id, score, reason, terms, theme, hidden_at, sv_items(title, excerpt, source_name)")
-    .eq("supervision_id", supervisionId)
-    .order("matched_at", { ascending: false })
-    .limit(STORED_LIMIT);
+  const read = (extra: string) =>
+    db.from("sv_matches").select(`item_id, score, reason, terms, theme, hidden_at${extra}, sv_items(title, excerpt, source_name)`).eq("supervision_id", supervisionId).order("matched_at", { ascending: false }).limit(STORED_LIMIT);
+  const withAi = await read(", ai_key, ai_keep");
+  const { data, error } = withAi.error ? await read("") : withAi;
   if (error) {
     if (missingColumn(error)) return { available: false, rows: [] };
     throw new StoreError(`Lecture des rattachements : ${error.message}`, error);
   }
   const rows = ((data ?? []) as unknown as { item_id: string; score: number; reason: string; terms: string[] | null; theme: string; hidden_at: string | null; sv_items: { title: string; excerpt: string | null; source_name?: string | null } | null }[]).flatMap((row) =>
-    row.sv_items ? [{ item_id: row.item_id, score: row.score, reason: row.reason, terms: row.terms ?? [], theme: row.theme, hidden_at: row.hidden_at, title: row.sv_items.title, excerpt: row.sv_items.excerpt, source_name: row.sv_items.source_name ?? null }] : [],
+    row.sv_items ? [{ item_id: row.item_id, score: row.score, reason: row.reason, terms: row.terms ?? [], theme: row.theme, hidden_at: row.hidden_at, title: row.sv_items.title, excerpt: row.sv_items.excerpt, source_name: row.sv_items.source_name ?? null, ai_key: (row as { ai_key?: string | null }).ai_key ?? null, ai_keep: (row as { ai_keep?: boolean | null }).ai_keep ?? null }] : [],
   );
   return { available: true, rows };
 }

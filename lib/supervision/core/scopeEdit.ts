@@ -15,6 +15,7 @@ export const TERM_MIN = 2;
 export const TERM_MAX = 60;
 export const TERMS_MAX = 20;
 export const COUNTRIES_MAX = 5;
+export const ALERT_BRIEF_MAX = 400;
 
 export interface ScopeEdit {
   /** Codes ISO 3 des pays de la zone (au moins un). */
@@ -23,6 +24,7 @@ export interface ScopeEdit {
   keywords: string[];
   entities: string[];
   exclusions: string[];
+  alertBrief?: string;
 }
 
 export type ScopeEditValidation = { ok: true; value: ScopeEdit } | { ok: false; errors: string[] };
@@ -84,7 +86,10 @@ export function validateScopeEdit(raw: unknown): ScopeEditValidation {
   const entities = cleanTerms(body.entities, "Entités", errors);
   const exclusions = cleanTerms(body.exclusions, "Exclusions", errors);
 
-  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { countries, objective, keywords, entities, exclusions } };
+  const alertBrief = typeof body.alertBrief === "string" ? body.alertBrief.replace(/[\u0000-\u001f\u007f<>]/g, " ").replace(/\s+/g, " ").trim() : "";
+  if (alertBrief.length > ALERT_BRIEF_MAX) errors.push(`Critère d'alerte : ${ALERT_BRIEF_MAX} caractères au maximum.`);
+
+  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { countries, objective, keywords, entities, exclusions, alertBrief } };
 }
 
 /** Ce que l'écran affiche d'un périmètre existant (les listes absentes d'anciennes versions valent « vide »). */
@@ -96,6 +101,7 @@ export function editOf(snapshot: ScopeSnapshot): ScopeEdit {
     keywords: [...snapshot.scope.keywords],
     entities: [...snapshot.scope.entities],
     exclusions: [...(snapshot.scope.exclusions ?? [])],
+    alertBrief: snapshot.scope.alertBrief ?? "",
   };
 }
 
@@ -110,6 +116,7 @@ export function applyScopeEdit(current: ScopeSnapshot, edit: ScopeEdit): ScopeSn
       keywords: [...edit.keywords],
       entities: [...edit.entities],
       exclusions: [...edit.exclusions],
+      alertBrief: edit.alertBrief ?? current.scope.alertBrief ?? "",
     },
     estimate: current.estimate,
   };
@@ -120,5 +127,5 @@ const sameList = (a: readonly string[], b: readonly string[]) => a.length === b.
 /** Vrai si l'édition ne change rien (même ordre, même graphie) : le serveur n'enregistre alors AUCUNE nouvelle version. */
 export function isUnchanged(current: ScopeSnapshot, edit: ScopeEdit): boolean {
   const before = editOf(current);
-  return before.objective === edit.objective && sameList(before.countries, edit.countries) && sameList(before.keywords, edit.keywords) && sameList(before.entities, edit.entities) && sameList(before.exclusions, edit.exclusions);
+  return before.objective === edit.objective && sameList(before.countries, edit.countries) && sameList(before.keywords, edit.keywords) && sameList(before.entities, edit.entities) && sameList(before.exclusions, edit.exclusions) && (edit.alertBrief === undefined || before.alertBrief === edit.alertBrief);
 }

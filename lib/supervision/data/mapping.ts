@@ -51,6 +51,10 @@ export interface MatchRow {
   longitude?: number | null;
   geo_precision?: "ville" | "zone" | null;
   geo_source?: string | null;
+  ai_key?: string | null;
+  ai_keep?: boolean | null;
+  ai_important?: boolean | null;
+  ai_nature?: string | null;
 }
 
 export interface EventRow {
@@ -233,7 +237,18 @@ const BOARD_THEMES: readonly BoardTheme[] = ["conflits", "securite", "politique"
  * Publication collectée → événement. Elle n'est ni classée par priorité (aucun tri par IA : « information ») ni vérifiée
  * (« signalement ») ; la raison du rattachement est conservée pour le panneau « sources et preuves ».
  */
-export function matchToEvent(row: MatchRow, placeLabel: string): BoardEvent | null {
+/**
+ * Priorité d'une publication. Jugée par l'IA : « importante » selon le critère de l'utilisateur, « critique » si de plus le bilan
+ * est lourd. Sans jugement : d'après le bilan annoncé. La priorité ne dit rien de la fiabilité.
+ */
+function priorityOfPublication(title: string, ai: MatchRow | null): BoardEvent["priority"] {
+  const byToll = severityOfTitle(title).priority;
+  if (!ai) return byToll;
+  if (ai.ai_important) return byToll === "critique" ? "critique" : "importante";
+  return byToll === "critique" ? "importante" : "information";
+}
+
+export function matchToEvent(row: MatchRow, placeLabel: string, aiKey: string | null = null): BoardEvent | null {
   const item = row.sv_items;
   if (!item || !item.published_at) return null;
   let host: string | null = null;
@@ -249,7 +264,8 @@ export function matchToEvent(row: MatchRow, placeLabel: string): BoardEvent | nu
     title: item.title,
     summary: item.excerpt ?? undefined,
     theme: (BOARD_THEMES as readonly string[]).includes(row.theme) ? (row.theme as BoardTheme) : "securite",
-    priority: severityOfTitle(item.title).priority,
+    priority: priorityOfPublication(item.title, aiKey !== null && row.ai_key === aiKey ? row : null),
+    ...(aiKey !== null && row.ai_key === aiKey ? { ai: { nature: row.ai_nature ?? "fait", aside: row.ai_keep === false } } : {}),
     verification: "signalement",
     at: new Date(item.published_at).toISOString(),
     place: geo ? row.place_name! : placeLabel,

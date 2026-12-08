@@ -6,6 +6,7 @@ import { adminDb, type Db } from "../core/store";
 import type { ScopeSnapshot } from "../core/majorChange";
 import type { BoardEvent } from "../dashboard/fixtures";
 import { byRecency, dedupeEvents } from "./dedupe";
+import { triageKey } from "../triage/run";
 import { groupStories } from "./stories";
 import { briefToEvent, eventToEvent, matchCountry, matchToEvent, type BriefRow, type CountryMatch, type EventRow, type MatchRow } from "./mapping";
 
@@ -41,6 +42,8 @@ export interface BoardData {
   };
   /** Vrai tant que la base lue est un ÉCHANTILLON (préproduction). */
   sample: boolean;
+  /** Publications retenues par les règles mais écartées par le tri IA. */
+  aside: BoardEvent[];
 }
 
 export class DataError extends Error {}
@@ -65,6 +68,8 @@ async function readMatches(client: Db, supervisionId: string): Promise<{ data: u
     return (visibleOnly ? query.is("hidden_at", null) : query).order("matched_at", { ascending: false }).limit(PUBLICATION_LIMIT);
   };
   const missingColumn = (error: { code?: string; message?: string } | null) => Boolean(error && (error.code === "42703" || /column .* does not exist/i.test(error.message ?? "")));
+  const withAi = await read(`ai_key, ai_keep, ai_important, ai_nature, ${MATCH_COLUMNS}`, true);
+  if (!missingColumn(withAi.error)) return withAi;
   const first = await read(MATCH_COLUMNS, true);
   if (!missingColumn(first.error)) return first;
   const withoutHiding = await read(MATCH_COLUMNS, false); // colonne de masquage absente (script du Lot 5b pas exécuté)
@@ -77,7 +82,7 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
   const sample = process.env.SUPERVISION_DATA_SAMPLE !== "0";
   const method = "Articles rattachés au pays (champ « pays » ou lieu) et signalements médiatiques portant ce pays. Un article qui n'a pas de pays renseigné peut manquer.";
   if (countries.length === 0) {
-    return { events: [], countries: [], coverage: { articles: 0, signals: 0, publications: 0, merged: 0, grouped: 0, earliest: null, latest: null, truncated: false, method }, sample };
+    return { events: [], countries: [], coverage: { articles: 0, signals: 0, publications: 0, merged: 0, grouped: 0, earliest: null, latest: null, truncated: false, method }, sample, aside: [] };
   }
   const since = new Date(now.getTime() - HISTORY_DAYS * 86_400_000);
   const codes = countries.map((country) => country.iso3).join(",");
@@ -111,7 +116,11 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
   if (matches.error && !isMissingTable(matches.error)) throw new DataError(`Lecture des publications impossible : ${matches.error.message}`);
   const matchRows = (matches.error ? [] : (matches.data ?? [])) as unknown as MatchRow[];
   const placeLabel = countries.map((country) => country.name).join(", ");
-  const publicationEvents = matchRows.flatMap((row) => matchToEvent(row, placeLabel) ?? []).filter((event) => Date.parse(event.at) >= since.getTime());
+  const aiKey = triageKey(snapshot);
+  const allPublications = matchRows.flatMap((row) => matchToEvent(row, placeLabel, aiKey) ?? []).filter((event) => Date.parse(event.at) >= since.getTime());
+  // Mises à part par le tri IA : consultables, mais hors du flux, des alertes et des comptes.
+  const aside = allPublications.filter((event) => event.ai?.aside).sort(byRecency).slice(0, 100);
+  const publicationEvents = allPublications.filter((event) => !event.ai?.aside);
   const articleRows = (articles.data ?? []) as unknown as BriefRow[];
   const signalRows = (signals.data ?? []) as unknown as EventRow[];
   const sorted = [...articleRows.map(briefToEvent), ...signalRows.map(eventToEvent), ...publicationEvents].sort(byRecency);
@@ -121,6 +130,7 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
   const { events, grouped } = groupStories(deduped.events);
   return {
     events,
+    aside,
     countries: countries.map(({ iso3, name }) => ({ iso3, name })),
     coverage: {
       articles: events.filter((event) => event.kind === "article").length,

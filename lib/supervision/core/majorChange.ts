@@ -23,6 +23,8 @@ export interface ScopeDefinition {
   entities: string[];
   /** Termes qui écartent une publication (absent des anciennes versions : aucune exclusion). Restreindre n'est jamais un élargissement. */
   exclusions?: string[];
+  /** Ce qui doit alerter, écrit par l'utilisateur ; sert au tri par IA. Absent : critère par défaut. */
+  alertBrief?: string;
 }
 
 export type Confidence = "measured" | "estimated" | "unknown";

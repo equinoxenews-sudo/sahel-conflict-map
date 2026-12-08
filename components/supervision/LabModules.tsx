@@ -262,6 +262,7 @@ function FeedBody({ band, events }: BodyProps) {
           {band !== "compact" ? (
             <span className={styles.meta}>
               <Chip priority={e.priority} /> {VERIFICATION_LABELS[e.verification]} · {formatDay(e.at)}
+              {e.ai && e.ai.nature !== "fait" ? ` · ${e.ai.nature}` : ""}
               {band === "expanded" ? ` · ${e.place} · ${e.publications} publication${e.publications > 1 ? "s" : ""}${e.domains?.length ? ` · ${e.domains[0]}` : ""}` : ""}
               {e.story ? ` · même histoire reprise par ${e.story.members.length} autre${e.story.members.length > 1 ? "s" : ""}` : ""}
               {e.story?.tolls ? ` · bilans annoncés : ${e.story.tolls.min} à ${e.story.tolls.max} morts` : ""}

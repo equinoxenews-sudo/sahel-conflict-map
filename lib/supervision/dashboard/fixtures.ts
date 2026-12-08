@@ -45,6 +45,8 @@ export interface BoardEvent {
   story?: { members: StoryMember[]; /** Bilans annoncés par les titres regroupés, quand ils diffèrent. */ tolls?: { min: number; max: number } };
   /** Le lieu de cet événement vient d une autre publication du même récit (celle-ci n en donnait pas). */
   storyGeo?: boolean;
+  /** Jugement du tri par IA, quand il a eu lieu : nature du titre, et mise à part si l'IA l'écarte. */
+  ai?: { nature: string; aside: boolean };
   /** Pourquoi cet élément est rattaché à la Supervision (publications collectées) ; absent sinon. */
   reason?: string;
   /** Position DÉDUITE DU TEXTE avec le dictionnaire GeoNames (mention CC BY 4.0 obligatoire à l'affichage) ; absent sinon. */

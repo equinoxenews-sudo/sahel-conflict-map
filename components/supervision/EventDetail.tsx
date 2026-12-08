@@ -32,6 +32,7 @@ function verificationNote(event: BoardEvent): string {
 }
 
 function priorityNote(event: BoardEvent): string {
+  if (event.kind === "publication" && event.ai) return "Jugée par le tri IA d'après ton critère d'alerte ; un bilan lourd annoncé dans le titre la fait aussi remonter. La priorité attire l'attention ; elle ne confirme rien.";
   if (event.kind === "publication") return `D'après le bilan annoncé dans le titre, sans IA : critique à partir de ${SEVERITY_RULES.criticalDeaths} morts, importante à partir de ${SEVERITY_RULES.importantDeaths} morts ou ${SEVERITY_RULES.importantAbducted} enlevés. La priorité attire l'attention ; elle ne confirme rien.`;
   if (event.kind === "signal") return `Violent et très repris : critique à partir de ${SIGNAL_CRITICAL_MENTIONS} mentions, importante à partir de ${SIGNAL_IMPORTANT_MENTIONS} ; sinon information.`;
   if (event.kind === "article") return "Importance « haute » de l'analyse ; critique seulement si l'événement est violent (affrontement, frappe, attentat). Règle provisoire.";

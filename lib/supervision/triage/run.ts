@@ -1,0 +1,114 @@
+// Supervision V1 : tri par IA d'un passage de collecte. Éteint si la clé dédiée est absente (c'est le cas en production tant qu'elle
+// n'y est pas posée). Chaque appel est RÉSERVÉ dans le registre de budget avant d'être fait ; au moindre problème (plafond, base,
+// fournisseur) le tri s'arrête et la collecte continue avec les règles seules.
+
+import { createHash } from "node:crypto";
+import { callAnthropic } from "../../anthropicCall";
+import { countryName } from "../collect/terms";
+import { COUNTRY_CODES } from "../../countryCodes";
+import type { ScopeSnapshot } from "../core/majorChange";
+import { OBJECTIVES } from "../core/scope";
+import { callRpc, type Db } from "../core/store";
+import { monthStartUtc } from "../core/budget";
+import { DEFAULT_ALERT_BRIEF, TRIAGE_BATCH, TRIAGE_MODEL, parseTriage, triagePrompt, type TriageVerdict } from "./triage";
+
+/** Dollars par million de jetons (Haiku 5.5, relevé le 07/12/2026). */
+const PRICE = { input: 0.1, output: 0.5 };
+const MAX_OUTPUT_TOKENS = 3000;
+/** Coût maximal d'un paquet : c'est ce montant qui est réservé avant l'appel. */
+export const BATCH_CEILING_USD = (5000 * PRICE.input + MAX_OUTPUT_TOKENS * PRICE.output) / 1_000_000;
+/** Titres jugés au plus par passage (limite de durée de la tâche). */
+export const MAX_TITLES_PER_RUN = 200;
+const DEFAULT_MONTHLY_CAP_USD = 5;
+
+export interface TriageConfig {
+  apiKey: string;
+  monthlyCapUsd: number;
+}
+
+export function triageConfig(env: Record<string, string | undefined> = process.env): TriageConfig | null {
+  const apiKey = env.ANTHROPIC_API_KEY_SUPERVISION;
+  if (!apiKey) return null;
+  const cap = Number(env.SUPERVISION_TRIAGE_MONTHLY_CAP_USD);
+  return { apiKey, monthlyCapUsd: Number.isFinite(cap) && cap >= 0 ? cap : DEFAULT_MONTHLY_CAP_USD };
+}
+
+/** Empreinte de ce que l'IA a pris en compte : un verdict n'est valable que pour ce pays, cet objectif et ce critère d'alerte. */
+export function triageKey(snapshot: ScopeSnapshot): string {
+  const zone = snapshot.scope.primaryZone;
+  const codes = zone.kind === "countries" ? [...zone.codes].sort() : [];
+  return createHash("sha256").update(JSON.stringify([codes, snapshot.scope.objective, snapshot.scope.alertBrief?.trim() || DEFAULT_ALERT_BRIEF])).digest("hex").slice(0, 16);
+}
+
+export const keeps = (verdict: TriageVerdict) => verdict.country === "oui" && verdict.topic === "oui";
+
+export interface TriageOutcome {
+  verdicts: Map<string, TriageVerdict>;
+  costUsd: number;
+  /** Pourquoi le tri s'est arrêté avant la fin, sinon null. */
+  stopped: string | null;
+}
+
+export interface TriageDeps {
+  call?: typeof callAnthropic;
+  now?: Date;
+}
+
+/** Pays du périmètre en clair, avec l'avertissement utile pour les noms ambigus. */
+function countryLabel(snapshot: ScopeSnapshot): string {
+  const zone = snapshot.scope.primaryZone;
+  const codes = zone.kind === "countries" ? zone.codes : [];
+  return codes
+    .map((code) => {
+      const entry = COUNTRY_CODES.find((known) => known.iso3 === code);
+      const name = entry ? countryName(entry.iso2, "fr") : code;
+      if (code === "NER") return `${name} (la République du Niger, pas l'État du Niger au Nigeria)`;
+      if (code === "SDN") return `${name} (pas le Soudan du Sud)`;
+      return name;
+    })
+    .join(" ou ");
+}
+
+export async function triageTitles(
+  items: readonly { id: string; title: string }[],
+  snapshot: ScopeSnapshot,
+  context: { ownerId: string; supervisionId: string; runId: string },
+  config: TriageConfig,
+  db: Db,
+  deps: TriageDeps = {},
+): Promise<TriageOutcome> {
+  const call = deps.call ?? callAnthropic;
+  const now = deps.now ?? new Date();
+  const verdicts = new Map<string, TriageVerdict>();
+  let costUsd = 0;
+  const list = items.slice(0, MAX_TITLES_PER_RUN);
+  const objective = OBJECTIVES.find((entry) => entry.key === snapshot.scope.objective)?.label ?? snapshot.scope.objective;
+
+  for (let start = 0; start < list.length; start += TRIAGE_BATCH) {
+    const batch = list.slice(start, start + TRIAGE_BATCH);
+    const operationId = `triage:${context.runId}:${start}`;
+    try {
+      const reservation = await callRpc(db, "sv_reserve_ai_budget", {
+        p_owner: context.ownerId, p_op: operationId, p_supervision: context.supervisionId, p_job: "supervision-triage", p_model: TRIAGE_MODEL,
+        p_estimate: BATCH_CEILING_USD, p_cap: config.monthlyCapUsd, p_service_reserve: 0, p_essential: false,
+        p_month_start: monthStartUtc(now).toISOString(), p_now: now.toISOString(),
+      });
+      if (!reservation.ok) return { verdicts, costUsd, stopped: "plafond de dépense atteint" };
+      let usage = { inputTokens: 0, outputTokens: 0 };
+      let ok = false;
+      try {
+        const response = await call({ apiKey: config.apiKey, model: TRIAGE_MODEL, maxTokens: MAX_OUTPUT_TOKENS, noThinking: true, timeoutMs: 30_000, prompt: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, titles: batch.map((item) => item.title) }) });
+        usage = response.usage;
+        ok = true;
+        for (const verdict of parseTriage(response.text, batch.length)) verdicts.set(batch[verdict.index].id, verdict);
+      } finally {
+        const cost = (usage.inputTokens * PRICE.input + usage.outputTokens * PRICE.output) / 1_000_000;
+        costUsd += cost;
+        await callRpc(db, "sv_settle_ai_budget", { p_owner: context.ownerId, p_op: operationId, p_actual: cost, p_input: usage.inputTokens, p_output: usage.outputTokens, p_ok: ok });
+      }
+    } catch (error) {
+      return { verdicts, costUsd, stopped: error instanceof Error ? error.message.slice(0, 160) : "erreur" };
+    }
+  }
+  return { verdicts, costUsd, stopped: null };
+}
