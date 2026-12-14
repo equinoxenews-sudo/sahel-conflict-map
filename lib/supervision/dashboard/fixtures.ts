@@ -38,6 +38,8 @@ export interface BoardEvent {
   /** Nombre de publications distinctes rattachées (jamais un indice de véracité). */
   publications: number;
   url?: string;
+  /** Image de l'article Équinoxe (jamais une photo reprise d'un média). */
+  image?: string;
   domains?: string[];
   /** Nombre d'entrées regroupées avec celle-ci (même publication citée plusieurs fois) ; absent si aucune. */
   merged?: number;

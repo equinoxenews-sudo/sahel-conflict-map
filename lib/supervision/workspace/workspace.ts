@@ -1,11 +1,10 @@
-// Supervision V2 : logique pure de l'espace de travail (carte au centre, blocs autour). Sans réseau ni React, testée.
+// Supervision V2 : logique pure de l'espace de travail (carte plein écran, panneaux flottants). Sans réseau ni React, testée.
 
 import type { BoardEvent, Priority } from "../dashboard/fixtures";
 
-export type BlockKind = "summary" | "alerts" | "timeline" | "notes" | "stats";
-export type Column = "a" | "b";
-export const BLOCK_LABELS: Record<BlockKind, string> = { summary: "Synthèse", alerts: "Alertes", timeline: "Chronologie", notes: "Notes et analyses", stats: "Statistiques" };
-const BLOCKS = Object.keys(BLOCK_LABELS) as BlockKind[];
+export type PanelKind = "filters" | "summary" | "alerts" | "events" | "timeline" | "notes" | "stats" | "feed";
+export const PANEL_LABELS: Record<PanelKind, string> = { filters: "Affichage", summary: "Synthèse", alerts: "Alertes", events: "À la une", timeline: "Chronologie", notes: "Notes et analyses", stats: "Statistiques", feed: "Toutes les infos" };
+const PANELS = Object.keys(PANEL_LABELS) as PanelKind[];
 
 export type Basemap = "sombre" | "satellite";
 export const PERIOD_CHOICES: readonly { days: number; label: string }[] = [
@@ -14,18 +13,31 @@ export const PERIOD_CHOICES: readonly { days: number; label: string }[] = [
   { days: 30, label: "30 j" },
   { days: 90, label: "90 j" },
 ];
+export const OPACITY_MIN = 0.55;
+
+export interface Rect {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
 
 export interface Prefs {
   basemap: Basemap;
   periodDays: number;
-  /** Blocs affichés, par colonne et dans l'ordre ; un bloc absent des deux colonnes est masqué. */
-  columns: Record<Column, BlockKind[]>;
-  collapsed: BlockKind[];
+  opacity: number;
+  /** Panneaux affichés ; le dernier de la liste est au-dessus. */
+  visible: PanelKind[];
+  collapsed: PanelKind[];
+  /** Seulement les panneaux que l'utilisateur a déplacés ou redimensionnés. */
+  rects: Partial<Record<PanelKind, Rect>>;
 }
 
 export function defaultPrefs(): Prefs {
-  return { basemap: "sombre", periodDays: 30, columns: { a: ["summary", "timeline"], b: ["alerts", "notes"] }, collapsed: [] };
+  return { basemap: "satellite", periodDays: 30, opacity: 0.86, visible: ["filters", "alerts", "events", "summary"], collapsed: [], rects: {} };
 }
+
+const isRect = (value: unknown): value is Rect => !!value && typeof value === "object" && (["x", "y", "w", "h"] as const).every((key) => Number.isFinite((value as Rect)[key]));
 
 /** Relit des préférences enregistrées dans le navigateur : tout ce qui est inconnu ou en double est ignoré. */
 export function parsePrefs(text: string | null): Prefs {
@@ -34,56 +46,73 @@ export function parsePrefs(text: string | null): Prefs {
   try {
     const raw = JSON.parse(text) as Partial<Prefs> | null;
     if (!raw || typeof raw !== "object") return base;
-    const seen = new Set<BlockKind>();
-    const list = (value: unknown): BlockKind[] =>
-      (Array.isArray(value) ? value : []).filter((kind): kind is BlockKind => {
-        if (!BLOCKS.includes(kind as BlockKind) || seen.has(kind as BlockKind)) return false;
-        seen.add(kind as BlockKind);
-        return true;
-      });
+    const known = (value: unknown): PanelKind[] => (Array.isArray(value) ? [...new Set(value.filter((kind): kind is PanelKind => PANELS.includes(kind as PanelKind)))] : []);
+    const visible = Array.isArray(raw.visible) ? known(raw.visible) : base.visible;
+    const rects: Prefs["rects"] = {};
+    for (const [kind, rect] of Object.entries(raw.rects ?? {})) if (PANELS.includes(kind as PanelKind) && isRect(rect)) rects[kind as PanelKind] = { x: rect.x, y: rect.y, w: rect.w, h: rect.h };
     return {
-      basemap: raw.basemap === "satellite" ? "satellite" : "sombre",
+      basemap: raw.basemap === "sombre" ? "sombre" : "satellite",
       periodDays: PERIOD_CHOICES.some((choice) => choice.days === raw.periodDays) ? (raw.periodDays as number) : base.periodDays,
-      columns: raw.columns ? { a: list(raw.columns.a), b: list(raw.columns.b) } : base.columns,
-      collapsed: Array.isArray(raw.collapsed) ? raw.collapsed.filter((kind) => BLOCKS.includes(kind)) : [],
+      opacity: Number.isFinite(raw.opacity) ? Math.min(1, Math.max(OPACITY_MIN, raw.opacity as number)) : base.opacity,
+      visible: visible.includes("filters") ? visible : ["filters", ...visible],
+      collapsed: known(raw.collapsed),
+      rects,
     };
   } catch {
     return base;
   }
 }
 
-export const hiddenBlocks = (prefs: Prefs): BlockKind[] => BLOCKS.filter((kind) => !prefs.columns.a.includes(kind) && !prefs.columns.b.includes(kind));
+export const hiddenPanels = (prefs: Prefs): PanelKind[] => PANELS.filter((kind) => !prefs.visible.includes(kind));
+export const hidePanel = (prefs: Prefs, kind: PanelKind): Prefs => (kind === "filters" ? prefs : { ...prefs, visible: prefs.visible.filter((other) => other !== kind) });
+/** Affiche un panneau, ou le passe au-dessus des autres. */
+export const raisePanel = (prefs: Prefs, kind: PanelKind): Prefs => (prefs.visible[prefs.visible.length - 1] === kind ? prefs : { ...prefs, visible: [...prefs.visible.filter((other) => other !== kind), kind] });
+export const toggleCollapsed = (prefs: Prefs, kind: PanelKind): Prefs => ({ ...prefs, collapsed: prefs.collapsed.includes(kind) ? prefs.collapsed.filter((other) => other !== kind) : [...prefs.collapsed, kind] });
 
-export function toggleCollapsed(prefs: Prefs, kind: BlockKind): Prefs {
-  return { ...prefs, collapsed: prefs.collapsed.includes(kind) ? prefs.collapsed.filter((other) => other !== kind) : [...prefs.collapsed, kind] };
+/** Garde un panneau entièrement dans la carte. */
+export function clampRect(rect: Rect, width: number, height: number): Rect {
+  const w = Math.round(Math.min(Math.max(180, rect.w), Math.max(180, width)));
+  const h = Math.round(Math.min(Math.max(120, rect.h), Math.max(120, height)));
+  return { w, h, x: Math.round(Math.min(Math.max(0, rect.x), Math.max(0, width - w))), y: Math.round(Math.min(Math.max(0, rect.y), Math.max(0, height - h))) };
 }
 
-export function hideBlock(prefs: Prefs, kind: BlockKind): Prefs {
-  return { ...prefs, columns: { a: prefs.columns.a.filter((other) => other !== kind), b: prefs.columns.b.filter((other) => other !== kind) } };
+/** Disposition de départ : affichage en haut à gauche, alertes dessous, informations à droite, synthèse en haut au centre. */
+export function defaultRect(kind: PanelKind, width: number, height: number): Rect {
+  const side = width < 900 ? 210 : 270;
+  const filtersH = Math.min(480, Math.round(height * 0.62));
+  const centre = side + 24;
+  const rects: Record<PanelKind, Rect> = {
+    filters: { x: 12, y: 12, w: side, h: filtersH },
+    alerts: { x: 12, y: filtersH + 22, w: side, h: height - filtersH - 34 },
+    events: { x: width - 12 - side, y: 12, w: side, h: height - 58 },
+    summary: { x: centre, y: 12, w: Math.max(260, Math.min(600, width - 2 * side - 48)), h: Math.min(300, Math.round(height * 0.42)) },
+    timeline: { x: centre, y: height - 262, w: 340, h: 250 },
+    notes: { x: centre + 40, y: height - 320, w: 320, h: 270 },
+    stats: { x: centre + 80, y: height - 380, w: 320, h: 250 },
+    feed: { x: centre, y: 370, w: 400, h: height - 390 },
+  };
+  return clampRect(rects[kind], width, height);
 }
 
-/** Réaffiche un bloc au bas de la colonne la moins remplie. */
-export function showBlock(prefs: Prefs, kind: BlockKind): Prefs {
-  if (!hiddenBlocks(prefs).includes(kind)) return prefs;
-  const column: Column = prefs.columns.a.length <= prefs.columns.b.length ? "a" : "b";
-  return { ...prefs, columns: { ...prefs.columns, [column]: [...prefs.columns[column], kind] } };
+/** Une « grosse » information : un article Équinoxe, ou un événement de priorité importante ou critique. */
+export const isMajor = (event: BoardEvent): boolean => event.kind === "article" || event.priority !== "information";
+
+/** Court résumé affichable ; null quand la source ne donne rien de plus que son titre (rien n'est inventé). */
+export function shortSummary(event: BoardEvent, max = 200): string | null {
+  const flat = (value: string) => value.toLocaleLowerCase("fr-FR").replace(/[^\p{L}\p{N}]+/gu, "");
+  const text = (event.summary ?? "").replace(/<[^>]*>/g, " ").replace(/&[a-z]+;/gi, " ").replace(/\s+/g, " ").trim();
+  if (text.length < 40 || flat(text).startsWith(flat(event.title).slice(0, 40))) return null;
+  return text.length > max ? `${text.slice(0, max).replace(/\s+\S*$/, "")}…` : text;
 }
 
-/** « up » / « down » : dans sa colonne ; « swap » : passe au bas de l'autre colonne. */
-export function moveBlock(prefs: Prefs, kind: BlockKind, move: "up" | "down" | "swap"): Prefs {
-  const column: Column | null = prefs.columns.a.includes(kind) ? "a" : prefs.columns.b.includes(kind) ? "b" : null;
-  if (!column) return prefs;
-  const list = [...prefs.columns[column]];
-  const index = list.indexOf(kind);
-  if (move === "swap") {
-    const other: Column = column === "a" ? "b" : "a";
-    list.splice(index, 1);
-    return { ...prefs, columns: { ...prefs.columns, [column]: list, [other]: [...prefs.columns[other], kind] } };
-  }
-  const target = index + (move === "up" ? -1 : 1);
-  if (target < 0 || target >= list.length) return prefs;
-  [list[index], list[target]] = [list[target], list[index]];
-  return { ...prefs, columns: { ...prefs.columns, [column]: list } };
+/** Vue satellite du lieu d'un événement (une tuile) : une vue du lieu, pas une photo de l'événement. */
+export function placeThumbnail(event: BoardEvent): string | null {
+  if (event.lat === undefined || event.lon === undefined) return null;
+  const z = event.geo?.precision === "zone" ? 9 : 13;
+  const n = 2 ** z;
+  const x = Math.floor(((event.lon + 180) / 360) * n);
+  const y = Math.floor(((1 - Math.asinh(Math.tan((event.lat * Math.PI) / 180)) / Math.PI) / 2) * n);
+  return `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`;
 }
 
 export interface MapSpot {
@@ -93,6 +122,8 @@ export interface MapSpot {
   /** « zone » : une région, pas un point précis. */
   zone: boolean;
   priority: Priority;
+  /** Au moins une grosse information à cet endroit : repère en grand, sinon simple point. */
+  major: boolean;
   events: BoardEvent[];
 }
 
@@ -107,9 +138,10 @@ export function mapSpots(events: readonly BoardEvent[]): MapSpot[] {
     const zone = event.geo?.precision === "zone";
     const key = `${event.lat.toFixed(3)},${event.lon.toFixed(3)},${zone ? "z" : "p"}`;
     const spot = spots.get(key);
-    if (!spot) spots.set(key, { key, lat: event.lat, lon: event.lon, zone, priority: event.priority, events: [event] });
+    if (!spot) spots.set(key, { key, lat: event.lat, lon: event.lon, zone, priority: event.priority, major: isMajor(event), events: [event] });
     else {
       spot.events.push(event);
+      if (isMajor(event)) spot.major = true;
       if (RANK[event.priority] < RANK[spot.priority]) spot.priority = event.priority;
     }
   }

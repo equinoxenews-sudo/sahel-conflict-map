@@ -89,15 +89,22 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
   const frenchNames = countries.map((country) => quoted(country.name)).join(",");
   const eventNames = [...new Set(countries.flatMap((country) => country.eventNames))];
 
-  const [articles, signals, matches] = await Promise.all([
+  const readArticles = (columns: string) =>
     client
       .from("zone_briefs")
-      .select(BRIEF_COLUMNS)
+      .select(columns)
       .or(`countries.ov.{${codes}},place_country.in.(${frenchNames})`)
       .gte("published_at", since.toISOString())
       .order("published_at", { ascending: false })
       .order("id", { ascending: true })
-      .limit(ARTICLE_LIMIT),
+      .limit(ARTICLE_LIMIT);
+
+  const [articles, signals, matches] = await Promise.all([
+    // La colonne d'image n'existe pas dans toutes les bases (préproduction) : on relit sans elle.
+    (async () => {
+      const withImage = await readArticles(`${BRIEF_COLUMNS}, image_url`);
+      return withImage.error && (withImage.error.code === "42703" || /column .* does not exist/i.test(withImage.error.message ?? "")) ? readArticles(BRIEF_COLUMNS) : withImage;
+    })(),
     client
       .from("conflict_events")
       .select(EVENT_COLUMNS)

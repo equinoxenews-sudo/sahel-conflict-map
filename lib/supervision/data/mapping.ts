@@ -24,6 +24,7 @@ export interface BriefRow {
   zone_slug: string;
   title: string;
   summary: string | null;
+  image_url?: string | null;
   source_urls: string[] | null;
   source_domains: string[] | null;
   published_at: string;
@@ -168,6 +169,7 @@ export function briefToEvent(row: BriefRow): BoardEvent {
     kind: "article",
     title: row.title,
     summary: row.summary ?? undefined,
+    ...(row.image_url ? { image: row.image_url } : {}),
     theme: themeOfBrief(row.primary_theme, row.event_type),
     priority: priorityOfBrief(row.importance, row.event_type),
     verification: verificationOfBrief(row.veracity),

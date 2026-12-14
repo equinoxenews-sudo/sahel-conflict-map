@@ -7,7 +7,7 @@ import { Circle, MapContainer, Marker, Polyline, Popup, ScaleControl, TileLayer,
 import type { BoardEvent } from "@/lib/supervision/dashboard/fixtures";
 import type { Area } from "@/lib/supervision/dashboard/geo";
 import { GEONAMES_ATTRIBUTION } from "@/lib/supervision/geo/gazetteer";
-import { located, type Basemap, type MapSpot } from "@/lib/supervision/workspace/workspace";
+import { located, shortSummary, type Basemap, type MapSpot } from "@/lib/supervision/workspace/workspace";
 import styles from "./Workspace.module.css";
 
 // Carte de l'espace de travail. Aucune position n'est inventée : un lieu précis à la ville près est un point, une région est un cercle
@@ -17,15 +17,21 @@ const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services";
 const CREDIT = "Fond de carte © Esri et ses fournisseurs";
 /** Rayon dessiné pour un lieu connu seulement comme région : une indication, pas une limite. */
 const ZONE_RADIUS_M = 30_000;
+const dayFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" });
 const COLORS = { critique: "#d94a4a", importante: "#e87932", information: "#3d9be9" } as const;
 
-function Fit({ area }: { area: Area | null }) {
+/** Marges à laisser aux panneaux : gauche, haut, droite, bas (pixels). */
+export type Insets = [number, number, number, number];
+
+function Fit({ area, insets }: { area: Area | null; insets: Insets }) {
   const map = useMap();
+  const [left, top, right, bottom] = insets;
   useEffect(() => {
     if (!area) return;
     const [west, south, east, north] = area.bbox;
-    map.fitBounds([[south, west], [north, east]], { padding: [20, 20] });
-  }, [map, area]);
+    // Le pays est cadré dans la partie de la carte que les panneaux de départ laissent libre.
+    map.fitBounds([[south, west], [north, east]], { paddingTopLeft: [left, top], paddingBottomRight: [right, bottom] });
+  }, [map, area, left, top, right, bottom]);
   return null;
 }
 
@@ -51,11 +57,10 @@ function FlyTo({ event }: { event: BoardEvent | null }) {
 }
 
 function icon(spot: MapSpot, selected: boolean): L.DivIcon {
-  const size = spot.priority === "critique" ? 20 : spot.priority === "importante" ? 17 : 14;
   const count = spot.events.length;
   const html = `<span style="--c:${COLORS[spot.priority]}">${count > 1 ? count : ""}</span>`;
-  const className = [styles.pin, spot.zone ? styles.pinZone : "", selected ? styles.pinSelected : ""].join(" ");
-  const box = count > 1 ? Math.max(size, 20) : size;
+  const className = [styles.pin, spot.major ? styles.pinMajor : styles.pinMinor, spot.zone ? styles.pinZone : "", selected ? styles.pinSelected : ""].join(" ");
+  const box = spot.major ? (spot.priority === "critique" ? 26 : 22) : count > 1 ? 16 : 11;
   return L.divIcon({ className, html, iconSize: [box, box], iconAnchor: [box / 2, box / 2] });
 }
 
@@ -64,21 +69,24 @@ export interface WorkspaceMapProps {
   spots: MapSpot[];
   basemap: Basemap;
   selected: BoardEvent | null;
+  /** Événement sur lequel centrer la carte (choisi dans une fiche). */
+  focus: BoardEvent | null;
   onSelect: (event: BoardEvent) => void;
   onOpen: (event: BoardEvent) => void;
+  insets: Insets;
 }
 
-export default function WorkspaceMap({ area, spots, basemap, selected, onSelect, onOpen }: WorkspaceMapProps) {
+export default function WorkspaceMap({ area, spots, basemap, selected, focus, onSelect, onOpen, insets }: WorkspaceMapProps) {
   const markers = useRef(new Map<string, L.Marker>());
   const selectedKey = selected ? spots.find((spot) => spot.events.some((event) => event.id === selected.id))?.key : undefined;
   const attribution = spots.some((spot) => spot.events.some((event) => event.geo)) ? `${CREDIT} · ${GEONAMES_ATTRIBUTION}` : CREDIT;
   return (
     <MapContainer center={[15, 0]} zoom={4} zoomControl={false} scrollWheelZoom maxZoom={18} className={styles.leaflet}>
       <AutoResize />
-      <Fit area={area} />
-      <FlyTo event={selected} />
-      <ZoomControl position="topright" />
-      <ScaleControl position="bottomright" imperial={false} />
+      <Fit area={area} insets={insets} />
+      <FlyTo event={focus} />
+      <ZoomControl position="bottomright" />
+      <ScaleControl position="bottomleft" imperial={false} />
       {basemap === "satellite" ? (
         <>
           <TileLayer key="img" attribution={attribution} url={`${ESRI}/World_Imagery/MapServer/tile/{z}/{y}/{x}`} maxNativeZoom={17} maxZoom={18} />
@@ -91,7 +99,7 @@ export default function WorkspaceMap({ area, spots, basemap, selected, onSelect,
           <TileLayer key="darkref" url={`${ESRI}/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}`} maxNativeZoom={16} maxZoom={18} />
         </>
       )}
-      {area ? <Polyline positions={area.rings.map((ring) => ring.map(([lon, lat]) => [lat, lon] as [number, number]))} pathOptions={{ color: "#e0b44c", weight: 1.5, opacity: 0.75 }} interactive={false} /> : null}
+      {area ? <Polyline positions={area.rings.map((ring) => ring.map(([lon, lat]) => [lat, lon] as [number, number]))} pathOptions={{ color: "#ffffff", weight: 2.5, opacity: 0.9 }} interactive={false} /> : null}
       {spots.filter((spot) => spot.zone).map((spot) => (
         <Circle key={`c${spot.key}`} center={[spot.lat, spot.lon]} radius={ZONE_RADIUS_M} pathOptions={{ color: COLORS[spot.priority], weight: 1.5, dashArray: "4 5", fillOpacity: 0.1 }} interactive={false} />
       ))}
@@ -112,13 +120,22 @@ export default function WorkspaceMap({ area, spots, basemap, selected, onSelect,
             <strong>{spot.events[0].place}</strong>
             {spot.zone ? <p>Région : position indicative, pas un point précis.</p> : null}
             <ul>
-              {spot.events.slice(0, 8).map((event) => (
-                <li key={event.id}>
-                  <button type="button" onClick={() => onOpen(event)}>{event.title}</button>
-                </li>
-              ))}
+              {spot.events.slice(0, 6).map((event) => {
+                const summary = shortSummary(event);
+                return (
+                  <li key={event.id}>
+                    <b>{event.title}</b>
+                    {summary ? <span>{summary}</span> : null}
+                    <em>{dayFormat.format(new Date(event.at))}{event.domains?.[0] ? ` · ${event.domains[0]}` : ""}</em>
+                    <span className={styles.popupLinks}>
+                      {event.url ? <a href={event.url} target="_blank" rel="noopener noreferrer">Lire la source ↗</a> : null}
+                      <button type="button" onClick={() => onOpen(event)}>Détails</button>
+                    </span>
+                  </li>
+                );
+              })}
             </ul>
-            {spot.events.length > 8 ? <p>et {spot.events.length - 8} autres, dans le bandeau.</p> : null}
+            {spot.events.length > 6 ? <p>et {spot.events.length - 6} autres au même endroit : voir « Toutes les infos ».</p> : null}
           </Popup>
         </Marker>
       ))}
