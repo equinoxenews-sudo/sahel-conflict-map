@@ -70,7 +70,7 @@ test("activation : première collecte, puis la Supervision devient active et le 
   assert.equal(await stateOf(o, id), "active");
   const { data: ledger } = await admin!.from("sv_operation_ledger").select("op_type, status, consumes_credit").eq("owner_id", o);
   assert.deepEqual(ledger, [{ op_type: "activate_new", status: "committed", consumes_credit: true }]);
-  assert.equal((await store.creditStatus(o, acc)).used, 1);
+  assert.equal((await store.creditStatus(o, acc, NOW)).used, 1);
   const { data: runs } = await admin!.from("sv_collection_runs").select("status").eq("supervision_id", id);
   assert.deepEqual(runs?.map((run) => run.status), ["ok"]);
 });
@@ -83,7 +83,7 @@ test("double clic : la même clé rejouée ne consomme rien de plus et ne recoll
   const first = await activateSupervision(o, id, key, acc, { ...options, client: admin! });
   const second = await activateSupervision(o, id, key, acc, { ...options, client: admin! });
   assert.ok(first.ok && second.ok && second.replay, JSON.stringify([first, second]));
-  assert.equal((await store.creditStatus(o, acc)).used, 1);
+  assert.equal((await store.creditStatus(o, acc, NOW)).used, 1);
   const { count } = await admin!.from("sv_operation_ledger").select("id", { count: "exact", head: true }).eq("owner_id", o);
   assert.equal(count, 1);
   const { count: runs } = await admin!.from("sv_collection_runs").select("id", { count: "exact", head: true }).eq("supervision_id", id);
@@ -104,7 +104,7 @@ test("échec de la première collecte : retour en brouillon, crédit rendu, rien
   const failed = await activateSupervision(o, id, `act-${runId}-ko`, acc, { ...options, client: admin! });
   assert.ok(!failed.ok && failed.code === "activation_failed", JSON.stringify(failed));
   assert.equal(await stateOf(o, id), "draft");
-  assert.equal((await store.creditStatus(o, acc)).used, 0, "le crédit est rendu");
+  assert.equal((await store.creditStatus(o, acc, NOW)).used, 0, "le crédit est rendu");
   const { data: ledger } = await admin!.from("sv_operation_ledger").select("status").eq("owner_id", o);
   assert.deepEqual(ledger?.map((row) => row.status), ["cancelled"]);
 
@@ -112,7 +112,7 @@ test("échec de la première collecte : retour en brouillon, crédit rendu, rien
   await admin!.from("sv_supervisions").update({ current_scope_version_id: original }).eq("id", id);
   const retry = await activateSupervision(o, id, `act-${runId}-ko2`, acc, { ...options, client: admin! });
   assert.ok(retry.ok, JSON.stringify(retry));
-  assert.equal((await store.creditStatus(o, acc)).used, 1);
+  assert.equal((await store.creditStatus(o, acc, NOW)).used, 1);
 });
 
 test("limites : une seule place active ; la pause libère la place ; la reprise respecte la limite", { skip }, async () => {
@@ -147,7 +147,7 @@ test("pause et reprise : rejouables avec la même clé, refusées dans le mauvai
   const resumed = await store.resume(o, id, `resume-${runId}-1`, acc);
   assert.ok(resumed.ok, JSON.stringify(resumed));
   assert.equal(await stateOf(o, id), "active");
-  assert.equal((await store.creditStatus(o, acc)).used, 1, "pause et reprise ne coûtent aucun crédit de plus");
+  assert.equal((await store.creditStatus(o, acc, NOW)).used, 1, "pause et reprise ne coûtent aucun crédit de plus");
 });
 
 test("concurrence : deux activations simultanées avec une seule place active n'en laissent passer qu'une", { skip }, async () => {
