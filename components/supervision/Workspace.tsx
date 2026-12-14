@@ -57,9 +57,11 @@ export interface WorkspaceProps {
   strip: ReactNode;
   /** Volet des réglages, ou null s'il est fermé. */
   settings: ReactNode;
+  /** Illustration de la région, pour une information sans photo ni lieu (la même que sur l'accueil). */
+  heroImage?: string;
 }
 
-export default function Workspace({ supervisionId, events, data, header, strip, settings }: WorkspaceProps) {
+export default function Workspace({ supervisionId, events, data, header, strip, settings, heroImage }: WorkspaceProps) {
   const [now] = useState(() => Date.now());
   const storageKey = `sv-espace3:${supervisionId}`;
   const [prefs, setPrefs] = useState<Prefs>(defaultPrefs);
@@ -203,36 +205,34 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
           {news.map((event) => {
             const own = event.image ? String(briefImageSrc(event.image)) : null;
             const place = own ? null : placeThumbnail(event);
-            const picture = own ?? place ?? fallbackThumbnail;
-            const caption = own ? "Article" : place ? "Vue du lieu" : "Illustration";
+            const picture = own ?? place ?? heroImage ?? fallbackThumbnail;
+            const caption = own ? null : place ? "Vue du lieu" : "Illustration";
             const trust = confidence(event);
             const summary = shortSummary(event, 150);
             const chosen = selected?.id === event.id;
             return (
-              <li key={event.id} data-event={event.id} data-priority={event.priority} data-selected={selected?.id === event.id || undefined}>
+              <li key={event.id} data-event={event.id} data-selected={chosen || undefined}>
                 <button type="button" className={styles.card} onClick={() => choose(event)}>
-                  <span className={styles.thumb} data-theme={event.theme} data-illustration={!own && !place ? "" : undefined}>
+                  <span className={styles.thumb}>
                     {/* eslint-disable-next-line @next/next/no-img-element -- tuile de carte ou image d'article, déjà dimensionnée */}
-                    {picture ? <img src={picture} alt="" loading="lazy" /> : null}
-                    <em>{caption}</em>
+                    {picture ? <img src={picture} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { if (heroImage && !e.currentTarget.src.endsWith(heroImage)) e.currentTarget.src = heroImage; }} /> : null}
+                    {caption ? <em>{caption}</em> : null}
+                    <span className={styles.flags}>
+                      {eventFlags(event).map((flag) => (
+                        <span key={flag.iso2} className={styles.flag} title={flag.name}>
+                          {/* eslint-disable-next-line @next/next/no-img-element -- petit drapeau local */}
+                          <img src={`/flags/${flag.iso2.toLowerCase()}.svg`} alt={flag.name} />
+                        </span>
+                      ))}
+                    </span>
                   </span>
                   <span className={styles.cardText}>
+                    <span className={styles.cardMeta} data-priority={event.priority}>{cardDate(event)} · {located(event) ? event.place : THEME_LABEL[event.theme]}</span>
                     <strong>{event.title}</strong>
-                    <span className={styles.cardMeta}>{cardDate(event)} · {located(event) ? event.place : THEME_LABEL[event.theme]}</span>
-                    <span className={styles.cardSummary} data-empty={summary ? undefined : ""}>{summary ?? "La source ne donne que son titre."}</span>
-                    <span className={styles.cardFoot}>
-                      <span className={styles.flags}>
-                        {eventFlags(event).map((flag) => (
-                          <span key={flag.iso2} className={styles.flag} title={flag.name}>
-                            {/* eslint-disable-next-line @next/next/no-img-element -- petit drapeau local */}
-                            <img src={`/flags/${flag.iso2.toLowerCase()}.svg`} alt={flag.name} />
-                          </span>
-                        ))}
-                      </span>
-                      <span className={styles.trust} data-score={trust.score} title="Indice de confiance d'après le nombre de médias distincts. Ce n'est pas une vérification des faits.">
-                        {[1, 2, 3, 4, 5].map((step) => (<i key={step} data-on={step <= trust.score || undefined} />))}
-                        {trust.label}
-                      </span>
+                    {summary ? <span className={styles.cardSummary}>{summary}</span> : null}
+                    <span className={styles.trust} title="Indice de confiance d'après le nombre de médias distincts. Ce n'est pas une vérification des faits.">
+                      {[1, 2, 3, 4, 5].map((step) => (<i key={step} data-on={step <= trust.score || undefined} />))}
+                      Confiance · {trust.label}
                     </span>
                   </span>
                 </button>

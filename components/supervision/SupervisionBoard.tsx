@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { BoardEvent } from "@/lib/supervision/dashboard/fixtures";
+import { ISO3_TO_ZONE } from "@/lib/homeZones";
 import { extractArea, type DataContext } from "@/lib/supervision/dashboard/geo";
 import CollectPanel from "./CollectPanel";
 import ExportPanel from "./ExportPanel";
@@ -144,6 +145,9 @@ function Board({ supervision, data, onRetryData, onRefreshData, onSupervisionSta
   );
   const active = supervision.state === "active";
   const latest = context.latest;
+  const iso3 = data.status === "ready" ? data.payload.countries[0]?.iso3 : undefined;
+  const zone = iso3 ? ISO3_TO_ZONE[iso3] : undefined;
+  const heroImage = zone ? `/equinoxe/hero-${zone}.webp` : undefined;
 
   const header = (
     <div className={styles.workHead}>
@@ -181,7 +185,7 @@ function Board({ supervision, data, onRetryData, onRefreshData, onSupervisionSta
   return (
     <NotesScopeContext.Provider value={notesScope}>
       <AlertsScopeContext.Provider value={alertsScope}>
-        <Workspace supervisionId={supervision.id} events={events} data={context} header={header} strip={strip} settings={drawer} />
+        <Workspace supervisionId={supervision.id} events={events} data={context} header={header} strip={strip} settings={drawer} heroImage={heroImage} />
       </AlertsScopeContext.Provider>
     </NotesScopeContext.Provider>
   );

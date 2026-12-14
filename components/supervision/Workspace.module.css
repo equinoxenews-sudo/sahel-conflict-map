@@ -388,77 +388,61 @@
   cursor: pointer;
 }
 
-/* --- Fiches « À la une » --- */
+/* --- Fiches « À la une » : les mêmes que le bandeau de l'accueil, empilées (deux colonnes si le panneau est large). --- */
 .cards {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+  gap: 12px;
   margin: 0;
-  padding: 0;
+  padding: 2px 2px 4px;
   list-style: none;
 }
 .cards li {
-  position: relative;
-  flex-shrink: 0;
-  border: 1px solid var(--panel-border);
-  border-left: 3px solid #3d9be9;
-  border-radius: 9px;
-  background: rgba(6, 12, 22, 0.55);
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
+  border: 1px solid rgba(143, 216, 255, 0.2);
+  border-radius: 10px;
+  background: rgba(7, 13, 23, 0.82);
+  transition: border-color 0.25s ease, transform 0.25s ease;
 }
-.cards li[data-priority="critique"] {
-  border-left-color: #d94a4a;
-}
-.cards li[data-priority="importante"] {
-  border-left-color: #e87932;
+.cards li:hover {
+  border-color: #8fd8ff;
+  transform: translateY(-2px);
 }
 .cards li[data-selected] {
-  outline: 2px solid var(--lab-gold);
-  outline-offset: -2px;
+  border-color: var(--accent-gold-bright, var(--lab-gold));
+  box-shadow: 0 0 0 2px var(--accent-gold-bright, var(--lab-gold)), 0 0 18px rgba(224, 180, 76, 0.55);
 }
 .card {
   display: flex;
-  gap: 9px;
+  flex-direction: column;
+  flex: 1;
   width: 100%;
-  min-height: 140px;
   padding: 0;
   border: 0;
   background: none;
-  color: var(--lab-text);
+  color: #f1f4f7;
   text-align: left;
   cursor: pointer;
 }
 .thumb {
   position: relative;
-  flex: 0 0 92px;
-  background: #101c2c;
+  display: block;
+  height: 112px;
+  background: #0b1626;
 }
-.thumb img {
-  position: absolute;
-  inset: 0;
+.thumb > img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-/* Illustration : la vue du pays, teintée selon le thème. */
-.thumb[data-illustration]::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(8, 16, 32, 0.45);
-}
-.thumb[data-illustration][data-theme="conflits"]::after {
-  background: rgba(96, 24, 34, 0.5);
-}
-.thumb[data-illustration][data-theme="securite"]::after {
-  background: rgba(88, 60, 16, 0.45);
-}
 .thumb em {
   position: absolute;
-  z-index: 1;
-  left: 3px;
-  bottom: 3px;
-  padding: 0 4px;
+  left: 6px;
+  bottom: 6px;
+  padding: 0 5px;
   border-radius: 4px;
   background: rgba(5, 10, 18, 0.78);
   font-style: normal;
@@ -469,42 +453,54 @@
   display: flex;
   flex-direction: column;
   flex: 1;
-  gap: 4px;
-  min-width: 0;
-  padding: 7px 18px 7px 0;
+  gap: 5px;
+  padding: 9px 11px 10px;
 }
-.cardSummary {
+.cardMeta {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(143, 216, 255, 0.7);
+}
+.cardMeta[data-priority="importante"] {
+  color: #f09a5c;
+}
+.cardMeta[data-priority="critique"] {
+  color: #ee7b7b;
+}
+.cardText strong {
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  font-size: 11px;
+  font-size: 13px;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.cardSummary {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 11.5px;
   line-height: 1.4;
-  color: #c3cfdc;
-}
-.cardSummary[data-empty] {
-  font-style: italic;
-  color: var(--lab-muted);
-}
-.cardFoot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  margin-top: auto;
+  color: #b9c6d5;
 }
 .flags {
+  position: absolute;
+  right: 9px;
+  bottom: 8px;
   display: inline-flex;
   gap: 9px;
-  padding-left: 3px;
 }
 .flag {
-  width: 15px;
-  height: 15px;
+  width: 16px;
+  height: 16px;
   overflow: hidden;
   transform: rotate(45deg);
-  border: 1px solid rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 2px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.6);
 }
 .flag img {
   width: 100%;
@@ -516,7 +512,7 @@
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  white-space: nowrap;
+  margin-top: auto;
   font-size: 9.5px;
   color: var(--lab-muted);
 }
@@ -530,7 +526,7 @@
   background: var(--lab-gold);
 }
 .trust i:last-of-type {
-  margin-right: 3px;
+  margin-right: 4px;
 }
 .cardActions {
   display: flex;
