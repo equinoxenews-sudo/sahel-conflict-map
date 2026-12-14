@@ -736,6 +736,8 @@
 }
 .synthesis p {
   margin: 0 0 12px;
+  text-align: justify;
+  hyphens: auto;
 }
 .synthesis h5 {
   margin: 18px 0 8px;
@@ -777,7 +779,14 @@
   text-align: center;
   text-decoration: none;
   vertical-align: 2px;
-  color: var(--lab-muted);
+  border-color: var(--lab-gold);
+  color: var(--lab-gold);
+}
+.synthesis a.ref {
+  color: var(--lab-gold);
+}
+.synthesis li {
+  text-align: justify;
 }
 .goldBtn {
   align-self: flex-start;
@@ -799,7 +808,11 @@
   display: none;
 }
 
-/* --- Synthèse en petit, sur la carte --- */
+/* --- Synthèse en petit, sur la carte : elle montre ce que la taille du panneau permet, et s'estompe en bas. --- */
+.briefMore {
+  text-align: justify;
+  hyphens: auto;
+}
 .brief h4 {
   margin: 0 0 5px;
   font-family: Georgia, "Times New Roman", serif;

@@ -1,5 +1,6 @@
 // Supervision V2 : logique pure de l'espace de travail (carte plein écran, panneaux flottants). Sans réseau ni React, testée.
 
+import { flagsInText, type FlagMention } from "../../flagMentions";
 import type { BoardEvent, Priority } from "../dashboard/fixtures";
 
 export type PanelKind = "filters" | "summary" | "alerts" | "events" | "timeline" | "notes" | "stats" | "feed";
@@ -79,7 +80,7 @@ export function clampRect(rect: Rect, width: number, height: number): Rect {
 /** Disposition de départ : affichage en haut à gauche, alertes dessous, informations à droite, synthèse en haut au centre. */
 export function defaultRect(kind: PanelKind, width: number, height: number): Rect {
   const side = width < 900 ? 196 : 224;
-  const news = width < 900 ? 240 : 290;
+  const news = width < 900 ? 250 : width < 1300 ? 320 : 360;
   const filtersH = Math.min(430, height - 160);
   const centre = side + 24;
   const rects: Record<PanelKind, Rect> = {
@@ -98,11 +99,43 @@ export function defaultRect(kind: PanelKind, width: number, height: number): Rec
 /** Une « grosse » information : un article Équinoxe, ou un événement de priorité importante ou critique. */
 export const isMajor = (event: BoardEvent): boolean => event.kind === "article" || event.priority !== "information";
 
-/** Fiches « à la une » : les grosses informations, complétées par les plus récentes s'il y en a moins de cinq. */
-export function headlines(events: readonly BoardEvent[], max = 30): BoardEvent[] {
-  const major = events.filter(isMajor);
-  const filler = major.length < 5 ? events.filter((event) => !isMajor(event)).slice(0, 5 - major.length) : [];
-  return [...major, ...filler].slice(0, max);
+/** Fiches « à la une » : les grosses informations d'abord, puis toutes les autres, dans la limite d'une liste lisible. */
+export function headlines(events: readonly BoardEvent[], max = 60): BoardEvent[] {
+  return [...events.filter(isMajor), ...events.filter((event) => !isMajor(event))].slice(0, max);
+}
+
+export interface Confidence {
+  /** 1 à 5. */
+  score: number;
+  media: number;
+  label: string;
+}
+
+/**
+ * Indice de confiance : le nombre de médias DISTINCTS qui portent l'information, plafonné à 4 sur 5 tant qu'elle n'est pas confirmée.
+ * C'est un repère de recoupement, pas une vérification : des médias qui se recopient comptent quand même séparément.
+ */
+export function confidence(event: BoardEvent): Confidence {
+  const names = new Set([...(event.domains ?? []), ...(event.story?.members.map((member) => member.source) ?? [])].filter(Boolean).map((name) => String(name).toLowerCase()));
+  const media = Math.max(1, names.size);
+  const score = event.verification === "confirme" ? 5 : media >= 5 ? 4 : media >= 3 ? 3 : media;
+  const sources = media > 1 ? `${media} médias` : "1 média";
+  return { score, media, label: event.verification === "confirme" ? `confirmé · ${sources}` : sources };
+}
+
+/** Pays cités par l'information (titre et résumé), sinon son lieu : de quoi afficher leurs drapeaux. */
+export function eventFlags(event: BoardEvent, max = 3): FlagMention[] {
+  const cited = flagsInText(`${event.title} ${event.summary ?? ""}`, max);
+  return cited.length ? cited : flagsInText(event.place, max);
+}
+
+const cardDay = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" });
+const cardHour = new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", minute: "2-digit" });
+
+/** Date et heure d'une fiche. Un signalement n'a qu'un jour : aucune heure n'est inventée. */
+export function cardDate(event: BoardEvent): string {
+  const at = new Date(event.at);
+  return event.kind === "signal" ? cardDay.format(at) : `${cardDay.format(at)} à ${cardHour.format(at)}`;
 }
 
 /** Court résumé affichable ; null quand la source ne donne rien de plus que son titre (rien n'est inventé). */

@@ -45,17 +45,17 @@ function AutoResize() {
   return null;
 }
 
-/** Centre la carte sur l'événement choisi, sans zoomer plus près que ce que sa position permet. */
-function FlyTo({ event }: { event: BoardEvent | null }) {
+/** Ne zoome jamais : la carte glisse seulement si la bulle choisie est hors de la partie visible. */
+function Reveal({ event, insets }: { event: BoardEvent | null; insets: Insets }) {
   const map = useMap();
+  const [left, top, right, bottom] = insets;
   useEffect(() => {
     if (!event || !located(event)) return;
-    const zoom = event.geo?.precision === "zone" ? 8 : 11;
-    map.flyTo([event.lat, event.lon], Math.max(map.getZoom(), zoom), { duration: 0.8 });
+    map.panInside([event.lat, event.lon], { paddingTopLeft: [left + 20, top + 20], paddingBottomRight: [right + 20, bottom + 20] });
     return () => {
       map.stop();
     };
-  }, [map, event]);
+  }, [map, event, left, top, right, bottom]);
   return null;
 }
 
@@ -87,7 +87,7 @@ export default function WorkspaceMap({ area, spots, basemap, selected, focus, on
     <MapContainer center={[15, 0]} zoom={4} zoomControl={false} scrollWheelZoom maxZoom={18} className={styles.leaflet}>
       <AutoResize />
       <Fit area={area} insets={insets} />
-      <FlyTo event={focus} />
+      <Reveal event={focus} insets={insets} />
       <ZoomControl position="bottomright" />
       <ScaleControl position="bottomleft" imperial={false} />
       {basemap === "satellite" ? (
@@ -131,7 +131,11 @@ export default function WorkspaceMap({ area, spots, basemap, selected, focus, on
                     {summary ? <span>{summary}</span> : null}
                     <em>{dayFormat.format(new Date(event.at))}{event.domains?.[0] ? ` · ${event.domains[0]}` : ""}</em>
                     <span className={styles.popupLinks}>
-                      {event.url ? <a href={event.url} target="_blank" rel="noopener noreferrer">Lire la source ↗</a> : null}
+                      {event.kind === "article" ? (
+                        <a href={`/briefs/${event.id.slice(2)}`} target="_blank" rel="noopener noreferrer">Lire l&apos;article</a>
+                      ) : event.url ? (
+                        <a href={event.url} target="_blank" rel="noopener noreferrer">Ouvrir l&apos;article ↗</a>
+                      ) : null}
                       <button type="button" onClick={() => onOpen(event)}>Détails</button>
                     </span>
                   </li>

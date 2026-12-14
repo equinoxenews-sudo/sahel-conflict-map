@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { BoardEvent } from "../lib/supervision/dashboard/fixtures";
 import { briefOf } from "../lib/supervision/synthesis/synthesis";
-import { countryThumbnail, headlines, clampRect, defaultPrefs, defaultRect, hiddenPanels, hidePanel, isMajor, mapSpots, parsePrefs, placeThumbnail, publicationCount, raisePanel, shortSummary } from "../lib/supervision/workspace/workspace";
+import { confidence, eventFlags, countryThumbnail, headlines, clampRect, defaultPrefs, defaultRect, hiddenPanels, hidePanel, isMajor, mapSpots, parsePrefs, placeThumbnail, publicationCount, raisePanel, shortSummary } from "../lib/supervision/workspace/workspace";
 
 const event = (id: string, extra: Partial<BoardEvent> = {}): BoardEvent => ({ id, title: id, theme: "securite", priority: "information", verification: "signalement", at: "2026-12-14T00:00:00Z", place: "Mali", publications: 1, ...extra });
 
@@ -46,7 +46,13 @@ test("panneaux : masquer, réafficher devant les autres, rester dans la carte ; 
 
 test("fiches à la une : les grosses d'abord, complétées jusqu'à cinq ; la synthèse a toujours un essentiel court", () => {
   const list = headlines([event("p1"), event("g", { priority: "critique" }), event("p2"), event("p3"), event("p4"), event("p5")]);
-  assert.deepEqual(list.map((e) => e.id), ["g", "p1", "p2", "p3", "p4"]);
+  assert.deepEqual(list.map((e) => e.id), ["g", "p1", "p2", "p3", "p4", "p5"]);
+  // Confiance : médias distincts, plafonnée tant que rien n'est confirmé.
+  assert.deepEqual(confidence(event("c1")), { score: 1, media: 1, label: "1 média" });
+  assert.equal(confidence(event("c2", { domains: ["a.fr", "A.fr", "b.fr", "c.fr", "d.fr", "e.fr", "f.fr"] })).score, 4);
+  assert.equal(confidence(event("c3", { verification: "confirme" })).score, 5);
+  assert.deepEqual(eventFlags(event("f", { title: "Le Bénin et le Nigeria signent", place: "Niger" })).map((flag) => flag.iso2), ["BJ", "NG"]);
+  assert.deepEqual(eventFlags(event("g2", { title: "Sans pays", place: "Niger" })).map((flag) => flag.iso2), ["NE"]);
   const old = { title: "t", situation: [{ text: "Une première phrase. Une seconde. " + "Longue ".repeat(60) + ".", sources: [1] }], changes: [], watch: [], limits: "", sources: [], basis: { count: 1, from: "", to: "" } };
   assert.equal(briefOf(old), "Une première phrase. Une seconde.");
   assert.equal(briefOf({ ...old, brief: "Essentiel." }), "Essentiel.");

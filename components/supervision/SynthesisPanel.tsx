@@ -69,8 +69,11 @@ export default function SynthesisPanel({ supervisionId, readOnly, band, fallback
     return (
       <div className={styles.brief}>
         <h4>{content.title}</h4>
-        <p>{briefOf(content)}</p>
+        {content.situation[0]?.text.startsWith(briefOf(content)) ? null : <p>{briefOf(content)}</p>}
         <p className={styles.muted}>IA · {stampFormat.format(new Date(synthesis.createdAt))} · titres non vérifiés</p>
+        {content.situation.map((paragraph, index) => (
+          <p key={index} className={styles.briefMore}>{paragraph.text}</p>
+        ))}
       </div>
     );
   }

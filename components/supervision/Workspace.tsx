@@ -11,8 +11,11 @@ import {
   OPACITY_MIN,
   PANEL_LABELS,
   PERIOD_CHOICES,
+  cardDate,
   clampRect,
+  confidence,
   countryThumbnail,
+  eventFlags,
   defaultPrefs,
   defaultRect,
   hiddenPanels,
@@ -22,8 +25,8 @@ import {
   mapSpots,
   parsePrefs,
   placeThumbnail,
-  publicationCount,
   raisePanel,
+  shortSummary,
   toggleCollapsed,
   type PanelKind,
   type Prefs,
@@ -42,7 +45,6 @@ const WorkspaceMap = dynamic<WorkspaceMapProps>(() => import("./WorkspaceMap"), 
 
 const PRIORITIES: Priority[] = ["critique", "importante", "information"];
 const BANDS: Partial<Record<PanelKind, Band>> = { summary: "standard", alerts: "expanded", timeline: "standard", notes: "standard", stats: "standard", feed: "expanded" };
-const dayFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" });
 const THEME_LABEL: Record<BoardEvent["theme"], string> = { conflits: "Conflits", securite: "Sécurité", politique: "Politique", humanitaire: "Humanitaire" };
 
 export interface WorkspaceProps {
@@ -203,7 +205,9 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
             const place = own ? null : placeThumbnail(event);
             const picture = own ?? place ?? fallbackThumbnail;
             const caption = own ? "Article" : place ? "Vue du lieu" : "Illustration";
-            const count = publicationCount(event);
+            const trust = confidence(event);
+            const summary = shortSummary(event, 150);
+            const chosen = selected?.id === event.id;
             return (
               <li key={event.id} data-event={event.id} data-priority={event.priority} data-selected={selected?.id === event.id || undefined}>
                 <button type="button" className={styles.card} onClick={() => choose(event)}>
@@ -214,10 +218,35 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
                   </span>
                   <span className={styles.cardText}>
                     <strong>{event.title}</strong>
-                    <span className={styles.cardMeta}>{dayFormat.format(new Date(event.at))} · {located(event) ? event.place : THEME_LABEL[event.theme]}{count > 1 ? ` · ${count} publications` : ""}</span>
+                    <span className={styles.cardMeta}>{cardDate(event)} · {located(event) ? event.place : THEME_LABEL[event.theme]}</span>
+                    <span className={styles.cardSummary} data-empty={summary ? undefined : ""}>{summary ?? "La source ne donne que son titre."}</span>
+                    <span className={styles.cardFoot}>
+                      <span className={styles.flags}>
+                        {eventFlags(event).map((flag) => (
+                          <span key={flag.iso2} className={styles.flag} title={flag.name}>
+                            {/* eslint-disable-next-line @next/next/no-img-element -- petit drapeau local */}
+                            <img src={`/flags/${flag.iso2.toLowerCase()}.svg`} alt={flag.name} />
+                          </span>
+                        ))}
+                      </span>
+                      <span className={styles.trust} data-score={trust.score} title="Indice de confiance d'après le nombre de médias distincts. Ce n'est pas une vérification des faits.">
+                        {[1, 2, 3, 4, 5].map((step) => (<i key={step} data-on={step <= trust.score || undefined} />))}
+                        {trust.label}
+                      </span>
+                    </span>
                   </span>
                 </button>
-                <button type="button" className={styles.cardSources} onClick={() => { choose(event); setOpen(event); }} aria-label={`Sources : ${event.title}`} title="Sources et détails">ⓘ</button>
+                {chosen ? (
+                  <div className={styles.cardActions}>
+                    {event.kind === "article" ? (
+                      <a href={`/briefs/${event.id.slice(2)}`} target="_blank" rel="noopener noreferrer">Lire l&apos;article Équinoxe</a>
+                    ) : event.url ? (
+                      <a href={event.url} target="_blank" rel="noopener noreferrer">Ouvrir l&apos;article ↗</a>
+                    ) : null}
+                    <button type="button" onClick={() => setOpen(event)}>Détails, sources et notes</button>
+                    {located(event) ? null : <span>Sans position sur la carte</span>}
+                  </div>
+                ) : null}
               </li>
             );
           })}
