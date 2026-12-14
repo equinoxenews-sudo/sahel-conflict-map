@@ -1,10 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { BoardEvent } from "@/lib/supervision/dashboard/fixtures";
 import { extractArea, type DataContext } from "@/lib/supervision/dashboard/geo";
-import { defaultState, emptyState, parseState, type LabState } from "@/lib/supervision/dashboard/state";
 import CollectPanel from "./CollectPanel";
 import ExportPanel from "./ExportPanel";
 import NotificationsPanel from "./NotificationsPanel";
@@ -12,30 +11,17 @@ import LifecyclePanel from "./LifecyclePanel";
 import { AlertsScopeContext, type AlertsScope } from "./AlertsPanel";
 import { NotesScopeContext, useNotesScopeValue } from "./NotesPanel";
 import ScopePanel from "./ScopePanel";
-import DashboardShell, { type ShellStatus } from "./DashboardShell";
+import Workspace from "./Workspace";
 import { STATE_LABELS } from "./SupervisionList";
 import styles from "./Supervision.module.css";
 
-// Tableau de bord d'une Supervision, ENREGISTRÉ SUR LE SERVEUR avec contrôle de révision :
-//  - chaque modification est enregistrée après 0,8 s de calme, avec la révision que ce navigateur a lue ;
-//  - si le serveur en a une plus récente (autre onglet, autre appareil), RIEN n'est écrasé : on propose de charger la version du
-//    serveur ou de garder la sienne ;
-//  - les dernières révisions sont consultables et restaurables ;
-//  - à la fermeture de l'onglet, une dernière sauvegarde est tentée, et le navigateur prévient s'il reste des modifications non enregistrées.
-
-const SAVE_DELAY_MS = 800;
-const RETRY_MS = 4000;
+// Une Supervision : chargement de sa fiche et de ses événements, puis espace de travail (voir Workspace).
 
 interface SupervisionInfo {
   id: string;
   name: string;
   state: string;
   pausedAt?: string | null;
-}
-
-interface Loaded {
-  supervision: SupervisionInfo;
-  dashboard: { revision: number; state: LabState | null };
 }
 
 /** Réponse de /api/supervision/[id]/data. */
@@ -50,25 +36,14 @@ interface BoardPayload {
 
 type DataState = { status: "loading" } | { status: "error" } | { status: "ready"; payload: BoardPayload; context: DataContext };
 
-interface Conflict {
-  currentRevision: number;
-  currentState: LabState | null;
-}
-
 const dayFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" });
-const timeFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", second: "2-digit" });
-
-function toState(value: unknown): LabState | null {
-  return value ? parseState(JSON.stringify(value)) : null;
-}
 
 export default function SupervisionBoard({ id }: { id: string }) {
-  const [loaded, setLoaded] = useState<Loaded | null>(null);
+  const [supervision, setSupervision] = useState<SupervisionInfo | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [data, setData] = useState<DataState>({ status: "loading" });
 
-  // Événements réels du périmètre (lecture seule côté serveur) et contour du pays pour le fond de carte. Un échec ici n'empêche pas
-  // de disposer le tableau : les modules affichent alors « données indisponibles ».
+  // Événements réels du périmètre et contour du pays. Un échec ici n'empêche pas d'ouvrir la Supervision.
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     let cancelled = false;
@@ -109,7 +84,7 @@ export default function SupervisionBoard({ id }: { id: string }) {
           setError(body.code === "not_found" ? "Supervision introuvable." : (body.error ?? "Chargement impossible."));
           return;
         }
-        setLoaded({ supervision: body.supervision, dashboard: { revision: body.dashboard.revision, state: toState(body.dashboard.state) } });
+        setSupervision(body.supervision);
       } catch {
         if (!cancelled) setError("Chargement impossible : réseau indisponible.");
       }
@@ -127,191 +102,28 @@ export default function SupervisionBoard({ id }: { id: string }) {
       </div>
     );
   }
-  if (!loaded) {
+  if (!supervision) {
     return (
       <div className={styles.page}>
-        <p className={styles.muted}>Chargement du tableau de bord…</p>
+        <p className={styles.muted}>Chargement de la Supervision…</p>
       </div>
     );
   }
-  const changeState = (state: string) => setLoaded((current) => (current ? { ...current, supervision: { ...current.supervision, state } } : current));
-  return <Editor supervision={loaded.supervision} initialRevision={loaded.dashboard.revision} initialState={loaded.dashboard.state ?? defaultState()} data={data} onRetryData={retryData} onRefreshData={refreshData} onSupervisionState={changeState} />;
+  const changeState = (state: string) => setSupervision((current) => (current ? { ...current, state } : current));
+  return <Board supervision={supervision} data={data} onRetryData={retryData} onRefreshData={refreshData} onSupervisionState={changeState} />;
 }
 
 const NO_EVENTS: BoardEvent[] = [];
 const NO_DATA: DataContext = { area: null, latest: null, total: 0 };
 
-function Editor({ supervision, initialRevision, initialState, data, onRetryData, onRefreshData, onSupervisionState }: { supervision: SupervisionInfo; initialRevision: number; initialState: LabState; data: DataState; onRetryData: () => void; onRefreshData: () => void; onSupervisionState: (state: string) => void }) {
-  // Identités stables : tant que les données ne changent pas, aucun module n'est redessiné.
+function Board({ supervision, data, onRetryData, onRefreshData, onSupervisionState }: { supervision: SupervisionInfo; data: DataState; onRetryData: () => void; onRefreshData: () => void; onSupervisionState: (state: string) => void }) {
+  // Identités stables : tant que les données ne changent pas, aucun bloc n'est redessiné.
   const events = useMemo(() => (data.status === "ready" ? data.payload.events : NO_EVENTS), [data]);
   const context = useMemo(() => (data.status === "ready" ? data.context : NO_DATA), [data]);
-  const [shell, setShell] = useState<{ key: number; state: LabState }>({ key: 0, state: initialState });
-  const [status, setStatus] = useState<ShellStatus>({ kind: "saved", at: 0, message: initialRevision > 0 ? "Version enregistrée chargée" : "Disposition recommandée" });
   const [settings, setSettings] = useState(false);
-  const [conflict, setConflict] = useState<Conflict | null>(null);
-  const [history, setHistory] = useState<{ revision: number; savedAt: string }[] | null>(null);
-  const readOnlyState = supervision.state === "read_only_grace" || supervision.state === "pending_deletion";
-  const notesScope = useNotesScopeValue(supervision.id, readOnlyState);
-  const alertsScope = useMemo<AlertsScope>(() => ({ supervisionId: supervision.id, state: supervision.state, pausedAt: supervision.pausedAt ?? null, readOnly: readOnlyState }), [supervision.id, supervision.state, supervision.pausedAt, readOnlyState]);
-
-  const revisionRef = useRef(initialRevision);
-  const latestRef = useRef<LabState | null>(null);
-  const savingRef = useRef(false);
-  const conflictRef = useRef(false);
-  const readOnlyRef = useRef(false);
-  const timerRef = useRef<number | undefined>(undefined);
-  const flushRef = useRef<(keepalive?: boolean) => Promise<void>>(async () => {});
-
-  const flush = useCallback(
-    async (keepalive = false) => {
-      if (savingRef.current || conflictRef.current || readOnlyRef.current || !latestRef.current) return;
-      const state = latestRef.current;
-      latestRef.current = null;
-      savingRef.current = true;
-      setStatus({ kind: "saving", at: 0 });
-      let again = false;
-      const retryLater = () => {
-        latestRef.current = latestRef.current ?? state;
-        timerRef.current = window.setTimeout(() => void flushRef.current(), RETRY_MS);
-      };
-      try {
-        const response = await fetch(`/api/supervision/${supervision.id}/dashboard`, {
-          method: "PUT",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ expectedRevision: revisionRef.current, state }),
-          keepalive,
-        });
-        const body = await response.json().catch(() => ({}));
-        if (response.ok) {
-          revisionRef.current = body.revision;
-          setStatus({ kind: "saved", at: Date.now() });
-          again = latestRef.current !== null;
-        } else if (response.status === 409 && body.code === "revision_conflict") {
-          conflictRef.current = true;
-          latestRef.current = latestRef.current ?? state; // ma version reste prête si je choisis de la garder
-          setConflict({ currentRevision: body.currentRevision, currentState: toState(body.currentState) });
-          setStatus({ kind: "conflict", at: 0 });
-        } else if (body.code === "read_only") {
-          readOnlyRef.current = true;
-          setStatus({ kind: "readonly", at: 0 });
-        } else if (response.status >= 500 || response.status === 429) {
-          setStatus({ kind: "error", at: 0 });
-          retryLater();
-        } else {
-          setStatus({ kind: "error", at: 0, message: "Enregistrement refusé par le serveur : recharge la page." });
-        }
-      } catch {
-        setStatus({ kind: "error", at: 0 });
-        retryLater();
-      } finally {
-        savingRef.current = false;
-      }
-      if (again) void flushRef.current();
-    },
-    [supervision.id],
-  );
-  useEffect(() => {
-    flushRef.current = flush;
-  }, [flush]);
-
-  const onStateChange = useCallback(
-    (state: LabState) => {
-      latestRef.current = state;
-      if (conflictRef.current || readOnlyRef.current) return;
-      setStatus({ kind: "pending", at: 0 });
-      window.clearTimeout(timerRef.current);
-      timerRef.current = window.setTimeout(() => void flushRef.current(), SAVE_DELAY_MS);
-    },
-    [],
-  );
-
-  // Dernière tentative à la fermeture ou au passage en arrière-plan, et avertissement s'il reste des modifications non enregistrées.
-  useEffect(() => {
-    const onHide = () => {
-      if (document.visibilityState === "hidden" && latestRef.current) void flushRef.current(true);
-    };
-    const onBeforeUnload = (event: BeforeUnloadEvent) => {
-      if (latestRef.current || savingRef.current || conflictRef.current) event.preventDefault();
-    };
-    document.addEventListener("visibilitychange", onHide);
-    window.addEventListener("pagehide", onHide);
-    window.addEventListener("beforeunload", onBeforeUnload);
-    return () => {
-      document.removeEventListener("visibilitychange", onHide);
-      window.removeEventListener("pagehide", onHide);
-      window.removeEventListener("beforeunload", onBeforeUnload);
-      window.clearTimeout(timerRef.current);
-    };
-  }, []);
-
-  /** Remplace ce que l'éditeur affiche (version du serveur, restauration) : on le remonte avec le nouvel état. */
-  const replace = (state: LabState) => setShell((current) => ({ key: current.key + 1, state }));
-
-  const useServerVersion = () => {
-    if (!conflict) return;
-    revisionRef.current = conflict.currentRevision;
-    conflictRef.current = false;
-    latestRef.current = null;
-    setConflict(null);
-    replace(conflict.currentState ?? emptyState());
-    setStatus({ kind: "saved", at: Date.now(), message: "Version du serveur chargée" });
-  };
-
-  const keepMine = () => {
-    if (!conflict) return;
-    revisionRef.current = conflict.currentRevision;
-    conflictRef.current = false;
-    setConflict(null);
-    void flush();
-  };
-
-  const reload = async () => {
-    if ((latestRef.current || savingRef.current) && !window.confirm("Des modifications ne sont pas encore enregistrées : elles seront perdues. Recharger la version du serveur ?")) return;
-    try {
-      const response = await fetch(`/api/supervision/${supervision.id}`, { cache: "no-store" });
-      const body = await response.json();
-      if (!response.ok) return;
-      window.clearTimeout(timerRef.current);
-      latestRef.current = null;
-      conflictRef.current = false;
-      setConflict(null);
-      revisionRef.current = body.dashboard.revision;
-      replace(toState(body.dashboard.state) ?? emptyState());
-      setStatus({ kind: "saved", at: Date.now(), message: "Version du serveur chargée" });
-    } catch {
-      setStatus({ kind: "error", at: 0, message: "Rechargement impossible : réseau indisponible." });
-    }
-  };
-
-  const toggleHistory = async () => {
-    if (history) {
-      setHistory(null);
-      return;
-    }
-    try {
-      const response = await fetch(`/api/supervision/${supervision.id}/dashboard`, { cache: "no-store" });
-      const body = await response.json();
-      if (response.ok) setHistory(body.revisions);
-    } catch {
-      /* historique indisponible : sans conséquence pour le tableau */
-    }
-  };
-
-  const restore = async (revision: number) => {
-    if (conflictRef.current || readOnlyRef.current) return;
-    try {
-      const response = await fetch(`/api/supervision/${supervision.id}/dashboard?revision=${revision}`, { cache: "no-store" });
-      const body = await response.json();
-      const state = response.ok ? toState(body.state) : null;
-      if (!state) return;
-      replace(state);
-      latestRef.current = state;
-      setHistory(null);
-      void flush();
-    } catch {
-      setStatus({ kind: "error", at: 0, message: "Restauration impossible : réseau indisponible." });
-    }
-  };
+  const readOnly = supervision.state === "read_only_grace" || supervision.state === "pending_deletion";
+  const notesScope = useNotesScopeValue(supervision.id, readOnly);
+  const alertsScope = useMemo<AlertsScope>(() => ({ supervisionId: supervision.id, state: supervision.state, pausedAt: supervision.pausedAt ?? null, readOnly }), [supervision.id, supervision.state, supervision.pausedAt, readOnly]);
 
   const lifecycle = (
     <LifecyclePanel
@@ -324,87 +136,47 @@ function Editor({ supervision, initialRevision, initialState, data, onRetryData,
     />
   );
   const active = supervision.state === "active";
+  const latest = context.latest;
 
-  const banner = (
+  const header = (
+    <div className={styles.workHead}>
+      <Link href="/mon-espace/supervision" className={styles.back}>← Supervisions</Link>
+      <h1>{supervision.name}</h1>
+      <span className={styles.badge} data-state={supervision.state}>{STATE_LABELS[supervision.state] ?? supervision.state}</span>
+      {latest ? <span className={styles.muted}>Dernier fait : {dayFormat.format(new Date(latest))}</span> : null}
+      <button type="button" className={styles.settingsBtn} aria-expanded={settings} onClick={() => setSettings((open) => !open)}>⚙ Réglages</button>
+    </div>
+  );
+
+  const strip = (
     <>
       {active ? null : lifecycle}
-      {settings ? (
-        <section className={styles.settings} aria-label="Réglages">
-          <h2>Réglages</h2>
-          {active ? lifecycle : null}
-          <ScopePanel id={supervision.id} onSaved={onRefreshData} />
-          <ExportPanel id={supervision.id} state={supervision.state} />
-          <NotificationsPanel id={supervision.id} state={supervision.state} />
-          <DataNotice data={data} />
-          <p className={styles.muted}>
-            <button type="button" className={styles.linkish} onClick={toggleHistory}>
-              {history ? "Masquer l'historique" : "Historique des enregistrements du tableau"}
-            </button>
-          </p>
-          {history ? (
-            <div className={styles.history}>
-              {history.length === 0 ? (
-                "Aucun enregistrement pour l'instant."
-              ) : (
-                <>
-                  Les {history.length} dernières versions enregistrées. Restaurer une version l&apos;enregistre comme une nouvelle révision (rien n&apos;est perdu).
-                  <ul>
-                    {history.map((entry) => (
-                      <li key={entry.revision}>
-                        <span>Révision {entry.revision}</span>
-                        <span className={styles.muted}>{timeFormat.format(new Date(entry.savedAt))}</span>
-                        <button type="button" onClick={() => void restore(entry.revision)} style={{ cursor: "pointer" }}>Restaurer</button>
-                      </li>
-                    ))}
-                  </ul>
-                </>
-              )}
-            </div>
-          ) : null}
-        </section>
-      ) : null}
+      {readOnly ? <div className={styles.notice} role="status"><strong>Cette Supervision est en lecture seule.</strong></div> : null}
       <CollectPanel key={supervision.state} id={supervision.id} onCollected={onRefreshData} blocked={supervision.state === "paused" ? "En pause : reprends la Supervision pour collecter." : supervision.state === "initializing" ? "Initialisation en cours." : null} />
-      {conflict ? (
-        <div className={styles.notice} role="alert">
-          <strong>Ce tableau a été modifié ailleurs (autre onglet ou autre appareil). Rien n&apos;a été écrasé.</strong>
-          <button type="button" onClick={useServerVersion}>Charger la version du serveur (mes modifications non enregistrées seront perdues)</button>
-          <button type="button" onClick={keepMine}>Garder ma version (elle remplacera celle du serveur)</button>
-        </div>
-      ) : null}
-      {supervision.state === "read_only_grace" || supervision.state === "pending_deletion" ? <div className={styles.notice} role="status"><strong>Cette Supervision est en lecture seule.</strong></div> : null}
+      <DataStatus data={data} onRetry={onRetryData} />
     </>
   );
 
-  return (
-    <div className={styles.page} style={{ maxWidth: "none", padding: 0 }}>
-      <div style={{ maxWidth: 1480, margin: "0 auto", padding: "14px 16px 0" }}>
-        <div className={styles.head}>
-          <Link href="/mon-espace/supervision" className={styles.back}>← Mes Supervisions</Link>
-          <h1>{supervision.name}</h1>
-          <span className={styles.badge} data-state={supervision.state}>{STATE_LABELS[supervision.state] ?? supervision.state}</span>
-          <button type="button" className={styles.settingsBtn} aria-expanded={settings} onClick={() => setSettings((open) => !open)}>
-            ⚙ {settings ? "Fermer les réglages" : "Réglages"}
-          </button>
-        </div>
-        <DataStatus data={data} onRetry={onRetryData} />
+  const drawer = settings ? (
+    <aside className={styles.drawer} aria-label="Réglages">
+      <div className={styles.drawerHead}>
+        <h2>Réglages</h2>
+        <button type="button" className={styles.settingsBtn} onClick={() => setSettings(false)}>Fermer</button>
       </div>
-      <NotesScopeContext.Provider value={notesScope}>
+      {active ? lifecycle : null}
+      <ScopePanel id={supervision.id} onSaved={onRefreshData} />
+      <ExportPanel id={supervision.id} state={supervision.state} />
+      <NotificationsPanel id={supervision.id} state={supervision.state} />
+      <DataNotice data={data} />
+    </aside>
+  ) : null;
+
+  return (
+    <NotesScopeContext.Provider value={notesScope}>
       <AlertsScopeContext.Provider value={alertsScope}>
-      <DashboardShell
-        key={shell.key}
-        initialState={shell.state}
-        onStateChange={onStateChange}
-        status={status}
-        badge="Tableau de bord"
-        onReload={() => void reload()}
-        reloadLabel="Recharger la version du serveur"
-        banner={banner}
-        events={events}
-        data={context}
-      />
+        <Workspace supervisionId={supervision.id} events={events} data={context} header={header} strip={strip} settings={drawer} />
       </AlertsScopeContext.Provider>
-      </NotesScopeContext.Provider>
-    </div>
+    </NotesScopeContext.Provider>
   );
 }
 

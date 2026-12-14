@@ -328,3 +328,39 @@
 .collectBar {
   margin-bottom: 8px;
 }
+
+.workHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+.workHead h1 {
+  margin: 0;
+  font-size: 19px;
+}
+.workHead .settingsBtn {
+  margin-left: 0;
+}
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1950;
+  width: min(560px, 100vw);
+  overflow-y: auto;
+  padding: 14px 16px 80px;
+  background: var(--bg-primary, #070d17);
+  border-left: 1px solid var(--accent-gold-bright, #e0b44c);
+}
+.drawerHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.drawerHead h2 {
+  margin: 0;
+  font-size: 16px;
+}
