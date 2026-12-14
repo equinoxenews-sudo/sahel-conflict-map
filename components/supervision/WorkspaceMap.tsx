@@ -8,6 +8,10 @@ import type { BoardEvent } from "@/lib/supervision/dashboard/fixtures";
 import type { Area } from "@/lib/supervision/dashboard/geo";
 import { GEONAMES_ATTRIBUTION } from "@/lib/supervision/geo/gazetteer";
 import { located, shortSummary, type Basemap, type MapSpot } from "@/lib/supervision/workspace/workspace";
+import { toMgrs } from "@/lib/geo/coordinates";
+import { dossierHref } from "@/lib/espace";
+import { ENTITY_TYPE_LABELS, type EntityType } from "@/lib/investigation/types";
+import type { Place } from "@/lib/supervision/workspace/layers";
 import styles from "./Workspace.module.css";
 
 // Carte de l'espace de travail. Aucune position n'est inventée : un lieu précis à la ville près est un point, une région est un cercle
@@ -59,6 +63,20 @@ function Reveal({ event, insets }: { event: BoardEvent | null; insets: Insets })
   return null;
 }
 
+/** « Montrer sur la carte » depuis la liste des couches : on glisse jusqu'au point, sans changer le zoom. */
+function ShowPlace({ place, insets }: { place: Place | null; insets: Insets }) {
+  const map = useMap();
+  const [left, top, right, bottom] = insets;
+  useEffect(() => {
+    if (place) map.panInside([place.lat, place.lon], { paddingTopLeft: [left + 30, top + 30], paddingBottomRight: [right + 30, bottom + 30] });
+  }, [map, place, left, top, right, bottom]);
+  return null;
+}
+
+/** Losange : une entité d'un graph (or) ou une note (bleu clair), à ne pas confondre avec une information. */
+const placeIcon = (place: Place, shown: boolean): L.DivIcon =>
+  L.divIcon({ className: [styles.place, place.layer === "note" ? styles.placeNote : "", shown ? styles.placeShown : ""].join(" "), html: "<span></span>", iconSize: [16, 16], iconAnchor: [8, 8] });
+
 function icon(spot: MapSpot, selected: boolean): L.DivIcon {
   const count = spot.events.length;
   const html = `<span style="--c:${COLORS[spot.priority]}">${count > 1 ? count : ""}</span>`;
@@ -77,9 +95,12 @@ export interface WorkspaceMapProps {
   onSelect: (event: BoardEvent) => void;
   onOpen: (event: BoardEvent) => void;
   insets: Insets;
+  /** Entités et notes des dossiers à afficher. */
+  places: Place[];
+  shownPlace: Place | null;
 }
 
-export default function WorkspaceMap({ area, spots, basemap, selected, focus, onSelect, onOpen, insets }: WorkspaceMapProps) {
+export default function WorkspaceMap({ area, spots, basemap, selected, focus, onSelect, onOpen, insets, places, shownPlace }: WorkspaceMapProps) {
   const markers = useRef(new Map<string, L.Marker>());
   const selectedKey = selected ? spots.find((spot) => spot.events.some((event) => event.id === selected.id))?.key : undefined;
   const attribution = spots.some((spot) => spot.events.some((event) => event.geo)) ? `${CREDIT} · ${GEONAMES_ATTRIBUTION}` : CREDIT;
@@ -88,6 +109,7 @@ export default function WorkspaceMap({ area, spots, basemap, selected, focus, on
       <AutoResize />
       <Fit area={area} insets={insets} />
       <Reveal event={focus} insets={insets} />
+      <ShowPlace place={shownPlace} insets={insets} />
       <ZoomControl position="bottomright" />
       <ScaleControl position="bottomleft" imperial={false} />
       {basemap === "satellite" ? (
@@ -103,6 +125,19 @@ export default function WorkspaceMap({ area, spots, basemap, selected, focus, on
         </>
       )}
       {area ? <Polyline positions={area.rings.map((ring) => ring.map(([lon, lat]) => [lat, lon] as [number, number]))} pathOptions={{ color: "#ffffff", weight: 2.5, opacity: 0.9 }} interactive={false} /> : null}
+      {places.map((place) => (
+        <Marker key={place.key} position={[place.lat, place.lon]} icon={placeIcon(place, shownPlace?.key === place.key)} zIndexOffset={2000} title={place.name}>
+          <Popup className={styles.popup} maxWidth={280}>
+            <strong>{place.name}</strong>
+            <p>{place.layer === "note" ? "Note" : (ENTITY_TYPE_LABELS[place.type as EntityType] ?? "Entité")} · {place.dossierName}</p>
+            <p>{toMgrs(place) ?? ""} · {place.lat.toFixed(5)}, {place.lon.toFixed(5)}</p>
+            <span className={styles.popupLinks}>
+              <a href={dossierHref(place.dossierId, "notes")} target="_blank" rel="noopener noreferrer">Notes du dossier ↗</a>
+              <a href={dossierHref(place.dossierId, "graphe")} target="_blank" rel="noopener noreferrer">Graph ↗</a>
+            </span>
+          </Popup>
+        </Marker>
+      ))}
       {spots.filter((spot) => spot.zone).map((spot) => (
         <Circle key={`c${spot.key}`} center={[spot.lat, spot.lon]} radius={ZONE_RADIUS_M} pathOptions={{ color: COLORS[spot.priority], weight: 1.5, dashArray: "4 5", fillOpacity: 0.1 }} interactive={false} />
       ))}

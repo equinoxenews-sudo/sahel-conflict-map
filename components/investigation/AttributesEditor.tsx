@@ -11,6 +11,7 @@ import {
   type Source,
   type SocialPlatform,
 } from "@/lib/investigation/types";
+import LocationField from "./LocationField";
 import styles from "./AttributesEditor.module.css";
 
 interface AttributesEditorProps {
@@ -134,7 +135,10 @@ export default function AttributesEditor({ value, onChange, sources, single = fa
             </>
           ) : null}
 
+          {attribute.kind === "location" ? <LocationField value={attribute.value} countryIso2={attribute.countryIso2} onChange={(next) => patch(attribute.id, { value: next })} /> : null}
+
           <div className={styles.row}>
+            {attribute.kind === "location" ? null : (
             <input
               className={`${styles.control} ${styles.grow}`}
               value={attribute.value}
@@ -142,6 +146,7 @@ export default function AttributesEditor({ value, onChange, sources, single = fa
               placeholder={VALUE_PLACEHOLDER[attribute.kind]}
               aria-label="Valeur"
             />
+            )}
             {attribute.kind === "social" ? (
               <input
                 className={`${styles.control} ${styles.narrow}`}

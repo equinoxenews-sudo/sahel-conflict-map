@@ -35,6 +35,9 @@ import EventDetailPanel, { OpenEventContext } from "./EventDetail";
 import FloatingPanel from "./FloatingPanel";
 import { SendToContext, SendToDialog, type SendRequest } from "./SendTo";
 import UsageBar from "./UsageBar";
+import LayerControls from "./LayerControls";
+import { useInvestigationData } from "@/lib/investigation/InvestigationContext";
+import { collectPlaces, defaultLayers, parseLayers, visiblePlaces, type LayerPrefs, type Place } from "@/lib/supervision/workspace/layers";
 import { cleanSelection } from "@/lib/supervision/workspace/links";
 import { ModuleBody } from "./LabModules";
 import type { WorkspaceMapProps } from "./WorkspaceMap";
@@ -83,6 +86,25 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
   useEffect(() => {
     if (loaded.current) window.localStorage.setItem(storageKey, JSON.stringify(prefs));
   }, [prefs, storageKey]);
+
+  // Couches « Graphs » et « Notes » : les dossiers de ce navigateur, posés sur la carte à la demande.
+  const layerKey = `sv-couches:${supervisionId}`;
+  const [layers, setLayers] = useState<LayerPrefs>(defaultLayers);
+  const layersLoaded = useRef(false);
+  useEffect(() => {
+    const stored = parseLayers(window.localStorage.getItem(layerKey));
+    const timer = window.setTimeout(() => {
+      layersLoaded.current = true;
+      setLayers(stored);
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, [layerKey]);
+  useEffect(() => {
+    if (layersLoaded.current) window.localStorage.setItem(layerKey, JSON.stringify(layers));
+  }, [layers, layerKey]);
+  const dossierData = useInvestigationData();
+  const places = useMemo(() => visiblePlaces(collectPlaces(dossierData).places, layers), [dossierData, layers]);
+  const [shownPlace, setShownPlace] = useState<Place | null>(null);
 
   const [theme, setTheme] = useState<Theme>("all");
   const [hiddenPriorities, setHiddenPriorities] = useState<Priority[]>([]);
@@ -206,6 +228,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
           </p>
           <details className={styles.more}>
             <summary>Carte et panneaux</summary>
+            <LayerControls prefs={layers} onChange={setLayers} onShow={(entry) => { setLayers((current) => ({ ...current, off: current.off.filter((key) => key !== entry.key) })); setShownPlace(entry); }} />
             <div className={styles.chips}>
               {hiddenPanels(prefs).map((kind) => (
                 <button key={kind} type="button" onClick={() => setPrefs((p) => raisePanel(p, kind))}>+ {PANEL_LABELS[kind]}</button>
@@ -324,7 +347,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
       <div className={`${lab.shell} ${styles.root} ${fullscreen ? styles.full : ""}`} style={rootStyle} data-floating={floating || undefined} onMouseUp={onSelectText}>
         <div ref={stageRef} className={styles.stage}>
           <div className={styles.mapArea}>
-            <WorkspaceMap area={data.area} spots={spots} basemap={prefs.basemap} selected={selected} focus={focus} insets={insets} onSelect={setSelected} onOpen={(event) => { setSelected(event); setOpen(event); }} />
+            <WorkspaceMap area={data.area} spots={spots} basemap={prefs.basemap} selected={selected} focus={focus} insets={insets} places={places} shownPlace={shownPlace} onSelect={setSelected} onOpen={(event) => { setSelected(event); setOpen(event); }} />
             <div className={styles.legend}>
               <span><i className={styles.dotBig} /> information majeure</span>
               <span><i className={styles.dotSmall} /> autre information</span>
