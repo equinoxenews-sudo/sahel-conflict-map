@@ -185,7 +185,7 @@ function Board({ supervision, data, onRetryData, onRefreshData, onSupervisionSta
   return (
     <NotesScopeContext.Provider value={notesScope}>
       <AlertsScopeContext.Provider value={alertsScope}>
-        <Workspace supervisionId={supervision.id} events={events} data={context} header={header} strip={strip} settings={drawer} heroImage={heroImage} />
+        <Workspace supervisionId={supervision.id} events={events} data={context} header={header} strip={strip} settings={drawer} heroImage={heroImage} name={supervision.name} />
       </AlertsScopeContext.Provider>
     </NotesScopeContext.Provider>
   );

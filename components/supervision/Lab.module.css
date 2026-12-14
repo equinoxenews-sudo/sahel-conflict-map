@@ -435,6 +435,32 @@
 }
 
 /* --- Contenus de modules --- */
+.term {
+  padding: 0 3px;
+  border: 0;
+  border-bottom: 1px dashed var(--lab-gold);
+  background: none;
+  color: var(--lab-gold);
+  font: inherit;
+  cursor: pointer;
+}
+.task {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 1px 0;
+}
+.task input {
+  width: 15px;
+  height: 15px;
+  margin: 3px 0 0;
+  accent-color: var(--lab-gold);
+  cursor: pointer;
+}
+.task[data-done] > span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
 .stack {
   display: flex;
   flex-direction: column;

@@ -2,6 +2,8 @@
 
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { NOTE_MAX, noteMessage, type Note } from "@/lib/supervision/core/notes";
+import { addCheckbox, bracketSegments, noteLines, toggleLine } from "@/lib/supervision/workspace/links";
+import { useSendTo } from "./SendTo";
 import styles from "./Lab.module.css";
 
 // Notes enregistrées d'UNE Supervision (module « Notes et analyses » et panneau « Sources et preuves »). Sans IA, aucun coût.
@@ -38,6 +40,7 @@ export default function NotesPanel({ eventRef, eventTitle, compact = false, also
   const version = scope?.version ?? 0;
   const bump = scope?.bump;
   const readOnly = scope?.readOnly ?? false;
+  const sendTo = useSendTo();
 
   const [notes, setNotes] = useState<Note[] | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -120,6 +123,23 @@ export default function NotesPanel({ eventRef, eventTitle, compact = false, also
     );
   };
 
+  // Cocher une case modifie la note, avec la même protection contre les modifications simultanées.
+  const check = (note: Note, line: number) =>
+    send(
+      `/api/supervision/${supervisionId}/notes/${note.id}`,
+      { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ body: toggleLine(note.body, line), revision: note.revision }) },
+      () => {},
+    );
+
+  const rich = (text: string) =>
+    bracketSegments(text).map((segment, index) =>
+      segment.term ? (
+        <button key={index} type="button" className={styles.term} title="Créer une entité dans un graph" onClick={() => sendTo({ kind: "entity", text: segment.text })}>{segment.text}</button>
+      ) : (
+        <span key={index}>{segment.text}</span>
+      ),
+    );
+
   const remove = (id: string) =>
     send(`/api/supervision/${supervisionId}/notes/${id}`, { method: "DELETE" }, () => {
       setDeleting(null);
@@ -143,6 +163,7 @@ export default function NotesPanel({ eventRef, eventTitle, compact = false, also
             <button type="button" onClick={() => void add()} disabled={busy || draft.trim().length === 0} className={styles.btn}>
               Ajouter la note
             </button>
+            <button type="button" onClick={() => setDraft((text) => addCheckbox(text).slice(0, NOTE_MAX))} className={styles.btn} title="Ajouter une case à cocher">☐ Case</button>
             <span className={styles.muted}>{draft.length}/{NOTE_MAX}</span>
           </div>
         </>
@@ -183,7 +204,19 @@ export default function NotesPanel({ eventRef, eventTitle, compact = false, also
                 </>
               ) : (
                 <>
-                  <p style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere", margin: "4px 0" }}>{note.body}</p>
+                  <div style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere", margin: "4px 0" }}>
+                    {noteLines(note.body).map((line) =>
+                      line.checked === null ? (
+                        <div key={line.index}>{line.text ? rich(line.text) : "\u00a0"}</div>
+                      ) : (
+                        <div key={line.index} className={styles.task} data-done={line.checked || undefined}>
+                          <input type="checkbox" checked={line.checked} disabled={readOnly || busy} onChange={() => void check(note, line.index)} aria-label={line.text} />
+                          <span>{rich(line.text)}</span>
+                        </div>
+                      ),
+                    )}
+                  </div>
+                  <button type="button" className={styles.term} onClick={() => sendTo({ kind: "note", text: note.body })}>Envoyer vers…</button>
                   {!readOnly ? (
                     deleting === note.id ? (
                       <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" }}>

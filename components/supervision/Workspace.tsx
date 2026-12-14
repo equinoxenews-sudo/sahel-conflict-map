@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
 import { briefImageSrc } from "@/lib/imageUrls";
 import { PRIORITY_LABELS, type BoardEvent, type Priority } from "@/lib/supervision/dashboard/fixtures";
 import type { DataContext } from "@/lib/supervision/dashboard/geo";
@@ -33,6 +33,9 @@ import {
 } from "@/lib/supervision/workspace/workspace";
 import EventDetailPanel, { OpenEventContext } from "./EventDetail";
 import FloatingPanel from "./FloatingPanel";
+import { SendToContext, SendToDialog, type SendRequest } from "./SendTo";
+import UsageBar from "./UsageBar";
+import { cleanSelection } from "@/lib/supervision/workspace/links";
 import { ModuleBody } from "./LabModules";
 import type { WorkspaceMapProps } from "./WorkspaceMap";
 import lab from "./Lab.module.css";
@@ -57,11 +60,13 @@ export interface WorkspaceProps {
   strip: ReactNode;
   /** Volet des réglages, ou null s'il est fermé. */
   settings: ReactNode;
+  /** Nom de la Supervision, repris dans ce qui est envoyé vers les notes et les graphs. */
+  name: string;
   /** Illustration de la région, pour une information sans photo ni lieu (la même que sur l'accueil). */
   heroImage?: string;
 }
 
-export default function Workspace({ supervisionId, events, data, header, strip, settings, heroImage }: WorkspaceProps) {
+export default function Workspace({ supervisionId, events, data, header, strip, settings, heroImage, name }: WorkspaceProps) {
   const [now] = useState(() => Date.now());
   const storageKey = `sv-espace3:${supervisionId}`;
   const [prefs, setPrefs] = useState<Prefs>(defaultPrefs);
@@ -87,6 +92,28 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
   const [expanded, setExpanded] = useState<PanelKind | null>(null);
   const [fullscreen, setFullscreen] = useState(false);
   const [immersion, setImmersion] = useState(false);
+
+  // « Envoyer vers » : depuis un bouton, ou depuis un mot surligné n'importe où dans l'espace de travail.
+  const [sending, setSending] = useState<SendRequest | null>(null);
+  const [sent, setSent] = useState<string | null>(null);
+  const [picked, setPicked] = useState<{ text: string; x: number; y: number } | null>(null);
+  const onSelectText = (e: MouseEvent<HTMLDivElement>) => {
+    const target = e.target as HTMLElement;
+    if (target.closest("[data-send-ui]") || target.closest('[role="dialog"][aria-label="Envoyer vers"]')) return;
+    const raw = target instanceof HTMLTextAreaElement ? target.value.slice(target.selectionStart, target.selectionEnd) : (window.getSelection()?.toString() ?? "");
+    const text = cleanSelection(raw);
+    setPicked(text && raw.length <= 2000 ? { text: raw.trim(), x: Math.max(8, Math.min(e.clientX, window.innerWidth - 300)), y: Math.min(e.clientY + 12, window.innerHeight - 50) } : null);
+  };
+  const send = (request: SendRequest) => {
+    setPicked(null);
+    setSent(null);
+    setSending(request);
+  };
+  useEffect(() => {
+    if (!sent) return;
+    const timer = window.setTimeout(() => setSent(null), 6000);
+    return () => window.clearTimeout(timer);
+  }, [sent]);
 
   // La carte prend toute la place disponible sous la navigation du site ; sa taille place les panneaux.
   const stageRef = useRef<HTMLDivElement>(null);
@@ -154,6 +181,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
         <div className={styles.filters}>
           {header}
           {strip}
+          <UsageBar />
           <div className={styles.segment} role="group" aria-label="Période">
             {PERIOD_CHOICES.map((choice) => (
               <button key={choice.days} type="button" aria-pressed={prefs.periodDays === choice.days} onClick={() => setPrefs((p) => ({ ...p, periodDays: choice.days }))}>{choice.label}</button>
@@ -244,6 +272,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
                       <a href={event.url} target="_blank" rel="noopener noreferrer">Ouvrir l&apos;article ↗</a>
                     ) : null}
                     <button type="button" onClick={() => setOpen(event)}>Détails, sources et notes</button>
+                    <button type="button" onClick={() => send({ kind: "note", text: event.title, source: event.url })}>Envoyer vers…</button>
                     {located(event) ? null : <span>Sans position sur la carte</span>}
                   </div>
                 ) : null}
@@ -291,7 +320,8 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
 
   return (
     <OpenEventContext.Provider value={setOpen}>
-      <div className={`${lab.shell} ${styles.root} ${fullscreen ? styles.full : ""}`} style={rootStyle} data-floating={floating || undefined}>
+    <SendToContext.Provider value={send}>
+      <div className={`${lab.shell} ${styles.root} ${fullscreen ? styles.full : ""}`} style={rootStyle} data-floating={floating || undefined} onMouseUp={onSelectText}>
         <div ref={stageRef} className={styles.stage}>
           <div className={styles.mapArea}>
             <WorkspaceMap area={data.area} spots={spots} basemap={prefs.basemap} selected={selected} focus={focus} insets={insets} onSelect={setSelected} onOpen={(event) => { setSelected(event); setOpen(event); }} />
@@ -327,7 +357,16 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
         ) : null}
         {settings}
         <EventDetailPanel event={open} onClose={() => setOpen(null)} />
+        {picked && !sending ? (
+          <div className={styles.picked} style={{ left: picked.x, top: picked.y }} data-send-ui="">
+            <button type="button" onClick={() => send({ kind: "entity", text: picked.text })}>Créer une entité</button>
+            <button type="button" onClick={() => send({ kind: "note", text: picked.text })}>Envoyer vers une note</button>
+          </div>
+        ) : null}
+        {sending ? <SendToDialog request={sending} supervisionName={name} onClose={(done) => { setSending(null); setSent(done ?? null); }} /> : null}
+        {sent ? <p className={styles.toast} role="status">{sent}</p> : null}
       </div>
+    </SendToContext.Provider>
     </OpenEventContext.Provider>
   );
 }

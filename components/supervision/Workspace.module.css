@@ -640,6 +640,149 @@
   margin-top: 6px;
 }
 
+/* --- Utilisation IA --- */
+.usage summary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  list-style: none;
+}
+.usage summary::-webkit-details-marker {
+  display: none;
+}
+.usageHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11px;
+}
+.usageHead b {
+  color: var(--lab-gold);
+}
+.usageTrack {
+  display: block;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+.usageTrack i {
+  display: block;
+  height: 100%;
+  background: var(--lab-gold);
+}
+.usageTrack i[data-level="mid"] {
+  background: #e87932;
+}
+.usageTrack i[data-level="high"] {
+  background: #d94a4a;
+}
+.usage ul {
+  margin: 6px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+.usage li {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11px;
+}
+
+/* --- « Envoyer vers » --- */
+.picked {
+  position: fixed;
+  z-index: 2100;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--lab-gold);
+  border-radius: 9px;
+  background: #08101c;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+.picked button {
+  padding: 5px 9px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--lab-text);
+  font-size: 12px;
+  cursor: pointer;
+}
+.picked button:hover {
+  background: rgba(224, 180, 76, 0.2);
+}
+.sendBox {
+  align-self: center;
+  width: min(460px, 100%);
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--lab-border);
+  border-radius: 12px;
+  background: var(--lab-panel);
+  overflow: hidden;
+}
+.sendBody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  overflow: auto;
+}
+.sendBody label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 11.5px;
+  color: var(--lab-muted);
+}
+.sendBody input,
+.sendBody select,
+.sendBody textarea {
+  padding: 7px 9px;
+  border: 1px solid var(--lab-border);
+  border-radius: 7px;
+  background: var(--lab-bg);
+  color: var(--lab-text);
+  font: inherit;
+  font-size: 13px;
+}
+.sendGo {
+  padding: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--lab-gold);
+  color: #0b1422;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sendGo:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.sendError {
+  margin: 0;
+  color: #ee7b7b;
+  font-size: 12px;
+}
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 60px;
+  transform: translateX(-50%);
+  z-index: 2100;
+  margin: 0;
+  padding: 9px 14px;
+  border: 1px solid var(--lab-gold);
+  border-radius: 9px;
+  background: #08101c;
+  color: var(--lab-text);
+  font-size: 12.5px;
+}
+
 /* --- Panneau agrandi --- */
 .overlay {
   position: fixed;

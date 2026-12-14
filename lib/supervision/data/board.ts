@@ -2,6 +2,8 @@
 // pour le périmètre d'une Supervision. Clé serveur (service_role) : les tables n'ont aucune lecture publique en préproduction.
 // Jamais d'appel IA ici, jamais d'écriture : lecture seule.
 
+import { citesCountry } from "../collect/countries";
+import { countryNames } from "../collect/queries";
 import { adminDb, type Db } from "../core/store";
 import type { ScopeSnapshot } from "../core/majorChange";
 import type { BoardEvent } from "../dashboard/fixtures";
@@ -77,6 +79,10 @@ async function readMatches(client: Db, supervisionId: string): Promise<{ data: u
   return read(MATCH_COLUMNS_BASIC, false);
 }
 
+export function aboutCountries(row: Pick<BriefRow, "title" | "place_country">, countries: readonly CountryMatch[]): boolean {
+  return countries.some((country) => row.place_country === country.name || citesCountry(row.title, country.iso3, countryNames(country.iso3)?.names ?? [country.name]).verdict === "sure");
+}
+
 export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Date(), client: Db = adminDb(), supervisionId?: string): Promise<BoardData> {
   const countries = countriesOf(snapshot);
   const sample = process.env.SUPERVISION_DATA_SAMPLE !== "0";
@@ -128,7 +134,8 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
   // Mises à part par le tri IA : consultables, mais hors du flux, des alertes et des comptes.
   const aside = allPublications.filter((event) => event.ai?.aside).sort(byRecency).slice(0, 100);
   const publicationEvents = allPublications.filter((event) => !event.ai?.aside);
-  const articleRows = (articles.data ?? []) as unknown as BriefRow[];
+  // Un article étiqueté avec de nombreux pays n'entre que s'il se passe dans un pays surveillé ou si son TITRE le cite.
+  const articleRows = ((articles.data ?? []) as unknown as BriefRow[]).filter((row) => aboutCountries(row, countries));
   const signalRows = (signals.data ?? []) as unknown as EventRow[];
   const sorted = [...articleRows.map(briefToEvent), ...signalRows.map(eventToEvent), ...publicationEvents].sort(byRecency);
   const deduped = dedupeEvents(sorted);
