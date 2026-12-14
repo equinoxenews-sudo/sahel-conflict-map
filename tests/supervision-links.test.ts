@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { aboutCountries } from "../lib/supervision/data/board";
 import { matchCountry } from "../lib/supervision/data/mapping";
+import { emphasis } from "../lib/supervision/synthesis/synthesis";
 import { addCheckbox, bracketSegments, cleanSelection, noteLines, toggleLine } from "../lib/supervision/workspace/links";
 import { summarizeUsage } from "../lib/supervision/workspace/usage";
 
@@ -45,4 +46,10 @@ test("veille d'un pays : un article multi-pays n'entre que s'il s'y passe ou si 
   assert.equal(aboutCountries({ title: "Indice des visas : le Tchad en tête", place_country: null }, benin), false);
   assert.equal(aboutCountries({ title: "Le Bénin valide son budget", place_country: null }, benin), true);
   assert.equal(aboutCountries({ title: "Accord frontalier signé", place_country: "Bénin" }, benin), true);
+});
+
+test("synthèse : mots saillants découpés ; marque isolée ou passage trop long sans effet", () => {
+  assert.deepEqual(emphasis("Le **JNIM** avance"), [{ strong: false, text: "Le " }, { strong: true, text: "JNIM" }, { strong: false, text: " avance" }]);
+  assert.deepEqual(emphasis("Bloqué ** depuis"), [{ strong: false, text: "Bloqué  depuis" }]);
+  assert.equal(emphasis(`**${"a".repeat(120)}**`)[0].strong, false);
 });

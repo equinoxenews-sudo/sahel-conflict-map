@@ -3,7 +3,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import type { Band } from "@/lib/supervision/dashboard/layout";
 import type { StoredSynthesis } from "@/lib/supervision/synthesis/run";
-import { briefOf, type Paragraph } from "@/lib/supervision/synthesis/synthesis";
+import { briefOf, emphasis, type Paragraph } from "@/lib/supervision/synthesis/synthesis";
 import styles from "./Lab.module.css";
 
 // Synthèse rédigée : on lit la dernière conservée ; une nouvelle n'est écrite qu'à la demande (appel IA payant).
@@ -20,6 +20,10 @@ const MESSAGES: Record<string, string> = {
 
 const dayFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" });
 const stampFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+
+// Les mots saillants en jaune Équinoxe.
+const marked = (text: string) =>
+  emphasis(text).map((segment, index) => (segment.strong ? <strong key={index} className={styles.salient}>{segment.text}</strong> : <span key={index}>{segment.text}</span>));
 
 export default function SynthesisPanel({ supervisionId, readOnly, band, fallback }: { supervisionId: string; readOnly: boolean; band: Band; fallback: ReactNode }) {
   const [synthesis, setSynthesis] = useState<StoredSynthesis | null>(null);
@@ -69,10 +73,10 @@ export default function SynthesisPanel({ supervisionId, readOnly, band, fallback
     return (
       <div className={styles.brief}>
         <h4>{content.title}</h4>
-        {content.situation[0]?.text.startsWith(briefOf(content)) ? null : <p>{briefOf(content)}</p>}
+        {content.situation[0]?.text.startsWith(briefOf(content)) ? null : <p>{marked(briefOf(content))}</p>}
         <p className={styles.muted}>IA · {stampFormat.format(new Date(synthesis.createdAt))} · titres non vérifiés</p>
         {content.situation.map((paragraph, index) => (
-          <p key={index} className={styles.briefMore}>{paragraph.text}</p>
+          <p key={index} className={styles.briefMore}>{marked(paragraph.text)}</p>
         ))}
       </div>
     );
@@ -112,18 +116,18 @@ export default function SynthesisPanel({ supervisionId, readOnly, band, fallback
         Rédigée par IA le {stampFormat.format(new Date(synthesis.createdAt))}, d&apos;après {content.basis.count} publications du {dayFormat.format(new Date(content.basis.from))} au {dayFormat.format(new Date(content.basis.to))}. Titres de presse non vérifiés.
       </p>
       {content.situation.map((paragraph, index) => (
-        <p key={index}>{paragraph.text} {refs(paragraph)}</p>
+        <p key={index}>{marked(paragraph.text)} {refs(paragraph)}</p>
       ))}
       {content.changes.length ? <h5>Ce qui a changé cette semaine</h5> : null}
       {content.changes.map((paragraph, index) => (
-        <p key={index}>{paragraph.text} {refs(paragraph)}</p>
+        <p key={index}>{marked(paragraph.text)} {refs(paragraph)}</p>
       ))}
       {content.watch.length ? (
         <>
           <h5>À surveiller</h5>
           <ul>
             {content.watch.map((paragraph, index) => (
-              <li key={index}>{paragraph.text} {refs(paragraph)}</li>
+              <li key={index}>{marked(paragraph.text)} {refs(paragraph)}</li>
             ))}
           </ul>
         </>

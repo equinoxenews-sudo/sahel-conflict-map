@@ -3,7 +3,8 @@
 
 import type { BoardEvent } from "../dashboard/fixtures";
 
-export const SYNTHESIS_MODEL = "claude-sonnet-5-5";
+/** Haiku : environ vingt fois moins cher que Sonnet (choix de Nicolas, 14/12/2026). */
+export const SYNTHESIS_MODEL = "claude-haiku-5-5";
 export const MAX_SOURCES = 60;
 const DAY = 86_400_000;
 
@@ -83,6 +84,7 @@ export function synthesisPrompt({ countries, objectives, alertBrief, today, sour
     '{"titre": "titre court, 90 caractères au plus", "essentiel": "l\'essentiel en 2 phrases, 300 caractères au plus", "situation": [{"texte": "...", "sources": [1, 2]}], "changements": [{"texte": "...", "sources": [3]}], "a_surveiller": [{"texte": "...", "sources": [4]}], "limites": "ce que ces sources ne permettent pas de dire"}',
     "situation : 2 ou 3 paragraphes de 3 à 5 phrases. changements : ce qui est nouveau sur les 7 derniers jours, 1 à 3 paragraphes courts. a_surveiller : 2 à 4 points d'une ou deux phrases.",
     "Ne mets pas de numéros entre crochets dans les textes.",
+    "Pour un lecteur pressé, entoure de **deux astérisques** les mots saillants dans \"essentiel\", \"situation\", \"changements\" et \"a_surveiller\" : acteurs, lieux, chiffres, tournant. 2 à 4 par paragraphe, chacun de 1 à 6 mots, jamais une phrase entière. Aucune astérisque dans le titre.",
     "",
     "<sources>",
     ...lines,
@@ -124,7 +126,7 @@ export function parseSynthesis(text: string, selected: readonly BoardEvent[]): S
     return { n, title: event.title, at: event.at, ...(event.url ? { url: event.url } : {}), ...(event.domains?.[0] ? { domain: event.domains[0] } : {}) };
   });
   return {
-    title: typeof raw.titre === "string" ? raw.titre.trim().slice(0, 240) : "Synthèse de la période",
+    title: typeof raw.titre === "string" ? raw.titre.replace(/\*\*/g, "").trim().slice(0, 240) : "Synthèse de la période",
     ...(typeof raw.essentiel === "string" && raw.essentiel.trim() ? { brief: raw.essentiel.replace(/\s*\[[\d,\s]+\]/g, "").trim().slice(0, 420) } : {}),
     situation,
     changes,
@@ -133,6 +135,14 @@ export function parseSynthesis(text: string, selected: readonly BoardEvent[]): S
     sources,
     basis: { count, from: selected[count - 1].at, to: selected[0].at },
   };
+}
+
+/** Découpe un texte sur ses **mots saillants**. Une marque isolée disparaît ; un passage trop long n'est pas mis en évidence. */
+export function emphasis(text: string, max = 90): { strong: boolean; text: string }[] {
+  return text
+    .split(/\*\*([^*]+)\*\*/)
+    .map((part, index) => ({ strong: index % 2 === 1 && part.length <= max, text: part.replace(/\*\*/g, "") }))
+    .filter((segment) => segment.text !== "");
 }
 
 /** L'essentiel affiché dans le petit panneau ; à défaut (ancienne synthèse), les premières phrases de la situation. */

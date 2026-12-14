@@ -787,6 +787,10 @@
   cursor: pointer;
   margin-bottom: 8px;
 }
+.salient {
+  color: var(--lab-gold);
+  font-weight: 700;
+}
 .synthesisTitle {
   margin: 4px 0 6px;
   font-family: Georgia, "Times New Roman", serif;

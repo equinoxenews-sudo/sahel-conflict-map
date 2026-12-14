@@ -10,8 +10,8 @@ import { loadBoardData } from "../data/board";
 import type { TriageConfig } from "../triage/run";
 import { SYNTHESIS_MODEL, parseSynthesis, selectSources, synthesisPrompt, type Synthesis } from "./synthesis";
 
-/** Dollars par million de jetons (Sonnet 5.5, relevé le 07/12/2026). */
-const PRICE = { input: 2, output: 10 };
+/** Dollars par million de jetons (Haiku 5.5, même grille que lib/aiBudget.ts). */
+const PRICE = { input: 0.1, output: 0.5 };
 const MAX_OUTPUT_TOKENS = 6000;
 /** Montant réservé avant l'appel. */
 const CEILING_USD = (20_000 * PRICE.input + MAX_OUTPUT_TOKENS * PRICE.output) / 1_000_000;
@@ -75,7 +75,7 @@ export async function generateSynthesis(
   let content: Synthesis | null = null;
   let failed = false;
   try {
-    const response = await call({ apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxTokens: MAX_OUTPUT_TOKENS, prompt, timeoutMs: 55_000 });
+    const response = await call({ apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxTokens: MAX_OUTPUT_TOKENS, prompt, timeoutMs: 55_000, noThinking: true });
     usage = response.usage;
     ok = true;
     content = parseSynthesis(response.text, sources);
