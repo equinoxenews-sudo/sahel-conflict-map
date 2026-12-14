@@ -1,5 +1,6 @@
 /* Espace de travail Supervision V2 : carte plein cadre, panneaux flottants. Couleurs de la palette du site (--lab-*). */
-.root {
+/* Classe doublée : la largeur limitée de l'ancien tableau (Lab.module.css) ne doit jamais l'emporter, quel que soit l'ordre des styles. */
+.root.root {
   max-width: none;
   margin: -24px -28px -48px -12px;
   padding: 0;
@@ -7,7 +8,7 @@
   --panel-bg: rgba(8, 15, 28, var(--panel-alpha, 0.86));
   --panel-border: rgba(143, 216, 255, 0.18);
 }
-.full {
+.root.root.full {
   position: fixed;
   inset: 0;
   z-index: 1800;
@@ -803,7 +804,7 @@
   overflow: hidden;
 }
 @media (max-width: 700px) {
-  .root {
+  .root.root {
     margin: -12px -14px -32px;
   }
   .overlay {

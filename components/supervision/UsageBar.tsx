@@ -6,7 +6,11 @@ import styles from "./Workspace.module.css";
 
 // Barre d'utilisation IA du mois. Se relit toutes les minutes et au retour sur l'onglet.
 
-const money = (usd: number) => `${usd.toFixed(2).replace(".", ",")} $`;
+// En pourcentage du quota du mois : plus parlant qu'un montant.
+const share = (usd: number, cap: number) => {
+  const percent = cap > 0 ? (usd / cap) * 100 : usd > 0 ? 100 : 0;
+  return percent > 0 && percent < 1 ? "< 1 %" : `${Math.min(100, Math.round(percent))} %`;
+};
 
 export default function UsageBar() {
   const [state, setState] = useState<{ usage: Usage; available: boolean } | null>(null);
@@ -41,7 +45,7 @@ export default function UsageBar() {
       <summary>
         <span className={styles.usageHead}>
           <b>IA ce mois-ci</b>
-          <span>{money(usage.spentUsd)} / {money(usage.capUsd)}</span>
+          <span>{share(usage.spentUsd, usage.capUsd)} utilisé</span>
         </span>
         <span className={styles.usageTrack} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={usage.percent} aria-label="Utilisation IA du mois">
           <i data-level={level} style={{ width: `${Math.max(usage.percent, usage.spentUsd > 0 ? 2 : 0)}%` }} />
@@ -49,11 +53,11 @@ export default function UsageBar() {
       </summary>
       <ul>
         {usage.items.map((item) => (
-          <li key={item.label}><span>{item.label} ({item.calls})</span><span>{money(item.usd)}</span></li>
+          <li key={item.label}><span>{item.label} ({item.calls})</span><span>{share(item.usd, usage.capUsd)}</span></li>
         ))}
-        {usage.items.length === 0 ? <li>Aucune dépense ce mois-ci.</li> : null}
+        {usage.items.length === 0 ? <li>Rien d&apos;utilisé ce mois-ci.</li> : null}
       </ul>
-      <p className={styles.note}>Toutes tes veilles. Au plafond, l&apos;IA s&apos;arrête ; la collecte continue. Remise à zéro le 1ᵉʳ du mois.</p>
+      <p className={styles.note}>Toutes tes veilles. À 100 %, l&apos;IA s&apos;arrête ; la collecte continue. Remise à zéro le 1ᵉʳ du mois.</p>
     </details>
   );
 }

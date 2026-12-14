@@ -23,7 +23,7 @@ function describe(run: Run): string {
   if (run.status === "running") return "Collecte en cours…";
   if (run.status === "failed") return run.error ?? "La collecte a échoué.";
   const parts = [`${s.matched ?? 0} publication${(s.matched ?? 0) > 1 ? "s" : ""} retenue${(s.matched ?? 0) > 1 ? "s" : ""}`, `${s.newMatches ?? 0} nouvelle${(s.newMatches ?? 0) > 1 ? "s" : ""}`];
-  if ((s.aiJudged ?? 0) > 0) parts.push(`tri IA : ${s.aiJudged} titres, ${s.aiAdded ?? 0} retenus en plus, ${s.aiAside ?? 0} mis à part (${(s.aiCostUsd ?? 0).toFixed(3)} $)`);
+  if ((s.aiJudged ?? 0) > 0) parts.push(`tri IA : ${s.aiJudged} titres, ${s.aiAdded ?? 0} retenus en plus, ${s.aiAside ?? 0} mis à part`);
   if (s.aiStopped) parts.push(`tri IA interrompu : ${s.aiStopped}`);
   if ((s.uncertain ?? 0) > 0) parts.push(`${s.uncertain} non affichée${(s.uncertain ?? 0) > 1 ? "s" : ""} : pays à confirmer`);
   if ((s.rejectedTopic ?? 0) > 0) parts.push(`${s.rejectedTopic} écartée${(s.rejectedTopic ?? 0) > 1 ? "s" : ""} : sujet sans fait`);
@@ -117,7 +117,9 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
             ? "Collecte non installée dans cette base."
             : last
               ? `Dernière collecte : ${timeFormat.format(new Date(last.started_at))} · ${last.status === "failed" ? "échec" : `${last.stats?.newMatches ?? 0} nouvelle(s)`}`
-              : "Aucune collecte pour l'instant : les modules n'affichent que l'échantillon public."}
+              : runs === null
+                ? "Chargement du journal de collecte…"
+                : "Aucune collecte pour l'instant : lance-en une avec le bouton."}
         </span>
         {runs && runs.length > 0 ? (
           <button type="button" onClick={() => setOpen((value) => !value)} style={{ background: "none", border: 0, color: "var(--accent-gold-bright, #e0b44c)", cursor: "pointer", padding: 0, fontSize: 13 }}>
