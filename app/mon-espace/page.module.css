@@ -87,3 +87,37 @@
       "tracking";
   }
 }
+
+/* Supervisions du compte, dans la tuile « Ma supervision ». */
+.watchList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.watch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border-subtle, #1c2b3f);
+  border-radius: 10px;
+  background: var(--bg-panel, #101c2c);
+  color: var(--text-primary, #f1f4f7);
+  text-decoration: none;
+}
+.watch:hover,
+.watch:focus-visible {
+  border-color: var(--accent-gold-bright, #e0b44c);
+  outline: none;
+}
+.watch span {
+  font-size: 11px;
+  color: var(--text-secondary, #8f9baa);
+}
+.watch[data-state="active"] span {
+  color: #35b779;
+}

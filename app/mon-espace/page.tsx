@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import DragScroll from "@/components/espace/DragScroll";
 import { useLockedSections } from "@/components/espace/EspaceAccess";
 import { DossierTile, NewDossierTile } from "@/components/espace/DossierTile";
+import SupervisionTiles from "@/components/espace/SupervisionTiles";
 import VeilleCarousel from "@/components/espace/VeilleCarousel";
 import { ESPACE_ROOT } from "@/lib/espace";
 import { useDossiers } from "@/lib/investigation/InvestigationContext";
@@ -48,12 +49,7 @@ export default function EspaceMenuPage() {
               <span className={styles.emptyHint}>La supervision n&apos;est pas encore ouverte à votre compte.</span>
             </div>
           ) : (
-            <div className={styles.emptyTile}>
-              <span className={styles.emptyTitle}>Aucune enquête en cours</span>
-              <Link href={`${ESPACE_ROOT}/supervision`} className={styles.emptyLink}>
-                Ouvrir une enquête →
-              </Link>
-            </div>
+            <SupervisionTiles />
           )}
         </Block>
 
