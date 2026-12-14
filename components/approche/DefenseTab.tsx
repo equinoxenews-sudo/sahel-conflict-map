@@ -1,4 +1,5 @@
 import type { ComplementPanel } from "@/lib/approche/complements";
+import { defenseSections } from "@/lib/approche/display";
 import { iconForTopic } from "@/lib/approche/metricIcons";
 import type { DefenseModule } from "@/lib/approche/modules";
 import type { MetricView } from "@/lib/approche/view";
@@ -33,15 +34,63 @@ export default function DefenseTab({ defense, metrics, sources, media, demoActiv
   const roots = defense.organization.filter((node) => node.parentId === null);
   const childrenOf = (id: string) => defense.organization.filter((node) => node.parentId === id);
   const posture = defense.threatPosture;
-  const empty = !defense.kpis.length && !defense.organization.length && !defense.operations.length && !defense.equipment.length && !posture;
+  const { military, internal } = defenseSections(defense);
 
-  if (empty) {
+  const internalSection = internal ? (
+    <section className={styles.card} aria-labelledby="internal-title">
+      <SectionHeading id="internal-title" data={[defense.internalSecurity, posture]} icon="lock">
+        Sécurité intérieure
+      </SectionHeading>
+      {posture ? (
+        <Detail
+          title={posture.system}
+          className={styles.posture}
+          trigger={
+            <>
+              <span className={styles.tileLabel}>
+                <Icon name="shieldCheck" size={15} />
+                {posture.system}
+              </span>
+              <span className={styles.tileValue}>{posture.level}</span>
+              {posture.stages.length > 0 ? (
+                <span className={styles.stages} aria-label="Stades du dispositif">
+                  {posture.stages.map((stage) => (
+                    <span key={stage} className={stage === posture.level ? `${styles.stage} ${styles.stageOn}` : styles.stage}>
+                      {stage}
+                    </span>
+                  ))}
+                </span>
+              ) : null}
+              {posture.validFrom ? <span className={styles.itemMeta}>En vigueur depuis le {posture.validFrom.split("-").reverse().join("/")}</span> : null}
+            </>
+          }
+        >
+          <p className={styles.drawerValue}>{posture.level}</p>
+          {posture.note ? <p>{posture.note}</p> : null}
+          <SourceList ids={posture.sourceIds} sources={sources} demo={posture.demo} />
+        </Detail>
+      ) : null}
+      <ul className={styles.plainList}>
+        {defense.internalSecurity.map((entry) => (
+          <li key={entry.id}>
+            <IconRow item={entry} sources={sources} icon={iconForTopic(entry.title, "lock")} tone="info" />
+          </li>
+        ))}
+      </ul>
+      <p className={styles.cardNote}>Seul un dispositif officiel publié (plan de vigilance, stade daté) est affiché comme niveau de menace ; aucun niveau n&apos;est reconstruit par IA.</p>
+    </section>
+  ) : null;
+
+  if (!military) {
     return (
       <div className={styles.tabBody}>
         <section className={styles.card}>
-          <h2>Défense et sécurité</h2>
-          <p className={styles.cardNote}>Aucune donnée de défense n&apos;est publiée pour ce pays pour l&apos;instant.</p>
+          <h2>{internal || complements.length > 0 ? "Défense" : "Défense et sécurité"}</h2>
+          <p className={styles.cardNote}>
+            {complements.length > 0 ? "Les données de défense disponibles figurent dans les indicateurs ci-dessous." : "Aucune donnée de défense n'est publiée pour ce pays pour l'instant."}
+          </p>
         </section>
+        {internalSection}
         <ComplementPanels panels={complements} />
       </div>
     );
@@ -224,50 +273,7 @@ export default function DefenseTab({ defense, metrics, sources, media, demoActiv
       </div>
 
       <div className={styles.twoCols}>
-        {posture || defense.internalSecurity.length > 0 ? (
-          <section className={styles.card} aria-labelledby="internal-title">
-            <SectionHeading id="internal-title" data={[defense.internalSecurity, posture]} icon="lock">
-              Sécurité intérieure
-            </SectionHeading>
-            {posture ? (
-              <Detail
-                title={posture.system}
-                className={styles.posture}
-                trigger={
-                  <>
-                    <span className={styles.tileLabel}>
-                      <Icon name="shieldCheck" size={15} />
-                      {posture.system}
-                    </span>
-                    <span className={styles.tileValue}>{posture.level}</span>
-                    {posture.stages.length > 0 ? (
-                      <span className={styles.stages} aria-label="Stades du dispositif">
-                        {posture.stages.map((stage) => (
-                          <span key={stage} className={stage === posture.level ? `${styles.stage} ${styles.stageOn}` : styles.stage}>
-                            {stage}
-                          </span>
-                        ))}
-                      </span>
-                    ) : null}
-                    {posture.validFrom ? <span className={styles.itemMeta}>En vigueur depuis le {posture.validFrom.split("-").reverse().join("/")}</span> : null}
-                  </>
-                }
-              >
-                <p className={styles.drawerValue}>{posture.level}</p>
-                {posture.note ? <p>{posture.note}</p> : null}
-                <SourceList ids={posture.sourceIds} sources={sources} demo={posture.demo} />
-              </Detail>
-            ) : null}
-            <ul className={styles.plainList}>
-              {defense.internalSecurity.map((entry) => (
-                <li key={entry.id}>
-                  <IconRow item={entry} sources={sources} icon={iconForTopic(entry.title, "lock")} tone="info" />
-                </li>
-              ))}
-            </ul>
-            <p className={styles.cardNote}>Seul un dispositif officiel publié (plan de vigilance, stade daté) est affiché comme niveau de menace ; aucun niveau n&apos;est reconstruit par IA.</p>
-          </section>
-        ) : null}
+        {internalSection}
         {defense.strengths.length > 0 ? (
           <section className={styles.card} aria-labelledby="dstrengths-title">
             <SectionHeading id="dstrengths-title" data={defense.strengths} icon="star">
