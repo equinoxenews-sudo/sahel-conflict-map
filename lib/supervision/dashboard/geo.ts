@@ -26,9 +26,9 @@ interface GeoFeature {
 
 const MAX_POINTS_PER_RING = 220;
 
-function decimate(ring: Ring): Ring {
-  if (ring.length <= MAX_POINTS_PER_RING) return ring;
-  const step = Math.ceil(ring.length / MAX_POINTS_PER_RING);
+function decimate(ring: Ring, max: number): Ring {
+  if (ring.length <= max) return ring;
+  const step = Math.ceil(ring.length / max);
   const out = ring.filter((_, index) => index % step === 0);
   const last = ring[ring.length - 1];
   if (out[out.length - 1] !== last) out.push(last);
@@ -42,11 +42,11 @@ function polygonsOf(geometry: GeoFeature["geometry"]): Ring[] {
   return [];
 }
 
-/** Contour des pays demandés. Les anneaux sont allégés (au plus ~220 points) : ils ne servent qu'à situer les événements. */
-export function extractArea(geojson: { features?: GeoFeature[] }, iso3Codes: readonly string[]): Area | null {
+/** Contour des pays demandés. Les anneaux sont allégés (au plus ~220 points par défaut ; les contours précis passent entiers). */
+export function extractArea(geojson: { features?: GeoFeature[] }, iso3Codes: readonly string[], maxPoints = MAX_POINTS_PER_RING): Area | null {
   const rings: Ring[] = [];
   for (const feature of geojson.features ?? []) {
-    if (feature.id && iso3Codes.includes(feature.id)) rings.push(...polygonsOf(feature.geometry).filter((ring) => Array.isArray(ring) && ring.length >= 4).map(decimate));
+    if (feature.id && iso3Codes.includes(feature.id)) rings.push(...polygonsOf(feature.geometry).filter((ring) => Array.isArray(ring) && ring.length >= 4).map((ring) => decimate(ring, maxPoints)));
   }
   if (rings.length === 0) return null;
   let west = Infinity;

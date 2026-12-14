@@ -54,8 +54,15 @@ export default function SupervisionBoard({ id }: { id: string }) {
         const payload = (await response.json()) as BoardPayload;
         let area = null;
         if (payload.countries.length > 0) {
-          const geo = await fetch("/data/world-countries.geo.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
-          area = geo ? extractArea(geo, payload.countries.map((country) => country.iso3)) : null;
+          // Contours précis, un fichier par pays (Natural Earth, domaine public) ; la carte du monde allégée sert de secours.
+          const codes = payload.countries.map((country) => country.iso3);
+          const load = (url: string) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+          const precise = await Promise.all(codes.map((code) => load(`/data/borders/${code}.json`)));
+          if (precise.every(Boolean)) area = extractArea({ features: precise.flatMap((file) => file.features) }, codes, Infinity);
+          else {
+            const world = await load("/data/world-countries.geo.json");
+            area = world ? extractArea(world, codes) : null;
+          }
         }
         if (!cancelled) setData({ status: "ready", payload, context: { area, latest: payload.coverage.latest, total: payload.events.length } });
       } catch {
