@@ -16,7 +16,9 @@ const STAGING_PROJECT_REF = "upoknwoctatqmlonitzx";
 const BATCH = 1000;
 
 async function main() {
-  const [dir, ...countries] = process.argv.slice(2);
+  // La production n'est acceptée que depuis GitHub Actions ET avec l'option écrite en toutes lettres.
+  const production = process.argv.includes("--production") && process.env.GITHUB_ACTIONS === "true";
+  const [dir, ...countries] = process.argv.slice(2).filter((arg) => arg !== "--production");
   if (!dir || countries.length === 0) throw new Error("Usage : tsx scripts/import-gazetteer-staging.ts <dossier> <PAYS> [<PAYS>…]");
   dotenv.config({ path: ".env.local", quiet: true });
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
@@ -29,7 +31,7 @@ async function main() {
     }
   })();
   if (!url || !serviceKey) throw new Error("Variables Supabase absentes de .env.local.");
-  if (ref !== STAGING_PROJECT_REF) throw new Error(`Base « ${ref} » : ce n'est PAS la préproduction, import refusé.`);
+  if (!production && ref !== STAGING_PROJECT_REF) throw new Error(`Base « ${ref} » : ce n'est PAS la préproduction, import refusé.`);
   const admin = createClient(url, serviceKey, { auth: { persistSession: false } });
 
   for (const raw of countries) {
@@ -42,7 +44,7 @@ async function main() {
     }
     const { count, error } = await admin.from("sv_place_names").select("geoname_id", { count: "exact", head: true }).eq("country", country);
     if (error) throw new Error(`${country} : ${error.message}`);
-    console.log(`${country} : ${rows.length} noms de lieux importés, ${count} présents dans la préproduction.`);
+    console.log(`${country} : ${rows.length} noms de lieux importés, ${count} présents dans la base.`);
   }
 }
 

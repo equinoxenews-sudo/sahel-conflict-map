@@ -93,7 +93,12 @@ const GENERIC_WORDS = new Set([
   "nord", "sud", "est", "ouest", "centre", "state", "states", "federal", "national", "capital", "city", "town", "village", "market", "district",
   "area", "region", "zone", "province", "local", "government", "general", "major", "upper", "lower", "new", "old", "great", "little", "grand", "petit",
   "etat", "ville", "marche", "royaume", "union", "united", "kingdom", "republic", "republique", "africa", "afrique", "sahel", "desert",
+  // « les Fama » : les forces armées maliennes, pas le village de Fama.
+  "fama", "famas",
 ]);
+
+/** Un sigle (« FAMa », « FARDC », « JNIM ») n'est pas un nom de lieu. */
+const ACRONYM = /^\p{Lu}{3,}\p{Ll}?$/u;
 
 const CONNECTORS = new Set(["de", "du", "des", "la", "le", "el", "al", "en", "sur", "ben", "ould", "wa"]);
 const MAX_WORDS = 3;
@@ -207,6 +212,7 @@ export function locate(title: string, excerpt: string | null, rows: readonly Pla
       const length = candidate.key.length;
       if (taken.some((range) => candidate.start >= range.from && candidate.start < range.to)) continue;
       if (candidate.words === 1 && GENERIC_WORDS.has(candidate.key)) continue;
+      if (candidate.words === 1 && ACRONYM.test(part.slice(candidate.start).match(/^[\p{L}'’-]*/u)?.[0] ?? "")) continue;
       const matches = byKey.get(candidate.key);
       if (!matches) continue;
       const row = resolve(matches);

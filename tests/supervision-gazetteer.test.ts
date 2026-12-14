@@ -115,3 +115,9 @@ test("mots génériques : « Northern Nigeria » ou « State police » ne sont p
   assert.equal(locateIn("Attacks rise across North Nigeria"), null);
   assert.equal(locateIn("State Police push: Central Nigeria"), null);
 });
+
+test("un sigle n'est pas un village : « FAMa », « les Fama » ne sont pas localisés", () => {
+  const fama: PlaceRow[] = [{ geoname_id: 900, name_key: nameKey("Fama"), name: "Fama", country: "ML", latitude: 11.2, longitude: -5.9, feature_code: "PPL", population: 900, is_main: true }];
+  assert.equal(locate("Over 20 terrorists neutralized by the FAMa", null, fama), null);
+  assert.equal(locate("Frappes menées par les Fama", null, fama), null);
+});

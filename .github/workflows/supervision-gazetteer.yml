@@ -1,0 +1,43 @@
+name: Supervision, dictionnaire de lieux
+
+# À lancer À LA MAIN (Actions > ce workflow > Run workflow) après la mise en ligne : charge dans la base du site les noms de lieux
+# GeoNames (CC BY 4.0) des pays surveillés. N'écrit que dans la table sv_place_names ; peut être relancé sans dommage.
+on:
+  workflow_dispatch:
+    inputs:
+      pays:
+        description: "Codes pays à deux lettres, séparés par des espaces"
+        type: string
+        default: "ML NE BF NG SD"
+
+permissions:
+  contents: read
+
+jobs:
+  charger:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      PAYS: ${{ inputs.pays }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Télécharger puis charger les lieux
+        run: |
+          list=""
+          for code in $PAYS; do
+            [[ "$code" =~ ^[A-Z]{2}$ ]] || { echo "Code pays invalide : $code"; exit 1; }
+            mkdir -p "$RUNNER_TEMP/geonames/$code"
+            curl -sSf -o "$RUNNER_TEMP/geonames/$code.zip" "https://download.geonames.org/export/dump/$code.zip"
+            unzip -o -q "$RUNNER_TEMP/geonames/$code.zip" "$code.txt" -d "$RUNNER_TEMP/geonames/$code"
+            list="$list $code"
+          done
+          printf 'NEXT_PUBLIC_SUPABASE_URL=%s\nSUPABASE_SERVICE_ROLE_KEY=%s\n' "$NEXT_PUBLIC_SUPABASE_URL" "$SUPABASE_SERVICE_ROLE_KEY" > .env.local
+          npx tsx scripts/import-gazetteer-staging.ts "$RUNNER_TEMP/geonames" $list --production
+          rm -f .env.local
