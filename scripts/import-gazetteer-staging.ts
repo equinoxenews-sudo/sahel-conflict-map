@@ -21,7 +21,8 @@ async function main() {
   const [dir, ...countries] = process.argv.slice(2).filter((arg) => arg !== "--production");
   if (!dir || countries.length === 0) throw new Error("Usage : tsx scripts/import-gazetteer-staging.ts <dossier> <PAYS> [<PAYS>…]");
   dotenv.config({ path: ".env.local", quiet: true });
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
+  // Le secret GitHub porte parfois le suffixe /rest/v1 : le client Supabase ajoute le sien (même correction que les autres scripts).
+  const url = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").replace(/\/rest\/v1\/?$/, "").replace(/\/+$/, "");
   const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY ?? "";
   const ref = (() => {
     try {
