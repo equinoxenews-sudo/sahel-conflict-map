@@ -30,7 +30,7 @@ function Fit({ area, insets }: { area: Area | null; insets: Insets }) {
     if (!area) return;
     const [west, south, east, north] = area.bbox;
     // Le pays est cadré dans la partie de la carte que les panneaux de départ laissent libre.
-    map.fitBounds([[south, west], [north, east]], { paddingTopLeft: [left, top], paddingBottomRight: [right, bottom] });
+    map.fitBounds([[south, west], [north, east]], { paddingTopLeft: [left, top], paddingBottomRight: [right, bottom], animate: false });
   }, [map, area, left, top, right, bottom]);
   return null;
 }
@@ -52,6 +52,9 @@ function FlyTo({ event }: { event: BoardEvent | null }) {
     if (!event || !located(event)) return;
     const zoom = event.geo?.precision === "zone" ? 8 : 11;
     map.flyTo([event.lat, event.lon], Math.max(map.getZoom(), zoom), { duration: 0.8 });
+    return () => {
+      map.stop();
+    };
   }, [map, event]);
   return null;
 }

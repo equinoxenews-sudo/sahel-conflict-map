@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { BoardEvent } from "../lib/supervision/dashboard/fixtures";
-import { clampRect, defaultPrefs, defaultRect, hiddenPanels, hidePanel, isMajor, mapSpots, parsePrefs, placeThumbnail, publicationCount, raisePanel, shortSummary } from "../lib/supervision/workspace/workspace";
+import { briefOf } from "../lib/supervision/synthesis/synthesis";
+import { countryThumbnail, headlines, clampRect, defaultPrefs, defaultRect, hiddenPanels, hidePanel, isMajor, mapSpots, parsePrefs, placeThumbnail, publicationCount, raisePanel, shortSummary } from "../lib/supervision/workspace/workspace";
 
 const event = (id: string, extra: Partial<BoardEvent> = {}): BoardEvent => ({ id, title: id, theme: "securite", priority: "information", verification: "signalement", at: "2026-12-14T00:00:00Z", place: "Mali", publications: 1, ...extra });
 
@@ -41,4 +42,13 @@ test("panneaux : masquer, réafficher devant les autres, rester dans la carte ; 
   assert.deepEqual(parsePrefs("{abc"), defaultPrefs());
   const parsed = parsePrefs(JSON.stringify({ basemap: "x", periodDays: 3, opacity: 0.1, visible: ["summary", "summary", "inconnu"], rects: { summary: { x: 1 } } }));
   assert.deepEqual([parsed.basemap, parsed.periodDays, parsed.opacity, parsed.visible, parsed.rects], ["satellite", 30, 0.55, ["filters", "summary"], {}]);
+});
+
+test("fiches à la une : les grosses d'abord, complétées jusqu'à cinq ; la synthèse a toujours un essentiel court", () => {
+  const list = headlines([event("p1"), event("g", { priority: "critique" }), event("p2"), event("p3"), event("p4"), event("p5")]);
+  assert.deepEqual(list.map((e) => e.id), ["g", "p1", "p2", "p3", "p4"]);
+  const old = { title: "t", situation: [{ text: "Une première phrase. Une seconde. " + "Longue ".repeat(60) + ".", sources: [1] }], changes: [], watch: [], limits: "", sources: [], basis: { count: 1, from: "", to: "" } };
+  assert.equal(briefOf(old), "Une première phrase. Une seconde.");
+  assert.equal(briefOf({ ...old, brief: "Essentiel." }), "Essentiel.");
+  assert.match(countryThumbnail([-12, 10, 4, 25])!, /tile\/7\/\d+\/\d+$/);
 });

@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { briefImageSrc } from "@/lib/imageUrls";
-import { PRIORITY_LABELS, VERIFICATION_LABELS, type BoardEvent, type Priority } from "@/lib/supervision/dashboard/fixtures";
+import { PRIORITY_LABELS, type BoardEvent, type Priority } from "@/lib/supervision/dashboard/fixtures";
 import type { DataContext } from "@/lib/supervision/dashboard/geo";
 import type { Band } from "@/lib/supervision/dashboard/layout";
 import { THEMES, type Theme } from "@/lib/supervision/dashboard/state";
@@ -12,11 +12,12 @@ import {
   PANEL_LABELS,
   PERIOD_CHOICES,
   clampRect,
+  countryThumbnail,
   defaultPrefs,
   defaultRect,
   hiddenPanels,
   hidePanel,
-  isMajor,
+  headlines,
   located,
   mapSpots,
   parsePrefs,
@@ -58,7 +59,7 @@ export interface WorkspaceProps {
 
 export default function Workspace({ supervisionId, events, data, header, strip, settings }: WorkspaceProps) {
   const [now] = useState(() => Date.now());
-  const storageKey = `sv-espace2:${supervisionId}`;
+  const storageKey = `sv-espace3:${supervisionId}`;
   const [prefs, setPrefs] = useState<Prefs>(defaultPrefs);
   const loaded = useRef(false);
   useEffect(() => {
@@ -104,8 +105,9 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
   }, []);
   const floating = size.w >= 640;
 
-  const side = defaultRect("filters", size.w, size.h).w + 24;
-  const insets: [number, number, number, number] = floating ? [side, Math.round(Math.min(280, size.h * 0.4)), side, 50] : [20, 20, 20, 20];
+  const left = defaultRect("filters", size.w, size.h).w + 24;
+  const right = defaultRect("events", size.w, size.h).w + 24;
+  const insets: [number, number, number, number] = floating ? [left, 200, right, 50] : [20, 20, 20, 20];
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -125,7 +127,8 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
   }, [events, prefs.periodDays, theme, now]);
   const filtered = useMemo(() => inPeriod.filter((event) => !hiddenPriorities.includes(event.priority)), [inPeriod, hiddenPriorities]);
   const spots = useMemo(() => mapSpots(filtered), [filtered]);
-  const major = useMemo(() => filtered.filter(isMajor).slice(0, 40), [filtered]);
+  const news = useMemo(() => headlines(filtered), [filtered]);
+  const fallbackThumbnail = countryThumbnail(data.area?.bbox);
   const unplaced = useMemo(() => filtered.filter((event) => !located(event)).length, [filtered]);
 
   const cards = useRef<HTMLUListElement>(null);
@@ -147,7 +150,6 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
         <div className={styles.filters}>
           {header}
           {strip}
-          <h4>Période</h4>
           <div className={styles.segment} role="group" aria-label="Période">
             {PERIOD_CHOICES.map((choice) => (
               <button key={choice.days} type="button" aria-pressed={prefs.periodDays === choice.days} onClick={() => setPrefs((p) => ({ ...p, periodDays: choice.days }))}>{choice.label}</button>
@@ -156,65 +158,80 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
           <select aria-label="Thème" value={theme} onChange={(event) => setTheme(event.target.value as Theme)} className={styles.select}>
             {THEMES.map((entry) => (<option key={entry.key} value={entry.key}>{entry.label}</option>))}
           </select>
-          <h4>Niveau</h4>
-          {PRIORITIES.map((priority) => {
-            const off = hiddenPriorities.includes(priority);
-            return (
-              <label key={priority} className={styles.switchRow} data-priority={priority}>
-                <i />
-                <span>{PRIORITY_LABELS[priority]} <small>({inPeriod.filter((event) => event.priority === priority).length})</small></span>
-                <input type="checkbox" checked={!off} onChange={() => setHiddenPriorities((list) => (off ? list.filter((p) => p !== priority) : [...list, priority]))} />
-              </label>
-            );
-          })}
+          <div className={styles.levels} role="group" aria-label="Niveaux affichés">
+            {PRIORITIES.map((priority) => {
+              const off = hiddenPriorities.includes(priority);
+              return (
+                <button key={priority} type="button" data-priority={priority} aria-pressed={!off} title={PRIORITY_LABELS[priority]} onClick={() => setHiddenPriorities((list) => (off ? list.filter((p) => p !== priority) : [...list, priority]))}>
+                  <i /> {inPeriod.filter((event) => event.priority === priority).length}
+                </button>
+              );
+            })}
+          </div>
           <p className={styles.note}>
             {filtered.length - unplaced} sur la carte · {unplaced} sans position
             {unplaced > 0 ? <> · <button type="button" className={styles.link} onClick={() => setPrefs((p) => raisePanel(p, "feed"))}>tout voir</button></> : null}
           </p>
-          <h4>Panneaux</h4>
-          <div className={styles.chips}>
-            {hiddenPanels(prefs).map((kind) => (
-              <button key={kind} type="button" onClick={() => setPrefs((p) => raisePanel(p, kind))}>+ {PANEL_LABELS[kind]}</button>
-            ))}
-            <button type="button" onClick={() => setPrefs((p) => ({ ...defaultPrefs(), basemap: p.basemap, periodDays: p.periodDays, opacity: p.opacity }))}>Disposition de départ</button>
-          </div>
-          <h4>Carte</h4>
-          <div className={styles.segment} role="group" aria-label="Fond de carte">
-            {(["satellite", "sombre"] as const).map((basemap) => (
-              <button key={basemap} type="button" aria-pressed={prefs.basemap === basemap} onClick={() => setPrefs((p) => ({ ...p, basemap }))}>{basemap === "sombre" ? "Sombre" : "Satellite"}</button>
-            ))}
-          </div>
-          <label className={styles.range}>
-            <span>Opacité des panneaux</span>
-            <input type="range" min={OPACITY_MIN * 100} max={100} value={Math.round(prefs.opacity * 100)} onChange={(event) => setPrefs((p) => ({ ...p, opacity: Number(event.target.value) / 100 }))} />
-          </label>
+          <details className={styles.more}>
+            <summary>Carte et panneaux</summary>
+            <div className={styles.chips}>
+              {hiddenPanels(prefs).map((kind) => (
+                <button key={kind} type="button" onClick={() => setPrefs((p) => raisePanel(p, kind))}>+ {PANEL_LABELS[kind]}</button>
+              ))}
+              <button type="button" onClick={() => setPrefs((p) => ({ ...defaultPrefs(), basemap: p.basemap, periodDays: p.periodDays, opacity: p.opacity }))}>Disposition de départ</button>
+            </div>
+            <div className={styles.segment} role="group" aria-label="Fond de carte">
+              {(["satellite", "sombre"] as const).map((basemap) => (
+                <button key={basemap} type="button" aria-pressed={prefs.basemap === basemap} onClick={() => setPrefs((p) => ({ ...p, basemap }))}>{basemap === "sombre" ? "Sombre" : "Satellite"}</button>
+              ))}
+            </div>
+            <label className={styles.range}>
+              <span>Opacité des panneaux</span>
+              <input type="range" min={OPACITY_MIN * 100} max={100} value={Math.round(prefs.opacity * 100)} onChange={(event) => setPrefs((p) => ({ ...p, opacity: Number(event.target.value) / 100 }))} />
+            </label>
+          </details>
         </div>
       );
     }
     if (kind === "events") {
-      return major.length === 0 ? (
-        <p className={styles.note}>Aucune information majeure avec ces filtres. Les autres sont sur la carte et dans « Toutes les infos ».</p>
+      return news.length === 0 ? (
+        <p className={styles.note}>Aucune information avec ces filtres.</p>
       ) : (
         <ul ref={cards} className={styles.cards}>
-          {major.map((event) => {
-            const thumbnail = event.image ? String(briefImageSrc(event.image)) : placeThumbnail(event);
+          {news.map((event) => {
+            const own = event.image ? String(briefImageSrc(event.image)) : null;
+            const place = own ? null : placeThumbnail(event);
+            const picture = own ?? place ?? fallbackThumbnail;
+            const caption = own ? "Article" : place ? "Vue du lieu" : "Illustration";
+            const count = publicationCount(event);
             return (
               <li key={event.id} data-event={event.id} data-priority={event.priority} data-selected={selected?.id === event.id || undefined}>
                 <button type="button" className={styles.card} onClick={() => choose(event)}>
-                  <span className={styles.thumb} data-theme={event.theme}>
+                  <span className={styles.thumb} data-theme={event.theme} data-illustration={!own && !place ? "" : undefined}>
                     {/* eslint-disable-next-line @next/next/no-img-element -- tuile de carte ou image d'article, déjà dimensionnée */}
-                    {thumbnail ? <img src={thumbnail} alt="" loading="lazy" /> : null}
-                    <em>{event.image ? "Article Équinoxe" : thumbnail ? "Vue du lieu" : THEME_LABEL[event.theme]}</em>
+                    {picture ? <img src={picture} alt="" loading="lazy" /> : null}
+                    <em>{caption}</em>
                   </span>
-                  <span className={styles.cardMeta}><b>{PRIORITY_LABELS[event.priority]}</b> · {dayFormat.format(new Date(event.at))}</span>
-                  <strong>{event.title}</strong>
-                  <span className={styles.cardMeta}>{located(event) ? event.place : "Sans position"} · {publicationCount(event)} publication{publicationCount(event) > 1 ? "s" : ""} · {VERIFICATION_LABELS[event.verification]}</span>
+                  <span className={styles.cardText}>
+                    <strong>{event.title}</strong>
+                    <span className={styles.cardMeta}>{dayFormat.format(new Date(event.at))} · {located(event) ? event.place : THEME_LABEL[event.theme]}{count > 1 ? ` · ${count} publications` : ""}</span>
+                  </span>
                 </button>
-                <button type="button" className={styles.link} onClick={() => { choose(event); setOpen(event); }}>Sources</button>
+                <button type="button" className={styles.cardSources} onClick={() => { choose(event); setOpen(event); }} aria-label={`Sources : ${event.title}`} title="Sources et détails">ⓘ</button>
               </li>
             );
           })}
         </ul>
+      );
+    }
+    // Sur la carte, la synthèse et les alertes restent petites : un clic les ouvre en entier.
+    if (kind === "summary" || kind === "alerts") {
+      if (expanded === kind) return null;
+      return (
+        <div className={styles.teaser} onClick={() => setExpanded(kind)}>
+          {blockContent(kind, "compact")}
+          <button type="button" className={styles.link}>{kind === "summary" ? "Lire la synthèse complète →" : "Ouvrir les alertes →"}</button>
+        </div>
       );
     }
     // Agrandi, le panneau n'est affiché qu'une fois : sinon deux copies auraient chacune leur état.
@@ -225,8 +242,10 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
     <FloatingPanel
       key={kind}
       title={PANEL_LABELS[kind]}
+      kind={kind}
       rect={floating ? clampRect(prefs.rects[kind] ?? defaultRect(kind, size.w, size.h), size.w, size.h) : null}
       collapsed={prefs.collapsed.includes(kind)}
+      auto={(kind === "filters" || kind === "summary" || kind === "alerts" || kind === "events") && !prefs.rects[kind]}
       onMove={(rect) => setPrefs((p) => ({ ...p, rects: { ...p.rects, [kind]: clampRect(rect, size.w, size.h) } }))}
       onRaise={() => setPrefs((p) => raisePanel(p, kind))}
       onToggle={() => setPrefs((p) => toggleCollapsed(p, kind))}

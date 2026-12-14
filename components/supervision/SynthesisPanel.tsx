@@ -3,7 +3,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import type { Band } from "@/lib/supervision/dashboard/layout";
 import type { StoredSynthesis } from "@/lib/supervision/synthesis/run";
-import type { Paragraph } from "@/lib/supervision/synthesis/synthesis";
+import { briefOf, type Paragraph } from "@/lib/supervision/synthesis/synthesis";
 import styles from "./Lab.module.css";
 
 // Synthèse rédigée : on lit la dernière conservée ; une nouvelle n'est écrite qu'à la demande (appel IA payant).
@@ -64,7 +64,16 @@ export default function SynthesisPanel({ supervisionId, readOnly, band, fallback
   }
 
   const content = synthesis?.content;
-  if (band === "compact") return <p className={styles.lead}>{content?.title ?? "Pas encore de synthèse rédigée."}</p>;
+  if (band === "compact") {
+    if (!content) return <p className={styles.muted}>{loading ? "Chargement…" : "Pas encore de synthèse rédigée."}</p>;
+    return (
+      <div className={styles.brief}>
+        <h4>{content.title}</h4>
+        <p>{briefOf(content)}</p>
+        <p className={styles.muted}>IA · {stampFormat.format(new Date(synthesis.createdAt))} · titres non vérifiés</p>
+      </div>
+    );
+  }
 
   const button = readOnly ? null : (
     <button type="button" className={styles.goldBtn} onClick={() => void write()} disabled={busy || loading}>

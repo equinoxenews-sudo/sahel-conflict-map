@@ -78,14 +78,15 @@ export function clampRect(rect: Rect, width: number, height: number): Rect {
 
 /** Disposition de départ : affichage en haut à gauche, alertes dessous, informations à droite, synthèse en haut au centre. */
 export function defaultRect(kind: PanelKind, width: number, height: number): Rect {
-  const side = width < 900 ? 210 : 270;
-  const filtersH = Math.min(480, Math.round(height * 0.62));
+  const side = width < 900 ? 196 : 224;
+  const news = width < 900 ? 240 : 290;
+  const filtersH = Math.min(430, height - 160);
   const centre = side + 24;
   const rects: Record<PanelKind, Rect> = {
     filters: { x: 12, y: 12, w: side, h: filtersH },
-    alerts: { x: 12, y: filtersH + 22, w: side, h: height - filtersH - 34 },
-    events: { x: width - 12 - side, y: 12, w: side, h: height - 58 },
-    summary: { x: centre, y: 12, w: Math.max(260, Math.min(600, width - 2 * side - 48)), h: Math.min(300, Math.round(height * 0.42)) },
+    alerts: { x: 12, y: height - 132, w: side, h: 120 },
+    events: { x: width - 12 - news, y: 12, w: news, h: Math.min(600, height - 58) },
+    summary: { x: centre, y: 12, w: Math.max(260, Math.min(430, width - side - news - 48)), h: 230 },
     timeline: { x: centre, y: height - 262, w: 340, h: 250 },
     notes: { x: centre + 40, y: height - 320, w: 320, h: 270 },
     stats: { x: centre + 80, y: height - 380, w: 320, h: 250 },
@@ -97,6 +98,13 @@ export function defaultRect(kind: PanelKind, width: number, height: number): Rec
 /** Une « grosse » information : un article Équinoxe, ou un événement de priorité importante ou critique. */
 export const isMajor = (event: BoardEvent): boolean => event.kind === "article" || event.priority !== "information";
 
+/** Fiches « à la une » : les grosses informations, complétées par les plus récentes s'il y en a moins de cinq. */
+export function headlines(events: readonly BoardEvent[], max = 30): BoardEvent[] {
+  const major = events.filter(isMajor);
+  const filler = major.length < 5 ? events.filter((event) => !isMajor(event)).slice(0, 5 - major.length) : [];
+  return [...major, ...filler].slice(0, max);
+}
+
 /** Court résumé affichable ; null quand la source ne donne rien de plus que son titre (rien n'est inventé). */
 export function shortSummary(event: BoardEvent, max = 200): string | null {
   const flat = (value: string) => value.toLocaleLowerCase("fr-FR").replace(/[^\p{L}\p{N}]+/gu, "");
@@ -105,14 +113,23 @@ export function shortSummary(event: BoardEvent, max = 200): string | null {
   return text.length > max ? `${text.slice(0, max).replace(/\s+\S*$/, "")}…` : text;
 }
 
+const satelliteTile = (lat: number, lon: number, z: number): string => {
+  const n = 2 ** z;
+  const x = Math.floor(((lon + 180) / 360) * n);
+  const y = Math.floor(((1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2) * n);
+  return `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`;
+};
+
 /** Vue satellite du lieu d'un événement (une tuile) : une vue du lieu, pas une photo de l'événement. */
 export function placeThumbnail(event: BoardEvent): string | null {
   if (event.lat === undefined || event.lon === undefined) return null;
-  const z = event.geo?.precision === "zone" ? 9 : 13;
-  const n = 2 ** z;
-  const x = Math.floor(((event.lon + 180) / 360) * n);
-  const y = Math.floor(((1 - Math.asinh(Math.tan((event.lat * Math.PI) / 180)) / Math.PI) / 2) * n);
-  return `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`;
+  return satelliteTile(event.lat, event.lon, event.geo?.precision === "zone" ? 9 : 13);
+}
+
+/** Illustration d'une information sans lieu : une vue large du pays surveillé. */
+export function countryThumbnail(bbox: [number, number, number, number] | undefined): string | null {
+  // Plutôt vers le sud du cadre : au Sahel, le centre géométrique tombe souvent en plein désert, sans rien à voir.
+  return bbox ? satelliteTile(bbox[1] + (bbox[3] - bbox[1]) * 0.28, (bbox[0] + bbox[2]) / 2, 7) : null;
 }
 
 export interface MapSpot {

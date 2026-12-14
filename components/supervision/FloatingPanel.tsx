@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
+import { useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import type { Rect } from "@/lib/supervision/workspace/workspace";
 import styles from "./Workspace.module.css";
 
@@ -8,9 +8,12 @@ import styles from "./Workspace.module.css";
 
 export interface FloatingPanelProps {
   title: string;
+  kind: string;
   /** null : affichage empilé (téléphone), sans déplacement. */
   rect: Rect | null;
   collapsed: boolean;
+  /** Hauteur ajustée au contenu (tant que le panneau n'a pas été redimensionné). */
+  auto?: boolean;
   onMove: (rect: Rect) => void;
   onRaise: () => void;
   onToggle: () => void;
@@ -19,9 +22,11 @@ export interface FloatingPanelProps {
   children: ReactNode;
 }
 
-export default function FloatingPanel({ title, rect, collapsed, onMove, onRaise, onToggle, onExpand, onHide, children }: FloatingPanelProps) {
+export default function FloatingPanel({ title, kind, rect, collapsed, auto = false, onMove, onRaise, onToggle, onExpand, onHide, children }: FloatingPanelProps) {
   const [live, setLive] = useState<Rect | null>(null);
   const shown = live ?? rect;
+
+  const ref = useRef<HTMLElement>(null);
 
   function drag(event: ReactPointerEvent<HTMLElement>, resize: boolean) {
     if (!rect || event.button !== 0 || (!resize && (event.target as HTMLElement).closest("button"))) return;
@@ -29,11 +34,13 @@ export default function FloatingPanel({ title, rect, collapsed, onMove, onRaise,
     const target = event.currentTarget;
     target.setPointerCapture(event.pointerId);
     const from = { x: event.clientX, y: event.clientY };
-    let next = rect;
+    // En hauteur ajustée, on part de la hauteur réellement affichée.
+    const origin = auto && ref.current ? { ...rect, h: ref.current.offsetHeight } : rect;
+    let next = origin;
     const move = (e: PointerEvent) => {
       const dx = e.clientX - from.x;
       const dy = e.clientY - from.y;
-      next = resize ? { ...rect, w: rect.w + dx, h: rect.h + dy } : { ...rect, x: rect.x + dx, y: rect.y + dy };
+      next = resize ? { ...origin, w: origin.w + dx, h: origin.h + dy } : { ...origin, x: origin.x + dx, y: origin.y + dy };
       setLive(next);
     };
     const up = () => {
@@ -41,16 +48,16 @@ export default function FloatingPanel({ title, rect, collapsed, onMove, onRaise,
       target.removeEventListener("pointerup", up);
       target.removeEventListener("pointercancel", up);
       setLive(null);
-      if (next !== rect) onMove(next);
+      if (next !== origin) onMove(next);
     };
     target.addEventListener("pointermove", move);
     target.addEventListener("pointerup", up);
     target.addEventListener("pointercancel", up);
   }
 
-  const style: CSSProperties | undefined = shown ? { left: shown.x, top: shown.y, width: shown.w, height: collapsed ? "auto" : shown.h } : undefined;
+  const style: CSSProperties | undefined = shown ? { left: shown.x, top: shown.y, width: shown.w, height: collapsed || (auto && !live) ? "auto" : shown.h, ...(auto && !live && !collapsed ? { maxHeight: shown.h } : {}) } : undefined;
   return (
-    <section className={`${styles.panel} ${rect ? styles.floating : ""}`} style={style} aria-label={title} onPointerDownCapture={rect ? onRaise : undefined}>
+    <section ref={ref} data-kind={kind} className={`${styles.panel} ${rect ? styles.floating : ""}`} style={style} aria-label={title} onPointerDownCapture={rect ? onRaise : undefined}>
       <header className={styles.panelHead} onPointerDown={(event) => drag(event, false)}>
         <strong>{title}</strong>
         <span className={styles.panelActions}>
