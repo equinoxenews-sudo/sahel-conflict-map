@@ -30,7 +30,7 @@ interface Loaded {
 const countryName = (iso3: string) => COUNTRY_CODES.find((entry) => entry.iso3 === iso3)?.name ?? iso3;
 const sameScope = (a: ScopeView, b: ScopeView) => JSON.stringify(a) === JSON.stringify(b);
 
-function TagEditor({ label, help, values, onChange, limits, disabled, placeholder }: { label: string; help: string; values: string[]; onChange: (next: string[]) => void; limits: Loaded["limits"]; disabled: boolean; placeholder: string }) {
+export function TagEditor({ label, help, values, onChange, limits, disabled, placeholder }: { label: string; help: string; values: string[]; onChange: (next: string[]) => void; limits: Pick<Loaded["limits"], "termMin" | "termMax" | "termsMax">; disabled: boolean; placeholder: string }) {
   const [text, setText] = useState("");
   const [problem, setProblem] = useState<string | null>(null);
 
@@ -91,7 +91,7 @@ function TagEditor({ label, help, values, onChange, limits, disabled, placeholde
 }
 
 /** Sources suivies par la veille : médias (flux ou site), chaînes Telegram publiques. Chaque ajout est vérifié par le serveur avant d'être accepté. */
-function SourcesEditor({ values, onChange, max, disabled }: { values: string[]; onChange: (next: string[]) => void; max: number; disabled: boolean }) {
+export function SourcesEditor({ values, onChange, max, disabled }: { values: string[]; onChange: (next: string[]) => void; max: number; disabled: boolean }) {
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<{ tone: "ok" | "error"; text: string } | null>(null);

@@ -1,4 +1,5 @@
 import { createDraft, listSupervisions } from "@/lib/supervision/core/store";
+import { ALERT_BRIEF_MAX, applyScopeEdit, validateScopeEdit } from "@/lib/supervision/core/scopeEdit";
 import { failure, json, readJson, storeProblem, supervisionOwner } from "@/lib/supervision/core/http";
 import { getPolicy } from "@/lib/supervision/core/policy";
 import { initialScope, validateCreateInput } from "@/lib/supervision/core/scope";
@@ -23,7 +24,16 @@ export async function POST(request: Request) {
   const input = validateCreateInput(body.value);
   if (!input.ok) return json({ error: "invalid_input", code: "invalid_input", errors: input.errors }, { status: 400 });
   try {
-    const result = await createDraft(owner.ownerId, input.value.name, initialScope(input.value), getPolicy());
+    // Création assistée : mots-clés, entités, exclusions, critère d'alerte et sources passent par la même validation qu'une modification.
+    const extras = (typeof body.value === "object" && body.value !== null ? body.value : {}) as Record<string, unknown>;
+    let snapshot = initialScope(input.value);
+    if (["keywords", "entities", "exclusions", "sources", "alertBrief", "brief"].some((key) => extras[key] !== undefined)) {
+      const brief = typeof extras.brief === "string" ? extras.brief : "";
+      const edit = validateScopeEdit({ countries: [input.value.country], objective: input.value.objective, objectives: input.value.objectives ?? [input.value.objective], keywords: extras.keywords, entities: extras.entities, exclusions: extras.exclusions, sources: extras.sources, alertBrief: typeof extras.alertBrief === "string" && extras.alertBrief.trim() ? extras.alertBrief : brief.slice(0, ALERT_BRIEF_MAX) });
+      if (!edit.ok) return json({ error: "invalid_input", code: "invalid_input", errors: edit.errors }, { status: 400 });
+      snapshot = applyScopeEdit(snapshot, edit.value);
+    }
+    const result = await createDraft(owner.ownerId, input.value.name, snapshot, getPolicy());
     if (!result.ok) return failure(result.code, result.detail);
     return json({ id: result.supervision_id }, { status: 201 });
   } catch (error) {
