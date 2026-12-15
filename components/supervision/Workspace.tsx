@@ -361,7 +361,8 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
           <div className={styles.mapArea}>
             <WorkspaceMap area={data.area} spots={spots} basemap={prefs.basemap} selected={selected} focus={focus} insets={insets} places={places} shownPlace={shownPlace} hoverId={hoverId} freshAfter={now - FRESH_HOURS * 3_600_000} onSelect={setSelected} onOpen={(event) => { setSelected(event); setOpen(event); }} />
             <div className={styles.legend}>
-              <span><i className={styles.dotBig} /> information majeure</span>
+              <span><i className={`${styles.dotBig} ${styles.dotCritical}`} /> critique</span>
+              <span><i className={styles.dotBig} /> importante</span>
               <span><i className={styles.dotSmall} /> autre information</span>
               <span><i className={styles.dotFresh} /> nouveau (24 h)</span>
               <span>◌ région (position indicative)</span>

@@ -82,6 +82,9 @@
   background: #e87932;
   border: 1.5px solid #fff;
 }
+.dotCritical {
+  background: #d94a4a;
+}
 .dotBig {
   width: 13px;
   height: 13px;
