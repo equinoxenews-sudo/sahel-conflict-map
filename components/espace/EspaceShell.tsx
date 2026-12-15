@@ -4,6 +4,7 @@ import { Suspense, type ReactNode } from "react";
 import type { EspaceSection } from "@/lib/espace";
 import Header from "@/components/equinoxe/Header";
 import CloudAutoSave from "@/components/investigation/CloudAutoSave";
+import SharesInbox from "./SharesInbox";
 import { EspaceAccessProvider } from "./EspaceAccess";
 import EspaceRail from "./EspaceRail";
 import styles from "./EspaceShell.module.css";
@@ -16,6 +17,7 @@ export default function EspaceShell({ children, locked = [] }: { children: React
       <div className={styles.page}>
         <Header />
         <CloudAutoSave />
+        <SharesInbox />
         <div className={styles.body}>
           <Suspense fallback={<div className={styles.railFallback} />}>
             <EspaceRail locked={locked} />

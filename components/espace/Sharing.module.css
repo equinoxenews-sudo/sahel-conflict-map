@@ -1,0 +1,133 @@
+.inbox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 28px 0 12px;
+}
+.invite {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--accent-gold-bright, #e0b44c);
+  border-radius: 10px;
+  background: rgba(224, 180, 76, 0.1);
+  color: var(--text-primary, #f1f4f7);
+  font-size: 13.5px;
+}
+.invite span {
+  flex: 1 1 320px;
+}
+.go {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent-gold-bright, #e0b44c);
+  color: #0b1422;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.go:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.ghost {
+  padding: 8px 14px;
+  border: 1px solid var(--border-subtle, #1c2b3f);
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.okNote,
+.error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 13px;
+}
+.okNote {
+  color: #35b779;
+}
+.error {
+  color: #ee7b7b;
+}
+.okNote a {
+  color: var(--accent-gold-bright, #e0b44c);
+}
+.close {
+  margin-left: auto;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.back {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(4, 9, 17, 0.82);
+}
+.box {
+  width: min(460px, 100%);
+  border: 1px solid var(--border-subtle, #1c2b3f);
+  border-radius: 12px;
+  background: var(--bg-panel, #101c2c);
+  color: var(--text-primary, #f1f4f7);
+  overflow: hidden;
+}
+.head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-subtle, #1c2b3f);
+}
+.head strong {
+  flex: 1;
+  font-size: 14px;
+}
+.head button {
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  font-size: 13.5px;
+}
+.body p {
+  margin: 0;
+}
+.body label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-secondary, #8f9baa);
+}
+.body input {
+  padding: 9px 10px;
+  border: 1px solid var(--border-subtle, #1c2b3f);
+  border-radius: 8px;
+  background: #0b1422;
+  color: var(--text-primary, #f1f4f7);
+  font: inherit;
+  font-size: 14px;
+}
+.hint {
+  font-size: 12px;
+  color: var(--text-secondary, #8f9baa);
+}

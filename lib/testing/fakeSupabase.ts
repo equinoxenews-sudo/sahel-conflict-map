@@ -13,6 +13,9 @@ const PRIMARY_KEYS: Record<string, string[]> = {
   investigation_cloud: ["dossier_id"],
   investigation_cloud_chunks: ["dossier_id", "upload_id", "seq"],
   account_codes: ["owner_id"],
+  shares: ["id"],
+  share_chunks: ["share_id", "seq"],
+  share_limits: ["key"],
 };
 
 // Colonnes uniques en plus de la clé primaire (contraintes « unique » du SQL).

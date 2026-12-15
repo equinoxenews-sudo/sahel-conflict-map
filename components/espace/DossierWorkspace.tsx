@@ -11,6 +11,7 @@ import { ESPACE_ROOT, dossierHref, parseDossierView, type DossierView } from "@/
 import { duplicateDossier } from "@/lib/investigation/duplicate";
 import { ensureAttributePage, ensureFiche } from "@/lib/investigation/fiches";
 import { useDossier, useEntities, useInvestigationStorage, useNotes } from "@/lib/investigation/InvestigationContext";
+import ShareDialog from "./ShareDialog";
 import styles from "./DossierWorkspace.module.css";
 
 const TABS: { key: DossierView; label: string }[] = [
@@ -100,6 +101,7 @@ export default function DossierWorkspace() {
     setFocus((current) => ({ entityId, nonce: (current?.nonce ?? 0) + 1 }));
   }
 
+  const [sharing, setSharing] = useState(false);
   const listHref = `${ESPACE_ROOT}/${tab === "graphe" ? "graph" : "notes"}`;
 
   if (!dossier) {
@@ -127,9 +129,14 @@ export default function DossierWorkspace() {
           <button type="button" className={styles.ghostBtn} onClick={() => void makeCopy()} disabled={copying} title="Crée un dossier indépendant (copie) et l'ouvre">
             {copying ? "Copie en cours…" : "Faire une copie"}
           </button>
+          <button type="button" className={styles.ghostBtn} onClick={() => setSharing(true)} title="Envoie une copie de ce dossier (notes et graph) à un autre compte">
+            Partager
+          </button>
           <DossierBackup dossierId={dossier.id} dossierName={dossier.name} className={styles.ghostBtn} />
         </div>
       </div>
+
+      {sharing ? <ShareDialog dossierId={dossier.id} dossierName={dossier.name} onClose={() => setSharing(false)} /> : null}
 
       <div className={styles.tabs}>
         {TABS.map((t) => (
