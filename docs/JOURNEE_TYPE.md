@@ -12,7 +12,9 @@ Les horaires visés (heure de Paris) sont donc des **créneaux d'une heure** : 0
 | UTC | Paris | Lance | Quoi | Dépend de |
 |---|---|---|---|---|
 | 04:00 | 05 h (06 h) | Vercel | Collecte GDELT (événements, repli des couleurs du globe) | — |
-| 05:00 | 06 h (07 h) | Vercel | **Supervision** : collecte des veilles actives (presse, puis tri IA si la clé Supervision est posée) | — |
+| 06:00 | 07 h (08 h) | Vercel | **Supervision, passage du matin** : collecte des veilles actives (presse et sources suivies, puis tri IA si la clé Supervision est posée) | — |
+| 12:00 | 13 h (14 h) | Vercel | **Supervision, passage de midi** : même collecte | — |
+| 17:00 | 18 h (19 h) | Vercel | **Supervision, passage du soir** : même collecte | — |
 | 06:00 | 07 h (08 h) | Vercel | Collecte des articles RSS et des messages Telegram | — |
 | 06:00 | 07 h 30 (08 h 30) | Vercel, puis GitHub | **Rédaction des articles, passage du matin** : recollecte, puis jusqu'à 3 lots de 5 articles par zone | collecte, API Anthropic |
 | 07:00 | 08 h (09 h) | Vercel, puis GitHub | **Synthèse de zone** (une par zone, seulement s'il y a de nouveaux articles) | articles du matin |

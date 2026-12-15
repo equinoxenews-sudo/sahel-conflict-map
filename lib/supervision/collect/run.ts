@@ -139,7 +139,7 @@ const chunks = <T,>(values: readonly T[], size: number): T[][] => Array.from({ l
 export async function collectForSupervision(
   ownerId: string,
   supervisionId: string,
-  options: { trigger: "manual" | "scheduled"; minIntervalMinutes?: number; deps?: CollectDeps },
+  options: { trigger: "manual" | "scheduled"; minIntervalMinutes?: number; deps?: CollectDeps; /** Heure (ms depuis 1970) à laquelle la fonction doit avoir fini ; absente : 55 s après le début de CE passage. */ hardStop?: number },
 ): Promise<CollectOutcome> {
   const db = options.deps?.db ?? adminDb();
   const fetchFeed = options.deps?.fetchFeed ?? realFetchFeed;
@@ -155,6 +155,10 @@ export async function collectForSupervision(
   if (!begun.ok) return { ok: false, code: begun.code, detail: begun.detail };
   const runId = begun.run_id;
   const startedAt = Date.now();
+  const hardStop = options.hardStop ?? startedAt + 55_000;
+  // Les limites de temps de chaque étape se resserrent si la fonction a déjà beaucoup servi (plusieurs veilles dans une même exécution).
+  const fetchUntil = Math.min(startedAt + FETCH_BUDGET_MS, hardStop - 20_000);
+  const triageUntil = Math.min(startedAt + TRIAGE_BUDGET_MS, hardStop - 10_000);
 
   const finish = async (status: "ok" | "partial" | "failed", stats: Partial<CollectStats>, queries: string[], error: string | null) => {
     await db.from("sv_collection_runs").update({ finished_at: new Date().toISOString(), status, stats, queries, error }).eq("id", runId);
@@ -174,7 +178,7 @@ export async function collectForSupervision(
     }
 
     // 1. Recherche : un flux en panne donne une liste vide (fetchFeed ne lève pas) ; on compte les requêtes sans aucun résultat.
-    const late = () => Date.now() - startedAt > FETCH_BUDGET_MS;
+    const late = () => Date.now() > fetchUntil;
     const feeds = await mapPool(queries, FETCH_CONCURRENCY, (query) => (late() ? Promise.resolve([] as FeedItem[]) : fetchFeed(query.url)));
     // 1b. Les sources ajoutées à la veille (médias, chaînes Telegram), lues en parallèle ; mêmes règles de correspondance ensuite.
     const watchUrls = [...new Set((snapshot.scope.sources ?? []).flatMap((entry) => { const parsed = parseSource(entry); return parsed.ok ? [parsed.url] : []; }))].slice(0, MAX_SOURCES);
@@ -224,7 +228,7 @@ export async function collectForSupervision(
       const todo = [...candidates.values()]
         .filter((entry) => !entry.verdict.reason.startsWith("Exclu") && (!userTerms || entry.verdict.matched) && !judged.has(entry.row.url_canonical))
         .sort((a, b) => Number(b.verdict.matched) - Number(a.verdict.matched) || b.row.published_at.localeCompare(a.row.published_at));
-      const outcome = await triageTitles(todo.map((entry) => ({ id: entry.row.url_canonical, title: entry.row.title })), snapshot, { ownerId, supervisionId, runId, feedback: await loadFeedback(db, supervisionId) }, config, db, { call: options.deps?.call, now, deadline: startedAt + TRIAGE_BUDGET_MS });
+      const outcome = await triageTitles(todo.map((entry) => ({ id: entry.row.url_canonical, title: entry.row.title })), snapshot, { ownerId, supervisionId, runId, feedback: await loadFeedback(db, supervisionId) }, config, db, { call: options.deps?.call, now, deadline: triageUntil });
       stats.aiJudged = outcome.verdicts.size;
       stats.aiCostUsd = Number(outcome.costUsd.toFixed(5));
       stats.aiStopped = outcome.stopped;

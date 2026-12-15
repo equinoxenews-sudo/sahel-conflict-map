@@ -18,7 +18,9 @@ import { collectForSupervision, type CollectDeps } from "./run";
 /** Écart minimal entre deux passages RÉUSSIS d'une même Supervision lors d'une exécution programmée (minutes). */
 export const SCHEDULED_MIN_INTERVAL_MINUTES = 180;
 /** Temps maximal d'une exécution (millisecondes) : sous la durée autorisée de la fonction, avec de la marge pour répondre. */
-export const DEFAULT_TIME_BUDGET_MS = 40_000;
+export const DEFAULT_TIME_BUDGET_MS = 25_000;
+/** Fin de l'exécution entière (millisecondes depuis son début) : chaque passage s'y adapte pour ne jamais dépasser les 60 s de l'hébergeur. */
+export const HARD_LIMIT_MS = 55_000;
 /** Nombre maximal de Supervisions traitées par exécution (les suivantes passent à l'exécution suivante). */
 export const DEFAULT_BATCH_LIMIT = 25;
 
@@ -108,7 +110,7 @@ export async function collectScheduled(options: ScheduledOptions = {}): Promise<
     }
     processed++;
     try {
-      const outcome = await collectForSupervision(candidate.ownerId, candidate.id, { trigger: "scheduled", minIntervalMinutes: options.minIntervalMinutes ?? SCHEDULED_MIN_INTERVAL_MINUTES, deps: { ...options.deps, db, now } });
+      const outcome = await collectForSupervision(candidate.ownerId, candidate.id, { trigger: "scheduled", minIntervalMinutes: options.minIntervalMinutes ?? SCHEDULED_MIN_INTERVAL_MINUTES, hardStop: started + HARD_LIMIT_MS, deps: { ...options.deps, db, now } });
       if (outcome.ok) {
         if (outcome.status === "failed") report.failed.push({ id: candidate.id, reason: "Aucune recherche n'a répondu." });
         else report.collected++;
