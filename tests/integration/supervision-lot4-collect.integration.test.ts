@@ -253,3 +253,32 @@ test("sécurité : la clé publique n'atteint pas le dictionnaire de lieux", { s
   const { data, error } = await anon.from("sv_place_names").select("*").limit(1);
   assert.ok(error || (data ?? []).length === 0);
 });
+
+test("sources de la veille : lues en plus de la recherche générale, mêmes règles de pertinence, une source en panne n'arrête rien", { skip }, async () => {
+  const o = owner("sources");
+  const withSources: ScopeSnapshot = { ...snap, scope: { ...snap.scope, sources: ["https://t.me/s/chaine_test", "https://flux-en-panne.example.com/rss"] } };
+  const created = await store.createDraft(o, "Veille avec sources", withSources);
+  assert.ok(created.ok, JSON.stringify(created));
+  const telegramPost: FeedItem = { title: "Nigeria : attaque contre un poste de police à Maiduguri", url: `https://t.me/chaine_test/${runId}`, domain: "t.me/chaine_test", publishedAt: "2026-11-09T11:00:00.000Z", imageUrl: null, excerpt: "Nigeria : attaque contre un poste de police à Maiduguri, trois agents tués." };
+  const noise: FeedItem = { title: "Résultats du championnat de la semaine", url: `https://t.me/chaine_test/${runId}b`, domain: "t.me/chaine_test", publishedAt: "2026-11-09T11:30:00.000Z", imageUrl: null, excerpt: "" };
+  const seen: string[] = [];
+  const out = await collectForSupervision(o, created.supervision_id, {
+    trigger: "manual",
+    deps: {
+      db: admin!,
+      fetchFeed: async () => [],
+      fetchSource: async (address) => {
+        seen.push(address);
+        return address.includes("t.me") ? [telegramPost, noise] : [];
+      },
+      now: NOW,
+    },
+  });
+  assert.ok(out.ok);
+  assert.deepEqual(seen.sort(), ["https://flux-en-panne.example.com/rss", "https://t.me/s/chaine_test"]);
+  assert.equal(out.stats.sources, 2);
+  assert.equal(out.stats.failedSources, 1);
+  assert.equal(out.stats.matched, 1, "le message pertinent est retenu, le hors-sujet écarté");
+  const { data } = await admin!.from("sv_items").select("source_kind, source_name").eq("url", telegramPost.url);
+  assert.deepEqual(data, [{ source_kind: "rss", source_name: "t.me/chaine_test" }]);
+});

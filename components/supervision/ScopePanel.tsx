@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { COUNTRY_CODES } from "@/lib/countryCodes";
+import { sourceLabel } from "@/lib/supervision/collect/sourceInput";
 import styles from "./Supervision.module.css";
 
 // Périmètre de CETTE Supervision, modifiable : pays, objectif, mots-clés, entités, exclusions. Sans IA. Chaque enregistrement crée
@@ -15,6 +16,7 @@ interface ScopeView {
   entities: string[];
   exclusions: string[];
   alertBrief: string;
+  sources?: string[];
 }
 
 interface Loaded {
@@ -22,7 +24,7 @@ interface Loaded {
   state: string;
   pending: boolean;
   objectives: { key: string; label: string }[];
-  limits: { termMin: number; termMax: number; termsMax: number; countriesMax: number };
+  limits: { termMin: number; termMax: number; termsMax: number; countriesMax: number; sourcesMax: number };
 }
 
 const countryName = (iso3: string) => COUNTRY_CODES.find((entry) => entry.iso3 === iso3)?.name ?? iso3;
@@ -84,6 +86,68 @@ function TagEditor({ label, help, values, onChange, limits, disabled, placeholde
         <button type="button" onClick={commit} disabled={disabled || text.trim().length === 0}>Ajouter</button>
       </div>
       {problem ? <span className={styles.error} role="alert">{problem}</span> : null}
+    </div>
+  );
+}
+
+/** Sources suivies par la veille : médias (flux ou site), chaînes Telegram publiques. Chaque ajout est vérifié par le serveur avant d'être accepté. */
+function SourcesEditor({ values, onChange, max, disabled }: { values: string[]; onChange: (next: string[]) => void; max: number; disabled: boolean }) {
+  const [text, setText] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState<{ tone: "ok" | "error"; text: string } | null>(null);
+
+  async function add() {
+    if (!text.trim() || busy) return;
+    if (values.length >= max) return setNote({ tone: "error", text: `${max} sources au maximum.` });
+    setBusy(true);
+    setNote(null);
+    try {
+      const response = await fetch("/api/supervision/sources/check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ input: text }) });
+      const body = (await response.json().catch(() => ({}))) as { ok?: boolean; url?: string; items?: number; discovered?: boolean; error?: string };
+      if (!response.ok || !body.ok || !body.url) setNote({ tone: "error", text: body.error ?? "Vérification impossible : réessaie dans un instant." });
+      else if (values.includes(body.url)) setNote({ tone: "error", text: "Cette source est déjà dans la liste." });
+      else {
+        onChange([...values, body.url]);
+        setText("");
+        setNote({ tone: "ok", text: `${sourceLabel(body.url)} ajouté (${body.items} publication${(body.items ?? 0) > 1 ? "s" : ""} lue${(body.items ?? 0) > 1 ? "s" : ""}${body.discovered ? ", flux retrouvé automatiquement" : ""}). Pense à enregistrer le périmètre.` });
+      }
+    } catch {
+      setNote({ tone: "error", text: "Vérification impossible : réseau indisponible." });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className={styles.tagField}>
+      <strong>Sources suivies ({values.length}/{max})</strong>
+      <span className={styles.muted}>En plus de la recherche générale : colle l&apos;adresse d&apos;un média (site ou flux RSS) ou le lien d&apos;une chaîne Telegram publique (t.me/…). Chaque source est lue à chaque collecte et passe par les mêmes règles de pertinence.</span>
+      <div className={styles.chips}>
+        {values.map((value) => (
+          <span key={value} className={styles.chip}>
+            {sourceLabel(value)}
+            <button type="button" aria-label={`Retirer ${sourceLabel(value)}`} disabled={disabled} onClick={() => onChange(values.filter((other) => other !== value))}>×</button>
+          </span>
+        ))}
+        {values.length === 0 ? <span className={styles.muted}>Aucune</span> : null}
+      </div>
+      <div className={styles.tagInput}>
+        <input
+          value={text}
+          disabled={disabled || busy}
+          placeholder="Ex. https://t.me/nom_de_la_chaine ou lemonde.fr"
+          onChange={(event) => setText(event.target.value)}
+          onKeyDown={(event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              void add();
+            }
+          }}
+          aria-label="Ajouter une source"
+        />
+        <button type="button" onClick={() => void add()} disabled={disabled || busy || text.trim().length === 0}>{busy ? "Vérification…" : "Ajouter"}</button>
+      </div>
+      {note ? <span className={note.tone === "error" ? styles.error : styles.muted} role={note.tone === "error" ? "alert" : "status"}>{note.text}</span> : null}
     </div>
   );
 }
@@ -152,6 +216,7 @@ export default function ScopePanel({ id, onSaved }: { id: string; onSaved: () =>
     `${loaded.scope.keywords.length} mot${loaded.scope.keywords.length > 1 ? "s" : ""}-clé${loaded.scope.keywords.length > 1 ? "s" : ""}`,
     `${loaded.scope.entities.length} entité${loaded.scope.entities.length > 1 ? "s" : ""}`,
     `${loaded.scope.exclusions.length} exclusion${loaded.scope.exclusions.length > 1 ? "s" : ""}`,
+    `${(loaded.scope.sources ?? []).length} source${(loaded.scope.sources ?? []).length > 1 ? "s" : ""}`,
   ].join(" · ");
 
   async function save() {
@@ -262,6 +327,7 @@ export default function ScopePanel({ id, onSaved }: { id: string; onSaved: () =>
             disabled={locked}
             placeholder="Ex. football, mercato"
           />
+          <SourcesEditor values={draft.sources ?? []} onChange={(sources) => setDraft({ ...draft, sources })} max={loaded.limits.sourcesMax} disabled={locked} />
           <label className={styles.field}>
             <span>Qu&apos;est-ce qui doit t&apos;alerter ?</span>
             <textarea

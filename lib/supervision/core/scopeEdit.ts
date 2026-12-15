@@ -1,5 +1,6 @@
 import { COUNTRY_CODES } from "../../countryCodes";
 import { objectivesOf, type ScopeSnapshot } from "./majorChange";
+import { MAX_SOURCES, parseSource } from "../collect/sourceInput";
 import { readObjectives } from "./scope";
 
 // Supervision V1, Lot 5 : modification du périmètre par l'utilisateur (pays, objectif, mots-clés, entités, exclusions).
@@ -26,6 +27,8 @@ export interface ScopeEdit {
   entities: string[];
   exclusions: string[];
   alertBrief?: string;
+  /** Sources suivies en plus de la recherche générale (adresses enregistrées, voir collect/sourceInput.ts). Absent : on garde celles du périmètre. */
+  sources?: string[];
 }
 
 export type ScopeEditValidation = { ok: true; value: ScopeEdit } | { ok: false; errors: string[] };
@@ -91,7 +94,21 @@ export function validateScopeEdit(raw: unknown): ScopeEditValidation {
   const alertBrief = typeof body.alertBrief === "string" ? body.alertBrief.replace(/[\u0000-\u001f\u007f<>]/g, " ").replace(/\s+/g, " ").trim() : "";
   if (alertBrief.length > ALERT_BRIEF_MAX) errors.push(`Critère d'alerte : ${ALERT_BRIEF_MAX} caractères au maximum.`);
 
-  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { countries, objective, objectives, keywords, entities, exclusions, alertBrief } };
+  let sources: string[] | undefined;
+  if (body.sources !== undefined) {
+    sources = [];
+    if (!Array.isArray(body.sources)) errors.push("Sources : une liste est attendue.");
+    else {
+      for (const entry of body.sources) {
+        const parsed = parseSource(entry);
+        if (!parsed.ok) errors.push(`Source « ${String(entry).slice(0, 30)} » : ${parsed.error}`);
+        else if (!sources.includes(parsed.url)) sources.push(parsed.url);
+      }
+      if (sources.length > MAX_SOURCES) errors.push(`Sources : ${MAX_SOURCES} au maximum (il y en a ${sources.length}).`);
+    }
+  }
+
+  return errors.length > 0 || !objective ? { ok: false, errors } : { ok: true, value: { countries, objective, objectives, keywords, entities, exclusions, alertBrief, ...(sources ? { sources } : {}) } };
 }
 
 /** Ce que l'écran affiche d'un périmètre existant (les listes absentes d'anciennes versions valent « vide »). */
@@ -105,6 +122,7 @@ export function editOf(snapshot: ScopeSnapshot): ScopeEdit {
     entities: [...snapshot.scope.entities],
     exclusions: [...(snapshot.scope.exclusions ?? [])],
     alertBrief: snapshot.scope.alertBrief ?? "",
+    sources: [...(snapshot.scope.sources ?? [])],
   };
 }
 
@@ -124,6 +142,7 @@ export function applyScopeEdit(current: ScopeSnapshot, edit: ScopeEdit): ScopeSn
       entities: [...edit.entities],
       exclusions: [...edit.exclusions],
       alertBrief: edit.alertBrief ?? current.scope.alertBrief ?? "",
+      sources: edit.sources ? [...edit.sources] : current.scope.sources,
     },
     estimate: current.estimate,
   };
@@ -134,5 +153,5 @@ const sameList = (a: readonly string[], b: readonly string[]) => a.length === b.
 /** Vrai si l'édition ne change rien (même ordre, même graphie) : le serveur n'enregistre alors AUCUNE nouvelle version. */
 export function isUnchanged(current: ScopeSnapshot, edit: ScopeEdit): boolean {
   const before = editOf(current);
-  return sameList(objectiveList(before), objectiveList(edit)) && sameList(before.countries, edit.countries) && sameList(before.keywords, edit.keywords) && sameList(before.entities, edit.entities) && sameList(before.exclusions, edit.exclusions) && (edit.alertBrief === undefined || before.alertBrief === edit.alertBrief);
+  return sameList(objectiveList(before), objectiveList(edit)) && sameList(before.countries, edit.countries) && sameList(before.keywords, edit.keywords) && sameList(before.entities, edit.entities) && sameList(before.exclusions, edit.exclusions) && (edit.sources === undefined || sameList(before.sources ?? [], edit.sources)) && (edit.alertBrief === undefined || before.alertBrief === edit.alertBrief);
 }

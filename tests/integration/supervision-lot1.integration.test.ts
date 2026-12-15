@@ -227,7 +227,7 @@ test("modification de périmètre : mineure = sans crédit ; majeure = crédit ;
   assert.ok("classification" in exhausted && exhausted.classification.major && !exhausted.outcome.ok && exhausted.outcome.code === "credit_exhausted");
 });
 
-test("estimation non fiable : l'élargissement est traité comme majeur et les avertissements sont renvoyés", { skip }, async () => {
+test("estimation non fiable : l'élargissement n'est plus bloquant (crédits supprimés, 10/11) et les avertissements sont renvoyés", { skip }, async () => {
   const o = owner("non-fiable");
   const id = await draft(o);
   const acc = access("pro");
@@ -238,7 +238,7 @@ test("estimation non fiable : l'élargissement est traité comme majeur et les a
   wide.estimate.aiCostUsdPerMonth = null;
   const result = await store.proposeScopeChange(o, id, "w1", wide, acc);
   assert.ok("classification" in result);
-  assert.ok(result.classification.major && result.classification.reasons.includes("unreliable_expansion"));
+  assert.ok(!result.classification.major, "un élargissement non chiffrable est signalé, pas bloqué");
   assert.ok(result.classification.warnings.length === 2);
 });
 

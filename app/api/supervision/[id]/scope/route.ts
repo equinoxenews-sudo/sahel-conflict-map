@@ -2,6 +2,7 @@ import { randomUUID } from "node:crypto";
 import { failure, isUuid, json, readJson, storeProblem, supervisionOwner } from "@/lib/supervision/core/http";
 import { getPolicy } from "@/lib/supervision/core/policy";
 import { OBJECTIVES } from "@/lib/supervision/core/scope";
+import { MAX_SOURCES } from "@/lib/supervision/collect/sourceInput";
 import { COUNTRIES_MAX, TERMS_MAX, TERM_MAX, TERM_MIN, applyScopeEdit, editOf, isUnchanged, validateScopeEdit } from "@/lib/supervision/core/scopeEdit";
 import { classifyProposal, getScopeSnapshot, getSupervision, proposeScopeChange } from "@/lib/supervision/core/store";
 
@@ -15,7 +16,7 @@ import { classifyProposal, getScopeSnapshot, getSupervision, proposeScopeChange 
 
 const KEY = /^[A-Za-z0-9_-]{8,80}$/;
 
-const LIMITS = { termMin: TERM_MIN, termMax: TERM_MAX, termsMax: TERMS_MAX, countriesMax: COUNTRIES_MAX };
+const LIMITS = { termMin: TERM_MIN, termMax: TERM_MAX, termsMax: TERMS_MAX, countriesMax: COUNTRIES_MAX, sourcesMax: MAX_SOURCES };
 
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   const owner = await supervisionOwner();

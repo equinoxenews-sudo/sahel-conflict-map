@@ -17,12 +17,16 @@ import { keeps, loadFeedback, triageConfig, triageKey, triageTitles, type Triage
 import { applyReevaluation, loadStoredMatches, reevaluate } from "./reevaluate";
 import { normalizeFeedItem, type ItemRow } from "./normalize";
 import { buildQueries, type SearchQuery } from "./queries";
+import { MAX_SOURCES, parseSource } from "./sourceInput";
+import { fetchSource as realFetchSource } from "./sources";
 
 export const DEFAULT_MIN_INTERVAL_MINUTES = 15;
 /** Ancienneté maximale d'une publication rangée. */
 export const MAX_AGE_DAYS = 30;
 const MAX_MATCHED_PER_RUN = 600;
 const FETCH_CONCURRENCY = 3;
+/** Sources de la veille lues en parallèle : cinq à la fois, une source lente ou en panne n'arrête pas les autres. */
+const WATCH_CONCURRENCY = 5;
 const CHUNK = 150;
 /** Les filtres « in » partent dans l'adresse de la requête : au-delà, la base la refuse (les liens Google Actualités sont très longs). */
 const MAX_FILTER_CHARS = 6000;
@@ -69,6 +73,9 @@ export interface CollectStats {
   /** Faux si la colonne de masquage n'existe pas dans cette base : aucune ré-évaluation. */
   reevaluationAvailable: boolean;
   truncated: boolean;
+  /** Sources de la veille lues ce passage, et celles qui n'ont rien rendu. */
+  sources: number;
+  failedSources: number;
   /** Tri par IA de ce passage : titres jugés, retenus en plus des règles, mis à part, coût en dollars. */
   aiJudged: number;
   aiAdded: number;
@@ -85,6 +92,8 @@ export type CollectOutcome =
 export interface CollectDeps {
   db?: Db;
   fetchFeed?: (url: string) => Promise<FeedItem[]>;
+  /** Lecture d'une source de la veille (flux d'un média, chaîne Telegram) ; simulée dans les tests. */
+  fetchSource?: (url: string) => Promise<FeedItem[]>;
   now?: Date;
   /** Tri par IA : null = éteint. Par défaut éteint quand le flux est simulé : un test ne doit jamais appeler le fournisseur. */
   triage?: TriageConfig | null;
@@ -162,7 +171,11 @@ export async function collectForSupervision(
 
     // 1. Recherche : un flux en panne donne une liste vide (fetchFeed ne lève pas) ; on compte les requêtes sans aucun résultat.
     const feeds = await mapPool(queries, FETCH_CONCURRENCY, (query) => fetchFeed(query.url));
-    const stats: CollectStats = { queries: queries.length, failedQueries: feeds.filter((items) => items.length === 0).length, fetched: 0, skipped: {}, rejected: 0, rejectedTopic: 0, uncertain: 0, matched: 0, newItems: 0, newMatches: 0, located: 0, locationAvailable: false, hidden: 0, restored: 0, reevaluationAvailable: false, truncated: false, aiJudged: 0, aiAdded: 0, aiAside: 0, aiCostUsd: 0, aiStopped: null };
+    // 1b. Les sources ajoutées à la veille (médias, chaînes Telegram), lues en parallèle ; mêmes règles de correspondance ensuite.
+    const watchUrls = [...new Set((snapshot.scope.sources ?? []).flatMap((entry) => { const parsed = parseSource(entry); return parsed.ok ? [parsed.url] : []; }))].slice(0, MAX_SOURCES);
+    const fetchSource = options.deps?.fetchSource ?? realFetchSource;
+    const watchFeeds = await mapPool(watchUrls, WATCH_CONCURRENCY, (url) => fetchSource(url).catch(() => [] as FeedItem[]));
+    const stats: CollectStats = { queries: queries.length, failedQueries: feeds.filter((items) => items.length === 0).length, sources: watchUrls.length, failedSources: watchFeeds.filter((items) => items.length === 0).length, fetched: 0, skipped: {}, rejected: 0, rejectedTopic: 0, uncertain: 0, matched: 0, newItems: 0, newMatches: 0, located: 0, locationAvailable: false, hidden: 0, restored: 0, reevaluationAvailable: false, truncated: false, aiJudged: 0, aiAdded: 0, aiAside: 0, aiCostUsd: 0, aiStopped: null };
 
     // 2. Normalisation, dédoublonnage par adresse canonique, correspondance.
     type Ai = { ai_key: string; ai_keep: boolean; ai_important: boolean; ai_nature: string };
@@ -170,14 +183,15 @@ export async function collectForSupervision(
     const candidates = new Map<string, { row: ItemRow; verdict: MatchResult }>();
     // Une même publication remonte souvent par plusieurs recherches : « fetched » compte les remontées, le reste compte chaque publication UNE fois.
     const seen = new Set<string>();
-    for (const items of feeds) {
+    const allFeeds = [...feeds.map((items) => ({ items, kind: "gnews" as const })), ...watchFeeds.map((items) => ({ items, kind: "rss" as const }))];
+    for (const { items, kind } of allFeeds) {
       for (const item of items) {
         stats.fetched++;
         if (item.url) {
           if (seen.has(item.url)) continue;
           seen.add(item.url);
         }
-        const normalized = normalizeFeedItem(item, { kind: "gnews", now, maxAgeDays: MAX_AGE_DAYS });
+        const normalized = normalizeFeedItem(item, { kind, now, maxAgeDays: MAX_AGE_DAYS });
         if (!normalized.ok) {
           stats.skipped[normalized.reason] = (stats.skipped[normalized.reason] ?? 0) + 1;
           continue;

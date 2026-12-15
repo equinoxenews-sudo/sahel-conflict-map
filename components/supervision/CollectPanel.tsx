@@ -11,7 +11,7 @@ interface Run {
   started_at: string;
   finished_at: string | null;
   status: "running" | "ok" | "partial" | "failed";
-  stats: { queries?: number; failedQueries?: number; fetched?: number; matched?: number; newItems?: number; newMatches?: number; rejected?: number; rejectedTopic?: number; uncertain?: number; aiJudged?: number; aiAdded?: number; aiAside?: number; aiCostUsd?: number; aiStopped?: string | null; located?: number; locationAvailable?: boolean; hidden?: number; restored?: number } | null;
+  stats: { queries?: number; failedQueries?: number; fetched?: number; matched?: number; newItems?: number; newMatches?: number; rejected?: number; rejectedTopic?: number; uncertain?: number; aiJudged?: number; aiAdded?: number; aiAside?: number; aiCostUsd?: number; aiStopped?: string | null; located?: number; locationAvailable?: boolean; hidden?: number; restored?: number; sources?: number; failedSources?: number } | null;
   error: string | null;
 }
 
@@ -30,6 +30,7 @@ function describe(run: Run): string {
   if ((s.hidden ?? 0) > 0) parts.push(`${s.hidden} masquée${(s.hidden ?? 0) > 1 ? "s" : ""} (ne correspond${(s.hidden ?? 0) > 1 ? "ent" : ""} plus au périmètre)`);
   if ((s.restored ?? 0) > 0) parts.push(`${s.restored} rétablie${(s.restored ?? 0) > 1 ? "s" : ""}`);
   if (s.locationAvailable) parts.push(`${s.located ?? 0} localisée${(s.located ?? 0) > 1 ? "s" : ""}`);
+  if ((s.sources ?? 0) > 0) parts.push(`${s.sources} source${(s.sources ?? 0) > 1 ? "s" : ""} suivie${(s.sources ?? 0) > 1 ? "s" : ""}${(s.failedSources ?? 0) > 0 ? `, ${s.failedSources} sans réponse` : ""}`);
   if ((s.failedQueries ?? 0) > 0) parts.push(`${s.failedQueries} recherche${(s.failedQueries ?? 0) > 1 ? "s" : ""} sans réponse sur ${s.queries ?? "?"}`);
   return parts.join(" · ");
 }

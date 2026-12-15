@@ -121,6 +121,29 @@ export function imageOfFeedItem(record: Record<string, unknown>, baseUrl: string
   return null;
 }
 
+/** Éléments d'un document RSS 2.0 ou Atom ; null si le texte n'est pas un flux. */
+export function parseFeedXml(xml: string): FeedItem[] | null {
+  let data: { rss?: { channel?: { item?: unknown } }; feed?: { entry?: unknown } };
+  try {
+    data = parser.parse(xml);
+  } catch {
+    return null;
+  }
+  if (!data?.rss?.channel && !data?.feed) return null;
+  const raw = data.rss?.channel?.item ?? data.feed?.entry ?? [];
+  const items = Array.isArray(raw) ? raw : [raw];
+  return items
+    .map((item) => {
+      const record = item as Record<string, unknown>;
+      const title = textOf(record.title).trim();
+      const link = linkOf(record.link).trim();
+      const publishedAt = parseDate(record.pubDate ?? record.published ?? record.updated);
+      const excerpt = plainExcerpt(textOf(record.description) || textOf(record.summary) || textOf(record["content:encoded"]) || textOf(record.content));
+      return { title, url: link, domain: getDomain(link), publishedAt, imageUrl: imageOfFeedItem(record, link), excerpt };
+    })
+    .filter((item) => item.title && item.url);
+}
+
 /**
  * Fetches and parses one RSS 2.0 or Atom feed. Best-effort: returns an
  * empty list on any failure (network, timeout, malformed XML) rather than
@@ -140,29 +163,12 @@ export async function fetchFeed(url: string): Promise<FeedItem[]> {
       return [];
     }
 
-    const xml = await res.text();
-    const data = parser.parse(xml) as {
-      rss?: { channel?: { item?: unknown } };
-      feed?: { entry?: unknown };
-    };
-
-    if (!data.rss?.channel && !data.feed) {
+    const items = parseFeedXml(await res.text());
+    if (!items) {
       console.error(`RSS ${url}: document non RSS/Atom`);
       return [];
     }
-    const raw = data.rss?.channel?.item ?? data.feed?.entry ?? [];
-    const items = Array.isArray(raw) ? raw : [raw];
-
-    return items
-      .map((item) => {
-        const record = item as Record<string, unknown>;
-        const title = textOf(record.title).trim();
-        const link = linkOf(record.link).trim();
-        const publishedAt = parseDate(record.pubDate ?? record.published ?? record.updated);
-        const excerpt = plainExcerpt(textOf(record.description) || textOf(record.summary) || textOf(record["content:encoded"]) || textOf(record.content));
-        return { title, url: link, domain: getDomain(link), publishedAt, imageUrl: imageOfFeedItem(record, link), excerpt };
-      })
-      .filter((item) => item.title && item.url);
+    return items;
   } catch (err) {
     console.error(`Failed to fetch RSS feed ${url}:`, err);
     return [];

@@ -77,7 +77,7 @@ export const DEFAULT_POLICY: SupervisionPolicy = {
   creditWindowDays: 30,
   pendingTtlMinutes: 30,
   maxDraftsPerOwner: 3,
-  majorChange: { volumeIncreaseThreshold: 0.3, costIncreaseThreshold: 0.3, unreliableExpansionIsMajor: true },
+  majorChange: { volumeIncreaseThreshold: 0.3, costIncreaseThreshold: 0.3, unreliableExpansionIsMajor: false },
   // serviceReserveShare et sharedMarginShare : provisoires (à confirmer après mesures).
   ai: { sharedMarginShare: 0.25, usdPerEur: 1.15, safetyShare: 0.95, serviceReserveShare: 0.2 },
   readOnlyGraceDays: 90,

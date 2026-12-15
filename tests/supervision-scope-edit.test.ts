@@ -94,7 +94,11 @@ test("classification : ajouter une exclusion n'est jamais un élargissement ; aj
   const narrowed = classifyScopeChange(unknown, applyScopeEdit(unknown, { ...editOf(unknown), exclusions: ["football"] }), DEFAULT_POLICY.majorChange);
   assert.equal(narrowed.major, false);
   assert.deepEqual(narrowed.warnings, []);
-  const widened = classifyScopeChange(unknown, applyScopeEdit(unknown, { ...editOf(unknown), keywords: ["pipeline"] }), DEFAULT_POLICY.majorChange);
-  assert.equal(widened.major, true, "estimation inconnue + élargissement = majeur (règle de prudence validée)");
+  const widenedScope = applyScopeEdit(unknown, { ...editOf(unknown), keywords: ["pipeline"] });
+  // Défaut depuis le 15/12/2026 (crédits de refonte supprimés le 10/11) : un élargissement non chiffrable est signalé, pas bloqué.
+  const widened = classifyScopeChange(unknown, widenedScope, DEFAULT_POLICY.majorChange);
+  assert.equal(widened.major, false, "avertissement seulement");
   assert.ok(widened.warnings.includes("volume_estimate_unreliable"));
+  // La règle de prudence reste disponible, réglable.
+  assert.equal(classifyScopeChange(unknown, widenedScope, { ...DEFAULT_POLICY.majorChange, unreliableExpansionIsMajor: true }).major, true);
 });

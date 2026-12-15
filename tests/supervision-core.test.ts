@@ -104,7 +104,9 @@ test("hausses successives : comparées CUMULATIVEMENT au périmètre de référe
 
 test("estimation non fiable : signalée avant activation, et un élargissement non chiffrable est traité comme majeur", () => {
   const expanded: ScopeSnapshot = { ...mali, scope: { ...mali.scope, sources: [...mali.scope.sources, "telegram:c"], keywords: ["jnim", "wagner"] }, estimate: { volumePerMonth: null, volumeConfidence: "unknown", aiCostUsdPerMonth: null, costConfidence: "unknown" } };
-  const result = classifyScopeChange(mali, expanded, rules);
+  const prudent = { ...rules, unreliableExpansionIsMajor: true };
+  assert.equal(classifyScopeChange(mali, expanded, rules).major, false, "défaut depuis le 15/12/2026 : avertissement, pas de blocage");
+  const result = classifyScopeChange(mali, expanded, prudent);
   assert.deepEqual(result.warnings.sort(), ["cost_estimate_unreliable", "volume_estimate_unreliable"]);
   assert.ok(result.major && result.reasons.includes("unreliable_expansion"), "un gros élargissement ne contourne pas le quota");
   assert.equal(classifyScopeChange(mali, expanded, { ...rules, unreliableExpansionIsMajor: false }).major, false, "réglable");
