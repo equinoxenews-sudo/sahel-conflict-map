@@ -3,8 +3,15 @@
 import { flagsInText, type FlagMention } from "../../flagMentions";
 import type { BoardEvent, Priority } from "../dashboard/fixtures";
 
-export type PanelKind = "filters" | "summary" | "alerts" | "events" | "timeline" | "notes" | "stats" | "feed";
-export const PANEL_LABELS: Record<PanelKind, string> = { filters: "Affichage", summary: "Synthèse", alerts: "Alertes", events: "À la une", timeline: "Chronologie", notes: "Notes et analyses", stats: "Statistiques", feed: "Toutes les infos" };
+export type PanelKind = "filters" | "summary" | "alerts" | "events" | "timeline" | "notes" | "stats" | "feed" | "period";
+export const PANEL_LABELS: Record<PanelKind, string> = { filters: "Affichage", summary: "Synthèse", alerts: "Alertes", events: "À la une", timeline: "Chronologie", notes: "Notes et analyses", stats: "Statistiques", feed: "Toutes les infos", period: "Période" };
+
+/** Une information « nouvelle » : publiée il y a moins de 24 heures. */
+export const FRESH_HOURS = 24;
+export const isFresh = (event: { at: string }, now: number, hours: number = FRESH_HOURS): boolean => {
+  const age = now - Date.parse(event.at);
+  return Number.isFinite(age) && age < hours * 3_600_000 && age > -12 * 3_600_000;
+};
 const PANELS = Object.keys(PANEL_LABELS) as PanelKind[];
 
 export type Basemap = "sombre" | "satellite";
@@ -92,6 +99,7 @@ export function defaultRect(kind: PanelKind, width: number, height: number): Rec
     notes: { x: centre + 40, y: height - 320, w: 320, h: 270 },
     stats: { x: centre + 80, y: height - 380, w: 320, h: 250 },
     feed: { x: centre, y: 370, w: 400, h: height - 390 },
+    period: { x: centre + 20, y: height - 210, w: 300, h: 170 },
   };
   return clampRect(rects[kind], width, height);
 }

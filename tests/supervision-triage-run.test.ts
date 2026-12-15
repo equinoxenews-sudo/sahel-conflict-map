@@ -40,8 +40,39 @@ test("tri : chaque paquet est réservé AVANT l'appel et réglé après ; au pla
   assert.equal(made, 2, "le troisième paquet n'est pas appelé");
   assert.equal(outcome.stopped, "plafond de dépense atteint");
   assert.equal(outcome.verdicts.size, 40);
-  assert.deepEqual(calls.map((c) => c.fn), ["sv_reserve_ai_budget", "sv_settle_ai_budget", "sv_reserve_ai_budget", "sv_settle_ai_budget", "sv_reserve_ai_budget"]);
+  // Les paquets partent en parallèle : l'ordre global varie, mais chaque règlement suit SA réservation, et rien n'est réglé sans réservation.
+  const reserved = calls.filter((c) => c.fn === "sv_reserve_ai_budget");
+  const settled = calls.filter((c) => c.fn === "sv_settle_ai_budget");
+  assert.equal(reserved.length, 3);
+  assert.equal(settled.length, 2);
+  for (const settle of settled) assert.ok(calls.findIndex((c) => c.fn === "sv_reserve_ai_budget" && c.args.p_op === settle.args.p_op) < calls.indexOf(settle));
   assert.equal(calls[0].args.p_cap, 5);
+});
+
+test("tri : après l'heure limite, plus aucun paquet n'est lancé et rien n'est dépensé", async () => {
+  const { db, calls } = fakeDb(10);
+  let made = 0;
+  const outcome = await triageTitles(items, snapshot, context, config, db, { deadline: Date.now() - 1, call: async () => (made++, { text: answer, usage: { inputTokens: 1, outputTokens: 1 } as never }) });
+  assert.equal(made, 0);
+  assert.equal(calls.length, 0);
+  assert.match(outcome.stopped ?? "", /temps imparti/);
+});
+
+test("tri : les paquets partent en parallèle (3 à la fois), pas l'un après l'autre", async () => {
+  const { db } = fakeDb(100);
+  let running = 0;
+  let peak = 0;
+  const many = Array.from({ length: 200 }, (_, i) => ({ id: `m${i}`, title: `Titre ${i}` }));
+  await triageTitles(many, snapshot, context, config, db, {
+    call: async () => {
+      running++;
+      peak = Math.max(peak, running);
+      await new Promise((resolve) => setTimeout(resolve, 5));
+      running--;
+      return { text: answer, usage: { inputTokens: 1, outputTokens: 1 } as never };
+    },
+  });
+  assert.equal(peak, 3);
 });
 
 test("tri : un fournisseur en panne arrête le tri sans faire échouer la collecte, et la réservation est réglée", async () => {

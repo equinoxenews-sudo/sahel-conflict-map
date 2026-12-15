@@ -37,7 +37,7 @@ export async function activateSupervision(ownerId: string, supervisionId: string
 
   let reason = "initialization_failed";
   try {
-    const first = await collectForSupervision(ownerId, supervisionId, { trigger: "manual", minIntervalMinutes: 0, deps: { ...options.deps, db: options.client ?? options.deps?.db, now: options.now ?? options.deps?.now } });
+    const first = await collectForSupervision(ownerId, supervisionId, { trigger: "manual", minIntervalMinutes: 0, deps: { ...options.deps, triage: options.deps?.triage ?? null, db: options.client ?? options.deps?.db, now: options.now ?? options.deps?.now } });
     if (first.ok && first.status !== "failed") {
       const confirmed = await confirmOperation(ownerId, key, options.now, options.client);
       if (!confirmed.ok) return { ok: false, code: confirmed.code, detail: confirmed.detail };

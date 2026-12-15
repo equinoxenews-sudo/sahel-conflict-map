@@ -52,6 +52,10 @@ export interface TriageOutcome {
 export interface TriageDeps {
   call?: typeof callAnthropic;
   now?: Date;
+  /** Heure limite (ms depuis 1970) : aucun nouveau paquet n'est lancé après elle ; le reste sera trié au passage suivant. */
+  deadline?: number;
+  /** Paquets envoyés en même temps (3 par défaut). */
+  concurrency?: number;
 }
 
 /** Pays du périmètre en clair, avec l'avertissement utile pour les noms ambigus. */
@@ -103,31 +107,48 @@ export async function triageTitles(
     })
     .join(" ; ou ");
 
-  for (let start = 0; start < list.length; start += TRIAGE_BATCH) {
-    const batch = list.slice(start, start + TRIAGE_BATCH);
-    const operationId = `triage:${context.runId}:${start}`;
-    try {
-      const reservation = await callRpc(db, "sv_reserve_ai_budget", {
-        p_owner: context.ownerId, p_op: operationId, p_supervision: context.supervisionId, p_job: "supervision-triage", p_model: TRIAGE_MODEL,
-        p_estimate: BATCH_CEILING_USD, p_cap: config.monthlyCapUsd, p_service_reserve: 0, p_essential: false,
-        p_month_start: monthStartUtc(now).toISOString(), p_now: now.toISOString(),
-      });
-      if (!reservation.ok) return { verdicts, costUsd, stopped: "plafond de dépense atteint" };
-      let usage = { inputTokens: 0, outputTokens: 0 };
-      let ok = false;
-      try {
-        const response = await call({ apiKey: config.apiKey, model: TRIAGE_MODEL, maxTokens: MAX_OUTPUT_TOKENS, noThinking: true, timeoutMs: 30_000, prompt: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, feedback: context.feedback, titles: batch.map((item) => item.title) }) });
-        usage = response.usage;
-        ok = true;
-        for (const verdict of parseTriage(response.text, batch.length)) verdicts.set(batch[verdict.index].id, verdict);
-      } finally {
-        const cost = (usage.inputTokens * PRICE.input + usage.outputTokens * PRICE.output) / 1_000_000;
-        costUsd += cost;
-        await callRpc(db, "sv_settle_ai_budget", { p_owner: context.ownerId, p_op: operationId, p_actual: cost, p_input: usage.inputTokens, p_output: usage.outputTokens, p_ok: ok });
+  // Les paquets partent trois par trois : un passage de collecte doit tenir dans la limite de temps de l'hébergeur (60 s), et dix
+  // paquets l'un après l'autre (200 titres) la dépassaient. Le budget est toujours réservé AVANT chaque appel et réglé après.
+  const batches = Array.from({ length: Math.ceil(list.length / TRIAGE_BATCH) }, (_, index) => ({ start: index * TRIAGE_BATCH, items: list.slice(index * TRIAGE_BATCH, (index + 1) * TRIAGE_BATCH) }));
+  let stopped: string | null = null;
+  let next = 0;
+  const worker = async () => {
+    while (next < batches.length && stopped === null) {
+      const { start, items: batch } = batches[next++];
+      if (deps.deadline !== undefined && Date.now() > deps.deadline) {
+        stopped = "temps imparti : la suite sera triée à la prochaine collecte";
+        return;
       }
-    } catch (error) {
-      return { verdicts, costUsd, stopped: error instanceof Error ? error.message.slice(0, 160) : "erreur" };
+      const operationId = `triage:${context.runId}:${start}`;
+      try {
+        const reservation = await callRpc(db, "sv_reserve_ai_budget", {
+          p_owner: context.ownerId, p_op: operationId, p_supervision: context.supervisionId, p_job: "supervision-triage", p_model: TRIAGE_MODEL,
+          p_estimate: BATCH_CEILING_USD, p_cap: config.monthlyCapUsd, p_service_reserve: 0, p_essential: false,
+          p_month_start: monthStartUtc(now).toISOString(), p_now: now.toISOString(),
+        });
+        if (!reservation.ok) {
+          stopped ??= "plafond de dépense atteint";
+          return;
+        }
+        let usage = { inputTokens: 0, outputTokens: 0 };
+        let ok = false;
+        try {
+          const response = await call({ apiKey: config.apiKey, model: TRIAGE_MODEL, maxTokens: MAX_OUTPUT_TOKENS, noThinking: true, timeoutMs: 30_000, prompt: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, feedback: context.feedback, titles: batch.map((item) => item.title) }) });
+          usage = response.usage;
+          ok = true;
+          for (const verdict of parseTriage(response.text, batch.length)) verdicts.set(batch[verdict.index].id, verdict);
+        } finally {
+          const cost = (usage.inputTokens * PRICE.input + usage.outputTokens * PRICE.output) / 1_000_000;
+          costUsd += cost;
+          await callRpc(db, "sv_settle_ai_budget", { p_owner: context.ownerId, p_op: operationId, p_actual: cost, p_input: usage.inputTokens, p_output: usage.outputTokens, p_ok: ok });
+        }
+      } catch (error) {
+        stopped ??= error instanceof Error ? error.message.slice(0, 160) : "erreur";
+        return;
+      }
     }
-  }
+  };
+  await Promise.all(Array.from({ length: Math.max(1, Math.min(deps.concurrency ?? 3, batches.length)) }, worker));
+  if (stopped !== null) return { verdicts, costUsd, stopped };
   return { verdicts, costUsd, stopped: null };
 }

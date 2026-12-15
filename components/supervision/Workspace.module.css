@@ -880,3 +880,41 @@
     min-width: 34px;
   }
 }
+
+/* --- Nouveautés (24 h) et survol d'une fiche --- */
+.pinFresh::after,
+.pinHover::after {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border: 2px solid var(--lab-gold);
+  border-radius: 50%;
+  animation: halo 1.4s ease-out infinite;
+}
+.pinHover span {
+  transform: scale(1.5);
+  box-shadow: 0 0 0 3px #0b1422, 0 0 0 6px var(--lab-gold);
+}
+.fresh {
+  position: absolute;
+  z-index: 2;
+  top: 6px;
+  left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--lab-gold);
+  color: #0b1422;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+.dotFresh {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 2px solid var(--lab-gold);
+  background: transparent;
+}
+.cards li:hover {
+  border-color: var(--lab-gold);
+}

@@ -11,6 +11,7 @@ import {
   sameBounds,
   toInputValue,
   withEdge,
+  type RangeOptions,
   type TimeBounds,
 } from "@/lib/globeTimeRange";
 import styles from "./GlobeTimeRange.module.css";
@@ -20,8 +21,22 @@ export interface GlobeDateRange {
   end: number;
 }
 
+export interface GlobeTimeRangeState {
+  bounds: TimeBounds;
+  selection: TimeBounds;
+}
+
 interface GlobeTimeRangeProps {
   onChange: (range: GlobeDateRange) => void;
+  /** Historique, frise et sélection par défaut ; absent : réglages du globe. */
+  options?: RangeOptions;
+  /** Texte sous la frise ; null : aucun. Absent : la liste des couches datées du globe. */
+  caption?: string | null;
+  /** Présentation serrée, sans cadre, pour un panneau déjà encadré. */
+  compact?: boolean;
+  /** Frise et sélection à reprendre (le composant a été déplacé), et rappel à chaque changement. */
+  initialState?: GlobeTimeRangeState | null;
+  onState?: (state: GlobeTimeRangeState) => void;
 }
 
 type DragMode = "start" | "end" | "range";
@@ -49,20 +64,25 @@ export default function GlobeTimeRange(props: GlobeTimeRangeProps) {
   return mounted ? <TimeRangeBand {...props} /> : <div className={styles.panel} style={{ minHeight: 150 }} aria-hidden />;
 }
 
-function TimeRangeBand({ onChange }: GlobeTimeRangeProps) {
+function TimeRangeBand({ onChange, options, caption, compact, initialState, onState }: GlobeTimeRangeProps) {
   // L'horloge n'est lue qu'au montage : la frise reste ancrée sur le jour d'ouverture de la page.
   const [now] = useState(() => Date.now());
-  const [bounds, setBounds] = useState<TimeBounds>(() => defaultBounds(now));
-  const [selection, setSelection] = useState<TimeBounds>(() => defaultSelection(now));
+  const [bounds, setBounds] = useState<TimeBounds>(() => initialState?.bounds ?? defaultBounds(now, options));
+  const [selection, setSelection] = useState<TimeBounds>(() => initialState?.selection ?? defaultSelection(now, options));
   const trackRef = useRef<HTMLDivElement>(null);
   const totalMs = bounds.end - bounds.start;
-  const limits = absoluteLimits(now);
+  const limits = absoluteLimits(now, options);
 
   useEffect(() => {
     onChange({ start: selection.start, end: selection.end });
     // `onChange` est un rappel en ligne du parent, instable d'un rendu à l'autre : seule la sélection doit relancer l'effet.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selection.start, selection.end]);
+
+  useEffect(() => {
+    onState?.({ bounds, selection });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [bounds, selection]);
 
   const handlePointerDown = (downEvent: React.PointerEvent<HTMLDivElement>) => {
     downEvent.preventDefault();
@@ -103,26 +123,26 @@ function TimeRangeBand({ onChange }: GlobeTimeRangeProps) {
 
   /** Calendrier de gauche ou de droite : allonge ou raccourcit la frise ; la sélection reste dedans. */
   const changeEdge = (edge: "start" | "end", value: string) => {
-    const next = withEdge(bounds, edge, value, now);
+    const next = withEdge(bounds, edge, value, now, options);
     if (sameBounds(next, bounds)) return;
     setBounds(next);
     setSelection((current) => clampSelection(current, next));
   };
 
   const reset = () => {
-    setBounds(defaultBounds(now));
-    setSelection(defaultSelection(now));
+    setBounds(defaultBounds(now, options));
+    setSelection(defaultSelection(now, options));
   };
 
   const startPct = ((selection.start - bounds.start) / totalMs) * 100;
   const endPct = ((selection.end - bounds.start) / totalMs) * 100;
-  const isDefault = sameBounds(bounds, defaultBounds(now)) && sameBounds(selection, defaultSelection(now));
+  const isDefault = sameBounds(bounds, defaultBounds(now, options)) && sameBounds(selection, defaultSelection(now, options));
   // Repère « maintenant » : visible seulement si la frise s'étend au-delà d'aujourd'hui (lancements à venir).
   const nowPct = ((now - bounds.start) / totalMs) * 100;
   const showNow = now < bounds.end - 24 * 60 * 60 * 1000 && nowPct > 0;
 
   return (
-    <div className={styles.panel}>
+    <div className={styles.panel} data-compact={compact || undefined}>
       <div className={styles.header}>
         <h2 className={styles.heading}>
           <span className={styles.headingIcon} aria-hidden>
@@ -178,7 +198,7 @@ function TimeRangeBand({ onChange }: GlobeTimeRangeProps) {
           />
         </label>
       </div>
-      <p className={styles.scope}>Événements analysés · Séismes · Événements naturels · Lancements</p>
+      {caption === null ? null : <p className={styles.scope}>{caption ?? "Événements analysés · Séismes · Événements naturels · Lancements"}</p>}
     </div>
   );
 }

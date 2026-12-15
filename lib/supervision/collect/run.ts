@@ -27,6 +27,9 @@ const MAX_MATCHED_PER_RUN = 600;
 const FETCH_CONCURRENCY = 3;
 /** Sources de la veille lues en parallèle : cinq à la fois, une source lente ou en panne n'arrête pas les autres. */
 const WATCH_CONCURRENCY = 5;
+/** Un passage doit finir avant la limite de l'hébergeur (60 s) : lecture des flux jusqu'à 25 s, tri IA jusqu'à 40 s, le reste sert à ranger. */
+const FETCH_BUDGET_MS = 25_000;
+const TRIAGE_BUDGET_MS = 40_000;
 const CHUNK = 150;
 /** Les filtres « in » partent dans l'adresse de la requête : au-delà, la base la refuse (les liens Google Actualités sont très longs). */
 const MAX_FILTER_CHARS = 6000;
@@ -151,6 +154,7 @@ export async function collectForSupervision(
   });
   if (!begun.ok) return { ok: false, code: begun.code, detail: begun.detail };
   const runId = begun.run_id;
+  const startedAt = Date.now();
 
   const finish = async (status: "ok" | "partial" | "failed", stats: Partial<CollectStats>, queries: string[], error: string | null) => {
     await db.from("sv_collection_runs").update({ finished_at: new Date().toISOString(), status, stats, queries, error }).eq("id", runId);
@@ -170,11 +174,12 @@ export async function collectForSupervision(
     }
 
     // 1. Recherche : un flux en panne donne une liste vide (fetchFeed ne lève pas) ; on compte les requêtes sans aucun résultat.
-    const feeds = await mapPool(queries, FETCH_CONCURRENCY, (query) => fetchFeed(query.url));
+    const late = () => Date.now() - startedAt > FETCH_BUDGET_MS;
+    const feeds = await mapPool(queries, FETCH_CONCURRENCY, (query) => (late() ? Promise.resolve([] as FeedItem[]) : fetchFeed(query.url)));
     // 1b. Les sources ajoutées à la veille (médias, chaînes Telegram), lues en parallèle ; mêmes règles de correspondance ensuite.
     const watchUrls = [...new Set((snapshot.scope.sources ?? []).flatMap((entry) => { const parsed = parseSource(entry); return parsed.ok ? [parsed.url] : []; }))].slice(0, MAX_SOURCES);
     const fetchSource = options.deps?.fetchSource ?? realFetchSource;
-    const watchFeeds = await mapPool(watchUrls, WATCH_CONCURRENCY, (url) => fetchSource(url).catch(() => [] as FeedItem[]));
+    const watchFeeds = await mapPool(watchUrls, WATCH_CONCURRENCY, (url) => (late() ? Promise.resolve([] as FeedItem[]) : fetchSource(url).catch(() => [] as FeedItem[])));
     const stats: CollectStats = { queries: queries.length, failedQueries: feeds.filter((items) => items.length === 0).length, sources: watchUrls.length, failedSources: watchFeeds.filter((items) => items.length === 0).length, fetched: 0, skipped: {}, rejected: 0, rejectedTopic: 0, uncertain: 0, matched: 0, newItems: 0, newMatches: 0, located: 0, locationAvailable: false, hidden: 0, restored: 0, reevaluationAvailable: false, truncated: false, aiJudged: 0, aiAdded: 0, aiAside: 0, aiCostUsd: 0, aiStopped: null };
 
     // 2. Normalisation, dédoublonnage par adresse canonique, correspondance.
@@ -219,7 +224,7 @@ export async function collectForSupervision(
       const todo = [...candidates.values()]
         .filter((entry) => !entry.verdict.reason.startsWith("Exclu") && (!userTerms || entry.verdict.matched) && !judged.has(entry.row.url_canonical))
         .sort((a, b) => Number(b.verdict.matched) - Number(a.verdict.matched) || b.row.published_at.localeCompare(a.row.published_at));
-      const outcome = await triageTitles(todo.map((entry) => ({ id: entry.row.url_canonical, title: entry.row.title })), snapshot, { ownerId, supervisionId, runId, feedback: await loadFeedback(db, supervisionId) }, config, db, { call: options.deps?.call, now });
+      const outcome = await triageTitles(todo.map((entry) => ({ id: entry.row.url_canonical, title: entry.row.title })), snapshot, { ownerId, supervisionId, runId, feedback: await loadFeedback(db, supervisionId) }, config, db, { call: options.deps?.call, now, deadline: startedAt + TRIAGE_BUDGET_MS });
       stats.aiJudged = outcome.verdicts.size;
       stats.aiCostUsd = Number(outcome.costUsd.toFixed(5));
       stats.aiStopped = outcome.stopped;

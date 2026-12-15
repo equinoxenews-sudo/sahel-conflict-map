@@ -10,7 +10,6 @@ import { THEMES, type Theme } from "@/lib/supervision/dashboard/state";
 import {
   OPACITY_MIN,
   PANEL_LABELS,
-  PERIOD_CHOICES,
   cardDate,
   clampRect,
   confidence,
@@ -19,6 +18,8 @@ import {
   defaultPrefs,
   defaultRect,
   hiddenPanels,
+  isFresh,
+  FRESH_HOURS,
   hidePanel,
   headlines,
   located,
@@ -32,6 +33,7 @@ import {
   type Prefs,
 } from "@/lib/supervision/workspace/workspace";
 import EventDetailPanel, { OpenEventContext } from "./EventDetail";
+import GlobeTimeRange, { type GlobeTimeRangeState } from "@/components/equinoxe/GlobeTimeRange";
 import FloatingPanel from "./FloatingPanel";
 import { SendToContext, SendToDialog, type SendRequest } from "./SendTo";
 import UsageBar from "./UsageBar";
@@ -49,6 +51,7 @@ import styles from "./Workspace.module.css";
 
 const WorkspaceMap = dynamic<WorkspaceMapProps>(() => import("./WorkspaceMap"), { ssr: false, loading: () => <p className={styles.note}>Chargement de la carte…</p> });
 
+const PERIOD_OPTIONS = { pastDays: 90, futureDays: 0, spanDays: 30, selectedDays: 30 } as const;
 const PRIORITIES: Priority[] = ["critique", "importante", "information"];
 const BANDS: Partial<Record<PanelKind, Band>> = { summary: "standard", alerts: "expanded", timeline: "standard", notes: "standard", stats: "standard", feed: "expanded" };
 const THEME_LABEL: Record<BoardEvent["theme"], string> = { conflits: "Conflits", securite: "Sécurité", politique: "Politique", humanitaire: "Humanitaire" };
@@ -109,6 +112,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
   const [theme, setTheme] = useState<Theme>("all");
   const [hiddenPriorities, setHiddenPriorities] = useState<Priority[]>([]);
   const [selected, setSelected] = useState<BoardEvent | null>(null);
+  const [hoverId, setHoverId] = useState<string | null>(null);
   const [focus, setFocus] = useState<BoardEvent | null>(null);
   const [open, setOpen] = useState<BoardEvent | null>(null);
   const [expanded, setExpanded] = useState<PanelKind | null>(null);
@@ -174,10 +178,20 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
     return () => window.removeEventListener("keydown", onKey);
   }, [open, expanded, immersion]);
 
+  // Période : la même bande que sur l'accueil (frise coulissante et dates « du … au … »), 90 jours d'historique, 30 jours affichés au départ.
+  const [range, setRange] = useState<{ start: number; end: number } | null>(null);
+  const [periodState, setPeriodState] = useState<GlobeTimeRangeState | null>(null);
   const inPeriod = useMemo(() => {
-    const since = now - prefs.periodDays * 86_400_000;
-    return events.filter((event) => Date.parse(event.at) >= since && (theme === "all" || event.theme === theme));
-  }, [events, prefs.periodDays, theme, now]);
+    const start = range?.start ?? now - 30 * 86_400_000;
+    const end = range?.end ?? now + 86_400_000;
+    return events.filter((event) => {
+      const at = Date.parse(event.at);
+      return at >= start && at <= end && (theme === "all" || event.theme === theme);
+    });
+  }, [events, range, theme, now]);
+  const periodControl = (
+    <GlobeTimeRange onChange={setRange} options={PERIOD_OPTIONS} caption={null} compact initialState={periodState} onState={setPeriodState} />
+  );
   const filtered = useMemo(() => inPeriod.filter((event) => !hiddenPriorities.includes(event.priority)), [inPeriod, hiddenPriorities]);
   const spots = useMemo(() => mapSpots(filtered), [filtered]);
   const news = useMemo(() => headlines(filtered), [filtered]);
@@ -195,7 +209,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
   };
 
   const blockContent = (kind: PanelKind, band: Band) =>
-    kind === "filters" || kind === "events" ? null : <ModuleBody kind={kind} band={band} events={filtered} now={now} data={data} />;
+    kind === "filters" || kind === "events" || kind === "period" ? null : <ModuleBody kind={kind} band={band} events={filtered} now={now} data={data} />;
 
   const content = (kind: PanelKind): ReactNode => {
     if (kind === "filters") {
@@ -204,11 +218,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
           {header}
           {strip}
           <UsageBar />
-          <div className={styles.segment} role="group" aria-label="Période">
-            {PERIOD_CHOICES.map((choice) => (
-              <button key={choice.days} type="button" aria-pressed={prefs.periodDays === choice.days} onClick={() => setPrefs((p) => ({ ...p, periodDays: choice.days }))}>{choice.label}</button>
-            ))}
-          </div>
+          {prefs.visible.includes("period") ? <p className={styles.note}>La période se règle dans le panneau « Période ».</p> : periodControl}
           <select aria-label="Thème" value={theme} onChange={(event) => setTheme(event.target.value as Theme)} className={styles.select}>
             {THEMES.map((entry) => (<option key={entry.key} value={entry.key}>{entry.label}</option>))}
           </select>
@@ -263,8 +273,9 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
             const chosen = selected?.id === event.id;
             return (
               <li key={event.id} data-event={event.id} data-selected={chosen || undefined}>
-                <button type="button" className={styles.card} onClick={() => choose(event)}>
+                <button type="button" className={styles.card} onClick={() => choose(event)} onMouseEnter={() => setHoverId(event.id)} onMouseLeave={() => setHoverId(null)} onFocus={() => setHoverId(event.id)} onBlur={() => setHoverId(null)}>
                   <span className={styles.thumb}>
+                    {isFresh(event, now) ? <b className={styles.fresh}>NOUVEAU</b> : null}
                     {/* eslint-disable-next-line @next/next/no-img-element -- tuile de carte ou image d'article, déjà dimensionnée */}
                     {picture ? <img src={picture} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { if (heroImage && !e.currentTarget.src.endsWith(heroImage)) e.currentTarget.src = heroImage; }} /> : null}
                     {caption ? <em>{caption}</em> : null}
@@ -305,6 +316,7 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
         </ul>
       );
     }
+    if (kind === "period") return periodControl;
     // Sur la carte, la synthèse et les alertes restent petites : un clic les ouvre en entier.
     if (kind === "summary" || kind === "alerts") {
       if (expanded === kind) return null;
@@ -326,11 +338,11 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
       kind={kind}
       rect={floating ? clampRect(prefs.rects[kind] ?? defaultRect(kind, size.w, size.h), size.w, size.h) : null}
       collapsed={prefs.collapsed.includes(kind)}
-      auto={(kind === "filters" || kind === "summary" || kind === "alerts" || kind === "events") && !prefs.rects[kind]}
+      auto={(kind === "filters" || kind === "summary" || kind === "alerts" || kind === "events" || kind === "period") && !prefs.rects[kind]}
       onMove={(rect) => setPrefs((p) => ({ ...p, rects: { ...p.rects, [kind]: clampRect(rect, size.w, size.h) } }))}
       onRaise={() => setPrefs((p) => raisePanel(p, kind))}
       onToggle={() => setPrefs((p) => toggleCollapsed(p, kind))}
-      onExpand={kind === "filters" || kind === "events" ? undefined : () => setExpanded(kind)}
+      onExpand={kind === "filters" || kind === "events" || kind === "period" ? undefined : () => setExpanded(kind)}
       onHide={kind === "filters" ? undefined : () => setPrefs((p) => hidePanel(p, kind))}
     >
       {content(kind)}
@@ -347,10 +359,11 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
       <div className={`${lab.shell} ${styles.root} ${fullscreen ? styles.full : ""}`} style={rootStyle} data-floating={floating || undefined} onMouseUp={onSelectText}>
         <div ref={stageRef} className={styles.stage}>
           <div className={styles.mapArea}>
-            <WorkspaceMap area={data.area} spots={spots} basemap={prefs.basemap} selected={selected} focus={focus} insets={insets} places={places} shownPlace={shownPlace} onSelect={setSelected} onOpen={(event) => { setSelected(event); setOpen(event); }} />
+            <WorkspaceMap area={data.area} spots={spots} basemap={prefs.basemap} selected={selected} focus={focus} insets={insets} places={places} shownPlace={shownPlace} hoverId={hoverId} freshAfter={now - FRESH_HOURS * 3_600_000} onSelect={setSelected} onOpen={(event) => { setSelected(event); setOpen(event); }} />
             <div className={styles.legend}>
               <span><i className={styles.dotBig} /> information majeure</span>
               <span><i className={styles.dotSmall} /> autre information</span>
+              <span><i className={styles.dotFresh} /> nouveau (24 h)</span>
               <span>◌ région (position indicative)</span>
               <button type="button" onClick={() => setImmersion((value) => !value)} aria-pressed={immersion}>{immersion ? "Afficher les panneaux" : "Carte seule"}</button>
               <button type="button" onClick={() => setFullscreen((value) => !value)} aria-pressed={fullscreen}>{fullscreen ? "Quitter le plein écran" : "Plein écran"}</button>

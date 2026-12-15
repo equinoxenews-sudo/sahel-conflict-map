@@ -16,6 +16,14 @@ export const MIN_RANGE_MS = DAY_MS;
 /** Plus petite frise possible (jours entiers). */
 export const MIN_SPAN_DAYS = 2;
 
+/** Réglages de la frise : par défaut ceux du globe (60 jours d'historique, 30 à venir, frise de 10 jours, 5 jours sélectionnés). */
+export interface RangeOptions {
+  pastDays?: number;
+  futureDays?: number;
+  spanDays?: number;
+  selectedDays?: number;
+}
+
 export interface TimeBounds {
   start: number;
   end: number;
@@ -41,18 +49,18 @@ export function addDays(t: number, days: number): number {
 }
 
 /** Frise par défaut : du début du 9e jour précédent à la fin d'aujourd'hui (10 jours). */
-export function defaultBounds(now: number): TimeBounds {
-  return { start: startOfDay(addDays(now, -(DEFAULT_SPAN_DAYS - 1))), end: endOfDay(now) };
+export function defaultBounds(now: number, options: RangeOptions = {}): TimeBounds {
+  return { start: startOfDay(addDays(now, -((options.spanDays ?? DEFAULT_SPAN_DAYS) - 1))), end: endOfDay(now) };
 }
 
 /** Sélection par défaut : les 5 derniers jours, jusqu'à la fin d'aujourd'hui. */
-export function defaultSelection(now: number): TimeBounds {
-  return { start: startOfDay(addDays(now, -(DEFAULT_SELECTED_DAYS - 1))), end: endOfDay(now) };
+export function defaultSelection(now: number, options: RangeOptions = {}): TimeBounds {
+  return { start: startOfDay(addDays(now, -((options.selectedDays ?? DEFAULT_SELECTED_DAYS) - 1))), end: endOfDay(now) };
 }
 
 /** Limites absolues de la frise (60 jours d'historique, 30 jours à venir). */
-export function absoluteLimits(now: number): TimeBounds {
-  return { start: startOfDay(addDays(now, -PAST_DAYS)), end: endOfDay(addDays(now, FUTURE_DAYS)) };
+export function absoluteLimits(now: number, options: RangeOptions = {}): TimeBounds {
+  return { start: startOfDay(addDays(now, -(options.pastDays ?? PAST_DAYS))), end: endOfDay(addDays(now, options.futureDays ?? FUTURE_DAYS)) };
 }
 
 /** Date locale au format des champs « date » (AAAA-MM-JJ). */
@@ -75,10 +83,10 @@ export function fromInputValue(value: string, endOfDayBound: boolean): number | 
  * Nouvelle frise après un choix de date à gauche ou à droite, ramenée dans les limites : jamais hors données, jamais moins de
  * MIN_SPAN_DAYS jours. Une saisie invalide ou impossible laisse la frise inchangée.
  */
-export function withEdge(bounds: TimeBounds, edge: "start" | "end", value: string, now: number): TimeBounds {
+export function withEdge(bounds: TimeBounds, edge: "start" | "end", value: string, now: number, options: RangeOptions = {}): TimeBounds {
   const picked = fromInputValue(value, edge === "end");
   if (picked === null) return bounds;
-  const limits = absoluteLimits(now);
+  const limits = absoluteLimits(now, options);
   if (edge === "start") {
     const latest = startOfDay(addDays(bounds.end, -(MIN_SPAN_DAYS - 1)));
     return { start: Math.min(Math.max(picked, limits.start), latest), end: bounds.end };

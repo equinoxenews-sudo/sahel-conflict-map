@@ -77,12 +77,20 @@ function ShowPlace({ place, insets }: { place: Place | null; insets: Insets }) {
 const placeIcon = (place: Place, shown: boolean): L.DivIcon =>
   L.divIcon({ className: [styles.place, place.layer === "note" ? styles.placeNote : "", shown ? styles.placeShown : ""].join(" "), html: "<span></span>", iconSize: [16, 16], iconAnchor: [8, 8] });
 
-function icon(spot: MapSpot, selected: boolean): L.DivIcon {
+// Les icônes sont gardées par forme : sans cela, chaque survol d'une fiche recréerait les centaines de repères de la carte.
+const ICONS = new Map<string, L.DivIcon>();
+function icon(spot: MapSpot, selected: boolean, hovered: boolean, fresh: boolean): L.DivIcon {
   const count = spot.events.length;
+  const key = [count > 1 ? count : 0, spot.priority, spot.major ? 1 : 0, spot.zone ? 1 : 0, selected ? 1 : 0, hovered ? 1 : 0, fresh ? 1 : 0].join("|");
+  const known = ICONS.get(key);
+  if (known) return known;
   const html = `<span style="--c:${COLORS[spot.priority]}">${count > 1 ? count : ""}</span>`;
-  const className = [styles.pin, spot.major ? styles.pinMajor : styles.pinMinor, spot.zone ? styles.pinZone : "", selected ? styles.pinSelected : ""].join(" ");
+  // Choisi, survolé ou nouveau : anneau jaune qui clignote, comme sur le point choisi.
+  const className = [styles.pin, spot.major ? styles.pinMajor : styles.pinMinor, spot.zone ? styles.pinZone : "", selected ? styles.pinSelected : "", hovered ? styles.pinHover : "", fresh ? styles.pinFresh : ""].join(" ");
   const box = spot.major ? (spot.priority === "critique" ? 26 : 22) : count > 1 ? 16 : 11;
-  return L.divIcon({ className, html, iconSize: [box, box], iconAnchor: [box / 2, box / 2] });
+  const made = L.divIcon({ className, html, iconSize: [box, box], iconAnchor: [box / 2, box / 2] });
+  ICONS.set(key, made);
+  return made;
 }
 
 export interface WorkspaceMapProps {
@@ -98,11 +106,16 @@ export interface WorkspaceMapProps {
   /** Entités et notes des dossiers à afficher. */
   places: Place[];
   shownPlace: Place | null;
+  /** Fiche survolée dans « À la une » : son repère est mis en évidence. */
+  hoverId: string | null;
+  /** Instant (ms) à partir duquel une information est « nouvelle » : ses repères clignotent. */
+  freshAfter: number;
 }
 
-export default function WorkspaceMap({ area, spots, basemap, selected, focus, onSelect, onOpen, insets, places, shownPlace }: WorkspaceMapProps) {
+export default function WorkspaceMap({ area, spots, basemap, selected, focus, onSelect, onOpen, insets, places, shownPlace, hoverId, freshAfter }: WorkspaceMapProps) {
   const markers = useRef(new Map<string, L.Marker>());
   const selectedKey = selected ? spots.find((spot) => spot.events.some((event) => event.id === selected.id))?.key : undefined;
+  const hoverKey = hoverId ? spots.find((spot) => spot.events.some((event) => event.id === hoverId))?.key : undefined;
   const attribution = spots.some((spot) => spot.events.some((event) => event.geo)) ? `${CREDIT} · ${GEONAMES_ATTRIBUTION}` : CREDIT;
   return (
     <MapContainer center={[15, 0]} zoom={4} zoomControl={false} scrollWheelZoom maxZoom={18} className={styles.leaflet}>
@@ -145,8 +158,8 @@ export default function WorkspaceMap({ area, spots, basemap, selected, focus, on
         <Marker
           key={spot.key}
           position={[spot.lat, spot.lon]}
-          icon={icon(spot, spot.key === selectedKey)}
-          zIndexOffset={spot.key === selectedKey ? 1000 : 0}
+          icon={icon(spot, spot.key === selectedKey, hoverKey === spot.key, spot.events.some((event) => Date.parse(event.at) >= freshAfter))}
+          zIndexOffset={spot.key === selectedKey || hoverKey === spot.key ? 1000 : 0}
           title={spot.events[0].title}
           ref={(marker) => {
             if (marker) markers.current.set(spot.key, marker);

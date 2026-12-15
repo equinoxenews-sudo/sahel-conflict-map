@@ -58,3 +58,26 @@ test("fiches à la une : les grosses d'abord, complétées jusqu'à cinq ; la sy
   assert.equal(briefOf({ ...old, brief: "Essentiel." }), "Essentiel.");
   assert.match(countryThumbnail([-12, 10, 4, 25])!, /tile\/7\/\d+\/\d+$/);
 });
+
+test("nouveautés : moins de 24 h, ni plus ancien ni daté du futur lointain", async () => {
+  const { isFresh } = await import("../lib/supervision/workspace/workspace");
+  const now = Date.parse("2026-12-15T12:00:00Z");
+  assert.equal(isFresh({ at: "2026-12-15T08:00:00Z" }, now), true);
+  assert.equal(isFresh({ at: "2026-12-14T13:00:00Z" }, now), true);
+  assert.equal(isFresh({ at: "2026-12-14T11:00:00Z" }, now), false);
+  assert.equal(isFresh({ at: "2026-12-20T00:00:00Z" }, now), false);
+  assert.equal(isFresh({ at: "n'importe quoi" }, now), false);
+});
+
+test("période : la frise de la Supervision remonte à 90 jours et ne va pas dans le futur ; celle du globe est inchangée", async () => {
+  const { absoluteLimits, defaultBounds, defaultSelection, DAY_MS } = await import("../lib/globeTimeRange");
+  const now = Date.parse("2026-12-15T12:00:00");
+  const options = { pastDays: 90, futureDays: 0, spanDays: 30, selectedDays: 30 };
+  const limits = absoluteLimits(now, options);
+  assert.ok(Math.round((now - limits.start) / DAY_MS) >= 90 && Math.round((now - limits.start) / DAY_MS) <= 91);
+  assert.ok(limits.end - now < DAY_MS, "pas de jours à venir");
+  assert.equal(Math.round((defaultSelection(now, options).end - defaultBounds(now, options).start) / DAY_MS), 30);
+  const globe = Math.round((now - absoluteLimits(now).start) / DAY_MS);
+  assert.ok(globe >= 60 && globe <= 61, "60 jours d'historique pour le globe");
+  assert.equal(Math.round((defaultBounds(now).end - defaultBounds(now).start) / DAY_MS), 10);
+});
