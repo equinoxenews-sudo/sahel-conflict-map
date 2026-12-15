@@ -30,10 +30,14 @@ export default function LayerControls({ prefs, onChange, onShow }: { prefs: Laye
 
   return (
     <div className={styles.layers}>
-      <div className={styles.segment} role="group" aria-label="Couches de mes dossiers">
-        <button type="button" aria-pressed={prefs.graph} onClick={() => onChange({ ...prefs, graph: !prefs.graph })}>Graphs</button>
-        <button type="button" aria-pressed={prefs.note} onClick={() => onChange({ ...prefs, note: !prefs.note })}>Notes</button>
-      </div>
+      <label className={styles.check}>
+        <input type="checkbox" checked={prefs.graph} onChange={() => onChange({ ...prefs, graph: !prefs.graph })} />
+        <span>Afficher mes graphs</span>
+      </label>
+      <label className={styles.check}>
+        <input type="checkbox" checked={prefs.note} onChange={() => onChange({ ...prefs, note: !prefs.note })} />
+        <span>Afficher mes notes</span>
+      </label>
       {!on ? null : data.dossiers.length === 0 ? (
         <p className={styles.note}>Aucun dossier pour l&apos;instant.</p>
       ) : (
