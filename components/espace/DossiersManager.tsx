@@ -2,6 +2,7 @@
 
 import { useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import CloudSyncPanel from "@/components/investigation/CloudSyncPanel";
+import { markDossierDeletedRemote } from "@/lib/accountPrefsClient";
 import type { DossierView } from "@/lib/espace";
 import { ignoreRemoteDossier } from "@/lib/investigation/autoSave";
 import { deleteCloud } from "@/lib/investigation/cloudSync";
@@ -64,6 +65,8 @@ export default function DossiersManager({ view, title, intro }: DossiersManagerP
       // La copie en ligne part aussi : sinon la sauvegarde automatique remettrait le dossier sur cet appareil. Si elle ne
       // peut pas être supprimée maintenant (hors connexion), le dossier n'est plus proposé ici.
       void deleteCloud(id).catch(() => ignoreRemoteDossier(id));
+      // La suppression est aussi mémorisée dans le compte : aucun autre appareil ne remettra ce dossier en ligne.
+      void markDossierDeletedRemote(id);
     }
     setToDelete(null);
   }

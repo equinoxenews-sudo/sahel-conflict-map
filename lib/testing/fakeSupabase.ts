@@ -16,6 +16,7 @@ const PRIMARY_KEYS: Record<string, string[]> = {
   shares: ["id"],
   share_chunks: ["share_id", "seq"],
   share_limits: ["key"],
+  account_prefs: ["owner", "key"],
 };
 
 // Colonnes uniques en plus de la clé primaire (contraintes « unique » du SQL).

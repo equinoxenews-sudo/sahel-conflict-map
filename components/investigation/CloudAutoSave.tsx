@@ -6,10 +6,12 @@ import {
   dossierContentCount,
   dossierSignature,
   ignoreRemoteDossier,
+  planDeletions,
   readIgnoredRemote,
   readSyncBases,
 } from "@/lib/investigation/autoSave";
-import { CloudError, listCloud, pullDossier, pushDossier, type CloudDossier } from "@/lib/investigation/cloudSync";
+import { readDeletedDossiers } from "@/lib/accountPrefsClient";
+import { CloudError, deleteCloud, listCloud, pullDossier, pushDossier, type CloudDossier } from "@/lib/investigation/cloudSync";
 import { useInvestigationData, useInvestigationStorage } from "@/lib/investigation/InvestigationContext";
 import styles from "./CloudAutoSave.module.css";
 
@@ -73,11 +75,27 @@ export default function CloudAutoSave() {
         return;
       }
 
-      const snapshot = storage.load();
+      let snapshot = storage.load();
       const bases = readSyncBases();
+      // Dossiers supprimés par ce compte (sur cet appareil ou un autre) : jamais renvoyés ni récupérés.
+      const deleted = (await readDeletedDossiers()) ?? [];
+      const plan = planDeletions({
+        deleted,
+        localIds: snapshot.dossiers.map((dossier) => dossier.id),
+        remoteIds: remote.map((item) => item.id),
+        signatureOf: (id) => dossierSignature(snapshot, id),
+        contentCountOf: (id) => dossierContentCount(snapshot, id),
+        bases,
+      });
+      for (const id of plan.dropLocal) storage.deleteDossier(id);
+      for (const id of plan.dropRemote) await deleteCloud(id).catch(() => undefined);
+      if (plan.dropLocal.length > 0) snapshot = storage.load();
+      const skipped = new Set(deleted);
+      remote = remote.filter((item) => !skipped.has(item.id));
       const nextConflicts: Conflict[] = [];
       let saved = false;
       for (const dossier of snapshot.dossiers) {
+        if (skipped.has(dossier.id)) continue;
         const info = remote.find((item) => item.id === dossier.id);
         const decision = decideAutoSave({
           signature: dossierSignature(snapshot, dossier.id),

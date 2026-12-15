@@ -129,3 +129,35 @@ export function ignoreRemoteDossier(dossierId: string): void {
   const ignored = readIgnoredRemote();
   if (!ignored.includes(dossierId)) writeState(readSyncBases(), [...ignored, dossierId]);
 }
+
+export interface DeletionPlan {
+  /** Dossiers supprimés ailleurs, que cet appareil n'a pas modifiés depuis : à retirer d'ici. */
+  dropLocal: string[];
+  /** Dossiers supprimés ailleurs mais modifiés ici : laissés en place, jamais renvoyés en ligne ni demandés. */
+  keepLocal: string[];
+  /** Copies en ligne de dossiers supprimés : à effacer, jamais à récupérer. */
+  dropRemote: string[];
+}
+
+/**
+ * Applique la liste des dossiers supprimés par le compte (sur n'importe quel appareil). Un dossier modifié depuis la dernière
+ * synchronisation n'est jamais retiré sans demander : ce travail-là ne se perd pas en silence.
+ */
+export function planDeletions(input: {
+  deleted: string[];
+  localIds: string[];
+  remoteIds: string[];
+  signatureOf: (id: string) => string;
+  contentCountOf: (id: string) => number;
+  bases: SyncBases;
+}): DeletionPlan {
+  const deleted = new Set(input.deleted);
+  const dropLocal: string[] = [];
+  const keepLocal: string[] = [];
+  for (const id of input.localIds) {
+    if (!deleted.has(id)) continue;
+    const untouched = input.contentCountOf(id) === 0 || input.bases[id]?.signature === input.signatureOf(id);
+    (untouched ? dropLocal : keepLocal).push(id);
+  }
+  return { dropLocal, keepLocal, dropRemote: input.remoteIds.filter((id) => deleted.has(id)) };
+}

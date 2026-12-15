@@ -99,3 +99,16 @@ test("l'historique est plafonné mais garde toujours la version courante", () =>
   assert.ok(keep.has("cur"));
   assert.ok(keep.has("d1"));
 });
+
+test("les suppressions du compte : retirer ce qui n'a pas bougé, garder ce qui a été modifié, effacer la copie en ligne", async () => {
+  const { planDeletions } = await import("../lib/investigation/autoSave");
+  const plan = planDeletions({
+    deleted: ["a", "b", "c", "z"],
+    localIds: ["a", "b", "d"],
+    remoteIds: ["a", "c", "d"],
+    signatureOf: (id) => (id === "b" ? "changed" : "same"),
+    contentCountOf: () => 3,
+    bases: { a: { signature: "same", remoteUploadedAt: "x" }, b: { signature: "old", remoteUploadedAt: "x" } },
+  });
+  assert.deepEqual(plan, { dropLocal: ["a"], keepLocal: ["b"], dropRemote: ["a", "c"] });
+});

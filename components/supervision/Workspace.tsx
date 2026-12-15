@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { readRemotePref, writeRemotePref } from "@/lib/accountPrefsClient";
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
 import { briefImageSrc } from "@/lib/imageUrls";
 import { PRIORITY_LABELS, type BoardEvent, type Priority } from "@/lib/supervision/dashboard/fixtures";
@@ -89,6 +90,40 @@ export default function Workspace({ supervisionId, events, data, header, strip, 
   useEffect(() => {
     if (loaded.current) window.localStorage.setItem(storageKey, JSON.stringify(prefs));
   }, [prefs, storageKey]);
+
+  // La disposition suit le compte : celle du serveur est reprise à l'ouverture (si le navigateur n'a pas été touché entre-temps),
+  // et chaque changement est renvoyé au serveur après un court délai. Sans réponse du serveur, rien n'est écrasé.
+  const remoteKey = `layout:${supervisionId}`;
+  const remoteReady = useRef(false);
+  const prefsNow = useRef(prefs);
+  useEffect(() => {
+    prefsNow.current = prefs;
+  }, [prefs]);
+  useEffect(() => {
+    let cancelled = false;
+    remoteReady.current = false;
+    const startedWith = window.localStorage.getItem(storageKey);
+    void readRemotePref(remoteKey).then(({ ok, value }) => {
+      if (cancelled || !ok) return;
+      const untouched = JSON.stringify(prefsNow.current) === JSON.stringify(parsePrefs(startedWith)) || !loaded.current;
+      if (value && untouched) {
+        const remote = parsePrefs(JSON.stringify(value));
+        window.localStorage.setItem(storageKey, JSON.stringify(remote));
+        setPrefs(remote);
+      } else if (!value && startedWith) {
+        void writeRemotePref(remoteKey, parsePrefs(startedWith));
+      }
+      remoteReady.current = true;
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [remoteKey, storageKey]);
+  useEffect(() => {
+    if (!loaded.current || !remoteReady.current) return;
+    const timer = window.setTimeout(() => void writeRemotePref(remoteKey, prefs), 1500);
+    return () => window.clearTimeout(timer);
+  }, [prefs, remoteKey]);
 
   // Couches « Graphs » et « Notes » : les dossiers de ce navigateur, posés sur la carte à la demande.
   const layerKey = `sv-couches:${supervisionId}`;
