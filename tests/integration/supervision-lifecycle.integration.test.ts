@@ -75,6 +75,25 @@ test("activation : première collecte, puis la Supervision devient active et le 
   assert.deepEqual(runs?.map((run) => run.status), ["ok"]);
 });
 
+test("initialisation interrompue : au bout de trois minutes, l'activation se relance sans rien avoir consommé ; avant, elle attend", { skip }, async () => {
+  const o = owner("stuck");
+  const id = await draft(o);
+  const acc = access("intelligence");
+  // Une activation commencée puis jamais terminée (fonction arrêtée par l'hébergeur) : la Supervision reste en initialisation.
+  const started = await store.activate(o, id, `act-${runId}-stuck1`, acc, NOW, undefined, admin!);
+  assert.ok(started.ok, JSON.stringify(started));
+  assert.equal(await stateOf(o, id), "initializing");
+  const tooSoon = await activateSupervision(o, id, `act-${runId}-stuck2`, acc, { client: admin!, now: new Date(NOW.getTime() + 60_000), deps: { fetchFeed: feed, now: new Date(NOW.getTime() + 60_000) } });
+  assert.ok(!tooSoon.ok && tooSoon.code === "invalid_state", "moins de trois minutes : peut-être encore en cours");
+  const later = new Date(NOW.getTime() + 10 * 60_000);
+  const result = await activateSupervision(o, id, `act-${runId}-stuck2`, acc, { client: admin!, now: later, deps: { fetchFeed: feed, now: later } });
+  assert.ok(result.ok, JSON.stringify(result));
+  assert.equal(await stateOf(o, id), "active");
+  const { data: ledger } = await admin!.from("sv_operation_ledger").select("status").eq("owner_id", o).order("created_at", { ascending: true });
+  assert.deepEqual(ledger?.map((row) => row.status), ["cancelled", "committed"]);
+  assert.equal((await store.creditStatus(o, acc, later)).used, 1, "un seul crédit, celui de la tentative réussie");
+});
+
 test("double clic : la même clé rejouée ne consomme rien de plus et ne recollecte pas", { skip }, async () => {
   const o = owner("replay");
   const id = await draft(o);

@@ -1,6 +1,6 @@
 import { collectForSupervision, type CollectDeps, type CollectStats } from "../collect/run";
 import type { AccessProfile } from "./entitlements";
-import { activate, cancelOperation, confirmOperation, type Db, type FailureCode } from "./store";
+import { activate, adminDb, cancelOperation, confirmOperation, type Db, type FailureCode } from "./store";
 
 // Supervision V1, Lot 6a : ACTIVATION d'une Supervision (brouillon -> initialisation -> active). Enchaînement testable, sans IA.
 //
@@ -25,7 +25,32 @@ export interface ActivationOptions {
   client?: Db;
 }
 
+/** Une initialisation qui dure plus que cela a été interrompue (la fonction est limitée à 60 s) : on la considère morte. */
+export const STALE_INITIALIZATION_MINUTES = 3;
+
+/**
+ * Débloque une Supervision restée « en initialisation » parce que la tentative d'activation a été interrompue (fonction arrêtée par
+ * l'hébergeur, réseau coupé) : l'opération en attente est annulée (le crédit est rendu, la Supervision revient en brouillon) et un passage
+ * de collecte resté « en cours » est clos. Sans effet si l'initialisation est récente (elle tourne peut-être encore).
+ */
+export async function recoverStaleInitialization(ownerId: string, supervisionId: string, now: Date = new Date(), client: Db = adminDb()): Promise<boolean> {
+  const { data: supervision } = await client.from("sv_supervisions").select("state").eq("id", supervisionId).eq("owner_id", ownerId).maybeSingle();
+  if ((supervision as { state: string } | null)?.state !== "initializing") return false;
+  const cutoff = now.getTime() - STALE_INITIALIZATION_MINUTES * 60_000;
+  const { data: rows } = await client.from("sv_operation_ledger").select("idempotency_key, created_at").eq("owner_id", ownerId).eq("supervision_id", supervisionId).eq("op_type", "activate_new").eq("status", "pending");
+  let recovered = false;
+  for (const row of (rows ?? []) as { idempotency_key: string; created_at: string }[]) {
+    if (Date.parse(row.created_at) >= cutoff) continue;
+    await cancelOperation(ownerId, row.idempotency_key, "interrupted", now, client);
+    recovered = true;
+  }
+  if (recovered) await client.from("sv_collection_runs").update({ status: "failed", finished_at: now.toISOString(), error: "Passage interrompu." }).eq("supervision_id", supervisionId).eq("status", "running").lt("started_at", new Date(cutoff).toISOString());
+  return recovered;
+}
+
 export async function activateSupervision(ownerId: string, supervisionId: string, key: string, access: AccessProfile, options: ActivationOptions = {}): Promise<ActivationResult> {
+  // Une tentative précédente interrompue ne doit jamais bloquer la suivante.
+  await recoverStaleInitialization(ownerId, supervisionId, options.now ?? new Date(), options.client).catch(() => false);
   const started = await activate(ownerId, supervisionId, key, access, options.now, undefined, options.client);
   if (!started.ok) return { ok: false, code: started.code, detail: started.detail };
 

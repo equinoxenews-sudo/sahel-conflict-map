@@ -40,6 +40,7 @@ const TEXTS: Record<Action, { button: string; title: string; body: string; confi
 
 const ACTIONS_BY_STATE: Record<string, Action[]> = {
   draft: ["activate", "delete"],
+  initializing: ["activate"],
   error: ["activate"],
   active: ["pause"],
   paused: ["resume"],
@@ -47,7 +48,7 @@ const ACTIONS_BY_STATE: Record<string, Action[]> = {
 
 const STATE_TEXT: Record<string, string> = {
   draft: "Brouillon : tu peux cadrer le périmètre et lancer des collectes d'essai. L'activation lance la collecte régulière.",
-  initializing: "Initialisation en cours : la première collecte est en train de remplir le tableau.",
+  initializing: "Initialisation en cours : la première collecte remplit le tableau (une minute au plus). Au-delà de trois minutes, elle a été interrompue : relance l'activation, rien n'a été consommé.",
   active: "Active : la Supervision est collectée régulièrement.",
   paused: "En pause : aucune collecte ni notification. Le tableau reste consultable et modifiable.",
   error: "Cette Supervision est en erreur : l'activation peut être retentée.",
@@ -81,7 +82,7 @@ export default function LifecyclePanel({ id, state, onStateChange }: { id: strin
       });
       const body = await response.json().catch(() => ({}));
       if (!response.ok) {
-        setMessage({ tone: "error", text: lifecycleMessage(body.code, body) });
+        setMessage({ tone: "error", text: body.code === "invalid_state" && state === "initializing" ? "L'initialisation a démarré il y a moins de trois minutes : elle tourne peut-être encore. Patiente un instant puis réessaie." : lifecycleMessage(body.code, body) });
         if (body.code === "invalid_state") onStateChange(typeof body.state === "string" ? body.state : state);
         return;
       }
@@ -107,7 +108,7 @@ export default function LifecyclePanel({ id, state, onStateChange }: { id: strin
         {!asking
           ? actions.map((action) => (
               <button key={action} type="button" className={action === "activate" || action === "resume" ? styles.primary : undefined} style={action === "activate" || action === "resume" ? undefined : { cursor: "pointer" }} onClick={() => ask(action)} disabled={busy}>
-                {TEXTS[action].button}
+                {state === "initializing" ? "Relancer l'activation" : TEXTS[action].button}
               </button>
             ))
           : null}
