@@ -180,7 +180,7 @@
   padding-top: 6px;
 }
 
-/* Présentation serrée (panneau de la Supervision) : sans cadre, dates l'une sous l'autre. */
+/* Présentation serrée (panneau de la Supervision) : sans cadre ; « Du » et « Au » sur la même ligne quand la place le permet. */
 .panel[data-compact] {
   padding: 2px 0 0;
   border: 0;
@@ -188,6 +188,7 @@
   backdrop-filter: none;
 }
 .panel[data-compact] .boundsLabels {
-  flex-direction: column;
-  align-items: stretch;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 8px;
 }
