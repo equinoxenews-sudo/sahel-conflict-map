@@ -32,12 +32,18 @@ test("écart minimal programmé : 3 heures, donc compatible avec trois passages 
 test("trois passages par jour (06:00, 12:00, 17:00 UTC) : le plus court écart possible reste au-dessus de l'écart minimal", () => {
   const { crons } = JSON.parse(readFileSync("vercel.json", "utf8")) as { crons: { path: string; schedule: string }[] };
   const hours = crons.filter((cron) => cron.path.startsWith("/api/cron/supervision-collect")).map((cron) => Number(cron.schedule.split(" ")[1])).sort((a, b) => a - b);
-  assert.deepEqual(hours, [6, 12, 17]);
+  assert.deepEqual(hours, [6, 6, 6, 12, 12, 12, 17, 17, 17]);
   // Hobby : un passage part entre l'heure indiquée et 59 minutes après ; le cas le pire est un passage tardif suivi d'un passage à l'heure.
-  const gaps = hours.map((hour, index) => (index === 0 ? 24 - hours[hours.length - 1] + hour : hour - hours[index - 1]) * 60 - 59);
+  const slots = [...new Set(hours)];
+  const gaps = slots.map((hour, index) => (index === 0 ? 24 - slots[slots.length - 1] + hour : hour - slots[index - 1]) * 60 - 59);
   for (const gap of gaps) assert.ok(gap > SCHEDULED_MIN_INTERVAL_MINUTES, `écart de ${gap} min`);
-  // Chaque route d'horaire existe et réutilise la même garde.
-  for (const slot of ["midi", "soir"]) assert.match(readFileSync(`app/api/cron/supervision-collect-${slot}/route.ts`, "utf8"), /export \{ GET \} from "\.\.\/supervision-collect\/route"/);
+  // Chaque entrée a sa route, avec sa propre part (1, 2 ou 3) et la garde commune.
+  for (const cron of crons.filter((entry) => entry.path.startsWith("/api/cron/supervision-collect"))) {
+    const source = readFileSync(`app${cron.path}/route.ts`, "utf8");
+    const part = Number(/-(\d)$/.exec(cron.path)?.[1] ?? 1) - 1;
+    assert.ok(source.includes(`scheduledCollect(request, ${part})`), cron.path);
+    assert.ok(source.includes("maxDuration = 60"), cron.path);
+  }
 });
 
 test("une exécution programmée tient dans les 60 s : on ne démarre plus de veille tard, et chacune se resserre sur la fin imposée", () => {
@@ -50,4 +56,14 @@ test("la route programmée est refusée sans secret, ou avec un mauvais secret (
   assert.equal(isAuthorizedCron("Bearer autre", "secret"), false);
   assert.equal(isAuthorizedCron("Bearer secret", undefined), false, "secret non configuré : tout est refusé");
   assert.equal(isAuthorizedCron("Bearer secret", "secret"), true);
+});
+
+test("chaque veille revient à une tâche et une seule ; avec 3 veilles, chacune la sienne", async () => {
+  const { inSlot, SCHEDULED_SLOTS } = await import("../lib/supervision/collect/schedule");
+  for (const count of [2, 3, 7]) {
+    const rows = Array.from({ length: count }, (_, i) => ({ id: "w" + i }));
+    const parts = Array.from({ length: SCHEDULED_SLOTS }, (_, index) => inSlot(rows, { index, count: SCHEDULED_SLOTS }));
+    assert.deepEqual(parts.flat().map((row) => row.id).sort(), rows.map((row) => row.id));
+    if (count === 3) assert.deepEqual(parts.map((part) => part.length), [1, 1, 1]);
+  }
 });

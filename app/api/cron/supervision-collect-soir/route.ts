@@ -1,4 +1,6 @@
-// Passage « du soir (18 h) » de la collecte programmée des Supervisions : même traitement que le passage du matin
-// (app/api/cron/supervision-collect), sous un autre chemin parce que Vercel exige un chemin propre à chaque horaire.
-export { GET } from "../supervision-collect/route";
+// Collecte programmée des Supervisions, passage du soir, tâche 1 sur 3 (voir lib/supervision/collect/schedule.ts). Un chemin par tâche :
+// Vercel exige un chemin propre à chaque entrée de vercel.json.
+import { scheduledCollect } from "@/lib/supervision/collect/cronHandler";
+
 export const maxDuration = 60;
+export const GET = (request: Request) => scheduledCollect(request, 0);

@@ -5,11 +5,35 @@
       "schedule": "0 6 * * *"
     },
     {
+      "path": "/api/cron/supervision-collect-2",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/supervision-collect-3",
+      "schedule": "0 6 * * *"
+    },
+    {
       "path": "/api/cron/supervision-collect-midi",
       "schedule": "0 12 * * *"
     },
     {
+      "path": "/api/cron/supervision-collect-midi-2",
+      "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/cron/supervision-collect-midi-3",
+      "schedule": "0 12 * * *"
+    },
+    {
       "path": "/api/cron/supervision-collect-soir",
+      "schedule": "0 17 * * *"
+    },
+    {
+      "path": "/api/cron/supervision-collect-soir-2",
+      "schedule": "0 17 * * *"
+    },
+    {
+      "path": "/api/cron/supervision-collect-soir-3",
       "schedule": "0 17 * * *"
     },
     {

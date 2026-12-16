@@ -1,8 +1,8 @@
 // Supervision V1, Lot 5c : collecte PROGRAMMÉE. Sans IA, sans coût : la même collecte que le bouton « Actualiser », lancée par une tâche
 // planifiée (Vercel Cron) pour toutes les Supervisions qui doivent collecter.
 //
-// Pourquoi une route qui boucle plutôt qu'une tâche par Supervision : une seule entrée dans vercel.json suffit, et le nombre de
-// Supervisions ne change rien à la planification. Chaque passage reste isolé : une panne sur l'une n'empêche pas les autres.
+// Chaque créneau a SCHEDULED_SLOTS tâches dans vercel.json, et chaque tâche sa part des veilles : jusqu'à ce nombre, chaque veille a
+// sa propre exécution (sa propre minute). Au-delà, une tâche en traite plusieurs à la suite. Une panne sur l'une n'empêche pas les autres.
 //
 // Contraintes d'exécution (Vercel, plan Hobby) :
 //  - une tâche ne s'exécute qu'UNE fois par jour avec une précision de ±59 minutes ; on obtient plusieurs passages par jour en déclarant
@@ -23,6 +23,14 @@ export const DEFAULT_TIME_BUDGET_MS = 25_000;
 export const HARD_LIMIT_MS = 55_000;
 /** Nombre maximal de Supervisions traitées par exécution (les suivantes passent à l'exécution suivante). */
 export const DEFAULT_BATCH_LIMIT = 25;
+
+/** Tâches planifiées par créneau (autant d'entrées dans vercel.json pour chaque passage). */
+export const SCHEDULED_SLOTS = 3;
+
+/** Part d'une tâche : les veilles rangées par identifiant, une sur `count` à partir de la position `index`. Pur et stable. */
+export function inSlot<T extends { id: string }>(rows: readonly T[], slot: { index: number; count: number }): T[] {
+  return [...rows].sort((a, b) => a.id.localeCompare(b.id)).filter((_, position) => position % slot.count === slot.index);
+}
 
 /** États dans lesquels une Supervision collecte (source unique : lifecycle.ts). */
 export function collectingStates(): SupervisionState[] {
@@ -68,6 +76,8 @@ export interface ScheduledOptions {
   timeBudgetMs?: number;
   batchLimit?: number;
   minIntervalMinutes?: number;
+  /** Part de la tâche qui s'exécute ; absente : toutes les veilles. */
+  slot?: { index: number; count: number };
   /** Réservé aux tests : limite l'exécution à ces Supervisions. */
   only?: readonly string[];
 }
@@ -86,7 +96,8 @@ export async function collectScheduled(options: ScheduledOptions = {}): Promise<
   if (options.only) query = query.in("id", [...options.only]);
   const { data, error } = await query;
   if (error) throw new Error(`Lecture des Supervisions : ${error.message}`);
-  const rows = (data ?? []) as { id: string; owner_id: string }[];
+  const all = (data ?? []) as { id: string; owner_id: string }[];
+  const rows = options.slot ? inSlot(all, options.slot) : all;
 
   // Dernier passage réussi de chacune : sert uniquement à l'ordre (la règle d'écart minimal est appliquée par la base, de façon atomique).
   const last = new Map<string, string>();
