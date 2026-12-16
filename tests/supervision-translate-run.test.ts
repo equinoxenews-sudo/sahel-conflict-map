@@ -48,5 +48,5 @@ test("part réservée atteinte, ou colonne absente : aucun appel", async () => {
   const refused = await translatePublications(CONTEXT, CONFIG, fakeDb({ allow: false }).db, { call: never as never });
   assert.equal(refused.translated, 0);
   const missing = await translatePublications(CONTEXT, CONFIG, fakeDb({ readError: "column sv_items.title_fr does not exist" }).db, { call: never as never });
-  assert.deepEqual(missing, { translated: 0, costUsd: 0, stopped: null });
+  assert.deepEqual(missing, { translated: 0, costUsd: 0, stopped: null, more: false });
 });

@@ -20,6 +20,8 @@ export interface TranslateOutcome {
   translated: number;
   costUsd: number;
   stopped: string | null;
+  /** Il reste des publications à traduire au-delà de ce que ce passage a pris. */
+  more: boolean;
 }
 
 interface Pending {
@@ -32,27 +34,28 @@ interface Pending {
 
 async function pendingItems(db: Db, supervisionId: string): Promise<Pending[]> {
   const columns = "sv_items(id, title, excerpt, title_fr, published_at)";
-  const read = (extra: string) => db.from("sv_matches").select(`${extra}${columns}`).eq("supervision_id", supervisionId).is("hidden_at", null).order("matched_at", { ascending: false }).limit(600);
+  const read = (extra: string) => db.from("sv_matches").select(`${extra}${columns}`).eq("supervision_id", supervisionId).is("hidden_at", null).order("matched_at", { ascending: false }).limit(1000);
   let result = await read("ai_important, ");
   if (result.error && /ai_important/.test(result.error.message)) result = await read("");
   if (result.error) return []; // colonne de traduction absente (script SQL non exécuté) ou lecture impossible
   type Row = { ai_important?: boolean | null; sv_items: { id: string; title: string; excerpt: string | null; title_fr?: string | null; published_at: string | null } | null };
   return ((result.data ?? []) as unknown as Row[])
     .flatMap((row) => (row.sv_items && !row.sv_items.title_fr ? [{ id: row.sv_items.id, title: row.sv_items.title, excerpt: row.sv_items.excerpt, important: row.ai_important === true, publishedAt: row.sv_items.published_at ?? "" }] : []))
-    .sort((a, b) => Number(b.important) - Number(a.important) || b.publishedAt.localeCompare(a.publishedAt))
-    .slice(0, MAX_TRANSLATIONS_PER_RUN);
+    .sort((a, b) => Number(b.important) - Number(a.important) || b.publishedAt.localeCompare(a.publishedAt));
 }
 
 export async function translatePublications(
   context: { ownerId: string; supervisionId: string; runId: string },
   config: TriageConfig,
   db: Db,
-  options: { call?: typeof callAnthropic; now?: Date; deadline?: number } = {},
+  options: { call?: typeof callAnthropic; now?: Date; deadline?: number; limit?: number } = {},
 ): Promise<TranslateOutcome> {
   const call = options.call ?? callAnthropic;
   const now = options.now ?? new Date();
-  const outcome: TranslateOutcome = { translated: 0, costUsd: 0, stopped: null };
-  const pending = await pendingItems(db, context.supervisionId);
+  const outcome: TranslateOutcome = { translated: 0, costUsd: 0, stopped: null, more: false };
+  const all = await pendingItems(db, context.supervisionId);
+  const pending = all.slice(0, options.limit ?? MAX_TRANSLATIONS_PER_RUN);
+  outcome.more = all.length > pending.length;
   for (let start = 0; start < pending.length; start += TRANSLATE_BATCH) {
     const remaining = options.deadline === undefined ? 20_000 : options.deadline - Date.now();
     if (remaining < 4_000) {

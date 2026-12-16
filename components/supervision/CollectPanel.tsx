@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, useRef } from "react";
 import styles from "./Supervision.module.css";
 
 // Collecte de publications de CETTE Supervision (sans IA) : bouton « Actualiser », dernier passage et journal.
@@ -73,6 +73,36 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
     };
   }, [id]);
 
+  // Traduction en français, à part de la collecte : à l'ouverture de la veille puis après chaque collecte, par paquets tant qu'il
+  // en reste. Silencieuse en cas d'échec : les titres restent dans leur langue et seront repris la fois suivante.
+  const translating = useRef(false);
+  const refresh = useRef(onCollected);
+  useEffect(() => {
+    refresh.current = onCollected;
+  }, [onCollected]);
+  const translate = useCallback(async () => {
+    if (translating.current) return;
+    translating.current = true;
+    try {
+      for (let pass = 0; pass < 6; pass++) {
+        const response = await fetch(`/api/supervision/${id}/translate`, { method: "POST" });
+        if (!response.ok) return;
+        const body = (await response.json()) as { translated: number; more: boolean; stopped: string | null };
+        if (body.translated > 0) refresh.current();
+        if (!body.more || body.translated === 0) return;
+      }
+    } catch {
+      /* réseau interrompu : reprise à la prochaine ouverture */
+    } finally {
+      translating.current = false;
+    }
+  }, [id]);
+  useEffect(() => {
+    if (blocked !== null) return;
+    const timer = window.setTimeout(() => void translate(), 1500);
+    return () => window.clearTimeout(timer);
+  }, [blocked, translate]);
+
   async function collect() {
     setBusy(true);
     setMessage(null);
@@ -82,6 +112,7 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
       if (response.ok) {
         setMessage(body.status === "partial" ? "Collecte partielle : certaines recherches n'ont rien rendu." : "Collecte terminée.");
         onCollected();
+        void translate();
       } else if (body.code === "too_soon") {
         const minutes = Math.max(1, Math.ceil((body.retry_after_seconds ?? 60) / 60));
         setMessage(`Une collecte a déjà eu lieu récemment : réessaie dans ${minutes} min.`);
