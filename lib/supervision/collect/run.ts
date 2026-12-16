@@ -371,7 +371,8 @@ export async function collectForSupervision(
     }
 
     // 3c. Traduction en français des publications retenues (même condition que le tri : jamais sans IA configurée).
-    if (config) {
+    // Jamais d'appel réel quand le flux est simulé.
+    if (config && (options.deps?.translateCall || !options.deps?.fetchFeed)) {
       const translation = await translatePublications({ ownerId, supervisionId, runId }, config, db, { call: options.deps?.translateCall, now, deadline: hardStop - 6_000 });
       stats.translated = translation.translated;
       stats.aiCostUsd = Number(((stats.aiCostUsd ?? 0) + translation.costUsd).toFixed(5));
