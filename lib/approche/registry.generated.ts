@@ -19,10 +19,16 @@ import COD from "@/data/approche/COD.json";
 import COD_WORLDBANK from "@/data/approche/COD.worldbank.json";
 import COG from "@/data/approche/COG.json";
 import COG_WORLDBANK from "@/data/approche/COG.worldbank.json";
+import COM from "@/data/approche/COM.json";
+import COM_WORLDBANK from "@/data/approche/COM.worldbank.json";
 import CPV from "@/data/approche/CPV.json";
 import CPV_WORLDBANK from "@/data/approche/CPV.worldbank.json";
 import DJI from "@/data/approche/DJI.json";
 import DJI_WORLDBANK from "@/data/approche/DJI.worldbank.json";
+import DZA from "@/data/approche/DZA.json";
+import DZA_WORLDBANK from "@/data/approche/DZA.worldbank.json";
+import EGY from "@/data/approche/EGY.json";
+import EGY_WORLDBANK from "@/data/approche/EGY.worldbank.json";
 import ERI from "@/data/approche/ERI.json";
 import ERI_WORLDBANK from "@/data/approche/ERI.worldbank.json";
 import ETH from "@/data/approche/ETH.json";
@@ -46,14 +52,22 @@ import KEN from "@/data/approche/KEN.json";
 import KEN_WORLDBANK from "@/data/approche/KEN.worldbank.json";
 import LBR from "@/data/approche/LBR.json";
 import LBR_WORLDBANK from "@/data/approche/LBR.worldbank.json";
+import LBY from "@/data/approche/LBY.json";
+import LBY_WORLDBANK from "@/data/approche/LBY.worldbank.json";
+import MAR from "@/data/approche/MAR.json";
+import MAR_WORLDBANK from "@/data/approche/MAR.worldbank.json";
 import MLI from "@/data/approche/MLI.json";
 import MLI_WORLDBANK from "@/data/approche/MLI.worldbank.json";
 import MRT from "@/data/approche/MRT.json";
 import MRT_WORLDBANK from "@/data/approche/MRT.worldbank.json";
+import MUS from "@/data/approche/MUS.json";
+import MUS_WORLDBANK from "@/data/approche/MUS.worldbank.json";
 import NER from "@/data/approche/NER.json";
 import NER_WORLDBANK from "@/data/approche/NER.worldbank.json";
 import NGA from "@/data/approche/NGA.json";
 import NGA_WORLDBANK from "@/data/approche/NGA.worldbank.json";
+import RUS from "@/data/approche/RUS.json";
+import RUS_WORLDBANK from "@/data/approche/RUS.worldbank.json";
 import RWA from "@/data/approche/RWA.json";
 import RWA_WORLDBANK from "@/data/approche/RWA.worldbank.json";
 import SDN from "@/data/approche/SDN.json";
@@ -68,14 +82,20 @@ import SSD from "@/data/approche/SSD.json";
 import SSD_WORLDBANK from "@/data/approche/SSD.worldbank.json";
 import STP from "@/data/approche/STP.json";
 import STP_WORLDBANK from "@/data/approche/STP.worldbank.json";
+import SYC from "@/data/approche/SYC.json";
+import SYC_WORLDBANK from "@/data/approche/SYC.worldbank.json";
 import TCD from "@/data/approche/TCD.json";
 import TCD_WORLDBANK from "@/data/approche/TCD.worldbank.json";
 import TGO from "@/data/approche/TGO.json";
 import TGO_WORLDBANK from "@/data/approche/TGO.worldbank.json";
+import TUN from "@/data/approche/TUN.json";
+import TUN_WORLDBANK from "@/data/approche/TUN.worldbank.json";
 import TZA from "@/data/approche/TZA.json";
 import TZA_WORLDBANK from "@/data/approche/TZA.worldbank.json";
 import UGA from "@/data/approche/UGA.json";
 import UGA_WORLDBANK from "@/data/approche/UGA.worldbank.json";
+import UKR from "@/data/approche/UKR.json";
+import UKR_WORLDBANK from "@/data/approche/UKR.worldbank.json";
 
 export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unknown; eurostat?: unknown }> = {
   AGO: { curated: AGO, worldbank: AGO_WORLDBANK },
@@ -88,8 +108,11 @@ export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unkno
   CMR: { curated: CMR, worldbank: CMR_WORLDBANK },
   COD: { curated: COD, worldbank: COD_WORLDBANK },
   COG: { curated: COG, worldbank: COG_WORLDBANK },
+  COM: { curated: COM, worldbank: COM_WORLDBANK },
   CPV: { curated: CPV, worldbank: CPV_WORLDBANK },
   DJI: { curated: DJI, worldbank: DJI_WORLDBANK },
+  DZA: { curated: DZA, worldbank: DZA_WORLDBANK },
+  EGY: { curated: EGY, worldbank: EGY_WORLDBANK },
   ERI: { curated: ERI, worldbank: ERI_WORLDBANK },
   ETH: { curated: ETH, worldbank: ETH_WORLDBANK },
   FRA: { curated: FRA, worldbank: FRA_WORLDBANK, eurostat: FRA_EUROSTAT },
@@ -101,10 +124,14 @@ export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unkno
   GNQ: { curated: GNQ, worldbank: GNQ_WORLDBANK },
   KEN: { curated: KEN, worldbank: KEN_WORLDBANK },
   LBR: { curated: LBR, worldbank: LBR_WORLDBANK },
+  LBY: { curated: LBY, worldbank: LBY_WORLDBANK },
+  MAR: { curated: MAR, worldbank: MAR_WORLDBANK },
   MLI: { curated: MLI, worldbank: MLI_WORLDBANK },
   MRT: { curated: MRT, worldbank: MRT_WORLDBANK },
+  MUS: { curated: MUS, worldbank: MUS_WORLDBANK },
   NER: { curated: NER, worldbank: NER_WORLDBANK },
   NGA: { curated: NGA, worldbank: NGA_WORLDBANK },
+  RUS: { curated: RUS, worldbank: RUS_WORLDBANK },
   RWA: { curated: RWA, worldbank: RWA_WORLDBANK },
   SDN: { curated: SDN, worldbank: SDN_WORLDBANK },
   SEN: { curated: SEN, worldbank: SEN_WORLDBANK },
@@ -112,8 +139,11 @@ export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unkno
   SOM: { curated: SOM, worldbank: SOM_WORLDBANK },
   SSD: { curated: SSD, worldbank: SSD_WORLDBANK },
   STP: { curated: STP, worldbank: STP_WORLDBANK },
+  SYC: { curated: SYC, worldbank: SYC_WORLDBANK },
   TCD: { curated: TCD, worldbank: TCD_WORLDBANK },
   TGO: { curated: TGO, worldbank: TGO_WORLDBANK },
+  TUN: { curated: TUN, worldbank: TUN_WORLDBANK },
   TZA: { curated: TZA, worldbank: TZA_WORLDBANK },
   UGA: { curated: UGA, worldbank: UGA_WORLDBANK },
+  UKR: { curated: UKR, worldbank: UKR_WORLDBANK },
 };

@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LBY",
+  "slug": "libye",
+  "zoneSlug": "afrique",
+  "name": "Libye",
+  "officialName": "État de Libye",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-LBY-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Libye : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/libye/presentation-de-la-libye",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-LBY-G",
+      "publisher": "Mission d’appui des Nations unies en Libye (UNSMIL)",
+      "title": "Mandat UNSMIL prolongé jusqu’au 31 octobre 2027",
+      "canonicalUrl": "https://unsmil.unmissions.org/en/unsmil-mandate",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Mission d’appui des Nations unies en Libye (UNSMIL)",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-LBY-W",
+      "publisher": "Banque mondiale",
+      "title": "Libye : économie et développement",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/libya",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-LBY-T",
+      "publisher": "UNSMIL",
+      "title": "Processus politique et appel à un budget unifié, 15 décembre 2026",
+      "canonicalUrl": "https://unsmil.unmissions.org/en/news/libyas-political-process-gains-momentum-as-un-mission-chief-calls-for-unified-budget",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNSMIL",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-LBY-R",
+      "publisher": "Conseil de sécurité / UNSMIL",
+      "title": "Accord sur le cadre électoral annoncé le 30 août 2026",
+      "canonicalUrl": "https://unsmil.unmissions.org/en/press-releases/un-security-council-press-statement-on-libya",
+      "publishedAt": "2026-09-01",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de sécurité / UNSMIL",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "lby-obs-1",
+      "countryCode": "LBY",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Tripoli",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Libye",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lby-obs-2",
+      "countryCode": "LBY",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dinar libyen (LYD)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Libye",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lby-obs-3",
+      "countryCode": "LBY",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Arabe (langue officielle ; langues amazighes et toubou utilisées)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Libye",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lby-obs-4",
+      "countryCode": "LBY",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Institutions nationales divisées ; transition politique non achevée",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Libye",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lby-obs-5",
+      "countryCode": "LBY",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Mohamed al-Menfi (président du Conseil présidentiel)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Libye",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lby-obs-6",
+      "countryCode": "LBY",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement unifié",
+      "value": null,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Libye",
+      "methodology": "Deux exécutifs concurrents : ne pas masquer le différend en imposant un seul titulaire à cette clé.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lby-obs-7",
+      "countryCode": "LBY",
+      "key": "politics.presidential_council_chair_2026",
+      "label": "Président du Conseil présidentiel",
+      "value": "Mohamed al-Menfi (présidence du Conseil, pas chef d’État unifié au sens institutionnel)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lby-obs-8",
+      "countryCode": "LBY",
+      "key": "politics.gnu_prime_minister_2026",
+      "label": "Premier ministre du gouvernement d’unité nationale (Tripoli)",
+      "value": "Abdul Hamid Dbeibah",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lby-obs-9",
+      "countryCode": "LBY",
+      "key": "politics.gns_prime_minister_2026",
+      "label": "Premier ministre du gouvernement de stabilité nationale (Est)",
+      "value": "Osama Hammad",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lby-obs-10",
+      "countryCode": "LBY",
+      "key": "economy.exchange_rate_devaluations_2025_2026",
+      "label": "Dévaluations du dinar",
+      "value": "Deux ajustements du taux officiel en avril 2025 et janvier 2026",
+      "unit": null,
+      "referencePeriod": "2025-2026",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "lby-obs-11",
+      "countryCode": "LBY",
+      "key": "politics.un_electoral_framework_aug2026",
+      "label": "Accord annoncé autour du cadre électoral",
+      "value": "Accord des parties libyennes du 30 août 2026 sous facilitation onusienne",
+      "unit": null,
+      "referencePeriod": "2026-08-30",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-R"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lby-obs-12",
+      "countryCode": "LBY",
+      "key": "economy.oil_revenues_share_2021_2024",
+      "label": "Part moyenne des hydrocarbures dans les recettes publiques (2021–2024)",
+      "value": 90,
+      "unit": "%",
+      "referencePeriod": "2021-2024",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "ressources"
+    },
+    {
+      "id": "lby-obs-13",
+      "countryCode": "LBY",
+      "key": "economy.oil_gdp_share_2021_2024",
+      "label": "Part moyenne des hydrocarbures dans le PIB (2021–2024)",
+      "value": "Environ deux tiers du PIB",
+      "unit": null,
+      "referencePeriod": "2021-2024",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "ressources"
+    },
+    {
+      "id": "lby-obs-14",
+      "countryCode": "LBY",
+      "key": "economy.gdp_growth_2025_imf_via_diplomatie",
+      "label": "Croissance 2025 attribuée au FMI par France Diplomatie",
+      "value": 15.9,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Libye",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "lby-claim-1",
+      "countryCode": "LBY",
+      "statement": "Régime politique — Institutions nationales divisées ; transition politique non achevée ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "lby-claim-2",
+      "countryCode": "LBY",
+      "statement": "Chef de l’État — Mohamed al-Menfi (président du Conseil présidentiel) ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "lby-claim-3",
+      "countryCode": "LBY",
+      "statement": "Président du Conseil présidentiel — Mohamed al-Menfi (présidence du Conseil, pas chef d’État unifié au sens institutionnel) ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-LBY-T"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "lby-claim-4",
+      "countryCode": "LBY",
+      "statement": "Premier ministre du gouvernement d’unité nationale (Tripoli) — Abdul Hamid Dbeibah ; période 2026-11.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "lby-claim-5",
+      "countryCode": "LBY",
+      "statement": "Premier ministre du gouvernement de stabilité nationale (Est) — Osama Hammad ; période 2026-11.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "lby-rel-1",
+      "countryCode": "LBY",
+      "targetCode": "TUN",
+      "targetIso2": "TN",
+      "targetName": "Tunisie",
+      "relationType": "cooperation",
+      "title": "Frontière et échanges",
+      "topics": [],
+      "summary": "Les circulations transfrontalières et la route migratoire centrale concernent directement les deux voisins.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "lby-rel-2",
+      "countryCode": "LBY",
+      "targetCode": "EGY",
+      "targetIso2": "EG",
+      "targetName": "Égypte",
+      "relationType": "cooperation",
+      "title": "Voisinage frontalier",
+      "topics": [],
+      "summary": "L’Égypte fait partie des voisins directement affectés par l’instabilité politique libyenne.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-LBY-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "lby-strength-1",
+          "title": "Ressources pétrolières",
+          "summary": "Les exportations d’hydrocarbures offrent des ressources importantes à l’économie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ]
+        },
+        {
+          "id": "lby-strength-2",
+          "title": "Position méditerranéenne",
+          "summary": "La situation géographique relie marchés maghrébins, sahéliens et européens.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-D"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "lby-challenge-1",
+          "title": "Institutions divisées",
+          "summary": "La coexistence de deux exécutifs empêche l’unification de la gouvernance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-challenge-2",
+          "title": "Dépendance pétrolière",
+          "summary": "Les recettes publiques demeurent très sensibles au secteur des hydrocarbures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "lby-timeline-1",
+          "title": "Accord sur le cadre électoral",
+          "summary": "Des parties libyennes concluent un accord facilité par l’UNSMIL.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-R"
+          ],
+          "date": "2026-08-30"
+        },
+        {
+          "id": "lby-timeline-2",
+          "title": "Point devant le Conseil de sécurité",
+          "summary": "L’UNSMIL présente l’avancement du dialogue et demande un budget unifié.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ],
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "lby-sector-1",
+          "title": "Production et exportation d’hydrocarbures",
+          "summary": "Le pétrole constitue le principal moteur des recettes extérieures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ]
+        },
+        {
+          "id": "lby-sector-2",
+          "title": "Gestion budgétaire",
+          "summary": "L’absence de budget unifié complique la transparence des dépenses.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-sector-3",
+          "title": "Services et commerce",
+          "summary": "L’incertitude politique réduit la prévisibilité économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "lby-resource-1",
+          "title": "Budget national unifié",
+          "summary": "Un dispositif budgétaire partagé pourrait améliorer les contrôles financiers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "lby-issue-1",
+          "title": "Unification institutionnelle",
+          "summary": "Deux exécutifs revendiquent des attributions politiques ; la mission ONU facilite le dialogue.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Deux exécutifs revendiquent des attributions politiques ; la mission ONU facilite le dialogue.",
+          "whyStrategic": "Une gouvernance commune est décisive pour les finances et des élections crédibles.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Engagements vérifiables des parties sur une autorité unique"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "lby-issue-2",
+          "title": "Monnaie et recettes pétrolières",
+          "summary": "Le dinar a été dévalué en 2025 et 2026 sur fond de pressions de change.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le dinar a été dévalué en 2025 et 2026 sur fond de pressions de change.",
+          "whyStrategic": "Le niveau des exportations pétrolières influence directement la stabilité financière.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Taux de change officiel et prime de change parallèle"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "lby-issue-3",
+          "title": "Organisation des élections",
+          "summary": "Un accord sur le cadre électoral a été annoncé le 30 août 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-R"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Un accord sur le cadre électoral a été annoncé le 30 août 2026.",
+          "whyStrategic": "Sa traduction en calendrier et en institutions opérationnelles reste à confirmer.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions de la commission électorale"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "lby-opportunity-1",
+          "title": "Budget national unifié",
+          "summary": "Un dispositif budgétaire partagé pourrait améliorer les contrôles financiers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-opportunity-2",
+          "title": "Cadre électoral commun",
+          "summary": "Les accords sur l’administration des élections offrent une piste institutionnelle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-R"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "lby-risk-1",
+          "title": "Tensions interinstitutionnelles",
+          "summary": "Une rupture du dialogue pourrait retarder la réunification des institutions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-risk-2",
+          "title": "Dépréciation et inflation",
+          "summary": "De nouveaux ajustements monétaires pèseraient sur le pouvoir d’achat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "lby-swot-strengths-1",
+            "title": "Ressources pétrolières",
+            "summary": "Les exportations d’hydrocarbures offrent des ressources importantes à l’économie.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-W"
+            ]
+          },
+          {
+            "id": "lby-swot-strengths-2",
+            "title": "Position méditerranéenne",
+            "summary": "La situation géographique relie marchés maghrébins, sahéliens et européens.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-D"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "lby-swot-weaknesses-1",
+            "title": "Institutions divisées",
+            "summary": "La coexistence de deux exécutifs empêche l’unification de la gouvernance.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-T"
+            ]
+          },
+          {
+            "id": "lby-swot-weaknesses-2",
+            "title": "Dépendance pétrolière",
+            "summary": "Les recettes publiques demeurent très sensibles au secteur des hydrocarbures.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "lby-swot-opportunities-1",
+            "title": "Budget national unifié",
+            "summary": "Un dispositif budgétaire partagé pourrait améliorer les contrôles financiers.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-T"
+            ]
+          },
+          {
+            "id": "lby-swot-opportunities-2",
+            "title": "Cadre électoral commun",
+            "summary": "Les accords sur l’administration des élections offrent une piste institutionnelle.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-R"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "lby-swot-threats-1",
+            "title": "Tensions interinstitutionnelles",
+            "summary": "Une rupture du dialogue pourrait retarder la réunification des institutions.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-T"
+            ]
+          },
+          {
+            "id": "lby-swot-threats-2",
+            "title": "Dépréciation et inflation",
+            "summary": "De nouveaux ajustements monétaires pèseraient sur le pouvoir d’achat.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-LBY-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "lby-scenario-1",
+          "title": "Mise en place d’un budget unifié",
+          "summary": "Un accord financier précède un rapprochement institutionnel.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Compromis sur les institutions budgétaires"
+          ],
+          "triggers": [
+            "Adoption d’un budget partagé et publié"
+          ],
+          "weakSignals": [
+            "Adoption d’un budget partagé et publié"
+          ],
+          "consequences": [
+            "Un accord financier précède un rapprochement institutionnel."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "lby-scenario-2",
+          "title": "Rivalité des exécutifs",
+          "summary": "Les autorités concurrentes contestent la mise en œuvre du cadre électoral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-R"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Absence de compromis sur les nominations"
+          ],
+          "triggers": [
+            "Report des étapes électorales"
+          ],
+          "weakSignals": [
+            "Report des étapes électorales"
+          ],
+          "consequences": [
+            "Les autorités concurrentes contestent la mise en œuvre du cadre électoral."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "lby-scenario-3",
+          "title": "Nouvel épisode de change",
+          "summary": "Le recul des revenus pétroliers accroît l’écart entre taux officiel et parallèle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Vulnérabilité des recettes en devises"
+          ],
+          "triggers": [
+            "Dévaluation officielle ou tensions sur les devises"
+          ],
+          "weakSignals": [
+            "Dévaluation officielle ou tensions sur les devises"
+          ],
+          "consequences": [
+            "Le recul des revenus pétroliers accroît l’écart entre taux officiel et parallèle."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "lby-watch-1",
+          "title": "Dialogue politique",
+          "summary": "Suivre les engagements des institutions sur le cadre électoral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-watch-2",
+          "title": "Finances pétrolières",
+          "summary": "Suivre recettes, prix et décisions de change.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "lby-vulnerability-1",
+          "title": "Institutions divisées",
+          "summary": "La coexistence de deux exécutifs empêche l’unification de la gouvernance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-vulnerability-2",
+          "title": "Tensions interinstitutionnelles",
+          "summary": "Une rupture du dialogue pourrait retarder la réunification des institutions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-vulnerability-3",
+          "title": "Dépréciation et inflation",
+          "summary": "De nouveaux ajustements monétaires pèseraient sur le pouvoir d’achat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "lby-security-1",
+          "title": "Fragmentation politique et sécurité",
+          "summary": "La division des institutions peut entraver la coordination nationale de la sécurité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-T"
+          ]
+        },
+        {
+          "id": "lby-security-2",
+          "title": "Processus de médiation",
+          "summary": "L’UNSMIL accompagne les discussions de désescalade et d’unification.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-G"
+          ]
+        }
+      ]
+    }
+  }
+}

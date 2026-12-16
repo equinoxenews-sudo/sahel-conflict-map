@@ -1,0 +1,910 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "RUS",
+  "slug": "russie",
+  "zoneSlug": "europe",
+  "name": "Russie",
+  "officialName": "Fédération de Russie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-RUS-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Russie : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/russie/presentation-de-la-russie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-RUS-G",
+      "publisher": "Gouvernement australien, ministère des Affaires étrangères",
+      "title": "Russie : chefs de l’État et du gouvernement",
+      "canonicalUrl": "https://www.dfat.gov.au/geo/heads-of-government/russia",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement australien, ministère des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-RUS-W",
+      "publisher": "Banque de Russie",
+      "title": "Enquête macroéconomique, prévisions décembre 2026",
+      "canonicalUrl": "https://www.cbr.ru/eng/statistics/ddkp/mo_br",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque de Russie",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-RUS-T",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Accord politique du 14 décembre 2026 sur les sanctions et activités hybrides",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/",
+      "publishedAt": "2026-12-14",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-RUS-R",
+      "publisher": "Nations unies en Ukraine",
+      "title": "Rapport sur les atteintes aux civils, juin–novembre 2026",
+      "canonicalUrl": "https://ukraine.un.org/en/327335-report-human-rights-situation-ukraine-1-june-30-november-2026",
+      "publishedAt": "2026-12-09",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies en Ukraine",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "rus-obs-1",
+      "countryCode": "RUS",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Moscou",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Russie",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-RUS-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rus-obs-2",
+      "countryCode": "RUS",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Rouble russe (RUB)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Russie",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-RUS-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rus-obs-3",
+      "countryCode": "RUS",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Russe (langue officielle fédérale ; langues républicaines reconnues localement)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Russie",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-RUS-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rus-obs-4",
+      "countryCode": "RUS",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République fédérale à présidence forte",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Russie",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-RUS-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "rus-obs-5",
+      "countryCode": "RUS",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Vladimir Poutine",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Russie",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-RUS-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "rus-obs-6",
+      "countryCode": "RUS",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Mikhaïl Michoustine",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Russie",
+      "methodology": "Fonction gouvernementale et titulaire, d’après la source institutionnelle datée.",
+      "sourceIds": [
+        "S-L01-RUS-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "rus-obs-7",
+      "countryCode": "RUS",
+      "key": "economy.gdp_growth_forecast_2026_cbr_survey",
+      "label": "Prévision médiane de croissance des analystes pour 2026",
+      "value": 0.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Russie",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "sourceIds": [
+        "S-L01-RUS-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "projections"
+    },
+    {
+      "id": "rus-obs-8",
+      "countryCode": "RUS",
+      "key": "economy.inflation_forecast_2026_cbr_survey",
+      "label": "Prévision médiane d’inflation de décembre à décembre 2026",
+      "value": 7.4,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Russie",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "sourceIds": [
+        "S-L01-RUS-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "projections"
+    },
+    {
+      "id": "rus-obs-9",
+      "countryCode": "RUS",
+      "key": "economy.key_rate_average_forecast_2026_cbr_survey",
+      "label": "Prévision médiane de taux directeur moyen en 2026",
+      "value": 14.6,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Russie",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "sourceIds": [
+        "S-L01-RUS-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "projections"
+    },
+    {
+      "id": "rus-obs-10",
+      "countryCode": "RUS",
+      "key": "politics.eu_sanctions_negotiation_dec2026",
+      "label": "Mesures européennes contre la Russie",
+      "value": "Accord politique annoncé le 14 décembre 2026 sur un 22e paquet de sanctions ; adoption formelle distincte",
+      "unit": null,
+      "referencePeriod": "2026-12-14",
+      "geographicScope": "Russie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-RUS-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "rus-obs-11",
+      "countryCode": "RUS",
+      "key": "economy.unemployment_forecast_2026_cbr_survey",
+      "label": "Taux de chômage annuel prévu par l’enquête de la Banque de Russie",
+      "value": 2.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Russie",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "sourceIds": [
+        "S-L01-RUS-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "projections"
+    },
+    {
+      "id": "rus-obs-12",
+      "countryCode": "RUS",
+      "key": "economy.consolidated_budget_deficit_forecast2026",
+      "label": "Solde budgétaire consolidé prévu par les analystes",
+      "value": 3.6,
+      "unit": "% du PIB (déficit)",
+      "referencePeriod": "2026",
+      "geographicScope": "Russie",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "sourceIds": [
+        "S-L01-RUS-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "projections"
+    },
+    {
+      "id": "rus-obs-13",
+      "countryCode": "RUS",
+      "key": "politics.eu_21st_sanctions_2026",
+      "label": "Mesures restrictives européennes antérieures",
+      "value": "Les sanctions européennes étaient déjà en vigueur avant la négociation du paquet 22",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Russie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-RUS-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "rus-claim-1",
+      "countryCode": "RUS",
+      "statement": "Régime politique — République fédérale à présidence forte ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-RUS-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "rus-claim-2",
+      "countryCode": "RUS",
+      "statement": "Chef de l’État — Vladimir Poutine ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-RUS-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "rus-claim-3",
+      "countryCode": "RUS",
+      "statement": "Chef du gouvernement — Mikhaïl Michoustine ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-RUS-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "rus-claim-4",
+      "countryCode": "RUS",
+      "statement": "Prévision médiane de croissance des analystes pour 2026 — 0,7 % ; période 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-RUS-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "rus-claim-5",
+      "countryCode": "RUS",
+      "statement": "Prévision médiane d’inflation de décembre à décembre 2026 — 7,4 % ; période 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-RUS-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rus-rel-1",
+      "countryCode": "RUS",
+      "targetCode": "UKR",
+      "targetIso2": "UA",
+      "targetName": "Ukraine",
+      "relationType": "tension",
+      "title": "Guerre russo-ukrainienne",
+      "topics": [],
+      "summary": "L’invasion russe à grande échelle se poursuit ; les Nations unies documentent ses effets sur les civils.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-RUS-R"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "rus-rel-2",
+      "countryCode": "RUS",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "tension",
+      "title": "Sanctions et relations avec l’Union européenne",
+      "topics": [],
+      "summary": "La France participe aux mesures restrictives de l’UE liées à la guerre contre l’Ukraine.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-RUS-T"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "rus-strength-1",
+          "title": "Base énergétique et industrielle",
+          "summary": "Les matières premières et les capacités industrielles influent sur les recettes et les exportations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-D"
+          ]
+        },
+        {
+          "id": "rus-strength-2",
+          "title": "Grand marché territorial",
+          "summary": "La Fédération dispose d’un vaste espace économique et de ressources naturelles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-D"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "rus-challenge-1",
+          "title": "Croissance modérée prévue",
+          "summary": "Le panel interrogé par la Banque de Russie anticipe 0,7 % de croissance en 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        },
+        {
+          "id": "rus-challenge-2",
+          "title": "Pressions monétaires",
+          "summary": "La prévision d’inflation 2026 des analystes reste supérieure à la cible de long terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "rus-timeline-1",
+          "title": "Position européenne sur les activités hybrides",
+          "summary": "Le Conseil de l’UE annonce un accord politique sur de nouvelles mesures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-T"
+          ],
+          "date": "2026-12-14"
+        },
+        {
+          "id": "rus-timeline-2",
+          "title": "Rapport de l’ONU sur l’Ukraine",
+          "summary": "Le HCDH publie son analyse des dommages civils de juin à novembre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-R"
+          ],
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "rus-sector-1",
+          "title": "Énergie et matières premières",
+          "summary": "Les exportations d’énergie et de ressources jouent un rôle majeur.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-D"
+          ]
+        },
+        {
+          "id": "rus-sector-2",
+          "title": "Industrie et production",
+          "summary": "L’économie fait face à des contraintes de main-d’œuvre et de financement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        },
+        {
+          "id": "rus-sector-3",
+          "title": "Finance et monnaie",
+          "summary": "Le resserrement monétaire pèse sur le crédit et l’investissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "rus-resource-1",
+          "title": "Ajustement productif",
+          "summary": "Une amélioration de l’investissement pourrait soutenir la productivité à moyen terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "rus-issue-1",
+          "title": "Guerre contre l’Ukraine",
+          "summary": "Le rapport onusien de décembre 2026 documente une hausse des dommages civils liés à l’invasion russe.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-R"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le rapport onusien de décembre 2026 documente une hausse des dommages civils liés à l’invasion russe.",
+          "whyStrategic": "Les conséquences humaines, militaires et diplomatiques structurent les relations extérieures.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Rapports mensuels ONU sur les civils"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "rus-issue-2",
+          "title": "Économie sous sanctions",
+          "summary": "Les mesures économiques européennes s’étendent à plusieurs secteurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les mesures économiques européennes s’étendent à plusieurs secteurs.",
+          "whyStrategic": "Les contraintes de financement et d’exportation affectent la croissance.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Textes de sanctions effectivement adoptés"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "rus-issue-3",
+          "title": "Inflation et taux d’intérêt",
+          "summary": "L’enquête de la Banque de Russie anticipe 7,4 % d’inflation en 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "L’enquête de la Banque de Russie anticipe 7,4 % d’inflation en 2026.",
+          "whyStrategic": "Le coût du crédit influence la consommation et l’investissement.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions de taux et inflation constatée"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "rus-opportunity-1",
+          "title": "Ajustement productif",
+          "summary": "Une amélioration de l’investissement pourrait soutenir la productivité à moyen terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        },
+        {
+          "id": "rus-opportunity-2",
+          "title": "Désinflation éventuelle",
+          "summary": "Le ralentissement de l’inflation anticipé pour les années ultérieures pourrait alléger le coût du crédit.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "rus-risk-1",
+          "title": "Renforcement des sanctions",
+          "summary": "Les sanctions européennes visent davantage les flux énergétiques, financiers et technologiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-T"
+          ]
+        },
+        {
+          "id": "rus-risk-2",
+          "title": "Poursuite de la guerre",
+          "summary": "Le conflit contre l’Ukraine absorbe des ressources et maintient des risques humains et diplomatiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-R"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "rus-swot-strengths-1",
+            "title": "Base énergétique et industrielle",
+            "summary": "Les matières premières et les capacités industrielles influent sur les recettes et les exportations.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-D"
+            ]
+          },
+          {
+            "id": "rus-swot-strengths-2",
+            "title": "Grand marché territorial",
+            "summary": "La Fédération dispose d’un vaste espace économique et de ressources naturelles.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-D"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "rus-swot-weaknesses-1",
+            "title": "Croissance modérée prévue",
+            "summary": "Le panel interrogé par la Banque de Russie anticipe 0,7 % de croissance en 2026.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-W"
+            ]
+          },
+          {
+            "id": "rus-swot-weaknesses-2",
+            "title": "Pressions monétaires",
+            "summary": "La prévision d’inflation 2026 des analystes reste supérieure à la cible de long terme.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "rus-swot-opportunities-1",
+            "title": "Ajustement productif",
+            "summary": "Une amélioration de l’investissement pourrait soutenir la productivité à moyen terme.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-W"
+            ]
+          },
+          {
+            "id": "rus-swot-opportunities-2",
+            "title": "Désinflation éventuelle",
+            "summary": "Le ralentissement de l’inflation anticipé pour les années ultérieures pourrait alléger le coût du crédit.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "rus-swot-threats-1",
+            "title": "Renforcement des sanctions",
+            "summary": "Les sanctions européennes visent davantage les flux énergétiques, financiers et technologiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-T"
+            ]
+          },
+          {
+            "id": "rus-swot-threats-2",
+            "title": "Poursuite de la guerre",
+            "summary": "Le conflit contre l’Ukraine absorbe des ressources et maintient des risques humains et diplomatiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-RUS-R"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "rus-scenario-1",
+          "title": "Désinflation graduelle",
+          "summary": "Le ralentissement anticipé de l’inflation permet un coût du crédit moins contraignant.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Anticipations inflationnistes mieux ancrées"
+          ],
+          "triggers": [
+            "Baisse constatée de l’inflation et des taux"
+          ],
+          "weakSignals": [
+            "Baisse constatée de l’inflation et des taux"
+          ],
+          "consequences": [
+            "Le ralentissement anticipé de l’inflation permet un coût du crédit moins contraignant."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "rus-scenario-2",
+          "title": "Durcissement des sanctions",
+          "summary": "De nouvelles restrictions limitent davantage les flux financiers et technologiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-T"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Mesures additionnelles adoptées par l’UE"
+          ],
+          "triggers": [
+            "Publication des règlements d’application"
+          ],
+          "weakSignals": [
+            "Publication des règlements d’application"
+          ],
+          "consequences": [
+            "De nouvelles restrictions limitent davantage les flux financiers et technologiques."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "rus-scenario-3",
+          "title": "Escalade du conflit",
+          "summary": "Les opérations et frappes aggravent les dommages civils et infrastructures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-R"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Absence de cessez-le-feu appliqué"
+          ],
+          "triggers": [
+            "Hausse vérifiée des victimes et dommages"
+          ],
+          "weakSignals": [
+            "Hausse vérifiée des victimes et dommages"
+          ],
+          "consequences": [
+            "Les opérations et frappes aggravent les dommages civils et infrastructures."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "rus-watch-1",
+          "title": "Guerre et droits humains",
+          "summary": "Suivre bilans ONU et attaques contre les infrastructures civiles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-R"
+          ]
+        },
+        {
+          "id": "rus-watch-2",
+          "title": "Sanctions et inflation",
+          "summary": "Distinguer accords politiques, règlements adoptés et effets monétaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-T"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "rus-vulnerability-1",
+          "title": "Croissance modérée prévue",
+          "summary": "Le panel interrogé par la Banque de Russie anticipe 0,7 % de croissance en 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-W"
+          ]
+        },
+        {
+          "id": "rus-vulnerability-2",
+          "title": "Renforcement des sanctions",
+          "summary": "Les sanctions européennes visent davantage les flux énergétiques, financiers et technologiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-T"
+          ]
+        },
+        {
+          "id": "rus-vulnerability-3",
+          "title": "Poursuite de la guerre",
+          "summary": "Le conflit contre l’Ukraine absorbe des ressources et maintient des risques humains et diplomatiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-R"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "rus-security-1",
+          "title": "Conséquences humaines de la guerre",
+          "summary": "L’ONU documente les atteintes aux civils dans le conflit contre l’Ukraine.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-R"
+          ]
+        },
+        {
+          "id": "rus-security-2",
+          "title": "Sanctions liées à la sécurité européenne",
+          "summary": "L’UE maintient des mesures en réaction à la guerre et aux activités hybrides.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-T"
+          ]
+        }
+      ]
+    }
+  }
+}

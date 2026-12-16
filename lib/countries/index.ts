@@ -22,6 +22,9 @@ import { BURKINA_FASO } from "./burkina-faso";
 import { BURUNDI } from "./burundi";
 import { CAMBODGE } from "./cambodge";
 import { CAMEROUN } from "./cameroun";
+import { MAURICE } from "./maurice";
+import { SEYCHELLES } from "./seychelles";
+import { COMORES } from "./comores";
 import { CAP_VERT } from "./cap-vert";
 import { CHILI } from "./chili";
 import { CHINE } from "./chine";
@@ -239,6 +242,9 @@ const COUNTRY_PROFILES: Record<string, CountryProfile> = {
   "republique-centrafricaine": REPUBLIQUE_CENTRAFRICAINE,
   "cote-d-ivoire": COTE_D_IVOIRE,
   cameroun: CAMEROUN,
+  maurice: MAURICE,
+  seychelles: SEYCHELLES,
+  comores: COMORES,
   "cap-vert": CAP_VERT,
   "republique-democratique-du-congo": REPUBLIQUE_DEMOCRATIQUE_DU_CONGO,
   "republique-du-congo": REPUBLIQUE_DU_CONGO,

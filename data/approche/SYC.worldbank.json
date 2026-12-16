@@ -1,0 +1,566 @@
+{
+  "countryCode": "SYC",
+  "fetchedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SC",
+      "apiUrl": "https://api.worldbank.org/v2/country/SYC/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SC",
+      "apiUrl": "https://api.worldbank.org/v2/country/SYC/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SC",
+      "apiUrl": "https://api.worldbank.org/v2/country/SYC/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SC",
+      "apiUrl": "https://api.worldbank.org/v2/country/SYC/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SC",
+      "apiUrl": "https://api.worldbank.org/v2/country/SYC/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=SC",
+      "apiUrl": "https://api.worldbank.org/v2/country/SYC/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=SC",
+      "apiUrl": "https://api.worldbank.org/v2/country/SYC/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "syc-demography-population-2025",
+      "countryCode": "SYC",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 122730,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Seychelles, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 91359
+        },
+        {
+          "period": "2015",
+          "value": 93419
+        },
+        {
+          "period": "2016",
+          "value": 94677
+        },
+        {
+          "period": "2017",
+          "value": 95843
+        },
+        {
+          "period": "2018",
+          "value": 96762
+        },
+        {
+          "period": "2019",
+          "value": 97625
+        },
+        {
+          "period": "2020",
+          "value": 98462
+        },
+        {
+          "period": "2021",
+          "value": 99258
+        },
+        {
+          "period": "2022",
+          "value": 119878
+        },
+        {
+          "period": "2023",
+          "value": 119773
+        },
+        {
+          "period": "2024",
+          "value": 121354
+        },
+        {
+          "period": "2025",
+          "value": 122730
+        }
+      ]
+    },
+    {
+      "id": "syc-economy-gdp_nominal_usd-2025",
+      "countryCode": "SYC",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 2387022853.48583,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Seychelles, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1387577870.08161
+        },
+        {
+          "period": "2015",
+          "value": 1432403352.12944
+        },
+        {
+          "period": "2016",
+          "value": 1568513348.14463
+        },
+        {
+          "period": "2017",
+          "value": 1675370641.01416
+        },
+        {
+          "period": "2018",
+          "value": 1784313926.76807
+        },
+        {
+          "period": "2019",
+          "value": 1868690096.73454
+        },
+        {
+          "period": "2020",
+          "value": 1382551751.56908
+        },
+        {
+          "period": "2021",
+          "value": 1487173794.80528
+        },
+        {
+          "period": "2022",
+          "value": 1999888599.25474
+        },
+        {
+          "period": "2023",
+          "value": 2171547935.38159
+        },
+        {
+          "period": "2024",
+          "value": 2228608684.29911
+        },
+        {
+          "period": "2025",
+          "value": 2387022853.48583
+        }
+      ]
+    },
+    {
+      "id": "syc-economy-gdp_per_capita_usd-2025",
+      "countryCode": "SYC",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 19449.3836346926,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Seychelles, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 15188.1902175113
+        },
+        {
+          "period": "2015",
+          "value": 15333.1051727105
+        },
+        {
+          "period": "2016",
+          "value": 16566.9946042294
+        },
+        {
+          "period": "2017",
+          "value": 17480.3651911372
+        },
+        {
+          "period": "2018",
+          "value": 18440.2340460932
+        },
+        {
+          "period": "2019",
+          "value": 19141.5118743615
+        },
+        {
+          "period": "2020",
+          "value": 14041.4754074575
+        },
+        {
+          "period": "2021",
+          "value": 14982.9111487767
+        },
+        {
+          "period": "2022",
+          "value": 16682.6990711785
+        },
+        {
+          "period": "2023",
+          "value": 18130.5297135548
+        },
+        {
+          "period": "2024",
+          "value": 18364.5259678223
+        },
+        {
+          "period": "2025",
+          "value": 19449.3836346926
+        }
+      ]
+    },
+    {
+      "id": "syc-economy-gdp_growth-2025",
+      "countryCode": "SYC",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 5.79795669973812,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Seychelles, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 4.0636918123521
+        },
+        {
+          "period": "2015",
+          "value": 8.9140088750469
+        },
+        {
+          "period": "2016",
+          "value": 12.1175272453913
+        },
+        {
+          "period": "2017",
+          "value": 6.95416218794271
+        },
+        {
+          "period": "2018",
+          "value": 4.93947272254312
+        },
+        {
+          "period": "2019",
+          "value": 5.5142920737342
+        },
+        {
+          "period": "2020",
+          "value": -11.7398608281732
+        },
+        {
+          "period": "2021",
+          "value": 0.552281631207279
+        },
+        {
+          "period": "2022",
+          "value": 9.88048366355446
+        },
+        {
+          "period": "2023",
+          "value": 5.17980996672414
+        },
+        {
+          "period": "2024",
+          "value": 3.34667429007052
+        },
+        {
+          "period": "2025",
+          "value": 5.79795669973812
+        }
+      ]
+    },
+    {
+      "id": "syc-economy-inflation_cpi-2025",
+      "countryCode": "SYC",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 0.297589655467555,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Seychelles, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1.38583454581263
+        },
+        {
+          "period": "2015",
+          "value": 4.04194410725617
+        },
+        {
+          "period": "2016",
+          "value": -1.01548191697625
+        },
+        {
+          "period": "2017",
+          "value": 2.85679575568437
+        },
+        {
+          "period": "2018",
+          "value": 3.70291839111568
+        },
+        {
+          "period": "2019",
+          "value": 1.80709400809982
+        },
+        {
+          "period": "2020",
+          "value": 1.20266463987122
+        },
+        {
+          "period": "2021",
+          "value": 9.76909936973541
+        },
+        {
+          "period": "2022",
+          "value": 2.6260363285129
+        },
+        {
+          "period": "2023",
+          "value": -1.03530088431952
+        },
+        {
+          "period": "2024",
+          "value": 0.311726050919668
+        },
+        {
+          "period": "2025",
+          "value": 0.297589655467555
+        }
+      ]
+    },
+    {
+      "id": "syc-geography-surface_area-2024",
+      "countryCode": "SYC",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 457,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Seychelles, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 460
+        },
+        {
+          "period": "2014",
+          "value": 460
+        },
+        {
+          "period": "2015",
+          "value": 460
+        },
+        {
+          "period": "2016",
+          "value": 460
+        },
+        {
+          "period": "2017",
+          "value": 460
+        },
+        {
+          "period": "2018",
+          "value": 460
+        },
+        {
+          "period": "2019",
+          "value": 460
+        },
+        {
+          "period": "2020",
+          "value": 460
+        },
+        {
+          "period": "2021",
+          "value": 460
+        },
+        {
+          "period": "2022",
+          "value": 457
+        },
+        {
+          "period": "2023",
+          "value": 457
+        },
+        {
+          "period": "2024",
+          "value": 457
+        }
+      ]
+    },
+    {
+      "id": "syc-research-rd_gdp-2016",
+      "countryCode": "SYC",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.2017,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2016",
+      "geographicScope": "Seychelles, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2016",
+          "value": 0.2017
+        }
+      ]
+    }
+  ]
+}

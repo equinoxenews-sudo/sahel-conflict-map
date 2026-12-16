@@ -1,0 +1,888 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TUN",
+  "slug": "tunisie",
+  "zoneSlug": "afrique",
+  "name": "Tunisie",
+  "officialName": "République tunisienne",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-TUN-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Tunisie : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/presentation-de-la-tunisie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-TUN-G",
+      "publisher": "Présidence du gouvernement tunisien",
+      "title": "Portail de la Présidence du Gouvernement",
+      "canonicalUrl": "https://www.pm.gov.tn/fr",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Présidence du gouvernement tunisien",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-TUN-W",
+      "publisher": "Banque mondiale",
+      "title": "Tunisie : rapport croissance et emplois du 2 décembre 2026",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/12/02/tunisia-new-report-charts-a-path-to-reignite-growth-and-create-1-2-million-more-an",
+      "publishedAt": "2026-12-02",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-TUN-T",
+      "publisher": "Banque mondiale",
+      "title": "Tunisie : sécurité hydrique et résilience",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/09/22/world-bank-stronger-water-management-could-unlock-growth-protect-jobs",
+      "publishedAt": "2026-09-22",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-TUN-R",
+      "publisher": "HCR/OIM",
+      "title": "Vue d’ensemble des mouvements en Méditerranée centrale 2025",
+      "canonicalUrl": "https://data.unhcr.org/en/documents/details/124566",
+      "publishedAt": "2026-10-19",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "HCR/OIM",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "tun-obs-1",
+      "countryCode": "TUN",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Tunis",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tunisie",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tun-obs-2",
+      "countryCode": "TUN",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dinar tunisien (TND)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tunisie",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tun-obs-3",
+      "countryCode": "TUN",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Arabe (langue officielle)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tunisie",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tun-obs-4",
+      "countryCode": "TUN",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tunisie",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tun-obs-5",
+      "countryCode": "TUN",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Kaïs Saïed",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tunisie",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tun-obs-6",
+      "countryCode": "TUN",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Sarra Zaafrani Zenzri",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tunisie",
+      "methodology": "Fonction gouvernementale et titulaire, d’après la source institutionnelle datée.",
+      "sourceIds": [
+        "S-L01-TUN-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tun-obs-7",
+      "countryCode": "TUN",
+      "key": "economy.debt_ratio_2025_wb",
+      "label": "Dette publique en 2025",
+      "value": 82.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2025",
+      "geographicScope": "Tunisie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "tun-obs-8",
+      "countryCode": "TUN",
+      "key": "labour.unemployment_report_2026_wb",
+      "label": "Taux de chômage cité dans le rapport 2026",
+      "value": 15,
+      "unit": "%",
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tunisie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "tun-obs-9",
+      "countryCode": "TUN",
+      "key": "economy.investment_2024_wb",
+      "label": "Investissement en 2024",
+      "value": 13,
+      "unit": "% du PIB",
+      "referencePeriod": "2024",
+      "geographicScope": "Tunisie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "investissement"
+    },
+    {
+      "id": "tun-obs-10",
+      "countryCode": "TUN",
+      "key": "development.water_risk_2050_wb",
+      "label": "Impact potentiel de la rareté de l’eau sur le PIB à l’horizon 2050",
+      "value": "Jusqu’à -6,4 % du PIB en 2050, projection conditionnelle de la Banque mondiale",
+      "unit": null,
+      "referencePeriod": "2050",
+      "geographicScope": "Tunisie",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "sourceIds": [
+        "S-L01-TUN-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "tun-obs-11",
+      "countryCode": "TUN",
+      "key": "economy.port_rades_container_delay_report2026",
+      "label": "Délai moyen de transit des conteneurs au port de Radès cité dans le rapport",
+      "value": 18.5,
+      "unit": "jours",
+      "referencePeriod": "rapport 2026",
+      "geographicScope": "Tunisie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "ports"
+    },
+    {
+      "id": "tun-obs-12",
+      "countryCode": "TUN",
+      "key": "economy.female_labour_participation_report2026",
+      "label": "Participation féminine au marché du travail citée par le rapport",
+      "value": 27,
+      "unit": "%",
+      "referencePeriod": "rapport 2026",
+      "geographicScope": "Tunisie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "tun-obs-13",
+      "countryCode": "TUN",
+      "key": "economy.gdp_debt_service_ratio_report2026",
+      "label": "Service de la dette rapporté au PIB dans le rapport",
+      "value": 14,
+      "unit": "% du PIB",
+      "referencePeriod": "rapport 2026",
+      "geographicScope": "Tunisie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "tun-claim-1",
+      "countryCode": "TUN",
+      "statement": "Régime politique — République ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "tun-claim-2",
+      "countryCode": "TUN",
+      "statement": "Chef de l’État — Kaïs Saïed ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "tun-claim-3",
+      "countryCode": "TUN",
+      "statement": "Chef du gouvernement — Sarra Zaafrani Zenzri ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-TUN-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "tun-claim-4",
+      "countryCode": "TUN",
+      "statement": "Dette publique en 2025 — 82,2 % du PIB ; période 2025.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "tun-claim-5",
+      "countryCode": "TUN",
+      "statement": "Taux de chômage cité dans le rapport 2026 — 15 % ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-TUN-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "tun-rel-1",
+      "countryCode": "TUN",
+      "targetCode": "LBY",
+      "targetIso2": "LY",
+      "targetName": "Libye",
+      "relationType": "cooperation",
+      "title": "Migrations et échanges transfrontaliers",
+      "topics": [],
+      "summary": "La route de la Méditerranée centrale relie les problématiques migratoires libyennes et tunisiennes.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-TUN-R"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "tun-rel-2",
+      "countryCode": "TUN",
+      "targetCode": "DZA",
+      "targetIso2": "DZ",
+      "targetName": "Algérie",
+      "relationType": "cooperation",
+      "title": "Voisinage et échanges",
+      "topics": [],
+      "summary": "Les deux pays partagent une frontière terrestre et des coopérations régionales.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-TUN-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "tun-strength-1",
+          "title": "Activités industrielles diversifiées",
+          "summary": "La complexité productive et les services exportables offrent une base de développement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        },
+        {
+          "id": "tun-strength-2",
+          "title": "Potentiel solaire",
+          "summary": "La Banque mondiale identifie un gisement solaire important.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "tun-challenge-1",
+          "title": "Dette élevée",
+          "summary": "Le poids de la dette publique contraint l’investissement public.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        },
+        {
+          "id": "tun-challenge-2",
+          "title": "Sous-emploi des jeunes",
+          "summary": "Le marché du travail reste marqué par un chômage élevé chez les jeunes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tun-timeline-1",
+          "title": "Rapport sur la rareté de l’eau",
+          "summary": "La Banque mondiale publie une évaluation des risques hydriques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ],
+          "date": "2026-09-22"
+        },
+        {
+          "id": "tun-timeline-2",
+          "title": "Rapport sur la croissance et l’emploi",
+          "summary": "La Banque mondiale présente ses recommandations sur emploi, investissements et logistique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ],
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "tun-sector-1",
+          "title": "Industrie manufacturière",
+          "summary": "La base productive contribue à la complexité économique du pays.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        },
+        {
+          "id": "tun-sector-2",
+          "title": "Services et technologies",
+          "summary": "Des obstacles réglementaires affectent des activités de services commercialisables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        },
+        {
+          "id": "tun-sector-3",
+          "title": "Logistique portuaire",
+          "summary": "La Banque mondiale cite les délais de transit au port de Radès.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "tun-resource-1",
+          "title": "Réseaux énergétiques renouvelables",
+          "summary": "La transition énergétique pourrait réduire l’exposition aux importations de combustibles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "tun-issue-1",
+          "title": "Financement et dette",
+          "summary": "La Banque mondiale situe la dette publique à 82,2 % du PIB en 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La Banque mondiale situe la dette publique à 82,2 % du PIB en 2025.",
+          "whyStrategic": "La dette restreint la capacité de financer des réformes et des infrastructures.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Charge annuelle du service de la dette"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "tun-issue-2",
+          "title": "Eau et agriculture",
+          "summary": "Les ressources hydriques deviennent plus contraignantes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les ressources hydriques deviennent plus contraignantes.",
+          "whyStrategic": "La résilience des exploitations et des réseaux urbains en dépend.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Disponibilité annuelle de l’eau et rendements"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "tun-issue-3",
+          "title": "Insertion professionnelle",
+          "summary": "Les écarts de participation et le chômage pèsent sur la croissance potentielle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les écarts de participation et le chômage pèsent sur la croissance potentielle.",
+          "whyStrategic": "La réforme de l’emploi et des compétences conditionne une croissance plus inclusive.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Emploi des jeunes et participation féminine"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "tun-opportunity-1",
+          "title": "Réseaux énergétiques renouvelables",
+          "summary": "La transition énergétique pourrait réduire l’exposition aux importations de combustibles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        },
+        {
+          "id": "tun-opportunity-2",
+          "title": "Efficience hydraulique",
+          "summary": "Les projets de distribution et d’irrigation peuvent soutenir l’agriculture.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "tun-risk-1",
+          "title": "Stress hydrique",
+          "summary": "La tension croissante sur les ressources en eau pourrait affecter les revenus et l’emploi.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ]
+        },
+        {
+          "id": "tun-risk-2",
+          "title": "Service de la dette",
+          "summary": "Une hausse du coût du financement réduirait les marges budgétaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "tun-swot-strengths-1",
+            "title": "Activités industrielles diversifiées",
+            "summary": "La complexité productive et les services exportables offrent une base de développement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-W"
+            ]
+          },
+          {
+            "id": "tun-swot-strengths-2",
+            "title": "Potentiel solaire",
+            "summary": "La Banque mondiale identifie un gisement solaire important.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "tun-swot-weaknesses-1",
+            "title": "Dette élevée",
+            "summary": "Le poids de la dette publique contraint l’investissement public.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-W"
+            ]
+          },
+          {
+            "id": "tun-swot-weaknesses-2",
+            "title": "Sous-emploi des jeunes",
+            "summary": "Le marché du travail reste marqué par un chômage élevé chez les jeunes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "tun-swot-opportunities-1",
+            "title": "Réseaux énergétiques renouvelables",
+            "summary": "La transition énergétique pourrait réduire l’exposition aux importations de combustibles.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-W"
+            ]
+          },
+          {
+            "id": "tun-swot-opportunities-2",
+            "title": "Efficience hydraulique",
+            "summary": "Les projets de distribution et d’irrigation peuvent soutenir l’agriculture.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-T"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "tun-swot-threats-1",
+            "title": "Stress hydrique",
+            "summary": "La tension croissante sur les ressources en eau pourrait affecter les revenus et l’emploi.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-T"
+            ]
+          },
+          {
+            "id": "tun-swot-threats-2",
+            "title": "Service de la dette",
+            "summary": "Une hausse du coût du financement réduirait les marges budgétaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-TUN-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "tun-scenario-1",
+          "title": "Redéploiement de l’investissement",
+          "summary": "Des réformes du marché du travail et des services stimulent l’emploi productif.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Réduction durable des blocages réglementaires"
+          ],
+          "triggers": [
+            "Hausse des créations nettes d’emplois"
+          ],
+          "weakSignals": [
+            "Hausse des créations nettes d’emplois"
+          ],
+          "consequences": [
+            "Des réformes du marché du travail et des services stimulent l’emploi productif."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "tun-scenario-2",
+          "title": "Renchérissement énergétique",
+          "summary": "La hausse du coût des importations creuse les déséquilibres extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Dépendance persistante aux combustibles importés"
+          ],
+          "triggers": [
+            "Dégradation de la facture énergétique"
+          ],
+          "weakSignals": [
+            "Dégradation de la facture énergétique"
+          ],
+          "consequences": [
+            "La hausse du coût des importations creuse les déséquilibres extérieurs."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "tun-scenario-3",
+          "title": "Sécheresse et tension sociale",
+          "summary": "Des pénuries d’eau répétées accroissent les coûts pour les ménages et producteurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Stress hydrique persistant"
+          ],
+          "triggers": [
+            "Restrictions d’eau et baisse des rendements agricoles"
+          ],
+          "weakSignals": [
+            "Restrictions d’eau et baisse des rendements agricoles"
+          ],
+          "consequences": [
+            "Des pénuries d’eau répétées accroissent les coûts pour les ménages et producteurs."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "tun-watch-1",
+          "title": "Finances publiques",
+          "summary": "Suivre financement, dette et prélèvements obligatoires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        },
+        {
+          "id": "tun-watch-2",
+          "title": "Disponibilité de l’eau",
+          "summary": "Suivre réservoirs, volumes distribués et effets sur l’agriculture.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "tun-vulnerability-1",
+          "title": "Dette élevée",
+          "summary": "Le poids de la dette publique contraint l’investissement public.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        },
+        {
+          "id": "tun-vulnerability-2",
+          "title": "Stress hydrique",
+          "summary": "La tension croissante sur les ressources en eau pourrait affecter les revenus et l’emploi.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ]
+        },
+        {
+          "id": "tun-vulnerability-3",
+          "title": "Service de la dette",
+          "summary": "Une hausse du coût du financement réduirait les marges budgétaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-W"
+          ]
+        }
+      ]
+    }
+  }
+}

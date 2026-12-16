@@ -1,0 +1,696 @@
+{
+  "countryCode": "RUS",
+  "fetchedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=RU",
+      "apiUrl": "https://api.worldbank.org/v2/country/RUS/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "rus-demography-population-2025",
+      "countryCode": "RUS",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 143513328,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 144237223
+        },
+        {
+          "period": "2015",
+          "value": 144640716
+        },
+        {
+          "period": "2016",
+          "value": 145015460
+        },
+        {
+          "period": "2017",
+          "value": 145293260
+        },
+        {
+          "period": "2018",
+          "value": 145398106
+        },
+        {
+          "period": "2019",
+          "value": 145453291
+        },
+        {
+          "period": "2020",
+          "value": 145245148
+        },
+        {
+          "period": "2021",
+          "value": 144746762
+        },
+        {
+          "period": "2022",
+          "value": 144236933
+        },
+        {
+          "period": "2023",
+          "value": 143826130
+        },
+        {
+          "period": "2024",
+          "value": 143669648
+        },
+        {
+          "period": "2025",
+          "value": 143513328
+        }
+      ]
+    },
+    {
+      "id": "rus-economy-gdp_nominal_usd-2025",
+      "countryCode": "RUS",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 2561310169358.74,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 2059241589895.01
+        },
+        {
+          "period": "2015",
+          "value": 1363482182197.71
+        },
+        {
+          "period": "2016",
+          "value": 1276786350881.14
+        },
+        {
+          "period": "2017",
+          "value": 1574199360089
+        },
+        {
+          "period": "2018",
+          "value": 1657328773461.31
+        },
+        {
+          "period": "2019",
+          "value": 1693115002708.32
+        },
+        {
+          "period": "2020",
+          "value": 1493075894362.14
+        },
+        {
+          "period": "2021",
+          "value": 1829186719575.1
+        },
+        {
+          "period": "2022",
+          "value": 2292495097681.47
+        },
+        {
+          "period": "2023",
+          "value": 2046284838151.09
+        },
+        {
+          "period": "2024",
+          "value": 2186462268813.08
+        },
+        {
+          "period": "2025",
+          "value": 2561310169358.74
+        }
+      ]
+    },
+    {
+      "id": "rus-economy-gdp_per_capita_usd-2025",
+      "countryCode": "RUS",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 17546.609375,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 14055.47265625
+        },
+        {
+          "period": "2015",
+          "value": 9277.7138671875
+        },
+        {
+          "period": "2016",
+          "value": 8663.158203125
+        },
+        {
+          "period": "2017",
+          "value": 10658.9130859375
+        },
+        {
+          "period": "2018",
+          "value": 11211.8876953125
+        },
+        {
+          "period": "2019",
+          "value": 11447.701171875
+        },
+        {
+          "period": "2020",
+          "value": 10108.3271484375
+        },
+        {
+          "period": "2021",
+          "value": 12425.029296875
+        },
+        {
+          "period": "2022",
+          "value": 15625.6328125
+        },
+        {
+          "period": "2023",
+          "value": 13986.9951171875
+        },
+        {
+          "period": "2024",
+          "value": 14961.8974609375
+        },
+        {
+          "period": "2025",
+          "value": 17546.609375
+        }
+      ]
+    },
+    {
+      "id": "rus-economy-gdp_growth-2025",
+      "countryCode": "RUS",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 1.00117656925738,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 0.736267221403651
+        },
+        {
+          "period": "2015",
+          "value": -1.9727192264298
+        },
+        {
+          "period": "2016",
+          "value": 0.193671130698817
+        },
+        {
+          "period": "2017",
+          "value": 1.82670527549192
+        },
+        {
+          "period": "2018",
+          "value": 2.80634082046656
+        },
+        {
+          "period": "2019",
+          "value": 2.19807571381982
+        },
+        {
+          "period": "2020",
+          "value": -2.65365449695453
+        },
+        {
+          "period": "2021",
+          "value": 5.866491772979
+        },
+        {
+          "period": "2022",
+          "value": -1.43537063467896
+        },
+        {
+          "period": "2023",
+          "value": 4.06661395813023
+        },
+        {
+          "period": "2024",
+          "value": 4.92167966203073
+        },
+        {
+          "period": "2025",
+          "value": 1.00117656925738
+        }
+      ]
+    },
+    {
+      "id": "rus-economy-inflation_cpi-2025",
+      "countryCode": "RUS",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 8.71986939402666,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 7.82016970013844
+        },
+        {
+          "period": "2015",
+          "value": 15.5343959935701
+        },
+        {
+          "period": "2016",
+          "value": 7.04243725413707
+        },
+        {
+          "period": "2017",
+          "value": 3.68333072334495
+        },
+        {
+          "period": "2018",
+          "value": 2.8783138261498
+        },
+        {
+          "period": "2019",
+          "value": 4.47202631837903
+        },
+        {
+          "period": "2020",
+          "value": 3.38219796948067
+        },
+        {
+          "period": "2021",
+          "value": 6.69445891957612
+        },
+        {
+          "period": "2022",
+          "value": 13.7436797398231
+        },
+        {
+          "period": "2023",
+          "value": 5.86571931748967
+        },
+        {
+          "period": "2024",
+          "value": 8.43486410496723
+        },
+        {
+          "period": "2025",
+          "value": 8.71986939402666
+        }
+      ]
+    },
+    {
+      "id": "rus-labour-unemployment_ilo-2025",
+      "countryCode": "RUS",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 2.133,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 5.212
+        },
+        {
+          "period": "2015",
+          "value": 5.615
+        },
+        {
+          "period": "2016",
+          "value": 5.591
+        },
+        {
+          "period": "2017",
+          "value": 5.238
+        },
+        {
+          "period": "2018",
+          "value": 4.871
+        },
+        {
+          "period": "2019",
+          "value": 4.513
+        },
+        {
+          "period": "2020",
+          "value": 5.62
+        },
+        {
+          "period": "2021",
+          "value": 4.749
+        },
+        {
+          "period": "2022",
+          "value": 3.867
+        },
+        {
+          "period": "2023",
+          "value": 3.076
+        },
+        {
+          "period": "2024",
+          "value": 2.43
+        },
+        {
+          "period": "2025",
+          "value": 2.133
+        }
+      ]
+    },
+    {
+      "id": "rus-geography-surface_area-2024",
+      "countryCode": "RUS",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 17125190,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 17098250
+        },
+        {
+          "period": "2014",
+          "value": 17098250
+        },
+        {
+          "period": "2015",
+          "value": 17098250
+        },
+        {
+          "period": "2016",
+          "value": 17098250
+        },
+        {
+          "period": "2017",
+          "value": 17098250
+        },
+        {
+          "period": "2018",
+          "value": 17098250
+        },
+        {
+          "period": "2019",
+          "value": 17098250
+        },
+        {
+          "period": "2020",
+          "value": 17125190
+        },
+        {
+          "period": "2021",
+          "value": 17125190
+        },
+        {
+          "period": "2022",
+          "value": 17125190
+        },
+        {
+          "period": "2023",
+          "value": 17125190
+        },
+        {
+          "period": "2024",
+          "value": 17125190
+        }
+      ]
+    },
+    {
+      "id": "rus-research-rd_gdp-2024",
+      "countryCode": "RUS",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.93706,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Russian Federation, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 1.02732
+        },
+        {
+          "period": "2014",
+          "value": 1.07241
+        },
+        {
+          "period": "2015",
+          "value": 1.10085
+        },
+        {
+          "period": "2016",
+          "value": 1.10238
+        },
+        {
+          "period": "2017",
+          "value": 1.10967
+        },
+        {
+          "period": "2018",
+          "value": 0.99001
+        },
+        {
+          "period": "2019",
+          "value": 1.03531
+        },
+        {
+          "period": "2020",
+          "value": 1.09099
+        },
+        {
+          "period": "2021",
+          "value": 0.96602
+        },
+        {
+          "period": "2022",
+          "value": 0.91494
+        },
+        {
+          "period": "2023",
+          "value": 0.93518
+        },
+        {
+          "period": "2024",
+          "value": 0.93706
+        }
+      ]
+    }
+  ]
+}

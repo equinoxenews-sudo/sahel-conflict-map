@@ -1,0 +1,696 @@
+{
+  "countryCode": "TUN",
+  "fetchedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=TN",
+      "apiUrl": "https://api.worldbank.org/v2/country/TUN/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-16",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "tun-demography-population-2025",
+      "countryCode": "TUN",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 12348573,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 11274288
+        },
+        {
+          "period": "2015",
+          "value": 11402264
+        },
+        {
+          "period": "2016",
+          "value": 11528674
+        },
+        {
+          "period": "2017",
+          "value": 11650498
+        },
+        {
+          "period": "2018",
+          "value": 11765514
+        },
+        {
+          "period": "2019",
+          "value": 11875081
+        },
+        {
+          "period": "2020",
+          "value": 11974057
+        },
+        {
+          "period": "2021",
+          "value": 12048622
+        },
+        {
+          "period": "2022",
+          "value": 12119334
+        },
+        {
+          "period": "2023",
+          "value": 12200431
+        },
+        {
+          "period": "2024",
+          "value": 12277109
+        },
+        {
+          "period": "2025",
+          "value": 12348573
+        }
+      ]
+    },
+    {
+      "id": "tun-economy-gdp_nominal_usd-2025",
+      "countryCode": "TUN",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 57502836548.0878,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 50271812920.612
+        },
+        {
+          "period": "2015",
+          "value": 45779494041.9295
+        },
+        {
+          "period": "2016",
+          "value": 44360072680.4476
+        },
+        {
+          "period": "2017",
+          "value": 42163530590.9462
+        },
+        {
+          "period": "2018",
+          "value": 42686504459.801
+        },
+        {
+          "period": "2019",
+          "value": 41905642418.825
+        },
+        {
+          "period": "2020",
+          "value": 42491780918.361
+        },
+        {
+          "period": "2021",
+          "value": 47073234359.1819
+        },
+        {
+          "period": "2022",
+          "value": 44929920092.7955
+        },
+        {
+          "period": "2023",
+          "value": 48205328303.3398
+        },
+        {
+          "period": "2024",
+          "value": 51412122479.8468
+        },
+        {
+          "period": "2025",
+          "value": 57502836548.0878
+        }
+      ]
+    },
+    {
+      "id": "tun-economy-gdp_per_capita_usd-2025",
+      "countryCode": "TUN",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 4656.63818386852,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 4458.97895464547
+        },
+        {
+          "period": "2015",
+          "value": 4014.94773686432
+        },
+        {
+          "period": "2016",
+          "value": 3847.80354448809
+        },
+        {
+          "period": "2017",
+          "value": 3619.03247319953
+        },
+        {
+          "period": "2018",
+          "value": 3628.10366464236
+        },
+        {
+          "period": "2019",
+          "value": 3528.87213306798
+        },
+        {
+          "period": "2020",
+          "value": 3548.65363663803
+        },
+        {
+          "period": "2021",
+          "value": 3906.93926319391
+        },
+        {
+          "period": "2022",
+          "value": 3707.29283414381
+        },
+        {
+          "period": "2023",
+          "value": 3951.11683376921
+        },
+        {
+          "period": "2024",
+          "value": 4187.64079392362
+        },
+        {
+          "period": "2025",
+          "value": 4656.63818386852
+        }
+      ]
+    },
+    {
+      "id": "tun-economy-gdp_growth-2025",
+      "countryCode": "TUN",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 2.49311010666248,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3.09032803070775
+        },
+        {
+          "period": "2015",
+          "value": 0.967834205635981
+        },
+        {
+          "period": "2016",
+          "value": 1.117231963992
+        },
+        {
+          "period": "2017",
+          "value": 2.25261437620587
+        },
+        {
+          "period": "2018",
+          "value": 2.60696965356362
+        },
+        {
+          "period": "2019",
+          "value": 1.55009304966742
+        },
+        {
+          "period": "2020",
+          "value": -8.97512622934723
+        },
+        {
+          "period": "2021",
+          "value": 4.73603648206102
+        },
+        {
+          "period": "2022",
+          "value": 2.75228761004381
+        },
+        {
+          "period": "2023",
+          "value": 0.184015548469745
+        },
+        {
+          "period": "2024",
+          "value": 1.61444564976986
+        },
+        {
+          "period": "2025",
+          "value": 2.49311010666248
+        }
+      ]
+    },
+    {
+      "id": "tun-economy-inflation_cpi-2025",
+      "countryCode": "TUN",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 5.15100197572676,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 4.6255509953403
+        },
+        {
+          "period": "2015",
+          "value": 4.437371273215
+        },
+        {
+          "period": "2016",
+          "value": 3.6293993738438
+        },
+        {
+          "period": "2017",
+          "value": 5.30884839565844
+        },
+        {
+          "period": "2018",
+          "value": 7.30759176031651
+        },
+        {
+          "period": "2019",
+          "value": 6.72007532863799
+        },
+        {
+          "period": "2020",
+          "value": 5.63415115897624
+        },
+        {
+          "period": "2021",
+          "value": 5.706350208307
+        },
+        {
+          "period": "2022",
+          "value": 8.30646124447623
+        },
+        {
+          "period": "2023",
+          "value": 9.32899597507865
+        },
+        {
+          "period": "2024",
+          "value": 7.20661657168793
+        },
+        {
+          "period": "2025",
+          "value": 5.15100197572676
+        }
+      ]
+    },
+    {
+      "id": "tun-labour-unemployment_ilo-2025",
+      "countryCode": "TUN",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 15.108,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 14.259
+        },
+        {
+          "period": "2015",
+          "value": 15.159
+        },
+        {
+          "period": "2016",
+          "value": 15.557
+        },
+        {
+          "period": "2017",
+          "value": 15.33
+        },
+        {
+          "period": "2018",
+          "value": 15.459
+        },
+        {
+          "period": "2019",
+          "value": 17.153
+        },
+        {
+          "period": "2020",
+          "value": 17.651
+        },
+        {
+          "period": "2021",
+          "value": 16.632
+        },
+        {
+          "period": "2022",
+          "value": 15.3
+        },
+        {
+          "period": "2023",
+          "value": 15.106
+        },
+        {
+          "period": "2024",
+          "value": 15.341
+        },
+        {
+          "period": "2025",
+          "value": 15.108
+        }
+      ]
+    },
+    {
+      "id": "tun-geography-surface_area-2024",
+      "countryCode": "TUN",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 163610,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 163610
+        },
+        {
+          "period": "2014",
+          "value": 163610
+        },
+        {
+          "period": "2015",
+          "value": 163610
+        },
+        {
+          "period": "2016",
+          "value": 163610
+        },
+        {
+          "period": "2017",
+          "value": 163610
+        },
+        {
+          "period": "2018",
+          "value": 163610
+        },
+        {
+          "period": "2019",
+          "value": 163610
+        },
+        {
+          "period": "2020",
+          "value": 163610
+        },
+        {
+          "period": "2021",
+          "value": 163610
+        },
+        {
+          "period": "2022",
+          "value": 163610
+        },
+        {
+          "period": "2023",
+          "value": 163610
+        },
+        {
+          "period": "2024",
+          "value": 163610
+        }
+      ]
+    },
+    {
+      "id": "tun-research-rd_gdp-2019",
+      "countryCode": "TUN",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.74658,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2019",
+      "geographicScope": "Tunisia, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2008",
+          "value": 0.63933
+        },
+        {
+          "period": "2009",
+          "value": 0.70644
+        },
+        {
+          "period": "2010",
+          "value": 0.65806
+        },
+        {
+          "period": "2011",
+          "value": 0.67458
+        },
+        {
+          "period": "2012",
+          "value": 0.64937
+        },
+        {
+          "period": "2013",
+          "value": 0.637
+        },
+        {
+          "period": "2014",
+          "value": 0.61988
+        },
+        {
+          "period": "2015",
+          "value": 0.59413
+        },
+        {
+          "period": "2016",
+          "value": 0.56539
+        },
+        {
+          "period": "2017",
+          "value": 0.69953
+        },
+        {
+          "period": "2018",
+          "value": 0.71645
+        },
+        {
+          "period": "2019",
+          "value": 0.74658
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "EGY",
+  "slug": "egypte",
+  "zoneSlug": "moyen-orient",
+  "name": "Égypte",
+  "officialName": "République arabe d’Égypte",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-EGY-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Égypte : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/egypte/presentation-de-l-egypte",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-EGY-G",
+      "publisher": "Présidence égyptienne",
+      "title": "Réunion du président al-Sissi et du Premier ministre du 6 décembre 2026",
+      "canonicalUrl": "https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news06122026-1/",
+      "publishedAt": "2026-12-06",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence égyptienne",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-EGY-W",
+      "publisher": "Banque mondiale",
+      "title": "Égypte : situation macroéconomique 2025/26",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/egypt",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-EGY-T",
+      "publisher": "Banque mondiale",
+      "title": "Egypt Country Economic Memorandum : Policies for Growth and Jobs",
+      "canonicalUrl": "https://www.worldbank.org/en/country/egypt/publication/egypt-country-economic-memorandum-june-2026-policies-for-growth-and-jobs",
+      "publishedAt": "2026-06-01",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "egy-obs-1",
+      "countryCode": "EGY",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Le Caire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Égypte",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "egy-obs-2",
+      "countryCode": "EGY",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Livre égyptienne (EGP)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Égypte",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "egy-obs-3",
+      "countryCode": "EGY",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Arabe (langue officielle)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Égypte",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "egy-obs-4",
+      "countryCode": "EGY",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Égypte",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "egy-obs-5",
+      "countryCode": "EGY",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Abdel Fattah al-Sissi",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Égypte",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "egy-obs-6",
+      "countryCode": "EGY",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Moustafa Madbouly",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Égypte",
+      "methodology": "Fonction gouvernementale et titulaire, d’après la source institutionnelle datée.",
+      "sourceIds": [
+        "S-L01-EGY-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "egy-obs-7",
+      "countryCode": "EGY",
+      "key": "economy.gdp_growth_fy2025_26_wb",
+      "label": "Croissance réelle du PIB, exercice 2025/26",
+      "value": 5.1,
+      "unit": "%",
+      "referencePeriod": "FY2025/26",
+      "geographicScope": "Égypte",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "egy-obs-8",
+      "countryCode": "EGY",
+      "key": "economy.average_inflation_fy2025_26_wb",
+      "label": "Inflation moyenne, exercice 2025/26",
+      "value": 13.3,
+      "unit": "%",
+      "referencePeriod": "FY2025/26",
+      "geographicScope": "Égypte",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "egy-obs-9",
+      "countryCode": "EGY",
+      "key": "economy.public_debt_fy2025_wb",
+      "label": "Dette publique, exercice 2025",
+      "value": 82.5,
+      "unit": "% du PIB",
+      "referencePeriod": "FY2025",
+      "geographicScope": "Égypte",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "egy-obs-10",
+      "countryCode": "EGY",
+      "key": "economy.reserves_june2026_wb",
+      "label": "Réserves et autres avoirs officiels en devises (juin 2026)",
+      "value": 67.4,
+      "unit": "milliards USD",
+      "referencePeriod": "2026-06",
+      "geographicScope": "Égypte",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "egy-obs-11",
+      "countryCode": "EGY",
+      "key": "geography.suez_maritime_corridor",
+      "label": "Rôle du canal de Suez",
+      "value": "Corridor entre mer Rouge et Méditerranée",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Égypte",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "ports"
+    },
+    {
+      "id": "egy-obs-12",
+      "countryCode": "EGY",
+      "key": "economy.gdp_growth_projection_fy2026_27_wb",
+      "label": "Croissance prévue pour l’exercice 2026/27",
+      "value": 4.3,
+      "unit": "%",
+      "referencePeriod": "FY2026/27",
+      "geographicScope": "Égypte",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "projections"
+    },
+    {
+      "id": "egy-obs-13",
+      "countryCode": "EGY",
+      "key": "development.employment_rate_fy2025_26_wb",
+      "label": "Taux d’emploi pendant l’exercice 2025/26",
+      "value": 44.7,
+      "unit": "%",
+      "referencePeriod": "FY2025/26",
+      "geographicScope": "Égypte",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    }
+  ],
+  "claims": [
+    {
+      "id": "egy-claim-1",
+      "countryCode": "EGY",
+      "statement": "Régime politique — République présidentielle ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "egy-claim-2",
+      "countryCode": "EGY",
+      "statement": "Chef de l’État — Abdel Fattah al-Sissi ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "egy-claim-3",
+      "countryCode": "EGY",
+      "statement": "Chef du gouvernement — Moustafa Madbouly ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-EGY-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "egy-claim-4",
+      "countryCode": "EGY",
+      "statement": "Croissance réelle du PIB, exercice 2025/26 — 5,1 % ; période FY2025/26.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "egy-claim-5",
+      "countryCode": "EGY",
+      "statement": "Inflation moyenne, exercice 2025/26 — 13,3 % ; période FY2025/26.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-EGY-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "egy-rel-1",
+      "countryCode": "EGY",
+      "targetCode": "SDN",
+      "targetIso2": "SD",
+      "targetName": "Soudan",
+      "relationType": "cooperation",
+      "title": "Sécurité du voisinage soudanais",
+      "topics": [],
+      "summary": "Le conflit soudanais affecte les enjeux humanitaires et sécuritaires de l’Égypte.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "egy-rel-2",
+      "countryCode": "EGY",
+      "targetCode": "ETH",
+      "targetIso2": "ET",
+      "targetName": "Éthiopie",
+      "relationType": "tension",
+      "title": "Ressources du bassin du Nil",
+      "topics": [],
+      "summary": "Le partage des eaux et les barrages en amont restent des dossiers diplomatiques structurants.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-EGY-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "egy-strength-1",
+          "title": "Canal de Suez",
+          "summary": "L’axe maritime relie la Méditerranée et la mer Rouge.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-strength-2",
+          "title": "Marché intérieur et industrie",
+          "summary": "La consommation et l’industrie non pétrolière ont soutenu l’exercice 2025/26.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "egy-challenge-1",
+          "title": "Dette encore élevée",
+          "summary": "Le niveau de dette et les besoins de financement restent importants.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-challenge-2",
+          "title": "Faible participation à l’emploi",
+          "summary": "Les taux d’emploi et de participation demeurent en deçà de nombreux comparateurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "egy-timeline-1",
+          "title": "Réunion économique présidentielle",
+          "summary": "Le président reçoit le Premier ministre et plusieurs responsables économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-G"
+          ],
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "egy-sector-1",
+          "title": "Canal et logistique",
+          "summary": "Les recettes de transit restent sous les niveaux antérieurs aux tensions régionales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-sector-2",
+          "title": "Industrie non pétrolière",
+          "summary": "Le secteur manufacturier a soutenu la croissance de 2025/26.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-sector-3",
+          "title": "Services numériques",
+          "summary": "Les TIC constituent un moteur récent d’activité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "egy-resource-1",
+          "title": "Services numériques",
+          "summary": "Les activités de TIC ont contribué à la croissance de l’exercice 2025/26.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "egy-issue-1",
+          "title": "Financement externe",
+          "summary": "Les réserves ont progressé mais les besoins de financement demeurent élevés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les réserves ont progressé mais les besoins de financement demeurent élevés.",
+          "whyStrategic": "La liquidité en devises et la dette conditionnent les investissements.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Réserves de change et profil des échéances"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "egy-issue-2",
+          "title": "Canal de Suez",
+          "summary": "L’exercice 2025/26 montre une reprise partielle du transit.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "L’exercice 2025/26 montre une reprise partielle du transit.",
+          "whyStrategic": "La navigation en mer Rouge influe sur les recettes publiques et de services.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Recettes et passages mensuels du canal"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "egy-issue-3",
+          "title": "Emploi et inflation",
+          "summary": "La croissance ne résout pas entièrement la faiblesse de l’emploi et les tensions sur les prix.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La croissance ne résout pas entièrement la faiblesse de l’emploi et les tensions sur les prix.",
+          "whyStrategic": "Le revenu réel conditionne la stabilité sociale et la consommation.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Inflation alimentaire et taux d’emploi"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "egy-opportunity-1",
+          "title": "Services numériques",
+          "summary": "Les activités de TIC ont contribué à la croissance de l’exercice 2025/26.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-opportunity-2",
+          "title": "Retour des transits à Suez",
+          "summary": "Une meilleure sécurité régionale favoriserait les recettes du canal.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "egy-risk-1",
+          "title": "Perturbation du trafic de Suez",
+          "summary": "Les conflits régionaux réduisent la fréquentation de la route maritime.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-risk-2",
+          "title": "Inflation et financement",
+          "summary": "La hausse des prix et les besoins extérieurs peuvent restreindre le pouvoir d’achat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "egy-swot-strengths-1",
+            "title": "Canal de Suez",
+            "summary": "L’axe maritime relie la Méditerranée et la mer Rouge.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          },
+          {
+            "id": "egy-swot-strengths-2",
+            "title": "Marché intérieur et industrie",
+            "summary": "La consommation et l’industrie non pétrolière ont soutenu l’exercice 2025/26.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "egy-swot-weaknesses-1",
+            "title": "Dette encore élevée",
+            "summary": "Le niveau de dette et les besoins de financement restent importants.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          },
+          {
+            "id": "egy-swot-weaknesses-2",
+            "title": "Faible participation à l’emploi",
+            "summary": "Les taux d’emploi et de participation demeurent en deçà de nombreux comparateurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "egy-swot-opportunities-1",
+            "title": "Services numériques",
+            "summary": "Les activités de TIC ont contribué à la croissance de l’exercice 2025/26.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          },
+          {
+            "id": "egy-swot-opportunities-2",
+            "title": "Retour des transits à Suez",
+            "summary": "Une meilleure sécurité régionale favoriserait les recettes du canal.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "egy-swot-threats-1",
+            "title": "Perturbation du trafic de Suez",
+            "summary": "Les conflits régionaux réduisent la fréquentation de la route maritime.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          },
+          {
+            "id": "egy-swot-threats-2",
+            "title": "Inflation et financement",
+            "summary": "La hausse des prix et les besoins extérieurs peuvent restreindre le pouvoir d’achat.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-EGY-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "egy-scenario-1",
+          "title": "Consolidation et TIC",
+          "summary": "Les services numériques et l’investissement privé renforcent la reprise.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Stabilité macroéconomique et réforme du climat d’affaires"
+          ],
+          "triggers": [
+            "Hausse durable des investissements privés"
+          ],
+          "weakSignals": [
+            "Hausse durable des investissements privés"
+          ],
+          "consequences": [
+            "Les services numériques et l’investissement privé renforcent la reprise."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "egy-scenario-2",
+          "title": "Blocage prolongé de la mer Rouge",
+          "summary": "Les passages à Suez restent sous leurs volumes antérieurs aux crises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Insécurité maritime régionale persistante"
+          ],
+          "triggers": [
+            "Retard de normalisation des transits"
+          ],
+          "weakSignals": [
+            "Retard de normalisation des transits"
+          ],
+          "consequences": [
+            "Les passages à Suez restent sous leurs volumes antérieurs aux crises."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "egy-scenario-3",
+          "title": "Regain d’inflation",
+          "summary": "La hausse du coût des aliments et de l’énergie affaiblit le revenu réel.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Nouvelles pressions sur les prix"
+          ],
+          "triggers": [
+            "Accélération de l’inflation après la détente de 2025/26"
+          ],
+          "weakSignals": [
+            "Accélération de l’inflation après la détente de 2025/26"
+          ],
+          "consequences": [
+            "La hausse du coût des aliments et de l’énergie affaiblit le revenu réel."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "egy-watch-1",
+          "title": "Flux à Suez",
+          "summary": "Comparer le nombre de transits avec les recettes observées.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-watch-2",
+          "title": "Liquidité extérieure",
+          "summary": "Suivre dette, inflation, réserves et financement externe.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "egy-vulnerability-1",
+          "title": "Dette encore élevée",
+          "summary": "Le niveau de dette et les besoins de financement restent importants.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-vulnerability-2",
+          "title": "Perturbation du trafic de Suez",
+          "summary": "Les conflits régionaux réduisent la fréquentation de la route maritime.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        },
+        {
+          "id": "egy-vulnerability-3",
+          "title": "Inflation et financement",
+          "summary": "La hausse des prix et les besoins extérieurs peuvent restreindre le pouvoir d’achat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "egy-security-1",
+          "title": "Contexte régional soudanais",
+          "summary": "Le conflit soudanais affecte les enjeux humanitaires et frontaliers de l’Égypte.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-D"
+          ]
+        }
+      ]
+    }
+  }
+}

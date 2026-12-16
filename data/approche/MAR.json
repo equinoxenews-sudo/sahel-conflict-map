@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MAR",
+  "slug": "maroc",
+  "zoneSlug": "afrique",
+  "name": "Maroc",
+  "officialName": "Royaume du Maroc",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-MAR-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Maroc : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/presentation-du-maroc",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-MAR-G",
+      "publisher": "Portail officiel du Royaume du Maroc",
+      "title": "Nouveau gouvernement du 16 octobre 2026",
+      "canonicalUrl": "https://maroc.ma/fr/actualites/sm-le-roi-preside-la-ceremonie-de-nomination-des-membres-du-nouveau-gouvernement",
+      "publishedAt": "2026-10-16",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Portail officiel du Royaume du Maroc",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-MAR-W",
+      "publisher": "Banque mondiale",
+      "title": "Maroc : situation économique et développement",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/morocco",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-MAR-T",
+      "publisher": "Banque mondiale",
+      "title": "Morocco Country Climate and Development Report",
+      "canonicalUrl": "https://www.worldbank.org/en/country/morocco/publication/morocco-country-climate-and-development-report",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-MAR-R",
+      "publisher": "Opérations de paix des Nations unies",
+      "title": "Échéance du mandat de la MINURSO en octobre 2026",
+      "canonicalUrl": "https://peacekeeping.un.org/en/speeches-and-statements/statement-attributable-to-the-spokesperson-for-the-40",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Opérations de paix des Nations unies",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "mar-obs-1",
+      "countryCode": "MAR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Rabat",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maroc",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mar-obs-2",
+      "countryCode": "MAR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dirham marocain (MAD)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maroc",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mar-obs-3",
+      "countryCode": "MAR",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Arabe et amazighe (langues officielles)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maroc",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mar-obs-4",
+      "countryCode": "MAR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maroc",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mar-obs-5",
+      "countryCode": "MAR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Mohammed VI",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maroc",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mar-obs-6",
+      "countryCode": "MAR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Fatima Ezzahra El Mansouri",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maroc",
+      "methodology": "Fonction gouvernementale et titulaire, d’après la source institutionnelle datée.",
+      "sourceIds": [
+        "S-L01-MAR-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mar-obs-7",
+      "countryCode": "MAR",
+      "key": "politics.new_government_oct2026",
+      "label": "Nouvelle équipe gouvernementale",
+      "value": "Gouvernement nommé par le roi le 16 octobre 2026",
+      "unit": null,
+      "referencePeriod": "2026-10-16",
+      "geographicScope": "Maroc",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-MAR-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mar-obs-8",
+      "countryCode": "MAR",
+      "key": "economy.worldbank_partnership_2026_2035",
+      "label": "Partenariat Banque mondiale 2026–2035",
+      "value": "Cadre de partenariat décennal annoncé en juillet 2026",
+      "unit": null,
+      "referencePeriod": "2026-07",
+      "geographicScope": "Maroc",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-MAR-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "investissement"
+    },
+    {
+      "id": "mar-obs-9",
+      "countryCode": "MAR",
+      "key": "development.climate_water_scarcity",
+      "label": "Enjeu climatique prioritaire",
+      "value": "Rareté de l’eau, sécheresses et adaptation agricole",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maroc",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-MAR-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "mar-obs-10",
+      "countryCode": "MAR",
+      "key": "politics.western_sahara_un_mandate_2026",
+      "label": "Statut du mandat onusien au Sahara occidental",
+      "value": "Les projets de reconduction du mandat MINURSO n’ont pas été adoptés le 30 octobre 2026",
+      "unit": null,
+      "referencePeriod": "2026-10-30",
+      "geographicScope": "Maroc",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-MAR-R"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mar-obs-11",
+      "countryCode": "MAR",
+      "key": "geography.mediterranean_atlantic_2026",
+      "label": "Façades maritimes",
+      "value": "Méditerranée et Atlantique",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maroc",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "geographie"
+    },
+    {
+      "id": "mar-obs-12",
+      "countryCode": "MAR",
+      "key": "economy.export_industrial_base_2026",
+      "label": "Base industrielle exportatrice",
+      "value": "Filières manufacturières et chaînes logistiques",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maroc",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "investissement"
+    },
+    {
+      "id": "mar-obs-13",
+      "countryCode": "MAR",
+      "key": "politics.royal_nomination_2026",
+      "label": "Nomination de la cheffe du gouvernement",
+      "value": "Nomination par Mohammed VI sur le fondement de l’article 47 le 29 septembre 2026",
+      "unit": null,
+      "referencePeriod": "2026-09-29",
+      "geographicScope": "Maroc",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-MAR-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mar-claim-1",
+      "countryCode": "MAR",
+      "statement": "Régime politique — Monarchie constitutionnelle ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "mar-claim-2",
+      "countryCode": "MAR",
+      "statement": "Chef de l’État — Mohammed VI ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "mar-claim-3",
+      "countryCode": "MAR",
+      "statement": "Chef du gouvernement — Fatima Ezzahra El Mansouri ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-MAR-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "mar-claim-4",
+      "countryCode": "MAR",
+      "statement": "Nouvelle équipe gouvernementale — Gouvernement nommé par le roi le 16 octobre 2026 ; période 2026-10-16.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-MAR-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "mar-claim-5",
+      "countryCode": "MAR",
+      "statement": "Partenariat Banque mondiale 2026–2035 — Cadre de partenariat décennal annoncé en juillet 2026 ; période 2026-07.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-MAR-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "mar-rel-1",
+      "countryCode": "MAR",
+      "targetCode": "DZA",
+      "targetIso2": "DZ",
+      "targetName": "Algérie",
+      "relationType": "tension",
+      "title": "Dossier du Sahara occidental",
+      "topics": [],
+      "summary": "Les positions diplomatiques des deux pays divergent sur le Sahara occidental.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-MAR-R"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "mar-rel-2",
+      "countryCode": "MAR",
+      "targetCode": "ESP",
+      "targetIso2": "ES",
+      "targetName": "Espagne",
+      "relationType": "cooperation",
+      "title": "Relations commerciales et liaisons maritimes",
+      "topics": [],
+      "summary": "La proximité géographique structure les échanges et la mobilité entre les deux rives.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-MAR-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "mar-strength-1",
+          "title": "Plateforme euro-africaine",
+          "summary": "La logistique portuaire et les industries d’exportation relient le pays aux marchés européens.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-D"
+          ]
+        },
+        {
+          "id": "mar-strength-2",
+          "title": "Investissement public structurant",
+          "summary": "Les infrastructures et l’investissement public contribuent à la dynamique économique de 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "mar-challenge-1",
+          "title": "Stress hydrique récurrent",
+          "summary": "Les sécheresses pèsent sur l’agriculture et la sécurité de l’eau.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        },
+        {
+          "id": "mar-challenge-2",
+          "title": "Écart territorial de productivité",
+          "summary": "L’accès aux gains de croissance reste inégal entre les territoires et secteurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "mar-timeline-1",
+          "title": "Nomination de la cheffe du gouvernement",
+          "summary": "Le roi Mohammed VI désigne Fatima Ezzahra El Mansouri pour former le gouvernement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-G"
+          ],
+          "date": "2026-09-29"
+        },
+        {
+          "id": "mar-timeline-2",
+          "title": "Installation du nouveau gouvernement",
+          "summary": "La nouvelle équipe gouvernementale est nommée au palais royal.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-G"
+          ],
+          "date": "2026-10-16"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "mar-sector-1",
+          "title": "Automobile et industrie exportatrice",
+          "summary": "Les filières manufacturières visent les marchés européens.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-D"
+          ]
+        },
+        {
+          "id": "mar-sector-2",
+          "title": "Transport et logistique portuaire",
+          "summary": "Les connexions portuaires sont centrales dans le commerce extérieur.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-D"
+          ]
+        },
+        {
+          "id": "mar-sector-3",
+          "title": "Agriculture et ressources hydriques",
+          "summary": "La production reste exposée aux cycles de sécheresse.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "mar-resource-1",
+          "title": "Adaptation de l’eau",
+          "summary": "Le dessalement et l’efficacité hydrique pourraient réduire la dépendance aux précipitations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "mar-issue-1",
+          "title": "Gestion de l’eau",
+          "summary": "Sécheresses pluriannuelles et pression sur les ressources en eau.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Sécheresses pluriannuelles et pression sur les ressources en eau.",
+          "whyStrategic": "La sécurité hydrique conditionne agriculture, villes et compétitivité.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Volume des réserves et progression du dessalement"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "mar-issue-2",
+          "title": "Sahara occidental",
+          "summary": "Les négociations onusiennes demeurent disputées et le mandat MINURSO a expiré en octobre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-R"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les négociations onusiennes demeurent disputées et le mandat MINURSO a expiré en octobre 2026.",
+          "whyStrategic": "La question influence les relations du Maroc avec l’Algérie et les partenaires diplomatiques.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions futures du Conseil de sécurité"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "mar-issue-3",
+          "title": "Productivité exportatrice",
+          "summary": "L’investissement public s’accompagne d’un défi de diffusion technologique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "L’investissement public s’accompagne d’un défi de diffusion technologique.",
+          "whyStrategic": "La capacité des PME à monter en gamme déterminera les effets sur l’emploi.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Investissement privé et exportations à valeur ajoutée"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "mar-opportunity-1",
+          "title": "Adaptation de l’eau",
+          "summary": "Le dessalement et l’efficacité hydrique pourraient réduire la dépendance aux précipitations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        },
+        {
+          "id": "mar-opportunity-2",
+          "title": "Transformation industrielle",
+          "summary": "L’essor de technologies et de services à valeur ajoutée pourrait soutenir les exportations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "mar-risk-1",
+          "title": "Variabilité des récoltes",
+          "summary": "Un nouvel épisode de sécheresse affecterait les revenus ruraux et les prix agricoles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        },
+        {
+          "id": "mar-risk-2",
+          "title": "Blocage diplomatique saharien",
+          "summary": "La non-reconduction du mandat onusien complique l’environnement de médiation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-R"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "mar-swot-strengths-1",
+            "title": "Plateforme euro-africaine",
+            "summary": "La logistique portuaire et les industries d’exportation relient le pays aux marchés européens.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-D"
+            ]
+          },
+          {
+            "id": "mar-swot-strengths-2",
+            "title": "Investissement public structurant",
+            "summary": "Les infrastructures et l’investissement public contribuent à la dynamique économique de 2026.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "mar-swot-weaknesses-1",
+            "title": "Stress hydrique récurrent",
+            "summary": "Les sécheresses pèsent sur l’agriculture et la sécurité de l’eau.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-T"
+            ]
+          },
+          {
+            "id": "mar-swot-weaknesses-2",
+            "title": "Écart territorial de productivité",
+            "summary": "L’accès aux gains de croissance reste inégal entre les territoires et secteurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "mar-swot-opportunities-1",
+            "title": "Adaptation de l’eau",
+            "summary": "Le dessalement et l’efficacité hydrique pourraient réduire la dépendance aux précipitations.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-T"
+            ]
+          },
+          {
+            "id": "mar-swot-opportunities-2",
+            "title": "Transformation industrielle",
+            "summary": "L’essor de technologies et de services à valeur ajoutée pourrait soutenir les exportations.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "mar-swot-threats-1",
+            "title": "Variabilité des récoltes",
+            "summary": "Un nouvel épisode de sécheresse affecterait les revenus ruraux et les prix agricoles.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-T"
+            ]
+          },
+          {
+            "id": "mar-swot-threats-2",
+            "title": "Blocage diplomatique saharien",
+            "summary": "La non-reconduction du mandat onusien complique l’environnement de médiation.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-MAR-R"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "mar-scenario-1",
+          "title": "Accélération de l’adaptation hydrique",
+          "summary": "Un effort de stockage, réutilisation et dessalement amortit la variabilité des apports.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Investissements hydriques durablement financés"
+          ],
+          "triggers": [
+            "Mise en service vérifiable de nouvelles capacités"
+          ],
+          "weakSignals": [
+            "Mise en service vérifiable de nouvelles capacités"
+          ],
+          "consequences": [
+            "Un effort de stockage, réutilisation et dessalement amortit la variabilité des apports."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "mar-scenario-2",
+          "title": "Frictions diplomatiques accrues",
+          "summary": "L’absence de compromis au Conseil de sécurité approfondit les blocages autour du Sahara occidental.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-R"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Positions internationales toujours divergentes"
+          ],
+          "triggers": [
+            "Nouvelle session du Conseil de sécurité sans texte de consensus"
+          ],
+          "weakSignals": [
+            "Nouvelle session du Conseil de sécurité sans texte de consensus"
+          ],
+          "consequences": [
+            "L’absence de compromis au Conseil de sécurité approfondit les blocages autour du Sahara occidental."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "mar-scenario-3",
+          "title": "Choc de sécheresse",
+          "summary": "Un épisode sec prolongé entraîne une baisse de production rurale et un renchérissement alimentaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Faible recharge des réserves"
+          ],
+          "triggers": [
+            "Baisse concomitante des ressources en eau et des récoltes"
+          ],
+          "weakSignals": [
+            "Baisse concomitante des ressources en eau et des récoltes"
+          ],
+          "consequences": [
+            "Un épisode sec prolongé entraîne une baisse de production rurale et un renchérissement alimentaire."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "mar-watch-1",
+          "title": "Mandat onusien",
+          "summary": "Surveiller les décisions du Conseil de sécurité concernant le Sahara occidental.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-R"
+          ]
+        },
+        {
+          "id": "mar-watch-2",
+          "title": "Stress hydrique",
+          "summary": "Suivre la pluviométrie, les réserves et les projets d’eau non conventionnelle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "mar-vulnerability-1",
+          "title": "Stress hydrique récurrent",
+          "summary": "Les sécheresses pèsent sur l’agriculture et la sécurité de l’eau.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        },
+        {
+          "id": "mar-vulnerability-2",
+          "title": "Variabilité des récoltes",
+          "summary": "Un nouvel épisode de sécheresse affecterait les revenus ruraux et les prix agricoles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-T"
+          ]
+        },
+        {
+          "id": "mar-vulnerability-3",
+          "title": "Blocage diplomatique saharien",
+          "summary": "La non-reconduction du mandat onusien complique l’environnement de médiation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-R"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "mar-security-1",
+          "title": "Surveillance du dossier saharien",
+          "summary": "Le suivi de la situation onusienne reste nécessaire depuis l’échéance du mandat en octobre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-R"
+          ]
+        }
+      ]
+    }
+  }
+}

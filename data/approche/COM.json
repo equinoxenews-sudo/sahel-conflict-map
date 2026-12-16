@@ -1,0 +1,879 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "COM",
+  "slug": "comores",
+  "zoneSlug": "afrique",
+  "name": "Comores",
+  "officialName": "Union des Comores",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-COM-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Comores : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/comores/presentation-des-comores",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-COM-G",
+      "publisher": "Central Intelligence Agency",
+      "title": "Comoros : World Leaders, mise à jour 2026",
+      "canonicalUrl": "https://www.cia.gov/resources/government/comoros/",
+      "publishedAt": "2026-02-11",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Central Intelligence Agency",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-COM-W",
+      "publisher": "Banque mondiale",
+      "title": "Comores : aperçu économique",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/comoros",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-COM-T",
+      "publisher": "Banque mondiale",
+      "title": "Comores : économie bleue et potentiel des pêches",
+      "canonicalUrl": "https://www.worldbank.org/en/country/comoros/publication/comoros-economic-update-an-ocean-of-opportunities-blue-economy-as-a-driver-of-sustainable-growth",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-COM-R",
+      "publisher": "Organisation mondiale de la santé",
+      "title": "Comores : profil sanitaire et indicateurs",
+      "canonicalUrl": "https://www.who.int/data/gho/data/countries/country-details/gho/comoros",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Organisation mondiale de la santé",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "com-obs-1",
+      "countryCode": "COM",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Moroni",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Comores",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "com-obs-2",
+      "countryCode": "COM",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Franc comorien (KMF), parité fixe avec l’euro",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Comores",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "com-obs-3",
+      "countryCode": "COM",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Comorien (shikomori), arabe et français (langues officielles)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Comores",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "com-obs-4",
+      "countryCode": "COM",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Comores",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "com-obs-5",
+      "countryCode": "COM",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Azali Assoumani",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Comores",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "com-obs-6",
+      "countryCode": "COM",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Azali Assoumani",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Comores",
+      "methodology": "Le président cumule la présidence et la conduite du gouvernement dans le régime présidentiel de ce pays.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "com-obs-7",
+      "countryCode": "COM",
+      "key": "economy.gdp_growth_2024_wb",
+      "label": "Croissance réelle du PIB en 2024",
+      "value": 3.4,
+      "unit": "%",
+      "referencePeriod": "2024",
+      "geographicScope": "Comores",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-COM-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "com-obs-8",
+      "countryCode": "COM",
+      "key": "development.poverty_2024_wb_4_20",
+      "label": "Pauvreté au seuil de 4,20 USD PPA 2021 en 2024",
+      "value": 18.0,
+      "unit": "%",
+      "referencePeriod": "2024",
+      "geographicScope": "Comores",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-COM-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "com-obs-9",
+      "countryCode": "COM",
+      "key": "economy.remittances_growth_driver",
+      "label": "Rôle des transferts de la diaspora",
+      "value": "Contribution importante à la consommation et aux revenus de nombreux ménages",
+      "unit": null,
+      "referencePeriod": "2024-2026",
+      "geographicScope": "Comores",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-COM-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "com-obs-10",
+      "countryCode": "COM",
+      "key": "economy.blue_economy_fisheries",
+      "label": "Contraintes de valorisation de la pêche",
+      "value": "Manque d’infrastructures et d’accès au marché malgré un potentiel marin élevé",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Comores",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-COM-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "ressources"
+    },
+    {
+      "id": "com-obs-11",
+      "countryCode": "COM",
+      "key": "economy.public_debt_2024_diplomatie",
+      "label": "Dette publique en 2024",
+      "value": 36.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2024",
+      "geographicScope": "Comores",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "com-obs-12",
+      "countryCode": "COM",
+      "key": "economy.agriculture_share_report_diplomatie",
+      "label": "Part de l’agriculture dans le PIB selon la fiche diplomatique",
+      "value": 32,
+      "unit": "%",
+      "referencePeriod": "fiche 2026",
+      "geographicScope": "Comores",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "ressources"
+    },
+    {
+      "id": "com-obs-13",
+      "countryCode": "COM",
+      "key": "geography.insular_structure",
+      "label": "Répartition du territoire national",
+      "value": "Archipel constitué d’îles de l’océan Indien, dont Ngazidja, Ndzuani et Mwali",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Comores",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "geographie"
+    }
+  ],
+  "claims": [
+    {
+      "id": "com-claim-1",
+      "countryCode": "COM",
+      "statement": "Régime politique — République présidentielle ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "com-claim-2",
+      "countryCode": "COM",
+      "statement": "Chef de l’État — Azali Assoumani ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "com-claim-3",
+      "countryCode": "COM",
+      "statement": "Chef du gouvernement — Azali Assoumani ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "com-claim-4",
+      "countryCode": "COM",
+      "statement": "Croissance réelle du PIB en 2024 — 3,4 % ; période 2024.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-COM-T"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "com-claim-5",
+      "countryCode": "COM",
+      "statement": "Pauvreté au seuil de 4,20 USD PPA 2021 en 2024 — 18,0 % ; période 2024.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-COM-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "com-rel-1",
+      "countryCode": "COM",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "tension",
+      "title": "Mayotte : différend de souveraineté",
+      "topics": [],
+      "summary": "La question du statut de Mayotte demeure un désaccord entre la France et les Comores.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "com-rel-2",
+      "countryCode": "COM",
+      "targetCode": "MDG",
+      "targetIso2": "MG",
+      "targetName": "Madagascar",
+      "relationType": "cooperation",
+      "title": "Voisinage de l’océan Indien",
+      "topics": [],
+      "summary": "La proximité géographique structure les enjeux régionaux de transport et de sécurité maritime.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-COM-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "pending"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "com-strength-1",
+          "title": "Réseaux de diaspora",
+          "summary": "Les transferts de fonds soutiennent la consommation des ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        },
+        {
+          "id": "com-strength-2",
+          "title": "Potentialités marines",
+          "summary": "Les ressources halieutiques constituent un potentiel de développement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "com-challenge-1",
+          "title": "Marché intérieur étroit",
+          "summary": "L’insularité et la taille du marché limitent les économies d’échelle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        },
+        {
+          "id": "com-challenge-2",
+          "title": "Infrastructures de pêche insuffisantes",
+          "summary": "L’équipement et les débouchés freinent la valorisation des captures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "com-timeline-1",
+          "title": "Répertoire institutionnel",
+          "summary": "Le répertoire de dirigeants internationaux relève Azali Assoumani à la présidence.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-G"
+          ],
+          "date": "2026-02-11"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "com-sector-1",
+          "title": "Pêche et économie bleue",
+          "summary": "La filière souffre de contraintes d’outillage et de commercialisation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ]
+        },
+        {
+          "id": "com-sector-2",
+          "title": "Agriculture et petits services",
+          "summary": "Les marchés locaux et la consommation structurent l’activité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        },
+        {
+          "id": "com-sector-3",
+          "title": "Transferts financiers",
+          "summary": "Les fonds de la diaspora restent importants pour le revenu des ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "com-resource-1",
+          "title": "Modernisation halieutique",
+          "summary": "De meilleurs équipements pourraient accroître la valeur ajoutée locale des pêches.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "com-issue-1",
+          "title": "Développement de la pêche",
+          "summary": "Le potentiel maritime se heurte à l’insuffisance d’infrastructures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le potentiel maritime se heurte à l’insuffisance d’infrastructures.",
+          "whyStrategic": "L’augmentation de la valeur ajoutée pourrait réduire la pauvreté.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Captures vendues dans les circuits formels"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "com-issue-2",
+          "title": "Pauvreté territoriale",
+          "summary": "La Banque mondiale note une réduction de la pauvreté, surtout concentrée sur Ngazidja.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La Banque mondiale note une réduction de la pauvreté, surtout concentrée sur Ngazidja.",
+          "whyStrategic": "L’équilibre entre les îles importe pour la cohésion nationale.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Pauvreté par île et accès aux services"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "com-issue-3",
+          "title": "Risques naturels et santé",
+          "summary": "L’exposition volcanique et cyclonique s’ajoute à des besoins sanitaires persistants.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-D",
+            "S-L01-COM-R"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "L’exposition volcanique et cyclonique s’ajoute à des besoins sanitaires persistants.",
+          "whyStrategic": "La continuité des soins et du transport dépend de la préparation.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Capacité des services de santé et alertes sanitaires"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "com-opportunity-1",
+          "title": "Modernisation halieutique",
+          "summary": "De meilleurs équipements pourraient accroître la valeur ajoutée locale des pêches.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ]
+        },
+        {
+          "id": "com-opportunity-2",
+          "title": "Réduction de la pauvreté",
+          "summary": "Les tendances documentées entre 2020 et 2024 indiquent des progrès à consolider.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "com-risk-1",
+          "title": "Risques cycloniques et volcaniques",
+          "summary": "La vulnérabilité naturelle expose l’habitat et les réseaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-D"
+          ]
+        },
+        {
+          "id": "com-risk-2",
+          "title": "Dépendance à la diaspora",
+          "summary": "Un ralentissement des transferts pèserait sur la demande intérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "com-swot-strengths-1",
+            "title": "Réseaux de diaspora",
+            "summary": "Les transferts de fonds soutiennent la consommation des ménages.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-W"
+            ]
+          },
+          {
+            "id": "com-swot-strengths-2",
+            "title": "Potentialités marines",
+            "summary": "Les ressources halieutiques constituent un potentiel de développement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-T"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "com-swot-weaknesses-1",
+            "title": "Marché intérieur étroit",
+            "summary": "L’insularité et la taille du marché limitent les économies d’échelle.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-W"
+            ]
+          },
+          {
+            "id": "com-swot-weaknesses-2",
+            "title": "Infrastructures de pêche insuffisantes",
+            "summary": "L’équipement et les débouchés freinent la valorisation des captures.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-T"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "com-swot-opportunities-1",
+            "title": "Modernisation halieutique",
+            "summary": "De meilleurs équipements pourraient accroître la valeur ajoutée locale des pêches.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-T"
+            ]
+          },
+          {
+            "id": "com-swot-opportunities-2",
+            "title": "Réduction de la pauvreté",
+            "summary": "Les tendances documentées entre 2020 et 2024 indiquent des progrès à consolider.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "com-swot-threats-1",
+            "title": "Risques cycloniques et volcaniques",
+            "summary": "La vulnérabilité naturelle expose l’habitat et les réseaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-D"
+            ]
+          },
+          {
+            "id": "com-swot-threats-2",
+            "title": "Dépendance à la diaspora",
+            "summary": "Un ralentissement des transferts pèserait sur la demande intérieure.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-COM-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "com-scenario-1",
+          "title": "Montée en gamme halieutique",
+          "summary": "Des chaînes du froid et des accès au marché soutiennent les revenus de pêche.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Investissement dans les infrastructures portuaires"
+          ],
+          "triggers": [
+            "Hausse des volumes commercialisés localement"
+          ],
+          "weakSignals": [
+            "Hausse des volumes commercialisés localement"
+          ],
+          "consequences": [
+            "Des chaînes du froid et des accès au marché soutiennent les revenus de pêche."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "com-scenario-2",
+          "title": "Dépendance aux transferts",
+          "summary": "Un choc extérieur réduit l’aide financière de la diaspora.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Revenus du travail migrant plus faibles"
+          ],
+          "triggers": [
+            "Baisse documentée des flux de transferts"
+          ],
+          "weakSignals": [
+            "Baisse documentée des flux de transferts"
+          ],
+          "consequences": [
+            "Un choc extérieur réduit l’aide financière de la diaspora."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "com-scenario-3",
+          "title": "Cyclone majeur",
+          "summary": "Un événement cyclonique interrompt l’approvisionnement entre les îles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-D"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Exposition des liaisons et réseaux"
+          ],
+          "triggers": [
+            "Perturbation des ports et distributions"
+          ],
+          "weakSignals": [
+            "Perturbation des ports et distributions"
+          ],
+          "consequences": [
+            "Un événement cyclonique interrompt l’approvisionnement entre les îles."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "com-watch-1",
+          "title": "Économie bleue",
+          "summary": "Suivre équipements, débouchés et exportations de produits de la mer.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-T"
+          ]
+        },
+        {
+          "id": "com-watch-2",
+          "title": "Développement inter-îles",
+          "summary": "Suivre indicateurs de pauvreté et d’accès aux services pour chaque île.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "com-vulnerability-1",
+          "title": "Marché intérieur étroit",
+          "summary": "L’insularité et la taille du marché limitent les économies d’échelle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        },
+        {
+          "id": "com-vulnerability-2",
+          "title": "Risques cycloniques et volcaniques",
+          "summary": "La vulnérabilité naturelle expose l’habitat et les réseaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-D"
+          ]
+        },
+        {
+          "id": "com-vulnerability-3",
+          "title": "Dépendance à la diaspora",
+          "summary": "Un ralentissement des transferts pèserait sur la demande intérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-COM-W"
+          ]
+        }
+      ]
+    }
+  }
+}

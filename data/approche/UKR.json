@@ -1,0 +1,938 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "UKR",
+  "slug": "ukraine",
+  "zoneSlug": "europe",
+  "name": "Ukraine",
+  "officialName": "Ukraine",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-UKR-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Ukraine : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/ukraine/presentation-de-l-ukraine",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-UKR-G",
+      "publisher": "Cabinet des ministres de l’Ukraine",
+      "title": "Nomination de Sergii Koretskyi comme Premier ministre",
+      "canonicalUrl": "https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy",
+      "publishedAt": "2026-07-16",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Cabinet des ministres de l’Ukraine",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-UKR-P",
+      "publisher": "Présidence de l’Ukraine",
+      "title": "Site officiel du président de l’Ukraine",
+      "canonicalUrl": "https://www.president.gov.ua/en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence de l’Ukraine",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-UKR-W",
+      "publisher": "Banque mondiale",
+      "title": "Cinquième évaluation des dommages et besoins de reconstruction, RDNA5",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+      "publishedAt": "2026-02-23",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-UKR-T",
+      "publisher": "Nations unies en Ukraine / HCDH",
+      "title": "Situation des droits humains, 1er juin–30 novembre 2026",
+      "canonicalUrl": "https://ukraine.un.org/en/327335-report-human-rights-situation-ukraine-1-june-30-november-2026",
+      "publishedAt": "2026-12-09",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies en Ukraine / HCDH",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-UKR-R",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Ouverture de nouveaux volets de négociation avec l’Ukraine",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/13/enlargement-eu-opens-accession-negotiations-with-ukraine-on-internal-market-competitiveness-and-inclusive-growth/",
+      "publishedAt": "2026-10-13",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-UKR-X",
+      "publisher": "Présidence de l’Ukraine",
+      "title": "Entretien Zelensky–Tusk sur la sécurité et la diplomatie",
+      "canonicalUrl": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-iz-donaldom-tuskom-situaciyu-v-107609",
+      "publishedAt": "2026-12-02",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence de l’Ukraine",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "ukr-obs-1",
+      "countryCode": "UKR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Kyïv",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Ukraine",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-UKR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "ukr-obs-2",
+      "countryCode": "UKR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Hryvnia ukrainienne (UAH)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Ukraine",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-UKR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "ukr-obs-3",
+      "countryCode": "UKR",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Ukrainien (langue officielle)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Ukraine",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-UKR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "ukr-obs-4",
+      "countryCode": "UKR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République semi-présidentielle en régime de loi martiale",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Ukraine",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-UKR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "ukr-obs-5",
+      "countryCode": "UKR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Volodymyr Zelensky",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Ukraine",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-UKR-P"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "ukr-obs-6",
+      "countryCode": "UKR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Sergii Koretskyi",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Ukraine",
+      "methodology": "Fonction gouvernementale et titulaire, d’après la source institutionnelle datée.",
+      "sourceIds": [
+        "S-L01-UKR-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "ukr-obs-7",
+      "countryCode": "UKR",
+      "key": "development.reconstruction_needs_rdna5",
+      "label": "Estimation des besoins de relèvement et reconstruction sur dix ans",
+      "value": 588,
+      "unit": "milliards USD (environ)",
+      "referencePeriod": "2025-12-31",
+      "geographicScope": "Ukraine",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-UKR-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "ukr-obs-8",
+      "countryCode": "UKR",
+      "key": "politics.prime_minister_appointed_july2026",
+      "label": "Nomination du Premier ministre en juillet 2026",
+      "value": "Sergii Koretskyi a succédé à Yulia Svyrydenko",
+      "unit": null,
+      "referencePeriod": "2026-07",
+      "geographicScope": "Ukraine",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-UKR-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "ukr-obs-9",
+      "countryCode": "UKR",
+      "key": "humanitarian.civilian_harm_jun_nov2026",
+      "label": "Évolution des dommages civils juin–novembre 2026",
+      "value": "Augmentation des dommages civils par rapport aux périodes récentes selon le HCDH",
+      "unit": null,
+      "referencePeriod": "2026-06/2026-11",
+      "geographicScope": "Ukraine",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-UKR-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "humanitaire"
+    },
+    {
+      "id": "ukr-obs-10",
+      "countryCode": "UKR",
+      "key": "politics.eu_accession_cluster_oct2026",
+      "label": "Négociations européennes en octobre 2026",
+      "value": "Ouverture de volets de négociation sur le marché intérieur, la compétitivité et la croissance inclusive",
+      "unit": null,
+      "referencePeriod": "2026-10-13",
+      "geographicScope": "Ukraine",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-UKR-R"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "ukr-obs-11",
+      "countryCode": "UKR",
+      "key": "geography.black_sea_access",
+      "label": "Façade maritime",
+      "value": "Accès à la mer Noire",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Ukraine",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-UKR-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "geographie"
+    },
+    {
+      "id": "ukr-obs-12",
+      "countryCode": "UKR",
+      "key": "economy.rdna5_reference_date",
+      "label": "Date d’arrêté des estimations RDNA5",
+      "value": "31 décembre 2025",
+      "unit": null,
+      "referencePeriod": "2025-12-31",
+      "geographicScope": "Ukraine",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-UKR-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "ukr-obs-13",
+      "countryCode": "UKR",
+      "key": "politics.eu_enlargement_process",
+      "label": "Cadre de négociation avec l’Union européenne",
+      "value": "Poursuite de négociations d’adhésion sectorielles en octobre 2026",
+      "unit": null,
+      "referencePeriod": "2026-10",
+      "geographicScope": "Ukraine",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-UKR-R"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ukr-claim-1",
+      "countryCode": "UKR",
+      "statement": "Régime politique — République semi-présidentielle en régime de loi martiale ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-UKR-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "ukr-claim-2",
+      "countryCode": "UKR",
+      "statement": "Chef de l’État — Volodymyr Zelensky ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-UKR-P"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "ukr-claim-3",
+      "countryCode": "UKR",
+      "statement": "Chef du gouvernement — Sergii Koretskyi ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-UKR-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "ukr-claim-4",
+      "countryCode": "UKR",
+      "statement": "Estimation des besoins de relèvement et reconstruction sur dix ans — 588 milliards USD (environ) ; période 2025-12-31.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-UKR-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "ukr-claim-5",
+      "countryCode": "UKR",
+      "statement": "Nomination du Premier ministre en juillet 2026 — Sergii Koretskyi a succédé à Yulia Svyrydenko ; période 2026-07.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-UKR-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "ukr-rel-1",
+      "countryCode": "UKR",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "tension",
+      "title": "Guerre d’agression et occupation",
+      "topics": [],
+      "summary": "La Russie poursuit la guerre à grande échelle contre l’Ukraine ; le HCDH suit les dommages civils.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-UKR-T"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "ukr-rel-2",
+      "countryCode": "UKR",
+      "targetCode": "POL",
+      "targetIso2": "PL",
+      "targetName": "Pologne",
+      "relationType": "cooperation",
+      "title": "Coopération sur la sécurité et la diplomatie",
+      "topics": [],
+      "summary": "Le 2 décembre 2026, Volodymyr Zelensky et Donald Tusk ont discuté de la situation en Ukraine, de sécurité et de coordination diplomatique.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-UKR-X"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "ukr-strength-1",
+          "title": "Institutions actives sous guerre",
+          "summary": "Le gouvernement et le Parlement poursuivent leur action malgré la loi martiale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-G"
+          ]
+        },
+        {
+          "id": "ukr-strength-2",
+          "title": "Cadre de rapprochement européen",
+          "summary": "Plusieurs ensembles de négociation d’adhésion à l’UE ont avancé en 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-R"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "ukr-challenge-1",
+          "title": "Destructions d’infrastructures",
+          "summary": "Les dommages accumulés exigent des besoins massifs de reconstruction.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        },
+        {
+          "id": "ukr-challenge-2",
+          "title": "Dépendance au financement extérieur",
+          "summary": "La guerre exige des soutiens budgétaires et de reconstruction continus.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "ukr-timeline-1",
+          "title": "Nomination d’un nouveau Premier ministre",
+          "summary": "Le Parlement nomme Sergii Koretskyi après la démission du cabinet précédent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-G"
+          ],
+          "date": "2026-07-16"
+        },
+        {
+          "id": "ukr-timeline-2",
+          "title": "Rapport HCDH juin–novembre 2026",
+          "summary": "Le HCDH publie une mise à jour des dommages civils et de l’infrastructure énergétique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ],
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "ukr-sector-1",
+          "title": "Énergie et réseaux",
+          "summary": "Les attaques ont endommagé les capacités de fourniture d’électricité et de chaleur.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        },
+        {
+          "id": "ukr-sector-2",
+          "title": "Transport et logement",
+          "summary": "Ces secteurs comptent parmi les domaines les plus touchés selon la RDNA5.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        },
+        {
+          "id": "ukr-sector-3",
+          "title": "Reconstruction et financement",
+          "summary": "La programmation des besoins doit articuler aide, budget et investissements futurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "ukr-resource-1",
+          "title": "Reconstruction structurée",
+          "summary": "La RDNA5 offre une base d’évaluation par secteurs pour les investissements futurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "ukr-issue-1",
+          "title": "Protection des civils",
+          "summary": "Le HCDH a recensé une intensification des dommages aux civils de juin à novembre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le HCDH a recensé une intensification des dommages aux civils de juin à novembre 2026.",
+          "whyStrategic": "La protection des populations constitue un enjeu humanitaire immédiat.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Victimes civiles vérifiées et accès aux services essentiels"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "ukr-issue-2",
+          "title": "Besoins de reconstruction",
+          "summary": "Le coût de reconstruction sur dix ans est estimé à presque 588 milliards USD à fin 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le coût de reconstruction sur dix ans est estimé à presque 588 milliards USD à fin 2025.",
+          "whyStrategic": "L’échelle des besoins dépasse les capacités domestiques d’investissement.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Engagements financiers et réparations des réseaux"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "ukr-issue-3",
+          "title": "Intégration européenne",
+          "summary": "Le Conseil de l’UE a ouvert de nouveaux volets de négociation en octobre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-R"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le Conseil de l’UE a ouvert de nouveaux volets de négociation en octobre 2026.",
+          "whyStrategic": "La trajectoire de réforme peut renforcer l’arrimage réglementaire et économique.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Ouvertures et clôtures de chapitres de négociation"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "ukr-opportunity-1",
+          "title": "Reconstruction structurée",
+          "summary": "La RDNA5 offre une base d’évaluation par secteurs pour les investissements futurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        },
+        {
+          "id": "ukr-opportunity-2",
+          "title": "Réformes d’intégration européenne",
+          "summary": "Les négociations sectorielles peuvent soutenir les ajustements institutionnels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-R"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "ukr-risk-1",
+          "title": "Intensification des attaques",
+          "summary": "Les Nations unies documentent une forte hausse des victimes civiles et des frappes contre l’énergie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        },
+        {
+          "id": "ukr-risk-2",
+          "title": "Rupture des réseaux d’énergie",
+          "summary": "Les infrastructures de chauffage et d’électricité restent une cible majeure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "ukr-swot-strengths-1",
+            "title": "Institutions actives sous guerre",
+            "summary": "Le gouvernement et le Parlement poursuivent leur action malgré la loi martiale.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-G"
+            ]
+          },
+          {
+            "id": "ukr-swot-strengths-2",
+            "title": "Cadre de rapprochement européen",
+            "summary": "Plusieurs ensembles de négociation d’adhésion à l’UE ont avancé en 2026.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-R"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "ukr-swot-weaknesses-1",
+            "title": "Destructions d’infrastructures",
+            "summary": "Les dommages accumulés exigent des besoins massifs de reconstruction.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-W"
+            ]
+          },
+          {
+            "id": "ukr-swot-weaknesses-2",
+            "title": "Dépendance au financement extérieur",
+            "summary": "La guerre exige des soutiens budgétaires et de reconstruction continus.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "ukr-swot-opportunities-1",
+            "title": "Reconstruction structurée",
+            "summary": "La RDNA5 offre une base d’évaluation par secteurs pour les investissements futurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-W"
+            ]
+          },
+          {
+            "id": "ukr-swot-opportunities-2",
+            "title": "Réformes d’intégration européenne",
+            "summary": "Les négociations sectorielles peuvent soutenir les ajustements institutionnels.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-R"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "ukr-swot-threats-1",
+            "title": "Intensification des attaques",
+            "summary": "Les Nations unies documentent une forte hausse des victimes civiles et des frappes contre l’énergie.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-T"
+            ]
+          },
+          {
+            "id": "ukr-swot-threats-2",
+            "title": "Rupture des réseaux d’énergie",
+            "summary": "Les infrastructures de chauffage et d’électricité restent une cible majeure.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-UKR-T"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "ukr-scenario-1",
+          "title": "Progrès de reconstruction",
+          "summary": "Un financement durable accélère la réparation des infrastructures essentielles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Pérennité du soutien extérieur"
+          ],
+          "triggers": [
+            "Redémarrage vérifié de services et installations"
+          ],
+          "weakSignals": [
+            "Redémarrage vérifié de services et installations"
+          ],
+          "consequences": [
+            "Un financement durable accélère la réparation des infrastructures essentielles."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "ukr-scenario-2",
+          "title": "Pression accrue sur l’énergie",
+          "summary": "La continuité des frappes dégrade l’approvisionnement pendant l’hiver.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Attaques répétées sur les centrales et réseaux"
+          ],
+          "triggers": [
+            "Nouvelles interruptions durables de service"
+          ],
+          "weakSignals": [
+            "Nouvelles interruptions durables de service"
+          ],
+          "consequences": [
+            "La continuité des frappes dégrade l’approvisionnement pendant l’hiver."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "ukr-scenario-3",
+          "title": "Aggravation humanitaire",
+          "summary": "Des frappes prolongées accroissent les déplacements et les victimes civiles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Absence de réduction durable des hostilités"
+          ],
+          "triggers": [
+            "Hausse documentée des victimes civiles"
+          ],
+          "weakSignals": [
+            "Hausse documentée des victimes civiles"
+          ],
+          "consequences": [
+            "Des frappes prolongées accroissent les déplacements et les victimes civiles."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "ukr-watch-1",
+          "title": "Situation des civils",
+          "summary": "Surveiller les bulletins HCDH et les attaques contre l’énergie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        },
+        {
+          "id": "ukr-watch-2",
+          "title": "Reconstruction et UE",
+          "summary": "Comparer besoins RDNA5, fonds engagés et progression des négociations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "ukr-vulnerability-1",
+          "title": "Destructions d’infrastructures",
+          "summary": "Les dommages accumulés exigent des besoins massifs de reconstruction.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-W"
+          ]
+        },
+        {
+          "id": "ukr-vulnerability-2",
+          "title": "Intensification des attaques",
+          "summary": "Les Nations unies documentent une forte hausse des victimes civiles et des frappes contre l’énergie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        },
+        {
+          "id": "ukr-vulnerability-3",
+          "title": "Rupture des réseaux d’énergie",
+          "summary": "Les infrastructures de chauffage et d’électricité restent une cible majeure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "ukr-security-1",
+          "title": "Protection de la population",
+          "summary": "Le rapport HCDH décrit les atteintes civiles liées aux frappes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        },
+        {
+          "id": "ukr-security-2",
+          "title": "Infrastructures énergétiques",
+          "summary": "Les attaques sur les réseaux compromettent la sécurité des services essentiels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-T"
+          ]
+        }
+      ]
+    }
+  }
+}

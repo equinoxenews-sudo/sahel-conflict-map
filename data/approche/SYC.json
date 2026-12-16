@@ -1,0 +1,888 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SYC",
+  "slug": "seychelles",
+  "zoneSlug": "afrique",
+  "name": "Seychelles",
+  "officialName": "République des Seychelles",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "S-L01-SYC-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Seychelles : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/seychelles/presentation-des-seychelles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-SYC-G",
+      "publisher": "Présidence des Seychelles",
+      "title": "Biographie du président Patrick Herminie",
+      "canonicalUrl": "https://www.statehouse.gov.sc/the-president",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence des Seychelles",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-SYC-P",
+      "publisher": "Présidence des Seychelles",
+      "title": "Conseil des ministres du 2 décembre 2026",
+      "canonicalUrl": "https://statehouse.gov.sc/news/7398/cabinet-business-wednesday-2nd-december-2026",
+      "publishedAt": "2026-12-02",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence des Seychelles",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-SYC-W",
+      "publisher": "Banque mondiale",
+      "title": "Seychelles : économie, climat et institutions",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/seychelles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-SYC-T",
+      "publisher": "Banque mondiale",
+      "title": "Seychelles : Country Climate and Development Report",
+      "canonicalUrl": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099020926131015716",
+      "publishedAt": "2026-02-10",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    }
+  ],
+  "observations": [
+    {
+      "id": "syc-obs-1",
+      "countryCode": "SYC",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Victoria",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Seychelles",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "syc-obs-2",
+      "countryCode": "SYC",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Roupie seychelloise (SCR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Seychelles",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "syc-obs-3",
+      "countryCode": "SYC",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Créole seychellois, anglais et français (langues nationales)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Seychelles",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "syc-obs-4",
+      "countryCode": "SYC",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Seychelles",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "syc-obs-5",
+      "countryCode": "SYC",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Patrick Herminie",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Seychelles",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-SYC-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "syc-obs-6",
+      "countryCode": "SYC",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Patrick Herminie",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Seychelles",
+      "methodology": "Le président cumule la présidence et la conduite du gouvernement dans le régime présidentiel de ce pays.",
+      "sourceIds": [
+        "S-L01-SYC-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "syc-obs-7",
+      "countryCode": "SYC",
+      "key": "politics.inauguration_2025",
+      "label": "Entrée en fonction du président",
+      "value": "Patrick Herminie a été investi le 26 octobre 2025",
+      "unit": null,
+      "referencePeriod": "2025-10-26",
+      "geographicScope": "Seychelles",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-SYC-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "syc-obs-8",
+      "countryCode": "SYC",
+      "key": "economy.imf_program_completed_may2026",
+      "label": "Fin du programme FMI EFF/RSF",
+      "value": "Programme d’appui de 26 mois achevé en mai 2026",
+      "unit": null,
+      "referencePeriod": "2026-05",
+      "geographicScope": "Seychelles",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-SYC-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "syc-obs-9",
+      "countryCode": "SYC",
+      "key": "geography.island_count_wb",
+      "label": "Nombre d’îles de l’archipel",
+      "value": 115,
+      "unit": "îles",
+      "referencePeriod": "2026",
+      "geographicScope": "Seychelles",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-SYC-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "syc-obs-10",
+      "countryCode": "SYC",
+      "key": "economy.tourism_fisheries_dependence",
+      "label": "Secteurs extérieurs dominants",
+      "value": "Tourisme et pêche",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Seychelles",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-SYC-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "ressources"
+    },
+    {
+      "id": "syc-obs-11",
+      "countryCode": "SYC",
+      "key": "demography.population_2024_diplomatie",
+      "label": "Population en 2024 selon la Banque mondiale, reprise par France Diplomatie",
+      "value": 121355,
+      "unit": "habitants",
+      "referencePeriod": "2024",
+      "geographicScope": "Seychelles",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "demographie"
+    },
+    {
+      "id": "syc-obs-12",
+      "countryCode": "SYC",
+      "key": "geography.exclusive_economic_zone",
+      "label": "Zone économique exclusive",
+      "value": 1300000,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Seychelles",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "syc-obs-13",
+      "countryCode": "SYC",
+      "key": "politics.presidential_election_2025",
+      "label": "Résultat présidentiel du second tour de 2025",
+      "value": 52.7,
+      "unit": "% des suffrages exprimés",
+      "referencePeriod": "2025",
+      "geographicScope": "Seychelles",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "syc-claim-1",
+      "countryCode": "SYC",
+      "statement": "Régime politique — République présidentielle ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "syc-claim-2",
+      "countryCode": "SYC",
+      "statement": "Chef de l’État — Patrick Herminie ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "syc-claim-3",
+      "countryCode": "SYC",
+      "statement": "Chef du gouvernement — Patrick Herminie ; période 2026-12.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "syc-claim-4",
+      "countryCode": "SYC",
+      "statement": "Entrée en fonction du président — Patrick Herminie a été investi le 26 octobre 2025 ; période 2025-10-26.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-G"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    },
+    {
+      "id": "syc-claim-5",
+      "countryCode": "SYC",
+      "statement": "Fin du programme FMI EFF/RSF — Programme d’appui de 26 mois achevé en mai 2026 ; période 2026-05.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-W"
+      ],
+      "validAsOf": "2026-12-16",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "syc-rel-1",
+      "countryCode": "SYC",
+      "targetCode": "MUS",
+      "targetIso2": "MU",
+      "targetName": "Maurice",
+      "relationType": "cooperation",
+      "title": "Voisinage de l’océan Indien",
+      "topics": [],
+      "summary": "Les deux économies insulaires entretiennent des connexions régionales liées aux services et à la mer.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "syc-rel-2",
+      "countryCode": "SYC",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Échanges et proximité régionale",
+      "topics": [],
+      "summary": "Les liens avec les départements français de l’océan Indien forment un volet régional important.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-SYC-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "syc-strength-1",
+          "title": "Destination touristique internationale",
+          "summary": "Les services liés au tourisme soutiennent une économie à revenu relativement élevé.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        },
+        {
+          "id": "syc-strength-2",
+          "title": "Ressources marines",
+          "summary": "La pêche fournit un second pilier de l’économie extérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "syc-challenge-1",
+          "title": "Concentration des activités",
+          "summary": "Le tourisme et la pêche concentrent les revenus internationaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        },
+        {
+          "id": "syc-challenge-2",
+          "title": "Exposition insulaire",
+          "summary": "Les installations côtières sont sensibles aux risques climatiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "syc-timeline-1",
+          "title": "Investiture présidentielle",
+          "summary": "Patrick Herminie entre en fonction à l’issue des élections de 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-G"
+          ],
+          "date": "2025-10-26"
+        },
+        {
+          "id": "syc-timeline-2",
+          "title": "Conseil des ministres",
+          "summary": "Le président Herminie préside la réunion du Cabinet.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-P"
+          ],
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "syc-sector-1",
+          "title": "Tourisme",
+          "summary": "Les arrivées de visiteurs concentrent une part élevée de l’activité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        },
+        {
+          "id": "syc-sector-2",
+          "title": "Pêche et économie maritime",
+          "summary": "L’exploitation marine est un moteur d’exportation et de revenus.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        },
+        {
+          "id": "syc-sector-3",
+          "title": "Services publics et finances",
+          "summary": "La gestion de la dette a été soutenue par le programme FMI conclu en mai 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "syc-resource-1",
+          "title": "Tourisme à forte valeur",
+          "summary": "Une montée en gamme durable pourrait diversifier les emplois locaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "syc-issue-1",
+          "title": "Durabilité touristique",
+          "summary": "La protection des côtes et des milieux marins est cruciale pour la destination.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La protection des côtes et des milieux marins est cruciale pour la destination.",
+          "whyStrategic": "La résilience écologique soutient directement les revenus du tourisme.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "État des récifs et investissements d’adaptation"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "syc-issue-2",
+          "title": "Économie maritime",
+          "summary": "La pêche dépend de ressources et de règles de gestion durables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La pêche dépend de ressources et de règles de gestion durables.",
+          "whyStrategic": "La préservation des stocks détermine la continuité d’exportation.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Effort de pêche et captures déclarées"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        },
+        {
+          "id": "syc-issue-3",
+          "title": "Stabilité budgétaire",
+          "summary": "Le programme FMI EFF/RSF de 26 mois s’est achevé en mai 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le programme FMI EFF/RSF de 26 mois s’est achevé en mai 2026.",
+          "whyStrategic": "Le maintien de réformes conditionne la capacité de répondre aux chocs.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Évolution de la dette et de la situation budgétaire"
+          ],
+          "uncertainties": [
+            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+          ],
+          "updatedAt": "2026-12-16"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "syc-opportunity-1",
+          "title": "Tourisme à forte valeur",
+          "summary": "Une montée en gamme durable pourrait diversifier les emplois locaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ]
+        },
+        {
+          "id": "syc-opportunity-2",
+          "title": "Politiques de résilience",
+          "summary": "Le programme FMI achevé en 2026 a soutenu les dispositifs de stabilité financière et climatique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "syc-risk-1",
+          "title": "Réchauffement et côtes",
+          "summary": "Les dommages à l’environnement marin réduiraient l’attrait touristique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ]
+        },
+        {
+          "id": "syc-risk-2",
+          "title": "Choc de fréquentation",
+          "summary": "Un recul des voyages internationaux pèserait sur les revenus extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "syc-swot-strengths-1",
+            "title": "Destination touristique internationale",
+            "summary": "Les services liés au tourisme soutiennent une économie à revenu relativement élevé.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-W"
+            ]
+          },
+          {
+            "id": "syc-swot-strengths-2",
+            "title": "Ressources marines",
+            "summary": "La pêche fournit un second pilier de l’économie extérieure.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "syc-swot-weaknesses-1",
+            "title": "Concentration des activités",
+            "summary": "Le tourisme et la pêche concentrent les revenus internationaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-W"
+            ]
+          },
+          {
+            "id": "syc-swot-weaknesses-2",
+            "title": "Exposition insulaire",
+            "summary": "Les installations côtières sont sensibles aux risques climatiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-T"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "syc-swot-opportunities-1",
+            "title": "Tourisme à forte valeur",
+            "summary": "Une montée en gamme durable pourrait diversifier les emplois locaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-T"
+            ]
+          },
+          {
+            "id": "syc-swot-opportunities-2",
+            "title": "Politiques de résilience",
+            "summary": "Le programme FMI achevé en 2026 a soutenu les dispositifs de stabilité financière et climatique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "syc-swot-threats-1",
+            "title": "Réchauffement et côtes",
+            "summary": "Les dommages à l’environnement marin réduiraient l’attrait touristique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-T"
+            ]
+          },
+          {
+            "id": "syc-swot-threats-2",
+            "title": "Choc de fréquentation",
+            "summary": "Un recul des voyages internationaux pèserait sur les revenus extérieurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-SYC-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "syc-scenario-1",
+          "title": "Tourisme résilient",
+          "summary": "Une politique de haute valeur et de protection marine maintient les recettes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Investissement écologique et régulation efficaces"
+          ],
+          "triggers": [
+            "Réhabilitation d’infrastructures littorales"
+          ],
+          "weakSignals": [
+            "Réhabilitation d’infrastructures littorales"
+          ],
+          "consequences": [
+            "Une politique de haute valeur et de protection marine maintient les recettes."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "syc-scenario-2",
+          "title": "Dépendance au tourisme",
+          "summary": "Un choc de demande affecte rapidement les devises et l’emploi.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Concentration des marchés émetteurs"
+          ],
+          "triggers": [
+            "Baisse durable des visiteurs"
+          ],
+          "weakSignals": [
+            "Baisse durable des visiteurs"
+          ],
+          "consequences": [
+            "Un choc de demande affecte rapidement les devises et l’emploi."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "syc-scenario-3",
+          "title": "Dégradation des écosystèmes",
+          "summary": "Le stress climatique altère récifs et zones de pêche.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Températures marines durablement élevées"
+          ],
+          "triggers": [
+            "Perturbations écologiques documentées"
+          ],
+          "weakSignals": [
+            "Perturbations écologiques documentées"
+          ],
+          "consequences": [
+            "Le stress climatique altère récifs et zones de pêche."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "syc-watch-1",
+          "title": "Érosion et coraux",
+          "summary": "Suivre les indicateurs environnementaux des sites touristiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ]
+        },
+        {
+          "id": "syc-watch-2",
+          "title": "Tourisme et finances",
+          "summary": "Surveiller les entrées de visiteurs et la trajectoire de dette.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "syc-vulnerability-1",
+          "title": "Concentration des activités",
+          "summary": "Le tourisme et la pêche concentrent les revenus internationaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        },
+        {
+          "id": "syc-vulnerability-2",
+          "title": "Réchauffement et côtes",
+          "summary": "Les dommages à l’environnement marin réduiraient l’attrait touristique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-T"
+          ]
+        },
+        {
+          "id": "syc-vulnerability-3",
+          "title": "Choc de fréquentation",
+          "summary": "Un recul des voyages internationaux pèserait sur les revenus extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-W"
+          ]
+        }
+      ]
+    }
+  }
+}
