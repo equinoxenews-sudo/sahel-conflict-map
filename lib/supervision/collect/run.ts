@@ -9,6 +9,7 @@
 
 import { fetchPublicText } from "../../safeFetch";
 import { addPagePhotos, type PageReader } from "./photos";
+import { translatePublications } from "../translate/run";
 import { COUNTRY_CODES } from "../../countryCodes";
 import { fetchFeed as realFetchFeed, type FeedItem } from "../../rss";
 import { GEO_SOURCE, candidateKeys, locate, type Located, type PlaceRow } from "../geo/gazetteer";
@@ -55,6 +56,8 @@ export function chunksByLength(values: readonly string[], maxChars: number = MAX
 }
 
 export interface CollectStats {
+  /** Publications traduites en français pendant ce passage. */
+  translated?: number;
   queries: number;
   failedQueries: number;
   fetched: number;
@@ -105,6 +108,8 @@ export interface CollectDeps {
   /** Tri par IA : null = éteint. Par défaut éteint quand le flux est simulé : un test ne doit jamais appeler le fournisseur. */
   triage?: TriageConfig | null;
   call?: TriageDeps["call"];
+  /** Appel de traduction ; par défaut le vrai. Simulé dans les tests. */
+  translateCall?: TriageDeps["call"];
 }
 
 async function mapPool<T, R>(items: readonly T[], limit: number, fn: (item: T) => Promise<R>): Promise<R[]> {
@@ -363,6 +368,13 @@ export async function collectForSupervision(
       await applyReevaluation(plan, supervisionId, now, db);
       stats.hidden = plan.hide.length;
       stats.restored = plan.restore.length;
+    }
+
+    // 3c. Traduction en français des publications retenues (même condition que le tri : jamais sans IA configurée).
+    if (config) {
+      const translation = await translatePublications({ ownerId, supervisionId, runId }, config, db, { call: options.deps?.translateCall, now, deadline: hardStop - 6_000 });
+      stats.translated = translation.translated;
+      stats.aiCostUsd = Number(((stats.aiCostUsd ?? 0) + translation.costUsd).toFixed(5));
     }
 
     // 4. Journal : « partiel » dès qu'une requête n'a rien rendu, « échec » si plus rien n'a répondu.

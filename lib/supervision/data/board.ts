@@ -71,7 +71,10 @@ async function readMatches(client: Db, supervisionId: string): Promise<{ data: u
   };
   // Avec la photo d'abord ; sans elle si la colonne n'existe pas encore.
   const read = async (columns: string, visibleOnly: boolean) => {
-    const withImage = await select(columns.replace("published_at)", "published_at, image_url)"), visibleOnly);
+    const extended = (extra: string) => select(columns.replace("published_at)", `published_at, ${extra})`), visibleOnly);
+    const full = await extended("image_url, title_fr, excerpt_fr");
+    if (!full.error || !/image_url|title_fr|excerpt_fr/i.test(full.error.message ?? "")) return full;
+    const withImage = await extended("image_url");
     return withImage.error && /image_url/i.test(withImage.error.message ?? "") ? select(columns, visibleOnly) : withImage;
   };
   const missingColumn = (error: { code?: string; message?: string } | null) => Boolean(error && (error.code === "42703" || /column .* does not exist/i.test(error.message ?? "")));
@@ -147,9 +150,15 @@ export async function loadBoardData(snapshot: ScopeSnapshot, now: Date = new Dat
   const merged = deduped.merged;
   // Même histoire racontée par plusieurs médias (titres très proches, 72 h) : regroupée sous la publication la plus ancienne.
   const { events, grouped } = groupStories(deduped.events);
+  // Le français est posé APRÈS le regroupement, qui compare les titres d'origine entre eux.
+  const french = new Map<string, { title: string; summary: string | null | undefined }>(matchRows.flatMap((row) => (row.sv_items?.title_fr ? [[`p-${row.sv_items.id}`, { title: row.sv_items.title_fr, summary: row.sv_items.excerpt_fr }] as const] : [])));
+  const inFrench = <T extends { id: string; title: string; summary?: string }>(event: T): T => {
+    const found = french.get(event.id);
+    return found ? { ...event, title: found.title, summary: found.summary ?? event.summary } : event;
+  };
   return {
-    events,
-    aside,
+    events: events.map(inFrench),
+    aside: aside.map(inFrench),
     countries: countries.map(({ iso3, name }) => ({ iso3, name })),
     coverage: {
       articles: events.filter((event) => event.kind === "article").length,

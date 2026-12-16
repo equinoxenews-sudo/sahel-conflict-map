@@ -15,7 +15,7 @@ export interface Usage {
   items: { label: string; usd: number; calls: number }[];
 }
 
-const JOB_LABELS: Record<string, string> = { "supervision-triage": "Tri des titres", "supervision-synthesis": "Synthèses rédigées" };
+const JOB_LABELS: Record<string, string> = { "supervision-triage": "Tri des titres", "supervision-synthesis": "Synthèses rédigées", "supervision-translation": "Traductions" };
 
 /** Dépense réelle des appels réglés, montant réservé des appels en cours ; un appel annulé ne compte pas. */
 export function summarizeUsage(rows: readonly LedgerRow[], capUsd: number): Usage {

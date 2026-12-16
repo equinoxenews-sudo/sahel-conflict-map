@@ -45,7 +45,7 @@ export interface MatchRow {
   theme: string;
   reason: string;
   terms: string[];
-  sv_items: { id: string; url: string; title: string; excerpt: string | null; source_name: string | null; published_at: string | null; image_url?: string | null } | null;
+  sv_items: { id: string; url: string; title: string; excerpt: string | null; source_name: string | null; published_at: string | null; image_url?: string | null; title_fr?: string | null; excerpt_fr?: string | null } | null;
   /** Position déduite du texte (dictionnaire GeoNames) ; absente si aucun lieu sûr n'a été reconnu. */
   place_name?: string | null;
   latitude?: number | null;
