@@ -65,9 +65,14 @@ const isMissingTable = (error: { code?: string; message?: string }) => error.cod
 /** Rattachements de la Supervision. Si les colonnes de position n'existent pas encore (script du dictionnaire pas exécuté), on relit sans elles. */
 async function readMatches(client: Db, supervisionId: string): Promise<{ data: unknown[] | null; error: { code?: string; message?: string } | null }> {
   // Seuls les rattachements VISIBLES (hidden_at vide) : un rattachement masqué ne correspond plus au périmètre (voir collect/reevaluate.ts).
-  const read = (columns: string, visibleOnly: boolean) => {
+  const select = (columns: string, visibleOnly: boolean) => {
     const query = client.from("sv_matches").select(columns).eq("supervision_id", supervisionId);
     return (visibleOnly ? query.is("hidden_at", null) : query).order("matched_at", { ascending: false }).limit(PUBLICATION_LIMIT);
+  };
+  // Avec la photo d'abord ; sans elle si la colonne n'existe pas encore.
+  const read = async (columns: string, visibleOnly: boolean) => {
+    const withImage = await select(columns.replace("published_at)", "published_at, image_url)"), visibleOnly);
+    return withImage.error && /image_url/i.test(withImage.error.message ?? "") ? select(columns, visibleOnly) : withImage;
   };
   const missingColumn = (error: { code?: string; message?: string } | null) => Boolean(error && (error.code === "42703" || /column .* does not exist/i.test(error.message ?? "")));
   const withAi = await read(`ai_key, ai_keep, ai_important, ai_nature, ${MATCH_COLUMNS}`, true);

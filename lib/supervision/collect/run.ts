@@ -7,6 +7,8 @@
 //  - chaque passage laisse une ligne de journal, même en cas d'échec ;
 //  - un flux en panne n'arrête pas les autres : le passage est alors « partiel », jamais présenté comme complet.
 
+import { fetchPublicText } from "../../safeFetch";
+import { addPagePhotos, type PageReader } from "./photos";
 import { COUNTRY_CODES } from "../../countryCodes";
 import { fetchFeed as realFetchFeed, type FeedItem } from "../../rss";
 import { GEO_SOURCE, candidateKeys, locate, type Located, type PlaceRow } from "../geo/gazetteer";
@@ -98,6 +100,8 @@ export interface CollectDeps {
   /** Lecture d'une source de la veille (flux d'un média, chaîne Telegram) ; simulée dans les tests. */
   fetchSource?: (url: string) => Promise<FeedItem[]>;
   now?: Date;
+  /** Lecture de la page d'un article pour sa photo ; simulée dans les tests. */
+  fetchPage?: PageReader;
   /** Tri par IA : null = éteint. Par défaut éteint quand le flux est simulé : un test ne doit jamais appeler le fournisseur. */
   triage?: TriageConfig | null;
   call?: TriageDeps["call"];
@@ -281,8 +285,14 @@ export async function collectForSupervision(
       for (const row of (data ?? []) as { url_canonical: string }[]) known.add(row.url_canonical);
     }
     const fresh = kept.filter((entry) => !known.has(entry.row.url_canonical));
+    // Photos manquantes, lues sur la page de l'article quand le lien mène au média (jamais pour un flux simulé).
+    const fetchPage = options.deps?.fetchPage ?? (options.deps?.fetchFeed ? null : fetchPublicText);
+    if (fetchPage) await addPagePhotos(fresh.map((entry) => entry.row), fetchPage);
     for (const part of chunks(fresh, CHUNK)) {
-      const { error } = await db.from("sv_items").upsert(part.map((entry) => entry.row), { onConflict: "url_canonical", ignoreDuplicates: true });
+      const write = (rows: object[]) => db.from("sv_items").upsert(rows, { onConflict: "url_canonical", ignoreDuplicates: true });
+      let { error } = await write(part.map((entry) => entry.row));
+      // Colonne de photo pas encore créée (script SQL non exécuté) : on range sans la photo plutôt que d'échouer.
+      if (error && /image_url/i.test(error.message)) ({ error } = await write(part.map((entry) => ({ ...entry.row, image_url: undefined }))));
       if (error) throw new StoreError(`Rangement des publications : ${error.message}`, error);
     }
     stats.newItems = fresh.length;

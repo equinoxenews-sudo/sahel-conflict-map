@@ -2,6 +2,7 @@
 // Rien n'est inventé : pas de lieu, pas de résumé fabriqué ; une publication sans date n'est pas rangée (elle ne peut pas figurer
 // dans une chronologie honnête).
 
+import { normalizeImageUrl } from "../../imageUrls";
 import type { FeedItem } from "../../rss";
 
 export interface ItemRow {
@@ -12,6 +13,8 @@ export interface ItemRow {
   source_kind: "gnews" | "rss";
   source_name: string | null;
   published_at: string;
+  /** Photo donnée par la source (ou lue sur la page de l'article) ; absente quand on n'en a pas. */
+  image_url?: string;
 }
 
 const TRACKING_PARAM = /^(utm_|fbclid$|gclid$|mc_|ref$|source$|r$|s$)/i;
@@ -68,9 +71,11 @@ export function normalizeFeedItem(item: FeedItem, options: NormalizeOptions): No
   const google = options.kind === "gnews" || item.domain === "news.google.com";
   const split = google ? splitGoogleNewsTitle(rawTitle) : { title: rawTitle, publisher: null };
   const repeatsTitle = google && (!item.excerpt || item.excerpt.replace(/\s+/g, " ").trim().startsWith(split.title.slice(0, 40)));
+  const image = item.imageUrl ? normalizeImageUrl(item.imageUrl, item.url) : null;
   return {
     ok: true,
     row: {
+      ...(image ? { image_url: image } : {}),
       url_canonical: canonical,
       url: item.url.trim(),
       title: clip(split.title, TITLE_MAX),

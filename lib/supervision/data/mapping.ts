@@ -45,7 +45,7 @@ export interface MatchRow {
   theme: string;
   reason: string;
   terms: string[];
-  sv_items: { id: string; url: string; title: string; excerpt: string | null; source_name: string | null; published_at: string | null } | null;
+  sv_items: { id: string; url: string; title: string; excerpt: string | null; source_name: string | null; published_at: string | null; image_url?: string | null } | null;
   /** Position déduite du texte (dictionnaire GeoNames) ; absente si aucun lieu sûr n'a été reconnu. */
   place_name?: string | null;
   latitude?: number | null;
@@ -267,6 +267,7 @@ export function matchToEvent(row: MatchRow, placeLabel: string, aiKey: string | 
     kind: "publication",
     title: item.title,
     summary: item.excerpt ?? undefined,
+    ...(item.image_url ? { image: item.image_url } : {}),
     theme: (BOARD_THEMES as readonly string[]).includes(row.theme) ? (row.theme as BoardTheme) : "securite",
     priority: priorityOfPublication(item.title, aiKey !== null && row.ai_key === aiKey ? row : null),
     ...(aiKey !== null && row.ai_key === aiKey ? { ai: { nature: row.ai_nature ?? "fait", aside: row.ai_keep === false } } : {}),
