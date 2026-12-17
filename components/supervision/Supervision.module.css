@@ -52,9 +52,9 @@
 }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
   margin-bottom: 22px;
 }
 
@@ -79,16 +79,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-}
-.cell > .card {
-  flex: 1;
-}
-.cardThumb {
-  width: 100%;
-  height: 110px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: 2px;
+  width: 212px;
 }
 .cardActions {
   display: flex;

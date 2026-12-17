@@ -7,7 +7,9 @@ import { ImageFileError } from "@/lib/investigation/imageStore";
 import { supervisionCoverFromFile } from "@/lib/investigation/cover";
 import { NAME_MAX, NAME_MIN } from "@/lib/supervision/core/scope";
 import { lifecycleMessage } from "@/lib/supervision/core/lifecycleMessages";
+import type { SupervisionSummary } from "@/lib/supervision/summary";
 import styles from "./Supervision.module.css";
+import SupervisionTile from "./SupervisionTile";
 
 export interface SupervisionItem {
   id: string;
@@ -16,8 +18,6 @@ export interface SupervisionItem {
   createdAt: string;
 }
 
-const dateFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" });
-const STATE_LABELS: Record<string, string> = { draft: "Brouillon", initializing: "Initialisation", active: "Active", paused: "En pause", error: "Erreur", read_only_grace: "Lecture seule", pending_deletion: "Suppression en cours" };
 /** Une Supervision se supprime en brouillon, en pause ou en erreur ; une Supervision active est d'abord mise en pause. */
 const DELETABLE = ["draft", "paused", "error"];
 const EDITABLE = ["draft", "initializing", "active", "paused", "error"];
@@ -25,6 +25,7 @@ const EDITABLE = ["draft", "initializing", "active", "paused", "error"];
 interface Props {
   item: SupervisionItem;
   cover: string | undefined;
+  summary: SupervisionSummary | undefined;
   onRenamed: (id: string, name: string) => void;
   onDeleted: (id: string) => void;
   onCover: (id: string, image: string | null) => Promise<boolean>;
@@ -32,7 +33,7 @@ interface Props {
 
 // Une Supervision de la liste : sa vignette (photo, nom, état) et ses actions, comme pour les dossiers de notes : renommer, photo, supprimer.
 // Tout est enregistré sur le compte : le menu de « Mon espace » affiche aussitôt le même nom et la même photo.
-export default function SupervisionCard({ item, cover, onRenamed, onDeleted, onCover }: Props) {
+export default function SupervisionCard({ item, cover, summary, onRenamed, onDeleted, onCover }: Props) {
   const [renaming, setRenaming] = useState(false);
   const [draftName, setDraftName] = useState(item.name);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -106,15 +107,7 @@ export default function SupervisionCard({ item, cover, onRenamed, onDeleted, onC
 
   return (
     <div className={styles.cell}>
-      <Link href={`/mon-espace/supervision/${item.id}`} className={styles.card}>
-        {cover ? (
-          // eslint-disable-next-line @next/next/no-img-element -- petite image « data: » gardée dans les préférences du compte
-          <img src={cover} alt="" className={styles.cardThumb} draggable={false} />
-        ) : null}
-        <strong>{item.name}</strong>
-        <span className={styles.badge} data-state={item.state}>{STATE_LABELS[item.state] ?? item.state}</span>
-        <span className={styles.muted}>Créée le {dateFormat.format(new Date(item.createdAt))}</span>
-      </Link>
+      <SupervisionTile id={item.id} name={item.name} state={item.state} cover={cover} summary={summary} />
 
       {renaming ? (
         <form className={styles.cardActions} onSubmit={(event) => { event.preventDefault(); void rename(); }}>

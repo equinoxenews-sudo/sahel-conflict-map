@@ -2,13 +2,15 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import DragScroll from "@/components/espace/DragScroll";
+import SupervisionTile from "@/components/supervision/SupervisionTile";
 import { useSupervisionCovers } from "@/components/supervision/useCovers";
+import { useSupervisionSummaries } from "@/components/supervision/useSummaries";
 import { ESPACE_ROOT } from "@/lib/espace";
 import styles from "@/app/mon-espace/page.module.css";
 
-// Menu de « Mon espace » : les Supervisions du compte (actives d'abord). Lecture seule, sans IA.
+// Menu de « Mon espace » : les Supervisions du compte (actives d'abord), en vignettes comme les notes. Lecture seule, sans IA.
 
-const LABELS: Record<string, string> = { draft: "Brouillon", initializing: "Initialisation", active: "Active", paused: "En pause", error: "Erreur", read_only_grace: "Lecture seule", pending_deletion: "Suppression en cours" };
 const ORDER = ["active", "initializing", "paused", "error", "draft", "read_only_grace", "pending_deletion"];
 const rank = (state: string) => (ORDER.indexOf(state) + 1 || ORDER.length + 1);
 
@@ -22,6 +24,7 @@ export default function SupervisionTiles() {
   const [items, setItems] = useState<Item[] | null>(null);
   const [failed, setFailed] = useState(false);
   const { covers } = useSupervisionCovers();
+  const summaries = useSupervisionSummaries();
   useEffect(() => {
     let cancelled = false;
     (async () => {
@@ -51,19 +54,10 @@ export default function SupervisionTiles() {
     );
   }
   return (
-    <ul className={styles.watchList}>
-      {items.slice(0, 4).map((item) => (
-        <li key={item.id}>
-          <Link href={`${ESPACE_ROOT}/supervision/${item.id}`} className={styles.watch} data-state={item.state}>
-            {covers[item.id] ? (
-              // eslint-disable-next-line @next/next/no-img-element -- petite image « data: » du compte
-              <img src={covers[item.id]} alt="" className={styles.watchThumb} draggable={false} />
-            ) : null}
-            <strong className={styles.watchName}>{item.name}</strong>
-            <span>{LABELS[item.state] ?? item.state}</span>
-          </Link>
-        </li>
+    <DragScroll>
+      {items.map((item) => (
+        <SupervisionTile key={item.id} id={item.id} name={item.name} state={item.state} cover={covers[item.id]} summary={summaries[item.id]} />
       ))}
-    </ul>
+    </DragScroll>
   );
 }

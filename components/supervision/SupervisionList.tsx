@@ -10,6 +10,7 @@ import { BRIEF_MAX, BRIEF_MIN, type Suggestions, type VerifiedSource } from "@/l
 import { ObjectiveChoice, SourcesEditor, TagEditor } from "./ScopePanel";
 import SupervisionCard, { type SupervisionItem } from "./SupervisionCard";
 import { useSupervisionCovers } from "./useCovers";
+import { useSupervisionSummaries } from "./useSummaries";
 import styles from "./Supervision.module.css";
 
 export const STATE_LABELS: Record<string, string> = {
@@ -32,6 +33,7 @@ export default function SupervisionList() {
   const router = useRouter();
   const [data, setData] = useState<ListResponse | null>(null);
   const { covers, setCover } = useSupervisionCovers();
+  const summaries = useSupervisionSummaries();
   const [error, setError] = useState<string | null>(null);
   const [name, setName] = useState("");
   const [country, setCountry] = useState("BEN");
@@ -136,6 +138,7 @@ export default function SupervisionList() {
                 key={item.id}
                 item={item}
                 cover={covers[item.id]}
+                summary={summaries[item.id]}
                 onCover={setCover}
                 onRenamed={(id, nextName) => setData((current) => (current ? { ...current, supervisions: current.supervisions.map((entry) => (entry.id === id ? { ...entry, name: nextName } : entry)) } : current))}
                 onDeleted={(id) => setData((current) => (current ? { ...current, supervisions: current.supervisions.filter((entry) => entry.id !== id) } : current))}

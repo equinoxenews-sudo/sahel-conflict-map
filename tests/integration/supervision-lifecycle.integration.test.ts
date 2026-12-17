@@ -250,3 +250,16 @@ test("renommer et supprimer : le nom change sans toucher au reste, une Supervisi
   const gone = await store.renameSupervision(o, id, "Fantôme");
   assert.ok(!gone.ok && gone.code === "not_found");
 });
+
+test("résumés de vignette : pays, alertes à traiter et dernière actualisation, par compte", { skip }, async () => {
+  const { summarizeSupervisions } = await import("../../lib/supervision/summary");
+  const o = owner("summary-a");
+  const other = owner("summary-b");
+  const id = await draft(o);
+  const mine = await summarizeSupervisions(o);
+  assert.ok(mine[id], "la veille du compte a un résumé");
+  assert.equal(mine[id].toProcess, 0, "un brouillon n'a rien à traiter");
+  assert.equal(mine[id].updatedAt, null, "aucune collecte réussie");
+  assert.equal(typeof mine[id].iso2 === "string" || mine[id].iso2 === null, true);
+  assert.equal((await summarizeSupervisions(other))[id], undefined, "un autre compte ne voit pas ce résumé");
+});
