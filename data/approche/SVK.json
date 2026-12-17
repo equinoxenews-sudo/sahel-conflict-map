@@ -1,0 +1,1204 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SVK",
+  "slug": "slovaquie",
+  "zoneSlug": "europe",
+  "name": "Slovaquie",
+  "officialName": "République slovaque",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-SVK-SVKEC",
+      "publisher": "Commission européenne",
+      "title": "Prévisions économiques d’automne 2026 : Slovaquie",
+      "canonicalUrl": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/slovakia/economic-forecast-slovakia_en?prefLang=fi",
+      "publishedAt": "2026-11-17",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission européenne",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-SVKID",
+      "publisher": "Portail de l’Union européenne",
+      "title": "Profil pays : Slovaquie",
+      "canonicalUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/slovakia_en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Portail de l’Union européenne",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-B9",
+      "publisher": "OTAN",
+      "title": "Format de Bucarest : rôle des neuf Alliés",
+      "canonicalUrl": "https://www.nato.int/en/news-and-events/articles/news/2024/06/11/secretary-general-underlines-b9-countries-crucial-role-in-strengthening-natos-deterrence-and-defence",
+      "publishedAt": "2024-06-11",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-COUNCIL",
+      "publisher": "Conseil européen",
+      "title": "Membres du Conseil européen",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/european-council/members/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil européen",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-CZG",
+      "publisher": "Gouvernement tchèque",
+      "title": "Réunion conjointe tchéco-slovaque du 10 novembre",
+      "canonicalUrl": "https://vlada.gov.cz/cz/spolecne-zasedani-ceske-a-slovenske-vlady-potvrdilo-dalsi-prohlubovani-strategickeho-partnerstvi-obou-zemi-230031/",
+      "publishedAt": "2026-11-10",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement tchèque",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-FLANK",
+      "publisher": "OTAN",
+      "title": "Renforcement du flanc oriental",
+      "canonicalUrl": "https://nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-NATO",
+      "publisher": "OTAN",
+      "title": "Élargissement et article 10",
+      "canonicalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/node/108218",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-SKG",
+      "publisher": "Gouvernement slovaque",
+      "title": "Membres du gouvernement",
+      "canonicalUrl": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/?highlight=fico",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement slovaque",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-SKP",
+      "publisher": "Présidence slovaque",
+      "title": "Président de la République",
+      "canonicalUrl": "https://www.prezident.sk/en/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence slovaque",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-SVK-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "svk-obs-1",
+      "countryCode": "SVK",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Bratislava",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "svk-obs-2",
+      "countryCode": "SVK",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Euro (EUR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "svk-obs-3",
+      "countryCode": "SVK",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Slovaque",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "svk-obs-4",
+      "countryCode": "SVK",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "svk-obs-5",
+      "countryCode": "SVK",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Peter Pellegrini",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-SVK-SKP"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "svk-obs-6",
+      "countryCode": "SVK",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Robert Fico",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-SVK-SKG"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "svk-obs-7",
+      "countryCode": "SVK",
+      "key": "geography.area.eurostat",
+      "label": "Superficie",
+      "value": 49035,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Slovaquie",
+      "methodology": "Superficie publiée par Eurostat via le profil UE.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "svk-obs-8",
+      "countryCode": "SVK",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-SVK-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "svk-obs-9",
+      "countryCode": "SVK",
+      "key": "institutions.osce",
+      "label": "État participant de l’OSCE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-SVK-OSCE"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "svk-obs-10",
+      "countryCode": "SVK",
+      "key": "institutions.eu_membership",
+      "label": "Membre de l’Union européenne",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2004-05-01",
+      "geographicScope": "Slovaquie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "svk-obs-11",
+      "countryCode": "SVK",
+      "key": "institutions.nato",
+      "label": "Membre de l’OTAN",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2004-03-29",
+      "geographicScope": "Slovaquie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-SVK-NATO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "svk-obs-12",
+      "countryCode": "SVK",
+      "key": "institutions.schengen",
+      "label": "Membre de l’espace Schengen",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2007-12-21",
+      "geographicScope": "Slovaquie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "svk-obs-13",
+      "countryCode": "SVK",
+      "key": "institutions.euro_area",
+      "label": "Membre de la zone euro",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2009-01-01",
+      "geographicScope": "Slovaquie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-SVK-SVKID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "svk-obs-14",
+      "countryCode": "SVK",
+      "key": "economy.ec_growth_2026",
+      "label": "Croissance réelle du PIB — prévision CE",
+      "value": 0.8,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Slovaquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "svk-obs-15",
+      "countryCode": "SVK",
+      "key": "economy.ec_inflation_2026",
+      "label": "Inflation IPCH — prévision CE",
+      "value": 3.8,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Slovaquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "inflation",
+      "theme": "projections"
+    },
+    {
+      "id": "svk-obs-16",
+      "countryCode": "SVK",
+      "key": "economy.ec_unemployment_2026",
+      "label": "Chômage — prévision CE",
+      "value": 5.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Slovaquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "unemployment",
+      "theme": "projections"
+    },
+    {
+      "id": "svk-obs-17",
+      "countryCode": "SVK",
+      "key": "economy.ec_budget_balance_2026",
+      "label": "Solde public — prévision CE",
+      "value": -4.4,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Slovaquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "svk-obs-18",
+      "countryCode": "SVK",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute — prévision CE",
+      "value": 63.4,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Slovaquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "public_debt",
+      "theme": "projections"
+    },
+    {
+      "id": "svk-obs-19",
+      "countryCode": "SVK",
+      "key": "economy.ec_growth_2027",
+      "label": "Croissance réelle du PIB 2027 — prévision CE",
+      "value": 1.6,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Slovaquie",
+      "methodology": "Prévision annuelle du 17 novembre 2026, scénario de référence ; ne constitue pas un résultat observé.",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "svk-obs-21",
+      "countryCode": "SVK",
+      "key": "defense.nato_forward_presence",
+      "label": "Présence avancée alliée",
+      "value": "Groupement multinational de l’OTAN sur le territoire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-SVK-FLANK"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    },
+    {
+      "id": "svk-obs-66",
+      "countryCode": "SVK",
+      "key": "politics.european_council_representation",
+      "label": "Représentation au Conseil européen",
+      "value": "Robert Fico",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Slovaquie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-SVK-COUNCIL"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "svk-claim-20",
+      "countryCode": "SVK",
+      "statement": "Pour Slovaquie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 0,8 % pour l’année 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Prévision, pas une mesure annuelle définitive."
+      ]
+    },
+    {
+      "id": "svk-claim-22",
+      "countryCode": "SVK",
+      "statement": "Peter Pellegrini exerce la fonction de chef de l’État et Robert Fico celle de premier ministre à la date de référence.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-SVK-SKP",
+        "S-L02-SVK-SKG"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "svk-claim-26",
+      "countryCode": "SVK",
+      "statement": "La faiblesse de la demande privée limite la croissance slovaque en 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "svk-claim-27",
+      "countryCode": "SVK",
+      "statement": "Le scénario de novembre combine hausse de la dette et incertitude énergétique.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-SVK-SVKEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "svk-claim-28",
+      "countryCode": "SVK",
+      "statement": "Les cabinets slovaque et tchèque se sont réunis à Bratislava le 10 novembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-SVK-CZG"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "svk-rel-23",
+      "countryCode": "SVK",
+      "targetCode": "CZE",
+      "targetIso2": "CZ",
+      "targetName": "Tchéquie",
+      "relationType": "cooperation",
+      "title": "Coopération des gouvernements",
+      "topics": [],
+      "summary": "La réunion du 10 novembre 2026 a examiné le mémorandum de coopération et les projets communs.",
+      "validFrom": "2026-11-10",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-SVK-CZG"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "svk-rel-24",
+      "countryCode": "SVK",
+      "targetCode": "HUN",
+      "targetIso2": "HU",
+      "targetName": "Hongrie",
+      "relationType": "cooperation",
+      "title": "Coordination de défense alliée",
+      "topics": [],
+      "summary": "La Hongrie et la Slovaquie participent à la posture de défense multinationale du flanc oriental de l’OTAN.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-SVK-FLANK"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "svk-rel-25",
+      "countryCode": "SVK",
+      "targetCode": "POL",
+      "targetIso2": "PL",
+      "targetName": "Pologne",
+      "relationType": "cooperation",
+      "title": "Dialogue centre-européen",
+      "topics": [],
+      "summary": "Les deux pays participent au format de Bucarest réunissant neuf Alliés de l’est de l’Europe.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-SVK-B9"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "svk-strength-32",
+          "title": "Financements européens",
+          "summary": "Atout à suivre : les fonds de l’Union soutiennent les équipements publics.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC",
+            "S-L02-SVK-CZG",
+            "S-L02-SVK-FLANK"
+          ]
+        },
+        {
+          "id": "svk-strength-40",
+          "title": "Défense collective",
+          "summary": "Atout à suivre : la présence alliée renforce le cadre de coopération sécuritaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC",
+            "S-L02-SVK-CZG",
+            "S-L02-SVK-FLANK"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "svk-challenge-33",
+          "title": "Demande privée faible",
+          "summary": "Contrainte à surveiller : la consommation contribue peu à la dynamique de court terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC",
+            "S-L02-SVK-CZG",
+            "S-L02-SVK-FLANK"
+          ]
+        },
+        {
+          "id": "svk-challenge-41",
+          "title": "Dette en hausse",
+          "summary": "Contrainte à surveiller : la trajectoire budgétaire limite les choix de dépense.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC",
+            "S-L02-SVK-CZG",
+            "S-L02-SVK-FLANK"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "svk-timeline-57",
+          "title": "Adhésion à l’OTAN",
+          "summary": "Slovaquie : entrée dans l’Alliance atlantique lors de l’élargissement de 2004.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-NATO"
+          ],
+          "date": "2004-03-29"
+        },
+        {
+          "id": "svk-timeline-58",
+          "title": "Adhésion à l’Union européenne",
+          "summary": "Le traité d’adhésion de Slovaquie devient effectif dans le cadre de l’élargissement de 2004.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKID"
+          ],
+          "date": "2004-05-01"
+        },
+        {
+          "id": "svk-timeline-59",
+          "title": "Intégration à Schengen",
+          "summary": "Les dispositions de libre circulation de Schengen s’appliquent à Slovaquie à compter de cette date.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKID"
+          ],
+          "date": "2007-12-21"
+        },
+        {
+          "id": "svk-timeline-60",
+          "title": "Entrée dans la zone euro",
+          "summary": "Slovaquie adopte la monnaie unique européenne.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKID"
+          ],
+          "date": "2009-01-01"
+        },
+        {
+          "id": "svk-timeline-61",
+          "title": "Entrée en fonctions du président",
+          "summary": "Peter Pellegrini prend ses fonctions à la tête de l’État.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SKP"
+          ],
+          "date": "2024-06-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "svk-sector-62",
+          "title": "Investissement public",
+          "summary": "Les fonds européens appuient la réalisation d’équipements publics.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-sector-63",
+          "title": "Demande des ménages",
+          "summary": "La consolidation budgétaire limite la dynamique de la consommation privée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-sector-64",
+          "title": "Exportations",
+          "summary": "La contribution des échanges extérieurs devrait se raffermir en 2027.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "svk-security-65",
+          "title": "Posture alliée",
+          "summary": "La présence multinationale en Slovaquie s’inscrit dans le renforcement collectif décidé après 2022.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-FLANK"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "svk-issue-29",
+          "title": "Investissement productif",
+          "summary": "Éviter une dépendance prolongée à l’investissement financé par l’Union.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la faiblesse de la demande privée limite la croissance slovaque en 2026.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à éviter une dépendance prolongée à l’investissement financé par l’Union.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Formation brute de capital et absorption des fonds"
+          ],
+          "uncertainties": [
+            "Réponse des entreprises aux coûts de financement"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "svk-issue-37",
+          "title": "Énergie et budget",
+          "summary": "Réduire les coûts sans alourdir durablement les finances publiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : le scénario de novembre combine hausse de la dette et incertitude énergétique.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à réduire les coûts sans alourdir durablement les finances publiques.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Tarifs énergétiques et solde des administrations"
+          ],
+          "uncertainties": [
+            "Durée des dispositifs de soutien"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "svk-issue-45",
+          "title": "Coopération avec Prague",
+          "summary": "Soutenir les liens économiques et les capacités de coordination.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-CZG"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : les cabinets slovaque et tchèque se sont réunis à Bratislava le 10 novembre 2026.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à soutenir les liens économiques et les capacités de coordination.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Projets et accords effectivement mis en œuvre"
+          ],
+          "uncertainties": [
+            "Divergences de politique extérieure"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "svk-opportunity-34",
+          "title": "Perspective : Investissement productif",
+          "summary": "Les capitaux privés prennent le relais des projets publics.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-opportunity-42",
+          "title": "Perspective : Énergie et budget",
+          "summary": "Des aides mieux ciblées limitent la charge budgétaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "svk-risk-35",
+          "title": "Risque : Investissement productif",
+          "summary": "Le ralentissement de l’investissement se prolonge.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-risk-43",
+          "title": "Risque : Énergie et budget",
+          "summary": "Le coût des soutiens entretient les déficits.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "svk-swot-strengths-49",
+            "title": "Financements européens",
+            "summary": "Les fonds de l’Union soutiennent les équipements publics.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          },
+          {
+            "id": "svk-swot-strengths-50",
+            "title": "Défense collective",
+            "summary": "La présence alliée renforce le cadre de coopération sécuritaire.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "svk-swot-weaknesses-51",
+            "title": "Demande privée faible",
+            "summary": "La consommation contribue peu à la dynamique de court terme.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          },
+          {
+            "id": "svk-swot-weaknesses-52",
+            "title": "Dette en hausse",
+            "summary": "La trajectoire budgétaire limite les choix de dépense.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "svk-swot-opportunities-53",
+            "title": "Rebond des exportations",
+            "summary": "Une amélioration des échanges pourrait soutenir l’activité en 2027.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          },
+          {
+            "id": "svk-swot-opportunities-54",
+            "title": "Coopération tchèque",
+            "summary": "La coordination avec Prague peut consolider les capacités communes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "svk-swot-threats-55",
+            "title": "Renchérissement énergétique",
+            "summary": "De nouveaux chocs sur les intrants pourraient ralentir la production.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          },
+          {
+            "id": "svk-swot-threats-56",
+            "title": "Fin du cycle de relance",
+            "summary": "Une baisse des financements européens pourrait créer un creux d’investissement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-SVK-SVKEC",
+              "S-L02-SVK-CZG",
+              "S-L02-SVK-FLANK"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "svk-scenario-36",
+          "title": "Amélioration : Investissement productif",
+          "summary": "Les capitaux privés prennent le relais des projets publics.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Réponse des entreprises aux coûts de financement."
+          ],
+          "triggers": [
+            "Redémarrage des équipements privés"
+          ],
+          "weakSignals": [
+            "Formation brute de capital et absorption des fonds"
+          ],
+          "consequences": [
+            "Effet envisagé : les capitaux privés prennent le relais des projets publics."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "svk-scenario-44",
+          "title": "Dégradation : Énergie et budget",
+          "summary": "Le coût des soutiens entretient les déficits.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Durée des dispositifs de soutien."
+          ],
+          "triggers": [
+            "Nouvelle extension non financée"
+          ],
+          "weakSignals": [
+            "Tarifs énergétiques et solde des administrations"
+          ],
+          "consequences": [
+            "Effet envisagé : le coût des soutiens entretient les déficits."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "svk-scenario-48",
+          "title": "Dégradation : Coopération avec Prague",
+          "summary": "Les désaccords politiques freinent les programmes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-CZG"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Divergences de politique extérieure."
+          ],
+          "triggers": [
+            "Suspension de consultations"
+          ],
+          "weakSignals": [
+            "Projets et accords effectivement mis en œuvre"
+          ],
+          "consequences": [
+            "Effet envisagé : les désaccords politiques freinent les programmes."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "svk-watch-30",
+          "title": "Suivi : Investissement productif",
+          "summary": "Formation brute de capital et absorption des fonds ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-watch-38",
+          "title": "Suivi : Énergie et budget",
+          "summary": "Tarifs énergétiques et solde des administrations ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-watch-46",
+          "title": "Suivi : Coopération avec Prague",
+          "summary": "Projets et accords effectivement mis en œuvre ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-CZG"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "svk-vulnerability-31",
+          "title": "Exposition : Investissement productif",
+          "summary": "Réponse des entreprises aux coûts de financement : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-vulnerability-39",
+          "title": "Exposition : Énergie et budget",
+          "summary": "Durée des dispositifs de soutien : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-SVKEC"
+          ]
+        },
+        {
+          "id": "svk-vulnerability-47",
+          "title": "Exposition : Coopération avec Prague",
+          "summary": "Divergences de politique extérieure : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-SVK-CZG"
+          ]
+        }
+      ]
+    }
+  }
+}

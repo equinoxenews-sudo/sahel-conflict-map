@@ -1,0 +1,1002 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BLR",
+  "slug": "bielorussie",
+  "zoneSlug": "europe",
+  "name": "Biélorussie",
+  "officialName": "République de Biélorussie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-BLR-BLRD",
+      "publisher": "France Diplomatie",
+      "title": "Présentation de la Biélorussie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bielorussie/presentation-de-la-bielorussie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "France Diplomatie",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-BLR-BLRG",
+      "publisher": "DFAT Australie",
+      "title": "Dirigeants biélorusses",
+      "canonicalUrl": "https://www.dfat.gov.au/geo/heads-of-government/belarus",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "DFAT Australie",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-BLR-BLRO",
+      "publisher": "OSCE",
+      "title": "Biélorussie",
+      "canonicalUrl": "https://www.osce.org/country/belarus",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-BLR-BLRS",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Sanctions contre la Biélorussie",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/policies/sanctions-against-belarus/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-BLR-BLRW",
+      "publisher": "Banque mondiale",
+      "title": "Vue d’ensemble : Biélorussie",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/belarus",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-BLR-EAE",
+      "publisher": "Union économique eurasiatique",
+      "title": "États membres et historique",
+      "canonicalUrl": "https://www.eaeunion.org/?lang=en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Union économique eurasiatique",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-BLR-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "blr-obs-1",
+      "countryCode": "BLR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Minsk",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "blr-obs-2",
+      "countryCode": "BLR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Rouble biélorusse (BYN)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "blr-obs-3",
+      "countryCode": "BLR",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Biélorusse et russe",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "blr-obs-4",
+      "countryCode": "BLR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Régime présidentiel",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "blr-obs-5",
+      "countryCode": "BLR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Alexandre Loukachenko",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Titulaire constaté dans la source ; ne préjuge pas de la reconnaissance de sa légitimité.",
+      "sourceIds": [
+        "S-L02-BLR-BLRG"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "blr-obs-6",
+      "countryCode": "BLR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Alexandre Tourtchine",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-BLR-BLRG"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "blr-obs-7",
+      "countryCode": "BLR",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 207600,
+      "unit": "km²",
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Superficie présentée par France Diplomatie, sans date de mesure précisée ; ne tranche pas les revendications territoriales.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "blr-obs-8",
+      "countryCode": "BLR",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-BLR-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "blr-obs-9",
+      "countryCode": "BLR",
+      "key": "institutions.osce",
+      "label": "État participant de l’OSCE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "1992",
+      "geographicScope": "Biélorussie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-BLR-BLRO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "blr-obs-10",
+      "countryCode": "BLR",
+      "key": "institutions.eaeu",
+      "label": "Membre de l’Union économique eurasiatique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-BLR-EAE"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "blr-obs-11",
+      "countryCode": "BLR",
+      "key": "economy.growth_diplomatie_2025",
+      "label": "Croissance réelle du PIB — France Diplomatie",
+      "value": 1.3,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Biélorussie",
+      "methodology": "Variation annuelle rapportée par France Diplomatie.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "topic": "growth",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "blr-obs-12",
+      "countryCode": "BLR",
+      "key": "economy.inflation_diplomatie_2025",
+      "label": "Inflation — France Diplomatie",
+      "value": 6.8,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Biélorussie",
+      "methodology": "Inflation annuelle rapportée par France Diplomatie.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "topic": "inflation",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "blr-obs-13",
+      "countryCode": "BLR",
+      "key": "politics.eu_legitimacy",
+      "label": "Position de l’UE sur le président",
+      "value": "L’UE ne reconnaît pas la légitimité du président depuis le scrutin de 2020",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Biélorussie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "blr-obs-14",
+      "countryCode": "BLR",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique",
+      "value": null,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Biélorussie",
+      "methodology": "Ratio annuel récent non établi dans les sources consultées.",
+      "sourceIds": [
+        "S-L02-BLR-BLRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement"
+    }
+  ],
+  "claims": [
+    {
+      "id": "blr-claim-15",
+      "countryCode": "BLR",
+      "statement": "Alexandre Tourtchine est identifié comme chef du gouvernement par la diplomatie australienne ; Alexandre Loukachenko exerce la présidence, dont la légitimité est contestée par l’UE.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BLR-BLRG",
+        "S-L02-BLR-BLRD"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "blr-claim-19",
+      "countryCode": "BLR",
+      "statement": "La Biélorussie entretient avec la Russie une intégration économique et stratégique étroite.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BLR-BLRD",
+        "S-L02-BLR-EAE"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "blr-claim-20",
+      "countryCode": "BLR",
+      "statement": "Les mesures restrictives européennes visent notamment des activités associées à la guerre russe contre l’Ukraine et aux actions hybrides.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BLR-BLRS"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "blr-claim-21",
+      "countryCode": "BLR",
+      "statement": "Les exportations incluent engrais, machines et produits pétrochimiques.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BLR-BLRW",
+        "S-L02-BLR-BLRD"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "blr-rel-16",
+      "countryCode": "BLR",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "treaty",
+      "title": "Union des deux États",
+      "topics": [],
+      "summary": "Le traité d’union et les liens commerciaux et stratégiques rendent la relation avec Moscou structurante pour Minsk.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-BLR-BLRD",
+        "S-L02-BLR-EAE"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "blr-rel-17",
+      "countryCode": "BLR",
+      "targetCode": "UKR",
+      "targetIso2": "UA",
+      "targetName": "Ukraine",
+      "relationType": "tension",
+      "title": "Guerre et sanctions",
+      "topics": [],
+      "summary": "Le Conseil de l’UE a étendu ses restrictions en raison de l’implication biélorusse dans l’agression russe contre l’Ukraine.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-BLR-BLRS"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "blr-rel-18",
+      "countryCode": "BLR",
+      "targetCode": "LTU",
+      "targetIso2": "LT",
+      "targetName": "Lituanie",
+      "relationType": "tension",
+      "title": "Incidents aériens",
+      "topics": [],
+      "summary": "Les incidents dans l’espace aérien lituanien ont contribué à l’élargissement européen du régime de sanctions en décembre 2025.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-BLR-BLRS"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "blr-strength-25",
+          "title": "Industrie exportatrice",
+          "summary": "Atout à suivre : les filières des machines et des fertilisants constituent un socle de production.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-EAE",
+            "S-L02-BLR-BLRS"
+          ]
+        },
+        {
+          "id": "blr-strength-33",
+          "title": "Accès eurasiatique",
+          "summary": "Atout à suivre : l’intégration commerciale régionale offre des débouchés au tissu productif.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-EAE",
+            "S-L02-BLR-BLRS"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "blr-challenge-26",
+          "title": "Concentration des échanges",
+          "summary": "Contrainte à surveiller : la dépendance à Moscou réduit la diversification des partenaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-EAE",
+            "S-L02-BLR-BLRS"
+          ]
+        },
+        {
+          "id": "blr-challenge-34",
+          "title": "Restrictions financières",
+          "summary": "Contrainte à surveiller : les sanctions compliquent l’accès aux marchés occidentaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-EAE",
+            "S-L02-BLR-BLRS"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "blr-timeline-50",
+          "title": "Restrictions aériennes européennes",
+          "summary": "L’Union européenne adopte une interdiction de survol et d’accès à ses aéroports pour les transporteurs biélorusses.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ],
+          "date": "2021-06-04"
+        },
+        {
+          "id": "blr-timeline-51",
+          "title": "Scrutin présidentiel contesté",
+          "summary": "Alexandre Loukachenko obtient un septième mandat lors d’un scrutin non reconnu comme légitime par l’UE.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD"
+          ],
+          "date": "2025-01-26"
+        },
+        {
+          "id": "blr-timeline-52",
+          "title": "Extension des sanctions",
+          "summary": "Le Conseil élargit ses critères de sanctions à des activités hybrides contre les États de l’UE.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ],
+          "date": "2025-12-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "blr-sector-53",
+          "title": "Engrais",
+          "summary": "Les produits fertilisants font partie des grandes filières d’exportation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRW"
+          ]
+        },
+        {
+          "id": "blr-sector-54",
+          "title": "Machines",
+          "summary": "Les équipements lourds constituent un débouché du tissu industriel biélorusse.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRW"
+          ]
+        },
+        {
+          "id": "blr-sector-55",
+          "title": "Produits pétrochimiques",
+          "summary": "Le secteur pétrochimique figure dans les ventes extérieures recensées par la Banque mondiale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRW"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "blr-security-56",
+          "title": "Intégration stratégique avec Moscou",
+          "summary": "Le rapprochement de défense avec la Russie et les restrictions internationales structurent le contexte de sécurité biélorusse.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS",
+            "S-L02-BLR-BLRD"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "blr-issue-22",
+          "title": "Dépendance russe",
+          "summary": "Préserver des marges d’autonomie dans les décisions économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-EAE"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la Biélorussie entretient avec la Russie une intégration économique et stratégique étroite.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à préserver des marges d’autonomie dans les décisions économiques.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Structure des échanges et conditions du financement extérieur"
+          ],
+          "uncertainties": [
+            "Évolution de la demande russe"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "blr-issue-30",
+          "title": "Sanctions et accès aux marchés",
+          "summary": "Évaluer les effets des restrictions sur les circuits commerciaux licites.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : les mesures restrictives européennes visent notamment des activités associées à la guerre russe contre l’Ukraine et aux actions hybrides.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à évaluer les effets des restrictions sur les circuits commerciaux licites.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions européennes et statistiques de commerce"
+          ],
+          "uncertainties": [
+            "Élargissement ou assouplissement des restrictions"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "blr-issue-38",
+          "title": "Base productive",
+          "summary": "Maintenir la compétitivité malgré les contraintes d’accès et de main-d’œuvre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-BLRD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : les exportations incluent engrais, machines et produits pétrochimiques.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à maintenir la compétitivité malgré les contraintes d’accès et de main-d’œuvre.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Production manufacturière et emploi industriel"
+          ],
+          "uncertainties": [
+            "Accès aux marchés et aux intrants"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "blr-opportunity-27",
+          "title": "Perspective : Dépendance russe",
+          "summary": "Une diversification des débouchés réduit certaines dépendances.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-EAE"
+          ]
+        },
+        {
+          "id": "blr-opportunity-35",
+          "title": "Perspective : Sanctions et accès aux marchés",
+          "summary": "Une désescalade diplomatique ouvre un espace de dialogue.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "blr-risk-28",
+          "title": "Risque : Dépendance russe",
+          "summary": "Une contraction du marché russe atteint l’industrie biélorusse.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-EAE"
+          ]
+        },
+        {
+          "id": "blr-risk-36",
+          "title": "Risque : Sanctions et accès aux marchés",
+          "summary": "De nouvelles restrictions augmentent les coûts de transaction.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "blr-swot-strengths-42",
+            "title": "Industrie exportatrice",
+            "summary": "Les filières des machines et des fertilisants constituent un socle de production.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          },
+          {
+            "id": "blr-swot-strengths-43",
+            "title": "Accès eurasiatique",
+            "summary": "L’intégration commerciale régionale offre des débouchés au tissu productif.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "blr-swot-weaknesses-44",
+            "title": "Concentration des échanges",
+            "summary": "La dépendance à Moscou réduit la diversification des partenaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          },
+          {
+            "id": "blr-swot-weaknesses-45",
+            "title": "Restrictions financières",
+            "summary": "Les sanctions compliquent l’accès aux marchés occidentaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "blr-swot-opportunities-46",
+            "title": "Diversification commerciale",
+            "summary": "De nouveaux marchés licites pourraient réduire la concentration des exportations.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          },
+          {
+            "id": "blr-swot-opportunities-47",
+            "title": "Modernisation productive",
+            "summary": "Des investissements dans les équipements pourraient améliorer la compétitivité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "blr-swot-threats-48",
+            "title": "Extension des sanctions",
+            "summary": "Des incidents supplémentaires pourraient entraîner de nouvelles restrictions.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          },
+          {
+            "id": "blr-swot-threats-49",
+            "title": "Contagion régionale",
+            "summary": "Une aggravation du conflit voisin pourrait accentuer les contraintes frontalières.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BLR-BLRD",
+              "S-L02-BLR-BLRW",
+              "S-L02-BLR-EAE",
+              "S-L02-BLR-BLRS"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "blr-scenario-29",
+          "title": "Amélioration : Dépendance russe",
+          "summary": "Une diversification des débouchés réduit certaines dépendances.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-EAE"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Évolution de la demande russe."
+          ],
+          "triggers": [
+            "Nouveaux marchés documentés"
+          ],
+          "weakSignals": [
+            "Structure des échanges et conditions du financement extérieur"
+          ],
+          "consequences": [
+            "Effet envisagé : une diversification des débouchés réduit certaines dépendances."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "blr-scenario-37",
+          "title": "Dégradation : Sanctions et accès aux marchés",
+          "summary": "De nouvelles restrictions augmentent les coûts de transaction.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Élargissement ou assouplissement des restrictions."
+          ],
+          "triggers": [
+            "Extension sectorielle des sanctions"
+          ],
+          "weakSignals": [
+            "Décisions européennes et statistiques de commerce"
+          ],
+          "consequences": [
+            "Effet envisagé : de nouvelles restrictions augmentent les coûts de transaction."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "blr-scenario-41",
+          "title": "Dégradation : Base productive",
+          "summary": "Les difficultés d’approvisionnement affectent les rendements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-BLRD"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Accès aux marchés et aux intrants."
+          ],
+          "triggers": [
+            "Baisse durable des commandes"
+          ],
+          "weakSignals": [
+            "Production manufacturière et emploi industriel"
+          ],
+          "consequences": [
+            "Effet envisagé : les difficultés d’approvisionnement affectent les rendements."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "blr-watch-23",
+          "title": "Suivi : Dépendance russe",
+          "summary": "Structure des échanges et conditions du financement extérieur ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-EAE"
+          ]
+        },
+        {
+          "id": "blr-watch-31",
+          "title": "Suivi : Sanctions et accès aux marchés",
+          "summary": "Décisions européennes et statistiques de commerce ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ]
+        },
+        {
+          "id": "blr-watch-39",
+          "title": "Suivi : Base productive",
+          "summary": "Production manufacturière et emploi industriel ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-BLRD"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "blr-vulnerability-24",
+          "title": "Exposition : Dépendance russe",
+          "summary": "Évolution de la demande russe : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRD",
+            "S-L02-BLR-EAE"
+          ]
+        },
+        {
+          "id": "blr-vulnerability-32",
+          "title": "Exposition : Sanctions et accès aux marchés",
+          "summary": "Élargissement ou assouplissement des restrictions : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRS"
+          ]
+        },
+        {
+          "id": "blr-vulnerability-40",
+          "title": "Exposition : Base productive",
+          "summary": "Accès aux marchés et aux intrants : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BLR-BLRW",
+            "S-L02-BLR-BLRD"
+          ]
+        }
+      ]
+    }
+  }
+}

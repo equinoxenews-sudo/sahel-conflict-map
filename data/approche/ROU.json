@@ -1,0 +1,1190 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ROU",
+  "slug": "roumanie",
+  "zoneSlug": "europe",
+  "name": "Roumanie",
+  "officialName": "Roumanie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-ROU-ROUEC",
+      "publisher": "Commission européenne",
+      "title": "Prévisions économiques d’automne 2026 : Roumanie",
+      "canonicalUrl": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/romania/economic-forecast-romania_en?prefLang=cs",
+      "publishedAt": "2026-11-17",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission européenne",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-ROUID",
+      "publisher": "Portail de l’Union européenne",
+      "title": "Profil pays : Roumanie",
+      "canonicalUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/romania_en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Portail de l’Union européenne",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-COUNCIL",
+      "publisher": "Conseil européen",
+      "title": "Membres du Conseil européen",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/european-council/members/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil européen",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-FLANK",
+      "publisher": "OTAN",
+      "title": "Renforcement du flanc oriental",
+      "canonicalUrl": "https://nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-NATO",
+      "publisher": "OTAN",
+      "title": "Élargissement et article 10",
+      "canonicalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/node/108218",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-ROD",
+      "publisher": "France Diplomatie",
+      "title": "Présentation de la Roumanie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/roumanie/presentation-de-la-roumanie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "France Diplomatie",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-ROG",
+      "publisher": "Reuters",
+      "title": "Confirmation du nouveau premier ministre roumain",
+      "canonicalUrl": "https://www.reuters.com/world/europe/romanian-parliament-confirms-new-prime-minister-after-months-deadlock-2026-10-20/",
+      "publishedAt": "2026-10-20",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Reuters",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-ROP",
+      "publisher": "Présidence bulgare",
+      "title": "Rencontre des présidents bulgare et roumain à Bucarest",
+      "canonicalUrl": "https://m.president.bg/en/news9152/svarzanostta-mezhdu-balgariya-i-rumaniya-obsadiha-v-bukuresht-prezidentite-iliyana-yotova-i-nikushor-dan.html",
+      "publishedAt": "2026-12-02",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence bulgare",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; contenu indexé consulté."
+    },
+    {
+      "id": "S-L02-ROU-SCH",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Levée des contrôles terrestres avec la Bulgarie et la Roumanie",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/press/press-releases/2024/12/12/schengen-council-decides-to-lift-land-border-controls-with-bulgaria-and-romania/",
+      "publishedAt": "2024-12-12",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-ROU-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "rou-obs-1",
+      "countryCode": "ROU",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Bucarest",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-ROU-ROUID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rou-obs-2",
+      "countryCode": "ROU",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Leu roumain (RON)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-ROU-ROUID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rou-obs-3",
+      "countryCode": "ROU",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Roumain",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-ROU-ROUID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rou-obs-4",
+      "countryCode": "ROU",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République semi-présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-ROU-ROUID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "rou-obs-5",
+      "countryCode": "ROU",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Nicușor Dan",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-ROU-COUNCIL"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rou-obs-6",
+      "countryCode": "ROU",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Luca-Alexandru Niculescu",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-ROU-ROG"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "rou-obs-7",
+      "countryCode": "ROU",
+      "key": "geography.area.eurostat",
+      "label": "Superficie",
+      "value": 238398,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Roumanie",
+      "methodology": "Superficie publiée par Eurostat via le profil UE.",
+      "sourceIds": [
+        "S-L02-ROU-ROUID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "rou-obs-8",
+      "countryCode": "ROU",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-ROU-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "rou-obs-9",
+      "countryCode": "ROU",
+      "key": "institutions.osce",
+      "label": "État participant de l’OSCE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-ROU-OSCE"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "rou-obs-10",
+      "countryCode": "ROU",
+      "key": "institutions.eu_membership",
+      "label": "Membre de l’Union européenne",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2007-01-01",
+      "geographicScope": "Roumanie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-ROU-ROUID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "rou-obs-11",
+      "countryCode": "ROU",
+      "key": "institutions.nato",
+      "label": "Membre de l’OTAN",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2004-03-29",
+      "geographicScope": "Roumanie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-ROU-NATO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "rou-obs-12",
+      "countryCode": "ROU",
+      "key": "institutions.schengen",
+      "label": "Membre de l’espace Schengen",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2024-03-31",
+      "geographicScope": "Roumanie",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-ROU-ROUID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "rou-obs-13",
+      "countryCode": "ROU",
+      "key": "economy.ec_growth_2026",
+      "label": "Croissance réelle du PIB — prévision CE",
+      "value": -0.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Roumanie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "rou-obs-14",
+      "countryCode": "ROU",
+      "key": "economy.ec_inflation_2026",
+      "label": "Inflation IPCH — prévision CE",
+      "value": 7.9,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Roumanie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "inflation",
+      "theme": "projections"
+    },
+    {
+      "id": "rou-obs-15",
+      "countryCode": "ROU",
+      "key": "economy.ec_unemployment_2026",
+      "label": "Chômage — prévision CE",
+      "value": 6.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Roumanie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "unemployment",
+      "theme": "projections"
+    },
+    {
+      "id": "rou-obs-16",
+      "countryCode": "ROU",
+      "key": "economy.ec_budget_balance_2026",
+      "label": "Solde public — prévision CE",
+      "value": -6.0,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Roumanie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "rou-obs-17",
+      "countryCode": "ROU",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute — prévision CE",
+      "value": 60.7,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Roumanie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "public_debt",
+      "theme": "projections"
+    },
+    {
+      "id": "rou-obs-18",
+      "countryCode": "ROU",
+      "key": "economy.ec_growth_2027",
+      "label": "Croissance réelle du PIB 2027 — prévision CE",
+      "value": 1.8,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Roumanie",
+      "methodology": "Prévision annuelle du 17 novembre 2026, scénario de référence ; ne constitue pas un résultat observé.",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "rou-obs-20",
+      "countryCode": "ROU",
+      "key": "defense.nato_forward_presence",
+      "label": "Présence avancée alliée",
+      "value": "Groupement multinational de l’OTAN sur le territoire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-ROU-FLANK"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    },
+    {
+      "id": "rou-obs-65",
+      "countryCode": "ROU",
+      "key": "politics.european_council_representation",
+      "label": "Représentation au Conseil européen",
+      "value": "Nicușor Dan",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Roumanie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-ROU-COUNCIL"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "rou-claim-19",
+      "countryCode": "ROU",
+      "statement": "Pour Roumanie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de -0,3 % pour l’année 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Prévision, pas une mesure annuelle définitive."
+      ]
+    },
+    {
+      "id": "rou-claim-21",
+      "countryCode": "ROU",
+      "statement": "Nicușor Dan exerce la fonction de chef de l’État et Luca-Alexandru Niculescu celle de premier ministre à la date de référence.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ROU-COUNCIL",
+        "S-L02-ROU-ROG"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "rou-claim-25",
+      "countryCode": "ROU",
+      "statement": "La Commission prévoit une contraction de l’économie roumaine en 2026 sous l’effet notamment de l’ajustement budgétaire.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "rou-claim-26",
+      "countryCode": "ROU",
+      "statement": "Le projet Neptun Deep en mer Noire figure parmi les facteurs d’amélioration envisagés des exportations.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ROU-ROUEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "rou-claim-27",
+      "countryCode": "ROU",
+      "statement": "Bucarest participe au dispositif de défense collective renforcé sur le flanc oriental.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ROU-FLANK",
+        "S-L02-ROU-ROP"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rou-rel-22",
+      "countryCode": "ROU",
+      "targetCode": "BGR",
+      "targetIso2": "BG",
+      "targetName": "Bulgarie",
+      "relationType": "cooperation",
+      "title": "Fluidité frontalière",
+      "topics": [],
+      "summary": "Le retrait des contrôles sur les personnes aux frontières terrestres internes s’applique depuis janvier 2025.",
+      "validFrom": "2025-01-01",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-ROU-SCH"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "rou-rel-23",
+      "countryCode": "ROU",
+      "targetCode": "MDA",
+      "targetIso2": "MD",
+      "targetName": "Moldavie",
+      "relationType": "cooperation",
+      "title": "Intégration européenne du voisinage",
+      "topics": [],
+      "summary": "La diplomatie roumaine accorde une attention particulière au parcours européen de la Moldavie.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-ROU-ROD"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "rou-rel-24",
+      "countryCode": "ROU",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Défense du flanc oriental",
+      "topics": [],
+      "summary": "L’exercice Dacian Fall de l’automne 2025 a illustré l’engagement français dans la sécurité régionale.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-ROU-ROD"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "rou-strength-31",
+          "title": "Accès au marché européen",
+          "summary": "Atout à suivre : l’intégration commerciale et la circulation Schengen facilitent les échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC",
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-SCH"
+          ]
+        },
+        {
+          "id": "rou-strength-39",
+          "title": "Ancrage de défense",
+          "summary": "Atout à suivre : la présence alliée soutient la coopération sur le flanc sud-est.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC",
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-SCH"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "rou-challenge-32",
+          "title": "Ajustement des finances",
+          "summary": "Contrainte à surveiller : la consolidation pèse sur les dépenses des ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC",
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-SCH"
+          ]
+        },
+        {
+          "id": "rou-challenge-40",
+          "title": "Inflation élevée",
+          "summary": "Contrainte à surveiller : les tensions sur les prix réduisent le revenu réel.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC",
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-SCH"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "rou-timeline-56",
+          "title": "Adhésion à l’OTAN",
+          "summary": "Roumanie : entrée dans l’Alliance atlantique lors de l’élargissement de 2004.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-NATO"
+          ],
+          "date": "2004-03-29"
+        },
+        {
+          "id": "rou-timeline-57",
+          "title": "Adhésion à l’Union européenne",
+          "summary": "Le traité d’adhésion de Roumanie devient effectif dans le cadre de l’élargissement de 2007.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUID"
+          ],
+          "date": "2007-01-01"
+        },
+        {
+          "id": "rou-timeline-58",
+          "title": "Intégration à Schengen",
+          "summary": "Suppression des contrôles intérieurs aériens et maritimes ; étape terrestre en 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUID"
+          ],
+          "date": "2024-03-31"
+        },
+        {
+          "id": "rou-timeline-59",
+          "title": "Schengen terrestre",
+          "summary": "La suppression des contrôles intérieurs terrestres complète l’intégration à Schengen.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-SCH"
+          ],
+          "date": "2025-01-01"
+        },
+        {
+          "id": "rou-timeline-60",
+          "title": "Confirmation du gouvernement Niculescu",
+          "summary": "Le Parlement accorde sa confiance au nouveau premier ministre indépendant.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROG"
+          ],
+          "date": "2026-10-20"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "rou-sector-61",
+          "title": "Gaz offshore",
+          "summary": "Le développement de Neptun Deep pourrait modifier la contribution du gaz aux échanges extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-sector-62",
+          "title": "Construction et équipements",
+          "summary": "Les investissements publics soutenus par le plan de relance compensent partiellement la faiblesse de la demande.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-sector-63",
+          "title": "Consommation",
+          "summary": "Les prix élevés et la modération des revenus publics ont pesé sur les achats des ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "rou-security-64",
+          "title": "Sécurité du flanc sud-est",
+          "summary": "La Roumanie accueille des forces multinationales alliées dans le contexte sécuritaire de la mer Noire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-FLANK"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "rou-issue-28",
+          "title": "Consolidation et niveau de vie",
+          "summary": "Rééquilibrer les finances sans prolonger la faiblesse de la consommation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la Commission prévoit une contraction de l’économie roumaine en 2026 sous l’effet notamment de l’ajustement budgétaire.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à rééquilibrer les finances sans prolonger la faiblesse de la consommation.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Inflation, salaires réels et solde public"
+          ],
+          "uncertainties": [
+            "Acceptabilité des mesures de consolidation"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "rou-issue-36",
+          "title": "Ressources gazières",
+          "summary": "Diversifier les approvisionnements et renforcer la résilience énergétique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : le projet Neptun Deep en mer Noire figure parmi les facteurs d’amélioration envisagés des exportations.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à diversifier les approvisionnements et renforcer la résilience énergétique.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Calendrier de développement et investissements associés"
+          ],
+          "uncertainties": [
+            "Risques de retard et conditions de marché"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "rou-issue-44",
+          "title": "Mer Noire et coordination régionale",
+          "summary": "Associer sécurité régionale et continuité des échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-ROP"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : bucarest participe au dispositif de défense collective renforcé sur le flanc oriental.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à associer sécurité régionale et continuité des échanges.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions alliées et coopération avec Sofia"
+          ],
+          "uncertainties": [
+            "Évolution du conflit régional"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "rou-opportunity-33",
+          "title": "Perspective : Consolidation et niveau de vie",
+          "summary": "La désinflation facilite la reprise des achats.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-opportunity-41",
+          "title": "Perspective : Ressources gazières",
+          "summary": "Le développement gazier élargit les ressources disponibles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "rou-risk-34",
+          "title": "Risque : Consolidation et niveau de vie",
+          "summary": "Un nouvel épisode inflationniste retarde le redressement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-risk-42",
+          "title": "Risque : Ressources gazières",
+          "summary": "Des retards empêchent les gains attendus sur la balance extérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "rou-swot-strengths-48",
+            "title": "Accès au marché européen",
+            "summary": "L’intégration commerciale et la circulation Schengen facilitent les échanges.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          },
+          {
+            "id": "rou-swot-strengths-49",
+            "title": "Ancrage de défense",
+            "summary": "La présence alliée soutient la coopération sur le flanc sud-est.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "rou-swot-weaknesses-50",
+            "title": "Ajustement des finances",
+            "summary": "La consolidation pèse sur les dépenses des ménages.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          },
+          {
+            "id": "rou-swot-weaknesses-51",
+            "title": "Inflation élevée",
+            "summary": "Les tensions sur les prix réduisent le revenu réel.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "rou-swot-opportunities-52",
+            "title": "Gaz offshore",
+            "summary": "Le projet Neptun Deep pourrait améliorer le bilan énergétique et commercial.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          },
+          {
+            "id": "rou-swot-opportunities-53",
+            "title": "Investissement public",
+            "summary": "Les équipements financés par la relance peuvent soutenir les capacités futures.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "rou-swot-threats-54",
+            "title": "Tensions en mer Noire",
+            "summary": "Une dégradation régionale pourrait compliquer les échanges maritimes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          },
+          {
+            "id": "rou-swot-threats-55",
+            "title": "Récession prolongée",
+            "summary": "Une demande durablement faible pourrait ralentir le redressement des recettes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ROU-ROUEC",
+              "S-L02-ROU-FLANK",
+              "S-L02-ROU-SCH"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "rou-scenario-35",
+          "title": "Amélioration : Consolidation et niveau de vie",
+          "summary": "La désinflation facilite la reprise des achats.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Acceptabilité des mesures de consolidation."
+          ],
+          "triggers": [
+            "Retour des gains de salaire réel"
+          ],
+          "weakSignals": [
+            "Inflation, salaires réels et solde public"
+          ],
+          "consequences": [
+            "Effet envisagé : la désinflation facilite la reprise des achats."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "rou-scenario-43",
+          "title": "Dégradation : Ressources gazières",
+          "summary": "Des retards empêchent les gains attendus sur la balance extérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Risques de retard et conditions de marché."
+          ],
+          "triggers": [
+            "Report des échéances du projet"
+          ],
+          "weakSignals": [
+            "Calendrier de développement et investissements associés"
+          ],
+          "consequences": [
+            "Effet envisagé : des retards empêchent les gains attendus sur la balance extérieure."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "rou-scenario-47",
+          "title": "Dégradation : Mer Noire et coordination régionale",
+          "summary": "Une aggravation des tensions perturbe les activités maritimes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-ROP"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Évolution du conflit régional."
+          ],
+          "triggers": [
+            "Restrictions commerciales ou maritimes"
+          ],
+          "weakSignals": [
+            "Décisions alliées et coopération avec Sofia"
+          ],
+          "consequences": [
+            "Effet envisagé : une aggravation des tensions perturbe les activités maritimes."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "rou-watch-29",
+          "title": "Suivi : Consolidation et niveau de vie",
+          "summary": "Inflation, salaires réels et solde public ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-watch-37",
+          "title": "Suivi : Ressources gazières",
+          "summary": "Calendrier de développement et investissements associés ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-watch-45",
+          "title": "Suivi : Mer Noire et coordination régionale",
+          "summary": "Décisions alliées et coopération avec Sofia ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-ROP"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "rou-vulnerability-30",
+          "title": "Exposition : Consolidation et niveau de vie",
+          "summary": "Acceptabilité des mesures de consolidation : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-vulnerability-38",
+          "title": "Exposition : Ressources gazières",
+          "summary": "Risques de retard et conditions de marché : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-ROUEC"
+          ]
+        },
+        {
+          "id": "rou-vulnerability-46",
+          "title": "Exposition : Mer Noire et coordination régionale",
+          "summary": "Évolution du conflit régional : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ROU-FLANK",
+            "S-L02-ROU-ROP"
+          ]
+        }
+      ]
+    }
+  }
+}

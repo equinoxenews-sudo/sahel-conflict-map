@@ -1,0 +1,1064 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PSE",
+  "slug": "palestine",
+  "zoneSlug": "moyen-orient",
+  "name": "Palestine",
+  "officialName": "État de Palestine",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-PSE-PSEC",
+      "publisher": "PCBS",
+      "title": "Estimations préliminaires du PIB au deuxième trimestre 2026",
+      "canonicalUrl": "https://www.pcbs.gov.ps/en/post-details/?postId=27259",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PCBS",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; données indexées, à confirmer avant publication."
+    },
+    {
+      "id": "S-L02-PSE-PSED",
+      "publisher": "France Diplomatie",
+      "title": "Présentation de la Palestine",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/israelpalestine/presentation-de-la-palestine",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "France Diplomatie",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-PSE-PSEEE",
+      "publisher": "Service européen pour l’action extérieure",
+      "title": "Conférence avec Mohammad Mustafa à Ramallah",
+      "canonicalUrl": "https://www.eeas.europa.eu/eeas/palestine-press-conference-high-representativevice-president-kaja-kallas-and-prime-minister-state_en",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Service européen pour l’action extérieure",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-PSE-PSEH",
+      "publisher": "OCHA",
+      "title": "Rapport humanitaire du 10 décembre 2026",
+      "canonicalUrl": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "publishedAt": "2026-12-10",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCHA",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-PSE-PSEU",
+      "publisher": "Nations unies",
+      "title": "Histoire de la question de Palestine",
+      "canonicalUrl": "https://www.un.org/unispal/en/history",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média.  Ouverture directe non aboutie ; résultats indexés consultés."
+    },
+    {
+      "id": "S-L02-PSE-PSEUN",
+      "publisher": "Nations unies",
+      "title": "États non membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/non-member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média.  Ouverture directe non aboutie ; résultats indexés consultés."
+    },
+    {
+      "id": "S-L02-PSE-PSEUNES",
+      "publisher": "UNESCO",
+      "title": "État de Palestine",
+      "canonicalUrl": "https://www.unesco.org/en/countries/ps",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    },
+    {
+      "id": "S-L02-PSE-PSEW",
+      "publisher": "Banque mondiale",
+      "title": "Vue d’ensemble : Cisjordanie et Gaza",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/westbankandgaza",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+    }
+  ],
+  "observations": [
+    {
+      "id": "pse-obs-1",
+      "countryCode": "PSE",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Ramallah (siège administratif) ; Jérusalem-Est revendiquée",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-PSE-PSED"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "pse-obs-2",
+      "countryCode": "PSE",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Shekel israélien (ILS) ; dinar jordanien (JOD) pour certaines transactions",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-PSE-PSED"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "pse-obs-3",
+      "countryCode": "PSE",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Arabe",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-PSE-PSED"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "pse-obs-4",
+      "countryCode": "PSE",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Autorité palestinienne à compétences territoriales limitées",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-PSE-PSED"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "pse-obs-5",
+      "countryCode": "PSE",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Mahmoud Abbas",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-PSE-PSED"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "pse-obs-6",
+      "countryCode": "PSE",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Mohammad Mustafa",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-PSE-PSEEE"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "pse-obs-7",
+      "countryCode": "PSE",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 6020,
+      "unit": "km²",
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Superficie présentée par France Diplomatie, sans date de mesure précisée ; ne tranche pas les revendications territoriales.",
+      "sourceIds": [
+        "S-L02-PSE-PSED"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "pse-obs-8",
+      "countryCode": "PSE",
+      "key": "politics.un_observer_status",
+      "label": "Statut aux Nations unies",
+      "value": "État observateur non membre",
+      "unit": null,
+      "referencePeriod": "2012-11-29",
+      "geographicScope": "Palestine",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-PSE-PSEUN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "pse-obs-9",
+      "countryCode": "PSE",
+      "key": "institutions.unesco",
+      "label": "Membre de l’UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2011",
+      "geographicScope": "Palestine",
+      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "sourceIds": [
+        "S-L02-PSE-PSEUNES"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "pse-obs-10",
+      "countryCode": "PSE",
+      "key": "politics.arab_league",
+      "label": "Ligue des États arabes",
+      "value": "Membre",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Palestine",
+      "methodology": "Appartenance régionale à contrôler avec le registre de la Ligue avant publication.",
+      "sourceIds": [
+        "S-L02-PSE-PSEU"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "pse-obs-11",
+      "countryCode": "PSE",
+      "key": "economy.growth_pcbs_q2_2026",
+      "label": "Croissance du PIB — estimation PCBS T2 2026",
+      "value": null,
+      "unit": "%",
+      "referencePeriod": "2026-Q2",
+      "geographicScope": "Palestine",
+      "methodology": "Résultat indexé de −1 % en glissement annuel ; accès direct impossible, valeur laissée en attente.",
+      "sourceIds": [
+        "S-L02-PSE-PSEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "pse-obs-12",
+      "countryCode": "PSE",
+      "key": "economy.growth_wb_gaza_q1",
+      "label": "Croissance du PIB réel à Gaza",
+      "value": 3.1,
+      "unit": "%",
+      "referencePeriod": "2026-Q1",
+      "geographicScope": "Bande de Gaza",
+      "methodology": "Glissement annuel sur Gaza uniquement ; effet de base très marqué.",
+      "sourceIds": [
+        "S-L02-PSE-PSEW"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "topic": "growth",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "pse-obs-13",
+      "countryCode": "PSE",
+      "key": "economy.growth_wb_westbank_q1",
+      "label": "Croissance du PIB réel en Cisjordanie",
+      "value": -5.2,
+      "unit": "%",
+      "referencePeriod": "2026-Q1",
+      "geographicScope": "Cisjordanie",
+      "methodology": "Glissement annuel en Cisjordanie uniquement.",
+      "sourceIds": [
+        "S-L02-PSE-PSEW"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "topic": "growth",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "pse-obs-14",
+      "countryCode": "PSE",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique",
+      "value": null,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Palestine",
+      "methodology": "Ratio consolidé non confirmé pour le périmètre palestinien.",
+      "sourceIds": [
+        "S-L02-PSE-PSEW"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "pse-obs-15",
+      "countryCode": "PSE",
+      "key": "humanitarian.trucks_offloaded",
+      "label": "Camions d’aide déchargés",
+      "value": 394,
+      "unit": "camions",
+      "referencePeriod": "2026-12-01/2026-12-07",
+      "geographicScope": "Bande de Gaza",
+      "methodology": "Camions manifestés pour les agences de l’ONU et partenaires humanitaires, effectivement déchargés ; ne représente pas tous les flux.",
+      "sourceIds": [
+        "S-L02-PSE-PSEH"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "humanitaire"
+    }
+  ],
+  "claims": [
+    {
+      "id": "pse-claim-16",
+      "countryCode": "PSE",
+      "statement": "Le 15 décembre 2026, le Service européen pour l’action extérieure a tenu une conférence de presse à Ramallah avec le premier ministre palestinien Mohammad Mustafa.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-PSE-PSEEE"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "pse-claim-21",
+      "countryCode": "PSE",
+      "statement": "Le rapport OCHA du 10 décembre 2026 documente les difficultés de circulation et d’accès aux services essentiels.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-PSE-PSEH",
+        "S-L02-PSE-PSEW"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "pse-claim-22",
+      "countryCode": "PSE",
+      "statement": "La Banque mondiale souligne la fragmentation entre les économies de Gaza et de Cisjordanie.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-PSE-PSEW"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "pse-claim-23",
+      "countryCode": "PSE",
+      "statement": "Le 15 décembre 2026, le SEAE a réaffirmé son soutien à une solution à deux États lors d’une rencontre à Ramallah.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-PSE-PSEEE",
+        "S-L02-PSE-PSEU"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "pse-rel-17",
+      "countryCode": "PSE",
+      "targetCode": "ISR",
+      "targetIso2": "IL",
+      "targetName": "Israël",
+      "relationType": "tension",
+      "title": "Occupation, accès et processus politique",
+      "topics": [],
+      "summary": "OCHA signale en décembre 2026 des restrictions de mouvement, des destructions et des violences en Cisjordanie occupée.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-PSE-PSEH"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "pse-rel-18",
+      "countryCode": "PSE",
+      "targetCode": "JOR",
+      "targetIso2": "JO",
+      "targetName": "Jordanie",
+      "relationType": "cooperation",
+      "title": "Acheminements humanitaires",
+      "topics": [],
+      "summary": "Une partie des fournitures humanitaires déchargées à destination de Gaza du 1er au 7 décembre 2026 a transité par la Jordanie.",
+      "validFrom": "2026-12-01",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-PSE-PSEH"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "pse-rel-19",
+      "countryCode": "PSE",
+      "targetCode": "EGY",
+      "targetIso2": "EG",
+      "targetName": "Égypte",
+      "relationType": "cooperation",
+      "title": "Corridor humanitaire égyptien",
+      "topics": [],
+      "summary": "Le rapport du 10 décembre documente des acheminements humanitaires vers Gaza par le corridor égyptien.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-PSE-PSEH"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "pse-rel-20",
+      "countryCode": "PSE",
+      "targetCode": "SAU",
+      "targetIso2": "SA",
+      "targetName": "Arabie saoudite",
+      "relationType": "cooperation",
+      "title": "Coalition diplomatique",
+      "topics": [],
+      "summary": "Riyad coanime avec l’Union européenne et la Norvège une coalition pour la mise en œuvre de la solution à deux États.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-PSE-PSEEE"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "pse-strength-27",
+          "title": "Représentation internationale",
+          "summary": "Atout à suivre : le statut d’État observateur fournit un cadre de participation aux Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW",
+            "S-L02-PSE-PSEUN",
+            "S-L02-PSE-PSEUNES",
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEEE"
+          ]
+        },
+        {
+          "id": "pse-strength-35",
+          "title": "Appui multilatéral",
+          "summary": "Atout à suivre : les institutions internationales disposent de programmes de soutien aux services civils.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW",
+            "S-L02-PSE-PSEUN",
+            "S-L02-PSE-PSEUNES",
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEEE"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "pse-challenge-28",
+          "title": "Fragmentation économique",
+          "summary": "Contrainte à surveiller : les trajectoires distinctes de Gaza et de Cisjordanie compliquent la reprise.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW",
+            "S-L02-PSE-PSEUN",
+            "S-L02-PSE-PSEUNES",
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEEE"
+          ]
+        },
+        {
+          "id": "pse-challenge-36",
+          "title": "Services dégradés",
+          "summary": "Contrainte à surveiller : les difficultés d’accès limitent la continuité des soins et des approvisionnements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW",
+            "S-L02-PSE-PSEUN",
+            "S-L02-PSE-PSEUNES",
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEEE"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "pse-timeline-52",
+          "title": "Reconnaissance mutuelle",
+          "summary": "L’OLP et Israël se reconnaissent mutuellement avant la mise en œuvre des accords d’autonomie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEU"
+          ],
+          "date": "1993-09-09"
+        },
+        {
+          "id": "pse-timeline-53",
+          "title": "Statut onusien",
+          "summary": "L’Assemblée générale octroie à la Palestine le statut d’État observateur non membre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEUN"
+          ],
+          "date": "2012-11-29"
+        },
+        {
+          "id": "pse-timeline-54",
+          "title": "Dialogue à Ramallah",
+          "summary": "La haute représentante de l’UE rencontre le premier ministre Mohammad Mustafa.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEEE"
+          ],
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "pse-sector-55",
+          "title": "Services essentiels",
+          "summary": "La continuité des services sociaux fait partie des priorités de reconstruction économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-sector-56",
+          "title": "Agriculture",
+          "summary": "La remise en état des capacités agricoles est identifiée comme une priorité de reprise.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-sector-57",
+          "title": "Commerce et banque",
+          "summary": "Les paiements, l’accès aux marchés et les relations bancaires conditionnent le fonctionnement des entreprises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "pse-security-58",
+          "title": "Protection des civils",
+          "summary": "Les restrictions et les violences documentées par OCHA affectent l’accès aux services et la sécurité des populations palestiniennes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEEE"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "pse-issue-24",
+          "title": "Reconstruction et accès",
+          "summary": "Rétablir durablement les services civils et les capacités productives.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : le rapport OCHA du 10 décembre 2026 documente les difficultés de circulation et d’accès aux services essentiels.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à rétablir durablement les services civils et les capacités productives.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Acheminements humanitaires, accès aux soins et eau"
+          ],
+          "uncertainties": [
+            "Continuité de l’accès et financement de la reconstruction"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "pse-issue-32",
+          "title": "Finances et activité",
+          "summary": "Rétablir des circuits financiers prévisibles pour les ménages et les entreprises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la Banque mondiale souligne la fragmentation entre les économies de Gaza et de Cisjordanie.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à rétablir des circuits financiers prévisibles pour les ménages et les entreprises.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Transferts de recettes et fonctionnement bancaire"
+          ],
+          "uncertainties": [
+            "Régularité des paiements publics et accès commercial"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "pse-issue-40",
+          "title": "Processus politique",
+          "summary": "Construire une perspective politique compatible avec les droits et la sécurité des populations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEEE",
+            "S-L02-PSE-PSEU"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : le 15 décembre 2026, le SEAE a réaffirmé son soutien à une solution à deux États lors d’une rencontre à Ramallah.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à construire une perspective politique compatible avec les droits et la sécurité des populations.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions diplomatiques et mesures de désescalade"
+          ],
+          "uncertainties": [
+            "Écart entre engagements et mise en œuvre"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "pse-opportunity-29",
+          "title": "Perspective : Reconstruction et accès",
+          "summary": "L’accès régulier facilite le rétablissement des services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-opportunity-37",
+          "title": "Perspective : Finances et activité",
+          "summary": "La régularisation des transferts soutient l’activité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "pse-risk-30",
+          "title": "Risque : Reconstruction et accès",
+          "summary": "Des restrictions prolongées aggravent les besoins civils.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-risk-38",
+          "title": "Risque : Finances et activité",
+          "summary": "Des ruptures de trésorerie compromettent les services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "pse-swot-strengths-44",
+            "title": "Représentation internationale",
+            "summary": "Le statut d’État observateur fournit un cadre de participation aux Nations unies.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          },
+          {
+            "id": "pse-swot-strengths-45",
+            "title": "Appui multilatéral",
+            "summary": "Les institutions internationales disposent de programmes de soutien aux services civils.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "pse-swot-weaknesses-46",
+            "title": "Fragmentation économique",
+            "summary": "Les trajectoires distinctes de Gaza et de Cisjordanie compliquent la reprise.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          },
+          {
+            "id": "pse-swot-weaknesses-47",
+            "title": "Services dégradés",
+            "summary": "Les difficultés d’accès limitent la continuité des soins et des approvisionnements.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "pse-swot-opportunities-48",
+            "title": "Reconstruction civile",
+            "summary": "Un accès durable et des financements permettraient de restaurer les capacités productives.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          },
+          {
+            "id": "pse-swot-opportunities-49",
+            "title": "Soutien institutionnel",
+            "summary": "La coopération internationale peut contribuer à la continuité des services publics.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "pse-swot-threats-50",
+            "title": "Restrictions prolongées",
+            "summary": "Des interruptions d’accès pourraient aggraver la situation humanitaire.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          },
+          {
+            "id": "pse-swot-threats-51",
+            "title": "Pressions financières",
+            "summary": "Une dégradation des recettes et des paiements pourrait compromettre le fonctionnement des institutions.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-PSE-PSEW",
+              "S-L02-PSE-PSEUN",
+              "S-L02-PSE-PSEUNES",
+              "S-L02-PSE-PSEH",
+              "S-L02-PSE-PSEEE"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "pse-scenario-31",
+          "title": "Amélioration : Reconstruction et accès",
+          "summary": "L’accès régulier facilite le rétablissement des services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEW"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Continuité de l’accès et financement de la reconstruction."
+          ],
+          "triggers": [
+            "Continuité des livraisons"
+          ],
+          "weakSignals": [
+            "Acheminements humanitaires, accès aux soins et eau"
+          ],
+          "consequences": [
+            "Effet envisagé : l’accès régulier facilite le rétablissement des services."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "pse-scenario-39",
+          "title": "Dégradation : Finances et activité",
+          "summary": "Des ruptures de trésorerie compromettent les services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Régularité des paiements publics et accès commercial."
+          ],
+          "triggers": [
+            "Accumulation d’arriérés"
+          ],
+          "weakSignals": [
+            "Transferts de recettes et fonctionnement bancaire"
+          ],
+          "consequences": [
+            "Effet envisagé : des ruptures de trésorerie compromettent les services."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        },
+        {
+          "id": "pse-scenario-43",
+          "title": "Dégradation : Processus politique",
+          "summary": "Les tensions sur le terrain affaiblissent les perspectives de règlement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEEE",
+            "S-L02-PSE-PSEU"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Écart entre engagements et mise en œuvre."
+          ],
+          "triggers": [
+            "Nouvelles restrictions de circulation"
+          ],
+          "weakSignals": [
+            "Décisions diplomatiques et mesures de désescalade"
+          ],
+          "consequences": [
+            "Effet envisagé : les tensions sur le terrain affaiblissent les perspectives de règlement."
+          ],
+          "limits": [
+            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "pse-watch-25",
+          "title": "Suivi : Reconstruction et accès",
+          "summary": "Acheminements humanitaires, accès aux soins et eau ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-watch-33",
+          "title": "Suivi : Finances et activité",
+          "summary": "Transferts de recettes et fonctionnement bancaire ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-watch-41",
+          "title": "Suivi : Processus politique",
+          "summary": "Décisions diplomatiques et mesures de désescalade ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEEE",
+            "S-L02-PSE-PSEU"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "pse-vulnerability-26",
+          "title": "Exposition : Reconstruction et accès",
+          "summary": "Continuité de l’accès et financement de la reconstruction : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEH",
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-vulnerability-34",
+          "title": "Exposition : Finances et activité",
+          "summary": "Régularité des paiements publics et accès commercial : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEW"
+          ]
+        },
+        {
+          "id": "pse-vulnerability-42",
+          "title": "Exposition : Processus politique",
+          "summary": "Écart entre engagements et mise en œuvre : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-PSE-PSEEE",
+            "S-L02-PSE-PSEU"
+          ]
+        }
+      ]
+    }
+  }
+}
