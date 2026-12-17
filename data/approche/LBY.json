@@ -6,7 +6,7 @@
   "name": "Libye",
   "officialName": "État de Libye",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-LBY-D",
@@ -77,6 +77,76 @@
       "language": "en",
       "originalPublisher": "Conseil de sécurité / UNSMIL",
       "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-LBY-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-LBY-A",
+      "publisher": "Union africaine",
+      "title": "États membres historiques",
+      "canonicalUrl": "https://au.int/en/member_states/countryprofiles2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Union africaine",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-LBY-C",
+      "publisher": "COMESA",
+      "title": "États membres du COMESA",
+      "canonicalUrl": "https://www.comesa.int/members-2/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "COMESA",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-LBY-S",
+      "publisher": "Conseil de sécurité des Nations unies",
+      "title": "Résolution 2835 (2026) prolongeant l’UNSMIL",
+      "canonicalUrl": "https://digitallibrary.un.org/record/4131901",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de sécurité des Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-LBY-B",
+      "publisher": "Algérie Presse Service",
+      "title": "Procès-verbal de coopération entre les Douanes algériennes et libyennes du 30 juillet 2026",
+      "canonicalUrl": "https://www.aps.dz/fr/algerie/actualite-nationale/ms7bplgj-signature-d-un-proces-verbal-d-accord-de-cooperation-entre-les-douanes-algeriennes-et-libyennes",
+      "publishedAt": "2026-07-30",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Direction générale des Douanes algériennes (communiqué relayé par APS)",
+      "methodNotes": "Compte rendu officiel relayé par l’agence de presse algérienne. Résumé original sans reprise de texte long."
     }
   ],
   "observations": [
@@ -120,7 +190,7 @@
       "id": "lby-obs-3",
       "countryCode": "LBY",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Arabe (langue officielle ; langues amazighes et toubou utilisées)",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -333,7 +403,7 @@
       "unit": "%",
       "referencePeriod": "2025",
       "geographicScope": "Libye",
-      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale. Séries de même topic comparables seulement à période et définition équivalentes.",
       "sourceIds": [
         "S-L01-LBY-D"
       ],
@@ -341,84 +411,133 @@
       "verifiedAt": "2026-12-16",
       "status": "verified",
       "dataKind": "observed",
-      "theme": "conjoncture"
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "lby-obs-v11-onu",
+      "countryCode": "LBY",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Libye",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-LBY-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lby-obs-v11-ua",
+      "countryCode": "LBY",
+      "key": "institutions.au_membership",
+      "label": "Membre de l’Union africaine",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Libye",
+      "methodology": "Adhésion vérifiée sur le répertoire officiel de l’Union africaine ; pour le Maroc, réadmission en 2017.",
+      "sourceIds": [
+        "S-L01-LBY-A"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lby-obs-v11-comesa",
+      "countryCode": "LBY",
+      "key": "institutions.comesa",
+      "label": "Membre du COMESA",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Libye",
+      "methodology": "Appartenance constatée dans la liste des États membres, à ne pas confondre avec l’application complète de tous les instruments commerciaux.",
+      "sourceIds": [
+        "S-L01-LBY-C"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
     }
   ],
   "claims": [
     {
       "id": "lby-claim-1",
       "countryCode": "LBY",
-      "statement": "Régime politique — Institutions nationales divisées ; transition politique non achevée ; période 2026-12.",
+      "statement": "La Libye conserve en décembre 2026 deux exécutifs concurrents, à Tripoli et dans l'Est, compliquant la réunification des institutions nationales.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-LBY-D"
+        "S-L01-LBY-G",
+        "S-L01-LBY-T"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "lby-claim-2",
       "countryCode": "LBY",
-      "statement": "Chef de l’État — Mohamed al-Menfi (président du Conseil présidentiel) ; période 2026-12.",
+      "statement": "L'économie libyenne dépend fortement des hydrocarbures, qui représentent plus de 90 % des exportations selon la Banque mondiale.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-LBY-D"
+        "S-L01-LBY-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "lby-claim-3",
       "countryCode": "LBY",
-      "statement": "Président du Conseil présidentiel — Mohamed al-Menfi (présidence du Conseil, pas chef d’État unifié au sens institutionnel) ; période 2026-12.",
+      "statement": "Par sa résolution 2835 du 30 octobre 2026, le Conseil de sécurité a prolongé jusqu'au 31 octobre 2027 le mandat de la mission politique UNSMIL.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-LBY-T"
+        "S-L01-LBY-S"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "lby-claim-4",
       "countryCode": "LBY",
-      "statement": "Premier ministre du gouvernement d’unité nationale (Tripoli) — Abdul Hamid Dbeibah ; période 2026-11.",
+      "statement": "La présence de gouvernements concurrents à Tripoli et dans l'Est se traduit par des autorités budgétaires et administratives fragmentées.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-LBY-D"
+        "S-L01-LBY-T"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "lby-claim-5",
       "countryCode": "LBY",
-      "statement": "Premier ministre du gouvernement de stabilité nationale (Est) — Osama Hammad ; période 2026-11.",
+      "statement": "Les dévaluations officielles du dinar en avril 2025 et janvier 2026 illustrent les tensions sur l'accès aux devises.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-LBY-D"
+        "S-L01-LBY-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     }
   ],
   "relationships": [
@@ -456,6 +575,24 @@
         "S-L01-LBY-D"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "lby-rel-v11-3",
+      "countryCode": "LBY",
+      "targetCode": "DZA",
+      "targetIso2": "DZ",
+      "targetName": "Algérie",
+      "relationType": "cooperation",
+      "title": "Coopération douanière algéro-libyenne",
+      "topics": [],
+      "summary": "Le 30 juillet 2026, les Douanes algériennes et libyennes ont signé un procès-verbal de coopération après la réunion de leur commission mixte.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-LBY-B"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -522,6 +659,16 @@
             "S-L01-LBY-T"
           ],
           "date": "2026-12-15"
+        },
+        {
+          "id": "lby-timeline-v11-3",
+          "title": "Prorogation du mandat de l’UNSMIL",
+          "summary": "La résolution 2835 proroge jusqu'au 31 octobre 2027 la mission politique spéciale de l'ONU en Libye.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-S"
+          ],
+          "date": "2026-10-30"
         }
       ]
     },
@@ -584,7 +731,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Deux exécutifs revendiquent des attributions politiques ; la mission ONU facilite le dialogue.",
+          "situation": "Deux exécutifs revendiquent des attributions politiques ; la mission ONU facilite le dialogue. Une gouvernance commune est décisive pour les finances et des élections crédibles.",
           "whyStrategic": "Une gouvernance commune est décisive pour les finances et des élections crédibles.",
           "actors": [],
           "interests": [],
@@ -593,9 +740,9 @@
             "Engagements vérifiables des parties sur une autorité unique"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "L'accord institutionnel dépend de négociations entre centres de pouvoir concurrents, sans calendrier électoral garanti."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "lby-issue-2",
@@ -611,7 +758,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Le dinar a été dévalué en 2025 et 2026 sur fond de pressions de change.",
+          "situation": "Le dinar a été dévalué en 2025 et 2026 sur fond de pressions de change. Le niveau des exportations pétrolières influence directement la stabilité financière.",
           "whyStrategic": "Le niveau des exportations pétrolières influence directement la stabilité financière.",
           "actors": [],
           "interests": [],
@@ -620,9 +767,9 @@
             "Taux de change officiel et prime de change parallèle"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Les recettes pétrolières restent exposées aux arrêts de production et aux rivalités de contrôle des infrastructures."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "lby-issue-3",
@@ -638,7 +785,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Un accord sur le cadre électoral a été annoncé le 30 août 2026.",
+          "situation": "Un accord sur le cadre électoral a été annoncé le 30 août 2026. Sa traduction en calendrier et en institutions opérationnelles reste à confirmer.",
           "whyStrategic": "Sa traduction en calendrier et en institutions opérationnelles reste à confirmer.",
           "actors": [],
           "interests": [],
@@ -647,16 +794,16 @@
             "Décisions de la commission électorale"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "La mission UNSMIL a un mandat politique, mais les accords locaux de sécurité peuvent évoluer indépendamment des discussions nationales."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "lby-opportunity-1",
           "title": "Budget national unifié",
-          "summary": "Un dispositif budgétaire partagé pourrait améliorer les contrôles financiers.",
+          "summary": "Un dispositif de contrôle commun des dépenses serait envisageable en cas de rapprochement entre institutions financières rivales.",
           "tags": [],
           "sourceIds": [
             "S-L01-LBY-T"
@@ -699,7 +846,7 @@
           {
             "id": "lby-swot-strengths-1",
             "title": "Ressources pétrolières",
-            "summary": "Les exportations d’hydrocarbures offrent des ressources importantes à l’économie.",
+            "summary": "La production pétrolière peut soutenir les recettes de l’État lorsque les installations restent accessibles et opérationnelles.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-W"
@@ -708,7 +855,7 @@
           {
             "id": "lby-swot-strengths-2",
             "title": "Position méditerranéenne",
-            "summary": "La situation géographique relie marchés maghrébins, sahéliens et européens.",
+            "summary": "Sa position entre le Maghreb, le Sahara et la Méditerranée confère à la Libye un rôle possible dans les échanges régionaux.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-D"
@@ -719,7 +866,7 @@
           {
             "id": "lby-swot-weaknesses-1",
             "title": "Institutions divisées",
-            "summary": "La coexistence de deux exécutifs empêche l’unification de la gouvernance.",
+            "summary": "La fragmentation institutionnelle freine l’application cohérente des décisions à l’échelle du pays.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-T"
@@ -728,7 +875,7 @@
           {
             "id": "lby-swot-weaknesses-2",
             "title": "Dépendance pétrolière",
-            "summary": "Les recettes publiques demeurent très sensibles au secteur des hydrocarbures.",
+            "summary": "Les finances publiques demeurent exposées à une perturbation des exportations et à la volatilité du pétrole.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-W"
@@ -739,7 +886,7 @@
           {
             "id": "lby-swot-opportunities-1",
             "title": "Budget national unifié",
-            "summary": "Un dispositif budgétaire partagé pourrait améliorer les contrôles financiers.",
+            "summary": "Un cadre de contrôle commun des recettes pourrait améliorer la transparence et la coordination budgétaires.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-T"
@@ -748,7 +895,7 @@
           {
             "id": "lby-swot-opportunities-2",
             "title": "Cadre électoral commun",
-            "summary": "Les accords sur l’administration des élections offrent une piste institutionnelle.",
+            "summary": "Un accord sur les règles électorales pourrait réduire l’incertitude entourant la sortie de la transition.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-R"
@@ -759,7 +906,7 @@
           {
             "id": "lby-swot-threats-1",
             "title": "Tensions interinstitutionnelles",
-            "summary": "Une rupture du dialogue pourrait retarder la réunification des institutions.",
+            "summary": "L’interruption des négociations entre autorités rivales repousserait encore la consolidation institutionnelle.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-T"
@@ -768,7 +915,7 @@
           {
             "id": "lby-swot-threats-2",
             "title": "Dépréciation et inflation",
-            "summary": "De nouveaux ajustements monétaires pèseraient sur le pouvoir d’achat.",
+            "summary": "Une nouvelle dépréciation du dinar pourrait renchérir les biens importés et peser sur les ménages.",
             "tags": [],
             "sourceIds": [
               "S-L01-LBY-W"
@@ -877,7 +1024,7 @@
         {
           "id": "lby-vulnerability-1",
           "title": "Institutions divisées",
-          "summary": "La coexistence de deux exécutifs empêche l’unification de la gouvernance.",
+          "summary": "Le fonctionnement des administrations centrales reste conditionné par les équilibres entre autorités de Tripoli et de l’Est.",
           "tags": [],
           "sourceIds": [
             "S-L01-LBY-T"
@@ -886,7 +1033,7 @@
         {
           "id": "lby-vulnerability-2",
           "title": "Tensions interinstitutionnelles",
-          "summary": "Une rupture du dialogue pourrait retarder la réunification des institutions.",
+          "summary": "La continuité des tractations politiques conditionne les perspectives de rapprochement institutionnel.",
           "tags": [],
           "sourceIds": [
             "S-L01-LBY-T"
@@ -895,7 +1042,7 @@
         {
           "id": "lby-vulnerability-3",
           "title": "Dépréciation et inflation",
-          "summary": "De nouveaux ajustements monétaires pèseraient sur le pouvoir d’achat.",
+          "summary": "Le suivi du marché des changes est essentiel pour apprécier les conséquences sociales des ajustements monétaires.",
           "tags": [],
           "sourceIds": [
             "S-L01-LBY-W"
@@ -921,6 +1068,15 @@
           "tags": [],
           "sourceIds": [
             "S-L01-LBY-G"
+          ]
+        },
+        {
+          "id": "lby-security-v11-3",
+          "title": "Mandat politique et sécuritaire de l’UNSMIL",
+          "summary": "La résolution 2835 du Conseil de sécurité, adoptée le 30 octobre 2026, prolonge la mission politique UNSMIL jusqu'au 31 octobre 2027.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-LBY-S"
           ]
         }
       ]

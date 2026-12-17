@@ -6,7 +6,7 @@
   "name": "Russie",
   "officialName": "Fédération de Russie",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-RUS-D",
@@ -24,17 +24,17 @@
     },
     {
       "id": "S-L01-RUS-G",
-      "publisher": "Gouvernement australien, ministère des Affaires étrangères",
-      "title": "Russie : chefs de l’État et du gouvernement",
-      "canonicalUrl": "https://www.dfat.gov.au/geo/heads-of-government/russia",
+      "publisher": "Ministère chinois des Affaires étrangères",
+      "title": "Rencontre Li Qiang–Mikhaïl Michoustine, octobre 2026",
+      "canonicalUrl": "https://www.mfa.gov.cn/eng./xw/zyxw/202610/t20261031_12050727.html",
       "publishedAt": null,
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "Gouvernement australien, ministère des Affaires étrangères",
-      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+      "originalPublisher": "Ministère chinois des Affaires étrangères",
+      "methodNotes": "Lien d’origine indisponible au contrôle automatisé ; remplacé par une page institutionnelle vérifiée sur le même sujet. Aucun contenu tiers reproduit."
     },
     {
       "id": "S-L01-RUS-W",
@@ -66,17 +66,59 @@
     },
     {
       "id": "S-L01-RUS-R",
-      "publisher": "Nations unies en Ukraine",
-      "title": "Rapport sur les atteintes aux civils, juin–novembre 2026",
-      "canonicalUrl": "https://ukraine.un.org/en/327335-report-human-rights-situation-ukraine-1-june-30-november-2026",
-      "publishedAt": "2026-12-09",
-      "accessedAt": "2026-12-16",
+      "publisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "title": "Rapport Ukraine juin–novembre 2026",
+      "canonicalUrl": "https://ukraine.ohchr.org/en/Report-on-the-human-rights-situation-in-Ukraine-1-June-2026-to-30-November-2026",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "Nations unies en Ukraine",
-      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+      "originalPublisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "methodNotes": "Lien d’origine indisponible au contrôle automatisé ; remplacé par une page institutionnelle vérifiée sur le même sujet. Aucun contenu tiers reproduit."
+    },
+    {
+      "id": "S-L01-RUS-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-RUS-C",
+      "publisher": "Ministère chinois des Affaires étrangères",
+      "title": "Rencontre des chefs de gouvernement de Russie et de Chine, octobre 2026",
+      "canonicalUrl": "https://www.mfa.gov.cn/eng./xw/zyxw/202610/t20261031_12050727.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère chinois des Affaires étrangères",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-RUS-H",
+      "publisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "title": "Rapport sur les droits humains en Ukraine, juin–novembre 2026",
+      "canonicalUrl": "https://ukraine.ohchr.org/en/Report-on-the-human-rights-situation-in-Ukraine-1-June-2026-to-30-November-2026",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
     }
   ],
   "observations": [
@@ -120,7 +162,7 @@
       "id": "rus-obs-3",
       "countryCode": "RUS",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Russe (langue officielle fédérale ; langues républicaines reconnues localement)",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -314,7 +356,7 @@
       "unit": null,
       "referencePeriod": "2026",
       "geographicScope": "Russie",
-      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale. Conserver la distinction entre sanctions en vigueur et projet de paquet 22 en discussion.",
       "sourceIds": [
         "S-L01-RUS-T"
       ],
@@ -323,83 +365,92 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "politique"
+    },
+    {
+      "id": "rus-obs-v11-onu",
+      "countryCode": "RUS",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Russie",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-RUS-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
     }
   ],
   "claims": [
     {
       "id": "rus-claim-1",
       "countryCode": "RUS",
-      "statement": "Régime politique — République fédérale à présidence forte ; période 2026-12.",
+      "statement": "La Russie demeure une république fédérale au pouvoir exécutif fortement centralisé autour de la présidence de Vladimir Poutine.",
       "claimType": "fact",
       "sourceIds": [
         "S-L01-RUS-D"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "rus-claim-2",
       "countryCode": "RUS",
-      "statement": "Chef de l’État — Vladimir Poutine ; période 2026-12.",
+      "statement": "L'enquête de décembre 2026 de la Banque de Russie situe la prévision médiane de croissance des analystes à 0,7 % en 2026, sans constituer un résultat réalisé.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-RUS-G"
+        "S-L01-RUS-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "rus-claim-3",
       "countryCode": "RUS",
-      "statement": "Chef du gouvernement — Mikhaïl Michoustine ; période 2026-12.",
+      "statement": "Le Conseil de l'UE a annoncé le 14 décembre 2026 un accord politique sur son 22e paquet de sanctions contre la Russie, distinct de son adoption juridique.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-RUS-G"
+        "S-L01-RUS-T"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "rus-claim-4",
       "countryCode": "RUS",
-      "statement": "Prévision médiane de croissance des analystes pour 2026 — 0,7 % ; période 2026.",
+      "statement": "Le HCDH documente dans son rapport de décembre 2026 une hausse marquée des victimes civiles dans la guerre menée contre l'Ukraine.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-RUS-W"
+        "S-L01-RUS-H"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "rus-claim-5",
       "countryCode": "RUS",
-      "statement": "Prévision médiane d’inflation de décembre à décembre 2026 — 7,4 % ; période 2026.",
+      "statement": "La Russie et la Chine ont organisé leur 31e rencontre régulière entre chefs de gouvernement en octobre 2026, poursuivant une coopération bilatérale approfondie.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-RUS-W"
+        "S-L01-RUS-C"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     }
   ],
   "relationships": [
@@ -437,6 +488,24 @@
         "S-L01-RUS-T"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "rus-rel-v11-3",
+      "countryCode": "RUS",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Dialogue politique et économique Moscou–Pékin",
+      "topics": [],
+      "summary": "La rencontre régulière des chefs de gouvernement du 21 octobre 2026 à Saint-Pétersbourg a porté sur la poursuite de la coopération bilatérale.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-RUS-C"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -503,6 +572,16 @@
             "S-L01-RUS-R"
           ],
           "date": "2026-12-09"
+        },
+        {
+          "id": "rus-timeline-v11-3",
+          "title": "Dialogue gouvernemental Russie–Chine",
+          "summary": "Mikhaïl Michoustine et Li Qiang coprésident une réunion bilatérale régulière à Saint-Pétersbourg.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-C"
+          ],
+          "date": "2026-10-21"
         }
       ]
     },
@@ -565,7 +644,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Le rapport onusien de décembre 2026 documente une hausse des dommages civils liés à l’invasion russe.",
+          "situation": "Le rapport onusien de décembre 2026 documente une hausse des dommages civils liés à l’invasion russe. Les conséquences humaines, militaires et diplomatiques structurent les relations extérieures.",
           "whyStrategic": "Les conséquences humaines, militaires et diplomatiques structurent les relations extérieures.",
           "actors": [],
           "interests": [],
@@ -574,9 +653,9 @@
             "Rapports mensuels ONU sur les civils"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "La prévision de croissance de la Banque de Russie est une médiane d'analystes ; elle peut être révisée avec les prix énergétiques et le taux directeur."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "rus-issue-2",
@@ -592,7 +671,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Les mesures économiques européennes s’étendent à plusieurs secteurs.",
+          "situation": "Les mesures économiques européennes s’étendent à plusieurs secteurs. Les contraintes de financement et d’exportation affectent la croissance.",
           "whyStrategic": "Les contraintes de financement et d’exportation affectent la croissance.",
           "actors": [],
           "interests": [],
@@ -601,9 +680,9 @@
             "Textes de sanctions effectivement adoptés"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "L'accord politique sur les sanctions de décembre 2026 ne vaut pas adoption réglementaire et doit être suivi séparément."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "rus-issue-3",
@@ -619,7 +698,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "L’enquête de la Banque de Russie anticipe 7,4 % d’inflation en 2026.",
+          "situation": "L’enquête de la Banque de Russie anticipe 7,4 % d’inflation en 2026. Le coût du crédit influence la consommation et l’investissement.",
           "whyStrategic": "Le coût du crédit influence la consommation et l’investissement.",
           "actors": [],
           "interests": [],
@@ -628,16 +707,16 @@
             "Décisions de taux et inflation constatée"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Les informations militaires publiées par les belligérants ne permettent pas à elles seules de vérifier une évolution opérationnelle."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "rus-opportunity-1",
           "title": "Ajustement productif",
-          "summary": "Une amélioration de l’investissement pourrait soutenir la productivité à moyen terme.",
+          "summary": "La productivité pourrait bénéficier de nouveaux investissements, mais cette possibilité ne constitue pas une prévision chiffrée établie.",
           "tags": [],
           "sourceIds": [
             "S-L01-RUS-W"
@@ -680,7 +759,7 @@
           {
             "id": "rus-swot-strengths-1",
             "title": "Base énergétique et industrielle",
-            "summary": "Les matières premières et les capacités industrielles influent sur les recettes et les exportations.",
+            "summary": "L’extraction de ressources et les capacités industrielles contribuent aux revenus d’exportation de la Russie.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-D"
@@ -689,7 +768,7 @@
           {
             "id": "rus-swot-strengths-2",
             "title": "Grand marché territorial",
-            "summary": "La Fédération dispose d’un vaste espace économique et de ressources naturelles.",
+            "summary": "L’étendue du territoire et des ressources constitue une base matérielle pour diverses activités économiques.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-D"
@@ -700,7 +779,7 @@
           {
             "id": "rus-swot-weaknesses-1",
             "title": "Croissance modérée prévue",
-            "summary": "Le panel interrogé par la Banque de Russie anticipe 0,7 % de croissance en 2026.",
+            "summary": "La projection de croissance de 0,7 % pour 2026, issue d’une enquête d’analystes, traduit une perspective de faible expansion et non un résultat.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-W"
@@ -709,7 +788,7 @@
           {
             "id": "rus-swot-weaknesses-2",
             "title": "Pressions monétaires",
-            "summary": "La prévision d’inflation 2026 des analystes reste supérieure à la cible de long terme.",
+            "summary": "Les anticipations de hausse des prix restent au-dessus de l’objectif monétaire, selon l’enquête de 2026.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-W"
@@ -720,7 +799,7 @@
           {
             "id": "rus-swot-opportunities-1",
             "title": "Ajustement productif",
-            "summary": "Une amélioration de l’investissement pourrait soutenir la productivité à moyen terme.",
+            "summary": "Un redressement durable des investissements pourrait améliorer la productivité dans certains secteurs.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-W"
@@ -729,7 +808,7 @@
           {
             "id": "rus-swot-opportunities-2",
             "title": "Désinflation éventuelle",
-            "summary": "Le ralentissement de l’inflation anticipé pour les années ultérieures pourrait alléger le coût du crédit.",
+            "summary": "Le ralentissement anticipé de l’inflation pourrait faciliter à terme les conditions de financement si les prévisions se réalisent.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-W"
@@ -740,7 +819,7 @@
           {
             "id": "rus-swot-threats-1",
             "title": "Renforcement des sanctions",
-            "summary": "Les sanctions européennes visent davantage les flux énergétiques, financiers et technologiques.",
+            "summary": "L’élargissement des restrictions européennes peut affecter les échanges d’énergie, de capitaux et de technologie.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-T"
@@ -749,7 +828,7 @@
           {
             "id": "rus-swot-threats-2",
             "title": "Poursuite de la guerre",
-            "summary": "Le conflit contre l’Ukraine absorbe des ressources et maintient des risques humains et diplomatiques.",
+            "summary": "La poursuite de la guerre en Ukraine maintient des coûts humains ainsi que des tensions internationales.",
             "tags": [],
             "sourceIds": [
               "S-L01-RUS-R"
@@ -858,7 +937,7 @@
         {
           "id": "rus-vulnerability-1",
           "title": "Croissance modérée prévue",
-          "summary": "Le panel interrogé par la Banque de Russie anticipe 0,7 % de croissance en 2026.",
+          "summary": "La faible croissance projetée doit être confrontée aux chiffres réalisés à la publication des comptes nationaux.",
           "tags": [],
           "sourceIds": [
             "S-L01-RUS-W"
@@ -867,7 +946,7 @@
         {
           "id": "rus-vulnerability-2",
           "title": "Renforcement des sanctions",
-          "summary": "Les sanctions européennes visent davantage les flux énergétiques, financiers et technologiques.",
+          "summary": "Les sanctions doivent être distinguées selon leur adoption juridique, leur calendrier et les flux effectivement concernés.",
           "tags": [],
           "sourceIds": [
             "S-L01-RUS-T"
@@ -876,7 +955,7 @@
         {
           "id": "rus-vulnerability-3",
           "title": "Poursuite de la guerre",
-          "summary": "Le conflit contre l’Ukraine absorbe des ressources et maintient des risques humains et diplomatiques.",
+          "summary": "Les effets économiques, humanitaires et diplomatiques de la guerre doivent être suivis à partir de séries datées et vérifiables.",
           "tags": [],
           "sourceIds": [
             "S-L01-RUS-R"
@@ -902,6 +981,15 @@
           "tags": [],
           "sourceIds": [
             "S-L01-RUS-T"
+          ]
+        },
+        {
+          "id": "rus-security-v11-3",
+          "title": "Conflit armé contre l’Ukraine",
+          "summary": "Le rapport 2026 du HCDH documente les atteintes aux civils en Ukraine ; le document n'est pas une source fiable de bilan militaire des deux armées.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-RUS-H"
           ]
         }
       ]

@@ -6,7 +6,7 @@
   "name": "Tunisie",
   "officialName": "République tunisienne",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-TUN-D",
@@ -77,6 +77,76 @@
       "language": "en",
       "originalPublisher": "HCR/OIM",
       "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-TUN-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-TUN-A",
+      "publisher": "Union africaine",
+      "title": "États membres historiques",
+      "canonicalUrl": "https://au.int/en/member_states/countryprofiles2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Union africaine",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-TUN-C",
+      "publisher": "COMESA",
+      "title": "États membres du Marché commun de l’Afrique orientale et australe",
+      "canonicalUrl": "https://www.comesa.int/members-2/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "COMESA",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-TUN-F",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Tunisie : relations bilatérales franco-tunisiennes",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/relations-bilaterales",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-TUN-P",
+      "publisher": "Département des opérations de paix de l’ONU",
+      "title": "Pays contributeurs aux missions onusiennes",
+      "canonicalUrl": "https://peacekeeping.un.org/en/troop-and-police-contributors",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Département des opérations de paix de l’ONU",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
     }
   ],
   "observations": [
@@ -120,7 +190,7 @@
       "id": "tun-obs-3",
       "countryCode": "TUN",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Arabe (langue officielle)",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -323,83 +393,131 @@
       "status": "verified",
       "dataKind": "observed",
       "theme": "conjoncture"
+    },
+    {
+      "id": "tun-obs-v11-onu",
+      "countryCode": "TUN",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Tunisie",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-TUN-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tun-obs-v11-ua",
+      "countryCode": "TUN",
+      "key": "institutions.au_membership",
+      "label": "Membre de l’Union africaine",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Tunisie",
+      "methodology": "Adhésion vérifiée sur le répertoire officiel de l’Union africaine ; pour le Maroc, réadmission en 2017.",
+      "sourceIds": [
+        "S-L01-TUN-A"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tun-obs-v11-comesa",
+      "countryCode": "TUN",
+      "key": "institutions.comesa",
+      "label": "Membre du COMESA",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Tunisie",
+      "methodology": "Appartenance constatée dans la liste des États membres, à ne pas confondre avec l’application complète de tous les instruments commerciaux.",
+      "sourceIds": [
+        "S-L01-TUN-C"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
     }
   ],
   "claims": [
     {
       "id": "tun-claim-1",
       "countryCode": "TUN",
-      "statement": "Régime politique — République ; période 2026-12.",
+      "statement": "La Tunisie conservait un endettement public élevé en 2025, évalué à 82,2 % du PIB dans le rapport Banque mondiale de décembre 2026.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-TUN-D"
+        "S-L01-TUN-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "tun-claim-2",
       "countryCode": "TUN",
-      "statement": "Chef de l’État — Kaïs Saïed ; période 2026-12.",
+      "statement": "Le rapport économique de décembre 2026 situe le chômage tunisien autour de 15 %, un frein à l'inclusion des jeunes dans l'emploi.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-TUN-D"
+        "S-L01-TUN-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "tun-claim-3",
       "countryCode": "TUN",
-      "statement": "Chef du gouvernement — Sarra Zaafrani Zenzri ; période 2026-12.",
+      "statement": "La pression sur les ressources en eau représente une vulnérabilité macroéconomique : les scénarios de la Banque mondiale envisagent des pertes de production à l'horizon 2050.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-TUN-G"
+        "S-L01-TUN-T"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "tun-claim-4",
       "countryCode": "TUN",
-      "statement": "Dette publique en 2025 — 82,2 % du PIB ; période 2025.",
+      "statement": "Les délais de manutention portuaire au port de Radès figurent parmi les obstacles logistiques analysés dans le rapport Banque mondiale de 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L01-TUN-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "tun-claim-5",
       "countryCode": "TUN",
-      "statement": "Taux de chômage cité dans le rapport 2026 — 15 % ; période 2026-12.",
+      "statement": "Membre du COMESA depuis 2018, la Tunisie dispose d'un cadre africain supplémentaire pour développer ses échanges régionaux.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-TUN-W"
+        "S-L01-TUN-C",
+        "S-L01-TUN-D"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     }
   ],
   "relationships": [
@@ -437,6 +555,24 @@
         "S-L01-TUN-D"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "tun-rel-v11-3",
+      "countryCode": "TUN",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Partenariats économiques et de développement franco-tunisiens",
+      "topics": [],
+      "summary": "La France entretient avec la Tunisie une relation commerciale et des programmes de coopération, notamment via l'Agence française de développement.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-TUN-F"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -503,6 +639,16 @@
             "S-L01-TUN-W"
           ],
           "date": "2026-12-02"
+        },
+        {
+          "id": "tun-timeline-v11-3",
+          "title": "Publication Banque mondiale sur l’enjeu hydrique",
+          "summary": "La Banque mondiale publie le 22 septembre 2026 une analyse des contraintes de l’eau et de leurs conséquences économiques pour la Tunisie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-T"
+          ],
+          "date": "2026-09-22"
         }
       ]
     },
@@ -565,7 +711,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "La Banque mondiale situe la dette publique à 82,2 % du PIB en 2025.",
+          "situation": "La Banque mondiale situe la dette publique à 82,2 % du PIB en 2025. La dette restreint la capacité de financer des réformes et des infrastructures.",
           "whyStrategic": "La dette restreint la capacité de financer des réformes et des infrastructures.",
           "actors": [],
           "interests": [],
@@ -574,9 +720,9 @@
             "Charge annuelle du service de la dette"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Les projections climatiques de la Banque mondiale dépendent des choix d'adaptation et du scénario hydrologique retenu."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "tun-issue-2",
@@ -592,7 +738,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Les ressources hydriques deviennent plus contraignantes.",
+          "situation": "Les ressources hydriques deviennent plus contraignantes. La résilience des exploitations et des réseaux urbains en dépend.",
           "whyStrategic": "La résilience des exploitations et des réseaux urbains en dépend.",
           "actors": [],
           "interests": [],
@@ -601,9 +747,9 @@
             "Disponibilité annuelle de l’eau et rendements"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Les gains attendus des réformes portuaires ne peuvent être établis sans données de délais opérationnels actualisées."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "tun-issue-3",
@@ -619,7 +765,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Les écarts de participation et le chômage pèsent sur la croissance potentielle.",
+          "situation": "Les écarts de participation et le chômage pèsent sur la croissance potentielle. La réforme de l’emploi et des compétences conditionne une croissance plus inclusive.",
           "whyStrategic": "La réforme de l’emploi et des compétences conditionne une croissance plus inclusive.",
           "actors": [],
           "interests": [],
@@ -628,16 +774,16 @@
             "Emploi des jeunes et participation féminine"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Une évolution du chômage doit être confrontée aux méthodes de l'enquête et à la participation au marché du travail."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "tun-opportunity-1",
           "title": "Réseaux énergétiques renouvelables",
-          "summary": "La transition énergétique pourrait réduire l’exposition aux importations de combustibles.",
+          "summary": "Une meilleure efficacité énergétique pourrait limiter l’exposition extérieure, sans supprimer les besoins de financement des nouveaux équipements.",
           "tags": [],
           "sourceIds": [
             "S-L01-TUN-W"
@@ -680,7 +826,7 @@
           {
             "id": "tun-swot-strengths-1",
             "title": "Activités industrielles diversifiées",
-            "summary": "La complexité productive et les services exportables offrent une base de développement.",
+            "summary": "La base industrielle et l’offre de services peuvent soutenir la montée en valeur des échanges avec les partenaires commerciaux.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-W"
@@ -689,7 +835,7 @@
           {
             "id": "tun-swot-strengths-2",
             "title": "Potentiel solaire",
-            "summary": "La Banque mondiale identifie un gisement solaire important.",
+            "summary": "Le potentiel solaire identifié par la Banque mondiale crée une possibilité de substitution partielle aux combustibles importés.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-W"
@@ -700,7 +846,7 @@
           {
             "id": "tun-swot-weaknesses-1",
             "title": "Dette élevée",
-            "summary": "Le poids de la dette publique contraint l’investissement public.",
+            "summary": "Le service de la dette et les besoins de financement restreignent les choix de dépense publique.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-W"
@@ -709,7 +855,7 @@
           {
             "id": "tun-swot-weaknesses-2",
             "title": "Sous-emploi des jeunes",
-            "summary": "Le marché du travail reste marqué par un chômage élevé chez les jeunes.",
+            "summary": "Les difficultés d’insertion professionnelle touchent particulièrement les nouveaux entrants et les jeunes actifs.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-W"
@@ -720,7 +866,7 @@
           {
             "id": "tun-swot-opportunities-1",
             "title": "Réseaux énergétiques renouvelables",
-            "summary": "La transition énergétique pourrait réduire l’exposition aux importations de combustibles.",
+            "summary": "Le développement d’électricité renouvelable pourrait diminuer à terme les achats de combustibles, selon les investissements réalisés.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-W"
@@ -729,7 +875,7 @@
           {
             "id": "tun-swot-opportunities-2",
             "title": "Efficience hydraulique",
-            "summary": "Les projets de distribution et d’irrigation peuvent soutenir l’agriculture.",
+            "summary": "La modernisation de l’irrigation et de la distribution peut améliorer l’usage de l’eau dans un contexte de pénurie.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-T"
@@ -740,7 +886,7 @@
           {
             "id": "tun-swot-threats-1",
             "title": "Stress hydrique",
-            "summary": "La tension croissante sur les ressources en eau pourrait affecter les revenus et l’emploi.",
+            "summary": "Des déficits hydriques plus sévères affecteraient à la fois les exploitations agricoles et les activités qui en dépendent.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-T"
@@ -749,7 +895,7 @@
           {
             "id": "tun-swot-threats-2",
             "title": "Service de la dette",
-            "summary": "Une hausse du coût du financement réduirait les marges budgétaires.",
+            "summary": "La hausse durable du coût d’emprunt réduirait la capacité à financer les services et investissements publics.",
             "tags": [],
             "sourceIds": [
               "S-L01-TUN-W"
@@ -858,7 +1004,7 @@
         {
           "id": "tun-vulnerability-1",
           "title": "Dette élevée",
-          "summary": "Le poids de la dette publique contraint l’investissement public.",
+          "summary": "La soutenabilité budgétaire dépend du coût du financement et de la croissance des recettes non exceptionnelles.",
           "tags": [],
           "sourceIds": [
             "S-L01-TUN-W"
@@ -867,7 +1013,7 @@
         {
           "id": "tun-vulnerability-2",
           "title": "Stress hydrique",
-          "summary": "La tension croissante sur les ressources en eau pourrait affecter les revenus et l’emploi.",
+          "summary": "La disponibilité future de l’eau doit être évaluée dans les régions agricoles avec des hypothèses climatiques explicites.",
           "tags": [],
           "sourceIds": [
             "S-L01-TUN-T"
@@ -876,10 +1022,23 @@
         {
           "id": "tun-vulnerability-3",
           "title": "Service de la dette",
-          "summary": "Une hausse du coût du financement réduirait les marges budgétaires.",
+          "summary": "La capacité de refinancement de l’État demeure un facteur de vulnérabilité macroéconomique à surveiller.",
           "tags": [],
           "sourceIds": [
             "S-L01-TUN-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "tun-security-v11-3",
+          "title": "Participation aux opérations de maintien de la paix",
+          "summary": "L'ONU publie les contributions tunisiennes en militaires et policiers au sein de ses opérations ; aucun effectif actuel n'est inféré sans millésime.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-TUN-P"
           ]
         }
       ]

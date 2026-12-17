@@ -6,7 +6,7 @@
   "name": "Maurice",
   "officialName": "République de Maurice",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-MUS-D",
@@ -91,6 +91,76 @@
       "language": "en",
       "originalPublisher": "Government Information Service de Maurice",
       "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-MUS-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-MUS-A",
+      "publisher": "Union africaine",
+      "title": "Membres et adhésions à l’UA/OUA",
+      "canonicalUrl": "https://au.int/en/member_states/countryprofiles2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Union africaine",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-MUS-C",
+      "publisher": "COMESA",
+      "title": "États membres",
+      "canonicalUrl": "https://www.comesa.int/members-2/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "COMESA",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-MUS-O",
+      "publisher": "Commission de l’océan Indien",
+      "title": "États membres et accord de Victoria de 1984",
+      "canonicalUrl": "https://commissionoceanindien.org/decouvrir-la-coi/etats-membres-coi/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Commission de l’océan Indien",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-MUS-I",
+      "publisher": "Fonds monétaire international",
+      "title": "Maurice : consultation Article IV 2026",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/07/15/pr26246-mauritius-imf-executive-board-concludes-2026-article-iv-consultation",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Fonds monétaire international",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
     }
   ],
   "observations": [
@@ -134,7 +204,7 @@
       "id": "mus-obs-3",
       "countryCode": "MUS",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Aucune langue officielle expressément fixée par la Constitution ; anglais à l’Assemblée, créole mauricien et français largement utilisés",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -290,7 +360,7 @@
       "unit": "%",
       "referencePeriod": "2024",
       "geographicScope": "Maurice",
-      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale. Séries de même topic comparables seulement à période et définition équivalentes.",
       "sourceIds": [
         "S-L01-MUS-D"
       ],
@@ -298,7 +368,8 @@
       "verifiedAt": "2026-12-16",
       "status": "verified",
       "dataKind": "observed",
-      "theme": "conjoncture"
+      "theme": "conjoncture",
+      "topic": "growth"
     },
     {
       "id": "mus-obs-12",
@@ -356,83 +427,149 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "politique"
+    },
+    {
+      "id": "mus-obs-v11-onu",
+      "countryCode": "MUS",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maurice",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-MUS-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mus-obs-v11-ua",
+      "countryCode": "MUS",
+      "key": "institutions.au_membership",
+      "label": "Membre de l’Union africaine",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maurice",
+      "methodology": "Adhésion vérifiée sur le répertoire officiel de l’Union africaine ; pour le Maroc, réadmission en 2017.",
+      "sourceIds": [
+        "S-L01-MUS-A"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mus-obs-v11-comesa",
+      "countryCode": "MUS",
+      "key": "institutions.comesa",
+      "label": "Membre du COMESA",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maurice",
+      "methodology": "Appartenance constatée dans la liste des États membres, à ne pas confondre avec l’application complète de tous les instruments commerciaux.",
+      "sourceIds": [
+        "S-L01-MUS-C"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mus-obs-v11-coi",
+      "countryCode": "MUS",
+      "key": "institutions.coi",
+      "label": "Membre de la Commission de l’océan Indien",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maurice",
+      "methodology": "Appartenance documentée à la Commission de l’océan Indien.",
+      "sourceIds": [
+        "S-L01-MUS-O"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
     }
   ],
   "claims": [
     {
       "id": "mus-claim-1",
       "countryCode": "MUS",
-      "statement": "Régime politique — République parlementaire ; période 2026-12.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L01-MUS-D"
-      ],
-      "validAsOf": "2026-12-16",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
-    },
-    {
-      "id": "mus-claim-2",
-      "countryCode": "MUS",
-      "statement": "Chef de l’État — Dharambeer Gokhool ; période 2026-12.",
+      "statement": "Maurice fonctionne comme une république parlementaire, avec le Premier ministre Navinchandra Ramgoolam à la tête du gouvernement en décembre 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L01-MUS-G"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
+    },
+    {
+      "id": "mus-claim-2",
+      "countryCode": "MUS",
+      "statement": "La question de souveraineté sur les Chagos demeure ouverte sur le plan de la mise en œuvre : le traité signé avec Londres en mai 2025 n'était pas ratifié au 18 novembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-MUS-D"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
     },
     {
       "id": "mus-claim-3",
       "countryCode": "MUS",
-      "statement": "Chef du gouvernement — Navinchandra Ramgoolam ; période 2026-12.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L01-MUS-P"
-      ],
-      "validAsOf": "2026-12-16",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
-    },
-    {
-      "id": "mus-claim-4",
-      "countryCode": "MUS",
-      "statement": "Dette publique (ordre de grandeur cité par la Banque mondiale) — Environ 89 % du PIB dans l’analyse de 2026 ; période 2026.",
+      "statement": "La dette publique, proche de 89 % du PIB dans l'analyse de 2026, réduit les marges budgétaires de l'État mauricien.",
       "claimType": "fact",
       "sourceIds": [
         "S-L01-MUS-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
+    },
+    {
+      "id": "mus-claim-4",
+      "countryCode": "MUS",
+      "statement": "Le tourisme, les services et l'économie bleue structurent une partie du modèle de diversification mauricien et de ses risques climatiques.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-MUS-W"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
     },
     {
       "id": "mus-claim-5",
       "countryCode": "MUS",
-      "statement": "Priorité de transition climatique — Énergies renouvelables, économie bleue et tourisme résilient ; période 2026.",
+      "statement": "Maurice est l'un des signataires de l'accord de Victoria de 1984 à l'origine de la Commission de l'océan Indien.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-MUS-T"
+        "S-L01-MUS-O"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     }
   ],
   "relationships": [
@@ -470,6 +607,24 @@
         "S-L01-MUS-D"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "mus-rel-v11-3",
+      "countryCode": "MUS",
+      "targetCode": "MDG",
+      "targetIso2": "MG",
+      "targetName": "Madagascar",
+      "relationType": "cooperation",
+      "title": "Coopération insulaire au sein de la COI",
+      "topics": [],
+      "summary": "Maurice et Madagascar figurent parmi les signataires de l'accord de Victoria de 1984 qui a institué la Commission de l'océan Indien.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-MUS-O"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -536,6 +691,16 @@
             "S-L01-MUS-P"
           ],
           "date": "2026-05-06"
+        },
+        {
+          "id": "mus-timeline-v11-3",
+          "title": "Consultation Article IV FMI pour Maurice",
+          "summary": "Le conseil d'administration du FMI conclut la consultation Article IV 2026 sur la situation macroéconomique de Maurice.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MUS-I"
+          ],
+          "date": "2026-07-15"
         }
       ]
     },
@@ -598,7 +763,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "L’élévation du niveau de la mer et l’exposition des côtes menacent des infrastructures touristiques.",
+          "situation": "L’élévation du niveau de la mer et l’exposition des côtes menacent des infrastructures touristiques. La protection des actifs conditionne les recettes futures de services.",
           "whyStrategic": "La protection des actifs conditionne les recettes futures de services.",
           "actors": [],
           "interests": [],
@@ -607,9 +772,9 @@
             "Investissements de protection côtière"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "L'entrée en vigueur du traité sur les Chagos dépend du calendrier de ratification et des arrangements d'application."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "mus-issue-2",
@@ -625,7 +790,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "La Banque mondiale signale un endettement élevé en 2026.",
+          "situation": "La Banque mondiale signale un endettement élevé en 2026. Les arbitrages fiscaux affectent les infrastructures et les services.",
           "whyStrategic": "Les arbitrages fiscaux affectent les infrastructures et les services.",
           "actors": [],
           "interests": [],
@@ -634,9 +799,9 @@
             "Dette publique et solde budgétaire"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "La croissance touristique dépend de la connectivité aérienne, de la demande externe et des aléas cycloniques."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "mus-issue-3",
@@ -652,7 +817,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Le tourisme durable et les filières marines sont cités comme leviers de transition.",
+          "situation": "Le tourisme durable et les filières marines sont cités comme leviers de transition. La diversification peut réduire la dépendance à un seul type de visiteur.",
           "whyStrategic": "La diversification peut réduire la dépendance à un seul type de visiteur.",
           "actors": [],
           "interests": [],
@@ -661,16 +826,16 @@
             "Investissements et emplois des activités maritimes"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "La consolidation budgétaire dépend du rythme de croissance et des mesures fiscales annoncées."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "mus-opportunity-1",
           "title": "Tourisme résilient",
-          "summary": "Les investissements d’adaptation peuvent renforcer l’offre touristique à long terme.",
+          "summary": "La capacité à adapter les établissements côtiers pourrait influer sur l’attractivité touristique à long terme.",
           "tags": [],
           "sourceIds": [
             "S-L01-MUS-T"
@@ -713,7 +878,7 @@
           {
             "id": "mus-swot-strengths-1",
             "title": "Services et tourisme international",
-            "summary": "Les activités de services et la destination touristique soutiennent les recettes extérieures.",
+            "summary": "Le secteur touristique et les prestations de services constituent plusieurs sources de devises pour l’économie mauricienne.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-W"
@@ -722,7 +887,7 @@
           {
             "id": "mus-swot-strengths-2",
             "title": "Institutions parlementaires",
-            "summary": "La répartition entre président et Premier ministre organise la vie institutionnelle.",
+            "summary": "La séparation des charges présidentielles et de la direction gouvernementale structure le régime parlementaire de Maurice.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-D"
@@ -733,7 +898,7 @@
           {
             "id": "mus-swot-weaknesses-1",
             "title": "Dette publique importante",
-            "summary": "L’endettement limite les marges de manœuvre budgétaires.",
+            "summary": "L’importance de la dette réduit la capacité d’absorber de nouveaux chocs financiers sans arbitrages.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-W"
@@ -742,7 +907,7 @@
           {
             "id": "mus-swot-weaknesses-2",
             "title": "Dépendance aux visiteurs et flux mondiaux",
-            "summary": "Les arrivées touristiques et le commerce sont sensibles aux perturbations externes.",
+            "summary": "La dépendance aux recettes de voyage rend certains secteurs particulièrement exposés aux crises extérieures.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-W"
@@ -753,7 +918,7 @@
           {
             "id": "mus-swot-opportunities-1",
             "title": "Tourisme résilient",
-            "summary": "Les investissements d’adaptation peuvent renforcer l’offre touristique à long terme.",
+            "summary": "L’adaptation des infrastructures et des activités touristiques peut améliorer la résilience des recettes à moyen terme.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-T"
@@ -762,7 +927,7 @@
           {
             "id": "mus-swot-opportunities-2",
             "title": "Économie bleue",
-            "summary": "Une meilleure gestion des ressources marines pourrait diversifier les recettes.",
+            "summary": "Une exploitation plus durable des ressources marines pourrait compléter la spécialisation actuelle dans les services.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-W"
@@ -773,7 +938,7 @@
           {
             "id": "mus-swot-threats-1",
             "title": "Érosion du littoral",
-            "summary": "La hausse du niveau marin et les événements extrêmes menacent les actifs côtiers.",
+            "summary": "Les tempêtes et la montée des eaux sont susceptibles d’augmenter les coûts pour les infrastructures littorales.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-T"
@@ -782,7 +947,7 @@
           {
             "id": "mus-swot-threats-2",
             "title": "Tensions de financement",
-            "summary": "Une croissance ralentie compliquerait la réduction de la dette.",
+            "summary": "Une croissance moins dynamique pourrait ralentir l’amélioration du ratio d’endettement public.",
             "tags": [],
             "sourceIds": [
               "S-L01-MUS-W"
@@ -891,7 +1056,7 @@
         {
           "id": "mus-vulnerability-1",
           "title": "Dette publique importante",
-          "summary": "L’endettement limite les marges de manœuvre budgétaires.",
+          "summary": "La consolidation budgétaire dépend d’une trajectoire de dépenses et de recettes compatible avec le poids de la dette.",
           "tags": [],
           "sourceIds": [
             "S-L01-MUS-W"
@@ -900,7 +1065,7 @@
         {
           "id": "mus-vulnerability-2",
           "title": "Érosion du littoral",
-          "summary": "La hausse du niveau marin et les événements extrêmes menacent les actifs côtiers.",
+          "summary": "La protection du littoral devient déterminante pour les bâtiments et les équipements directement exposés à l’océan.",
           "tags": [],
           "sourceIds": [
             "S-L01-MUS-T"
@@ -909,10 +1074,23 @@
         {
           "id": "mus-vulnerability-3",
           "title": "Tensions de financement",
-          "summary": "Une croissance ralentie compliquerait la réduction de la dette.",
+          "summary": "La dette devra être suivie avec les hypothèses de croissance, de taux et de dépenses publiques retenues.",
           "tags": [],
           "sourceIds": [
             "S-L01-MUS-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "mus-security-v11-3",
+          "title": "Sécurité maritime régionale",
+          "summary": "L'appartenance de Maurice à la COI offre un cadre de coopération régionale sur les enjeux maritimes ; aucun inventaire militaire n'est extrapolé.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MUS-O"
           ]
         }
       ]

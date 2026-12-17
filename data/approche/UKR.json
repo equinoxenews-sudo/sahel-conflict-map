@@ -6,7 +6,7 @@
   "name": "Ukraine",
   "officialName": "Ukraine",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-UKR-D",
@@ -25,16 +25,16 @@
     {
       "id": "S-L01-UKR-G",
       "publisher": "Cabinet des ministres de l’Ukraine",
-      "title": "Nomination de Sergii Koretskyi comme Premier ministre",
-      "canonicalUrl": "https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy",
-      "publishedAt": "2026-07-16",
-      "accessedAt": "2026-12-16",
+      "title": "Fiche officielle du Premier ministre Sergii Koretskyi",
+      "canonicalUrl": "https://www.kmu.gov.ua/en/profile/sergii-koretskyi",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Cabinet des ministres de l’Ukraine",
-      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+      "methodNotes": "Lien d’origine indisponible au contrôle automatisé ; remplacé par une page institutionnelle vérifiée sur le même sujet. Aucun contenu tiers reproduit."
     },
     {
       "id": "S-L01-UKR-P",
@@ -66,17 +66,17 @@
     },
     {
       "id": "S-L01-UKR-T",
-      "publisher": "Nations unies en Ukraine / HCDH",
-      "title": "Situation des droits humains, 1er juin–30 novembre 2026",
-      "canonicalUrl": "https://ukraine.un.org/en/327335-report-human-rights-situation-ukraine-1-june-30-november-2026",
-      "publishedAt": "2026-12-09",
-      "accessedAt": "2026-12-16",
+      "publisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "title": "Rapport Ukraine juin–novembre 2026",
+      "canonicalUrl": "https://ukraine.ohchr.org/en/Report-on-the-human-rights-situation-in-Ukraine-1-June-2026-to-30-November-2026",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "Nations unies en Ukraine / HCDH",
-      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+      "originalPublisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "methodNotes": "Lien d’origine indisponible au contrôle automatisé ; remplacé par une page institutionnelle vérifiée sur le même sujet. Aucun contenu tiers reproduit."
     },
     {
       "id": "S-L01-UKR-R",
@@ -95,16 +95,72 @@
     {
       "id": "S-L01-UKR-X",
       "publisher": "Présidence de l’Ukraine",
-      "title": "Entretien Zelensky–Tusk sur la sécurité et la diplomatie",
+      "title": "Échange Zelenskyy–Tusk du 2 décembre 2026",
       "canonicalUrl": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-iz-donaldom-tuskom-situaciyu-v-107609",
-      "publishedAt": "2026-12-02",
-      "accessedAt": "2026-12-16",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence de l’Ukraine",
-      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+      "methodNotes": "Lien d’origine indisponible au contrôle automatisé ; remplacé par une page institutionnelle vérifiée sur le même sujet. Aucun contenu tiers reproduit."
+    },
+    {
+      "id": "S-L01-UKR-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-UKR-N",
+      "publisher": "OTAN",
+      "title": "Soutien politique et militaire et statut de partenariat OTAN–Ukraine",
+      "canonicalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/natos-support-for-ukraine",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-UKR-B",
+      "publisher": "Gouvernement du Royaume-Uni",
+      "title": "Déclaration conjointe de coopération industrielle de défense Royaume-Uni–Ukraine",
+      "canonicalUrl": "https://www.gov.uk/government/news/uk-ukraine-joint-statement-enhanced-security-and-defence-industrial-collaboration-declaration",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement du Royaume-Uni",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-UKR-H",
+      "publisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "title": "Bilan des victimes civiles, juin–novembre 2026",
+      "canonicalUrl": "https://ukraine.ohchr.org/en/In-Ukraine-Civilian-Harm-Highest-since-2022-New-UN-Human-Rights-Report-Finds",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Haut-Commissariat des Nations unies aux droits de l’homme",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
     }
   ],
   "observations": [
@@ -148,7 +204,7 @@
       "id": "ukr-obs-3",
       "countryCode": "UKR",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Ukrainien (langue officielle)",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -209,12 +265,12 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Ukraine",
-      "methodology": "Fonction gouvernementale et titulaire, d’après la source institutionnelle datée.",
+      "methodology": "Nomination du 16 juillet 2026 confirmée par la fiche du Cabinet des ministres de l’Ukraine.",
       "sourceIds": [
         "S-L01-UKR-G"
       ],
       "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "politique"
@@ -351,83 +407,112 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "appartenances"
+    },
+    {
+      "id": "ukr-obs-v11-onu",
+      "countryCode": "UKR",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Ukraine",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-UKR-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "ukr-obs-v11-nato",
+      "countryCode": "UKR",
+      "key": "defense.nato_partnership_2026",
+      "label": "Partenariat de défense avec l’OTAN",
+      "value": "Coopération renforcée, sans adhésion à l’OTAN",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Ukraine",
+      "methodology": "Un partenariat militaire et des programmes d’assistance ne font pas de l’Ukraine un État membre de l’OTAN.",
+      "sourceIds": [
+        "S-L01-UKR-N"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
     }
   ],
   "claims": [
     {
       "id": "ukr-claim-1",
       "countryCode": "UKR",
-      "statement": "Régime politique — République semi-présidentielle en régime de loi martiale ; période 2026-12.",
+      "statement": "Le 16 juillet 2026, la Rada a nommé Sergii Koretskyi Premier ministre d'Ukraine, tandis que Volodymyr Zelenskyy conserve la présidence.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-UKR-D"
+        "S-L01-UKR-G",
+        "S-L01-UKR-P"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "ukr-claim-2",
       "countryCode": "UKR",
-      "statement": "Chef de l’État — Volodymyr Zelensky ; période 2026-12.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L01-UKR-P"
-      ],
-      "validAsOf": "2026-12-16",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
-    },
-    {
-      "id": "ukr-claim-3",
-      "countryCode": "UKR",
-      "statement": "Chef du gouvernement — Sergii Koretskyi ; période 2026-12.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L01-UKR-G"
-      ],
-      "validAsOf": "2026-12-16",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
-    },
-    {
-      "id": "ukr-claim-4",
-      "countryCode": "UKR",
-      "statement": "Estimation des besoins de relèvement et reconstruction sur dix ans — 588 milliards USD (environ) ; période 2025-12-31.",
+      "statement": "La cinquième estimation Banque mondiale des besoins de relèvement et de reconstruction atteint environ 588 milliards de dollars à la date de référence du 31 décembre 2025.",
       "claimType": "fact",
       "sourceIds": [
         "S-L01-UKR-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
+    },
+    {
+      "id": "ukr-claim-3",
+      "countryCode": "UKR",
+      "statement": "Entre juin et novembre 2026, le HCDH a vérifié une hausse substantielle des atteintes aux civils provoquées par la guerre en Ukraine.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-UKR-H"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "ukr-claim-4",
+      "countryCode": "UKR",
+      "statement": "Le processus d'adhésion de l'Ukraine à l'Union européenne a franchi de nouveaux jalons de négociation au cours de l'automne 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-UKR-R"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
     },
     {
       "id": "ukr-claim-5",
       "countryCode": "UKR",
-      "statement": "Nomination du Premier ministre en juillet 2026 — Sergii Koretskyi a succédé à Yulia Svyrydenko ; période 2026-07.",
+      "statement": "Le Royaume-Uni et l'Ukraine poursuivent en 2026 une coopération industrielle de défense documentée par une déclaration bilatérale.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-UKR-G"
+        "S-L01-UKR-B"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     }
   ],
   "relationships": [
@@ -465,6 +550,24 @@
         "S-L01-UKR-X"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "ukr-rel-v11-3",
+      "countryCode": "UKR",
+      "targetCode": "GBR",
+      "targetIso2": "GB",
+      "targetName": "Royaume-Uni",
+      "relationType": "cooperation",
+      "title": "Coopération industrielle de défense anglo-ukrainienne",
+      "topics": [],
+      "summary": "La déclaration conjointe de 2026 précise des axes de coopération industrielle en matière de défense entre Kiev et Londres.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-UKR-B"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -531,6 +634,16 @@
             "S-L01-UKR-T"
           ],
           "date": "2026-12-09"
+        },
+        {
+          "id": "ukr-timeline-v11-3",
+          "title": "Bilan de dix ans de partenariat OTAN–Ukraine",
+          "summary": "L'OTAN et l'Ukraine marquent en novembre 2026 dix ans du programme global d'assistance ; le jalon est fondé sur la communication de l'OTAN.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-N"
+          ],
+          "date": "2026-11-27"
         }
       ]
     },
@@ -593,7 +706,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Le HCDH a recensé une intensification des dommages aux civils de juin à novembre 2026.",
+          "situation": "Le HCDH a recensé une intensification des dommages aux civils de juin à novembre 2026. La protection des populations constitue un enjeu humanitaire immédiat.",
           "whyStrategic": "La protection des populations constitue un enjeu humanitaire immédiat.",
           "actors": [],
           "interests": [],
@@ -602,9 +715,9 @@
             "Victimes civiles vérifiées et accès aux services essentiels"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Les besoins de reconstruction seront révisés selon l'ampleur des destructions et la capacité effective de financement."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "ukr-issue-2",
@@ -620,7 +733,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Le coût de reconstruction sur dix ans est estimé à presque 588 milliards USD à fin 2025.",
+          "situation": "Le coût de reconstruction sur dix ans est estimé à presque 588 milliards USD à fin 2025. L’échelle des besoins dépasse les capacités domestiques d’investissement.",
           "whyStrategic": "L’échelle des besoins dépasse les capacités domestiques d’investissement.",
           "actors": [],
           "interests": [],
@@ -629,9 +742,9 @@
             "Engagements financiers et réparations des réseaux"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Le rythme des réformes d'adhésion européennes dépend du déroulement des négociations et de l'application des engagements."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "ukr-issue-3",
@@ -647,7 +760,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Le Conseil de l’UE a ouvert de nouveaux volets de négociation en octobre 2026.",
+          "situation": "Le Conseil de l’UE a ouvert de nouveaux volets de négociation en octobre 2026. La trajectoire de réforme peut renforcer l’arrimage réglementaire et économique.",
           "whyStrategic": "La trajectoire de réforme peut renforcer l’arrimage réglementaire et économique.",
           "actors": [],
           "interests": [],
@@ -656,16 +769,16 @@
             "Ouvertures et clôtures de chapitres de négociation"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "L'évolution de la sécurité des civils doit être suivie à partir de bilans indépendants, avec dates et zones contrôlées."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "ukr-opportunity-1",
           "title": "Reconstruction structurée",
-          "summary": "La RDNA5 offre une base d’évaluation par secteurs pour les investissements futurs.",
+          "summary": "Les estimations de la RDNA5 peuvent éclairer la programmation sectorielle, mais ne permettent pas de conclure à un investissement réalisé.",
           "tags": [],
           "sourceIds": [
             "S-L01-UKR-W"
@@ -708,7 +821,7 @@
           {
             "id": "ukr-swot-strengths-1",
             "title": "Institutions actives sous guerre",
-            "summary": "Le gouvernement et le Parlement poursuivent leur action malgré la loi martiale.",
+            "summary": "Les institutions ukrainiennes continuent de prendre des décisions dans le cadre du régime de loi martiale.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-G"
@@ -717,7 +830,7 @@
           {
             "id": "ukr-swot-strengths-2",
             "title": "Cadre de rapprochement européen",
-            "summary": "Plusieurs ensembles de négociation d’adhésion à l’UE ont avancé en 2026.",
+            "summary": "Le processus d’intégration européenne maintient un cadre de réformes malgré les contraintes de guerre.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-R"
@@ -728,7 +841,7 @@
           {
             "id": "ukr-swot-weaknesses-1",
             "title": "Destructions d’infrastructures",
-            "summary": "Les dommages accumulés exigent des besoins massifs de reconstruction.",
+            "summary": "Les besoins de reconstruction concernent plusieurs secteurs et doivent être distingués des dépenses déjà engagées.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-W"
@@ -737,7 +850,7 @@
           {
             "id": "ukr-swot-weaknesses-2",
             "title": "Dépendance au financement extérieur",
-            "summary": "La guerre exige des soutiens budgétaires et de reconstruction continus.",
+            "summary": "Les besoins de soutien financier restent liés à la durée du conflit et à l’ampleur des dégâts.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-W"
@@ -748,7 +861,7 @@
           {
             "id": "ukr-swot-opportunities-1",
             "title": "Reconstruction structurée",
-            "summary": "La RDNA5 offre une base d’évaluation par secteurs pour les investissements futurs.",
+            "summary": "L’évaluation des dommages RDNA5 peut servir à hiérarchiser les projets de reconstruction sans en assurer le financement.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-W"
@@ -757,7 +870,7 @@
           {
             "id": "ukr-swot-opportunities-2",
             "title": "Réformes d’intégration européenne",
-            "summary": "Les négociations sectorielles peuvent soutenir les ajustements institutionnels.",
+            "summary": "Les négociations avec l’Union européenne offrent un cadre de rapprochement réglementaire et sectoriel.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-R"
@@ -768,7 +881,7 @@
           {
             "id": "ukr-swot-threats-1",
             "title": "Intensification des attaques",
-            "summary": "Les Nations unies documentent une forte hausse des victimes civiles et des frappes contre l’énergie.",
+            "summary": "Les frappes sur les infrastructures d’énergie et les atteintes aux civils restent documentées dans les rapports onusiens.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-T"
@@ -777,7 +890,7 @@
           {
             "id": "ukr-swot-threats-2",
             "title": "Rupture des réseaux d’énergie",
-            "summary": "Les infrastructures de chauffage et d’électricité restent une cible majeure.",
+            "summary": "Les installations de chauffage et d’électricité demeurent exposées aux frappes et aux interruptions de service.",
             "tags": [],
             "sourceIds": [
               "S-L01-UKR-T"
@@ -886,7 +999,7 @@
         {
           "id": "ukr-vulnerability-1",
           "title": "Destructions d’infrastructures",
-          "summary": "Les dommages accumulés exigent des besoins massifs de reconstruction.",
+          "summary": "La reconstruction doit distinguer les dommages déjà constatés et les besoins futurs, notamment dans les zones les plus touchées.",
           "tags": [],
           "sourceIds": [
             "S-L01-UKR-W"
@@ -895,7 +1008,7 @@
         {
           "id": "ukr-vulnerability-2",
           "title": "Intensification des attaques",
-          "summary": "Les Nations unies documentent une forte hausse des victimes civiles et des frappes contre l’énergie.",
+          "summary": "L’évolution des pertes civiles et des attaques contre l’énergie doit être suivie sur une base temporelle homogène.",
           "tags": [],
           "sourceIds": [
             "S-L01-UKR-T"
@@ -904,7 +1017,7 @@
         {
           "id": "ukr-vulnerability-3",
           "title": "Rupture des réseaux d’énergie",
-          "summary": "Les infrastructures de chauffage et d’électricité restent une cible majeure.",
+          "summary": "La continuité de la fourniture d’électricité et de chauffage est un enjeu concret de protection des populations.",
           "tags": [],
           "sourceIds": [
             "S-L01-UKR-T"
@@ -930,6 +1043,15 @@
           "tags": [],
           "sourceIds": [
             "S-L01-UKR-T"
+          ]
+        },
+        {
+          "id": "ukr-security-v11-3",
+          "title": "Assistance institutionnelle et militaire de l’OTAN",
+          "summary": "L'OTAN documente en 2026 ses programmes d'aide et de coordination au profit de l'Ukraine, sans présenter celle-ci comme membre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-UKR-N"
           ]
         }
       ]

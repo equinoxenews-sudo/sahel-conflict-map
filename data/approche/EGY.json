@@ -6,7 +6,7 @@
   "name": "Égypte",
   "officialName": "République arabe d’Égypte",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-EGY-D",
@@ -63,6 +63,76 @@
       "language": "en",
       "originalPublisher": "Banque mondiale",
       "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-EGY-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-EGY-A",
+      "publisher": "Union africaine",
+      "title": "États membres historiques",
+      "canonicalUrl": "https://au.int/en/member_states/countryprofiles2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Union africaine",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-EGY-C",
+      "publisher": "COMESA",
+      "title": "Égypte et marché commun COMESA",
+      "canonicalUrl": "https://www.comesa.int/egypt-and-comesa/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "COMESA",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-EGY-H",
+      "publisher": "Haut-Commissariat des Nations unies pour les réfugiés",
+      "title": "Contexte des réfugiés en Égypte : effets de la guerre au Soudan",
+      "canonicalUrl": "https://www.unhcr.org/eg/refugee-context-egypt",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Haut-Commissariat des Nations unies pour les réfugiés",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-EGY-P",
+      "publisher": "Département des opérations de paix de l’ONU",
+      "title": "Contributeurs aux opérations de maintien de la paix",
+      "canonicalUrl": "https://peacekeeping.un.org/en/troop-and-police-contributors",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Département des opérations de paix de l’ONU",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
     }
   ],
   "observations": [
@@ -106,7 +176,7 @@
       "id": "egy-obs-3",
       "countryCode": "EGY",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Arabe (langue officielle)",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -186,7 +256,7 @@
       "unit": "%",
       "referencePeriod": "FY2025/26",
       "geographicScope": "Égypte",
-      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale. Séries de même topic comparables seulement à période et définition équivalentes.",
       "sourceIds": [
         "S-L01-EGY-W"
       ],
@@ -194,7 +264,8 @@
       "verifiedAt": "2026-12-16",
       "status": "verified",
       "dataKind": "observed",
-      "theme": "conjoncture"
+      "theme": "conjoncture",
+      "topic": "growth"
     },
     {
       "id": "egy-obs-8",
@@ -281,7 +352,7 @@
       "unit": "%",
       "referencePeriod": "FY2026/27",
       "geographicScope": "Égypte",
-      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée.",
+      "methodology": "Projection ou médiane d’anticipations : ne représente pas une observation économique réalisée. Projection distincte de toute valeur constatée ; ne pas calculer d’écart automatique avec une mesure annuelle.",
       "sourceIds": [
         "S-L01-EGY-W"
       ],
@@ -289,7 +360,8 @@
       "verifiedAt": "2026-12-16",
       "status": "verified",
       "dataKind": "observed",
-      "theme": "projections"
+      "theme": "projections",
+      "topic": "growth"
     },
     {
       "id": "egy-obs-13",
@@ -309,83 +381,149 @@
       "status": "verified",
       "dataKind": "observed",
       "theme": "developpement"
+    },
+    {
+      "id": "egy-obs-v11-onu",
+      "countryCode": "EGY",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Égypte",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-EGY-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "egy-obs-v11-ua",
+      "countryCode": "EGY",
+      "key": "institutions.au_membership",
+      "label": "Membre de l’Union africaine",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Égypte",
+      "methodology": "Adhésion vérifiée sur le répertoire officiel de l’Union africaine ; pour le Maroc, réadmission en 2017.",
+      "sourceIds": [
+        "S-L01-EGY-A"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "egy-obs-v11-comesa",
+      "countryCode": "EGY",
+      "key": "institutions.comesa",
+      "label": "Membre du COMESA",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Égypte",
+      "methodology": "Appartenance constatée dans la liste des États membres, à ne pas confondre avec l’application complète de tous les instruments commerciaux.",
+      "sourceIds": [
+        "S-L01-EGY-C"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "egy-obs-v11-sudan_refugees",
+      "countryCode": "EGY",
+      "key": "humanitarian.sudan_refugees_egypt_2026",
+      "label": "Réfugiés originaires du Soudan",
+      "value": "Afflux lié au conflit commencé en avril 2023",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Égypte",
+      "methodology": "Observation humanitaire qualitative, sans importer un total de personnes ni confondre arrivées et enregistrements.",
+      "sourceIds": [
+        "S-L01-EGY-H"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "humanitaire"
     }
   ],
   "claims": [
     {
       "id": "egy-claim-1",
       "countryCode": "EGY",
-      "statement": "Régime politique — République présidentielle ; période 2026-12.",
+      "statement": "La croissance réelle du PIB égyptien a atteint 5,1 % au cours de l'exercice budgétaire 2025/26 selon la Banque mondiale, distinct d'une année civile.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-EGY-D"
+        "S-L01-EGY-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "egy-claim-2",
       "countryCode": "EGY",
-      "statement": "Chef de l’État — Abdel Fattah al-Sissi ; période 2026-12.",
+      "statement": "L'inflation moyenne de l'exercice 2025/26 est estimée à 13,3 % par la Banque mondiale, après plusieurs années de pressions sur les prix.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-EGY-D"
+        "S-L01-EGY-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "egy-claim-3",
       "countryCode": "EGY",
-      "statement": "Chef du gouvernement — Moustafa Madbouly ; période 2026-12.",
+      "statement": "La dette publique reste un enjeu pour le budget égyptien : le ratio communiqué par la Banque mondiale atteint 82,5 % du PIB pour l'exercice 2025.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-EGY-G"
+        "S-L01-EGY-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "egy-claim-4",
       "countryCode": "EGY",
-      "statement": "Croissance réelle du PIB, exercice 2025/26 — 5,1 % ; période FY2025/26.",
+      "statement": "L'Égypte est membre du COMESA, mécanisme d'intégration commerciale reliant plusieurs économies de l'Afrique orientale et australe.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-EGY-W"
+        "S-L01-EGY-C"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "egy-claim-5",
       "countryCode": "EGY",
-      "statement": "Inflation moyenne, exercice 2025/26 — 13,3 % ; période FY2025/26.",
+      "statement": "Le conflit soudanais depuis avril 2023 entraîne des arrivées de réfugiés en Égypte et mobilise une réponse de protection du HCR.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-EGY-W"
+        "S-L01-EGY-H"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     }
   ],
   "relationships": [
@@ -423,6 +561,24 @@
         "S-L01-EGY-D"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "egy-rel-v11-3",
+      "countryCode": "EGY",
+      "targetCode": "SDN",
+      "targetIso2": "SD",
+      "targetName": "Soudan",
+      "relationType": "cooperation",
+      "title": "Accueil des personnes fuyant la guerre au Soudan",
+      "topics": [],
+      "summary": "Depuis le conflit commencé au Soudan en avril 2023, le HCR enregistre des réfugiés soudanais en Égypte et coordonne des mesures de protection.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-EGY-H"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -479,6 +635,26 @@
             "S-L01-EGY-G"
           ],
           "date": "2026-12-06"
+        },
+        {
+          "id": "egy-timeline-v11-3",
+          "title": "Participation à la fondation de l’OUA",
+          "summary": "L'Égypte figure parmi les États qui rejoignent l'Organisation de l'unité africaine à sa création en 1963.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-A"
+          ],
+          "date": "1963-05-25"
+        },
+        {
+          "id": "egy-timeline-v11-4",
+          "title": "État membre fondateur des Nations unies",
+          "summary": "L’Égypte figure parmi les États membres de l’ONU depuis le 24 octobre 1945, au moment de l’entrée en vigueur de la Charte.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-U"
+          ],
+          "date": "1945-10-24"
         }
       ]
     },
@@ -541,7 +717,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Les réserves ont progressé mais les besoins de financement demeurent élevés.",
+          "situation": "Les réserves ont progressé mais les besoins de financement demeurent élevés. La liquidité en devises et la dette conditionnent les investissements.",
           "whyStrategic": "La liquidité en devises et la dette conditionnent les investissements.",
           "actors": [],
           "interests": [],
@@ -550,9 +726,9 @@
             "Réserves de change et profil des échéances"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "La croissance de l'exercice budgétaire ne préjuge ni de l'évolution annuelle de l'inflation ni de celle du revenu disponible."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "egy-issue-2",
@@ -568,7 +744,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "L’exercice 2025/26 montre une reprise partielle du transit.",
+          "situation": "L’exercice 2025/26 montre une reprise partielle du transit. La navigation en mer Rouge influe sur les recettes publiques et de services.",
           "whyStrategic": "La navigation en mer Rouge influe sur les recettes publiques et de services.",
           "actors": [],
           "interests": [],
@@ -577,9 +753,9 @@
             "Recettes et passages mensuels du canal"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Les recettes liées aux voies maritimes dépendent de la sécurité régionale et de la reprise du trafic international."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "egy-issue-3",
@@ -595,7 +771,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "La croissance ne résout pas entièrement la faiblesse de l’emploi et les tensions sur les prix.",
+          "situation": "La croissance ne résout pas entièrement la faiblesse de l’emploi et les tensions sur les prix. Le revenu réel conditionne la stabilité sociale et la consommation.",
           "whyStrategic": "Le revenu réel conditionne la stabilité sociale et la consommation.",
           "actors": [],
           "interests": [],
@@ -604,16 +780,16 @@
             "Inflation alimentaire et taux d’emploi"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Le suivi de la dette doit distinguer dette brute, dette consolidée et période fiscale."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "egy-opportunity-1",
           "title": "Services numériques",
-          "summary": "Les activités de TIC ont contribué à la croissance de l’exercice 2025/26.",
+          "summary": "L’expansion des activités de technologies de l’information peut élargir les exportations de services, sans garantir une diffusion immédiate des emplois.",
           "tags": [],
           "sourceIds": [
             "S-L01-EGY-W"
@@ -656,7 +832,7 @@
           {
             "id": "egy-swot-strengths-1",
             "title": "Canal de Suez",
-            "summary": "L’axe maritime relie la Méditerranée et la mer Rouge.",
+            "summary": "Le canal de Suez constitue un point de passage maritime majeur entre Méditerranée et mer Rouge, sensible à la sécurité de navigation.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -665,7 +841,7 @@
           {
             "id": "egy-swot-strengths-2",
             "title": "Marché intérieur et industrie",
-            "summary": "La consommation et l’industrie non pétrolière ont soutenu l’exercice 2025/26.",
+            "summary": "L’activité productive hors pétrole a contribué à la hausse du PIB mesurée sur l’exercice budgétaire 2025/26.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -676,7 +852,7 @@
           {
             "id": "egy-swot-weaknesses-1",
             "title": "Dette encore élevée",
-            "summary": "Le niveau de dette et les besoins de financement restent importants.",
+            "summary": "Les besoins de refinancement public limitent les marges budgétaires, malgré les recettes issues des services et des exportations.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -685,7 +861,7 @@
           {
             "id": "egy-swot-weaknesses-2",
             "title": "Faible participation à l’emploi",
-            "summary": "Les taux d’emploi et de participation demeurent en deçà de nombreux comparateurs.",
+            "summary": "La participation au marché du travail constitue un enjeu distinct du seul taux de chômage mesuré.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -696,7 +872,7 @@
           {
             "id": "egy-swot-opportunities-1",
             "title": "Services numériques",
-            "summary": "Les activités de TIC ont contribué à la croissance de l’exercice 2025/26.",
+            "summary": "Le développement des services numériques offre une possibilité de création de valeur au-delà des secteurs traditionnels.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -705,7 +881,7 @@
           {
             "id": "egy-swot-opportunities-2",
             "title": "Retour des transits à Suez",
-            "summary": "Une meilleure sécurité régionale favoriserait les recettes du canal.",
+            "summary": "Un trafic maritime plus sûr en mer Rouge pourrait contribuer à rétablir les revenus associés au canal de Suez.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -716,7 +892,7 @@
           {
             "id": "egy-swot-threats-1",
             "title": "Perturbation du trafic de Suez",
-            "summary": "Les conflits régionaux réduisent la fréquentation de la route maritime.",
+            "summary": "La persistance des crises régionales pourrait continuer à détourner des navires de l’axe égyptien.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -725,7 +901,7 @@
           {
             "id": "egy-swot-threats-2",
             "title": "Inflation et financement",
-            "summary": "La hausse des prix et les besoins extérieurs peuvent restreindre le pouvoir d’achat.",
+            "summary": "Les tensions sur les prix et les financements extérieurs pèseraient sur le revenu disponible des ménages.",
             "tags": [],
             "sourceIds": [
               "S-L01-EGY-W"
@@ -834,7 +1010,7 @@
         {
           "id": "egy-vulnerability-1",
           "title": "Dette encore élevée",
-          "summary": "Le niveau de dette et les besoins de financement restent importants.",
+          "summary": "La trajectoire de la dette demande de rapprocher les recettes, les échéances et la croissance de l’exercice fiscal.",
           "tags": [],
           "sourceIds": [
             "S-L01-EGY-W"
@@ -843,7 +1019,7 @@
         {
           "id": "egy-vulnerability-2",
           "title": "Perturbation du trafic de Suez",
-          "summary": "Les conflits régionaux réduisent la fréquentation de la route maritime.",
+          "summary": "La sécurité des voies navigables régionales reste déterminante pour les flux par Suez.",
           "tags": [],
           "sourceIds": [
             "S-L01-EGY-W"
@@ -852,7 +1028,7 @@
         {
           "id": "egy-vulnerability-3",
           "title": "Inflation et financement",
-          "summary": "La hausse des prix et les besoins extérieurs peuvent restreindre le pouvoir d’achat.",
+          "summary": "La capacité des ménages à supporter les hausses de prix doit être suivie indépendamment de la croissance du PIB.",
           "tags": [],
           "sourceIds": [
             "S-L01-EGY-W"
@@ -869,6 +1045,15 @@
           "tags": [],
           "sourceIds": [
             "S-L01-EGY-D"
+          ]
+        },
+        {
+          "id": "egy-security-v11-3",
+          "title": "Contribution aux missions de paix",
+          "summary": "L'Égypte figure parmi les pays contributeurs en militaires ou policiers aux opérations de l'ONU ; la répartition doit être vérifiée mois par mois.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-EGY-P"
           ]
         }
       ]

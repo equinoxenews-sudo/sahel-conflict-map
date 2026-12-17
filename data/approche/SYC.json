@@ -6,7 +6,7 @@
   "name": "Seychelles",
   "officialName": "République des Seychelles",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-SYC-D",
@@ -77,6 +77,90 @@
       "language": "en",
       "originalPublisher": "Banque mondiale",
       "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-SYC-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-SYC-A",
+      "publisher": "Union africaine",
+      "title": "Membres et dates d’adhésion à l’OUA",
+      "canonicalUrl": "https://au.int/en/member_states/countryprofiles2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Union africaine",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-SYC-C",
+      "publisher": "COMESA",
+      "title": "États membres",
+      "canonicalUrl": "https://www.comesa.int/members-2/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "COMESA",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-SYC-O",
+      "publisher": "Commission de l’océan Indien",
+      "title": "États membres et accord de Victoria",
+      "canonicalUrl": "https://commissionoceanindien.org/decouvrir-la-coi/etats-membres-coi/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Commission de l’océan Indien",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-SYC-I",
+      "publisher": "Fonds monétaire international",
+      "title": "Seychelles : revue FMI de 2026",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/05/26/pr26171-seychelles-imf-concludes-2026-aiv-consultation-completes-5th-6th-rev-under-eff-and-rsf",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Fonds monétaire international",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-SYC-ADDD",
+      "publisher": "Présidence des Seychelles",
+      "title": "Renforcement des capacités de garde-côtes, septembre 2026",
+      "canonicalUrl": "https://statehouse.gov.sc/news/7244/constant-joins-seychelles-coast-guard-fleet-to-strengthen-maritime-security",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence des Seychelles",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
     }
   ],
   "observations": [
@@ -120,7 +204,7 @@
       "id": "syc-obs-3",
       "countryCode": "SYC",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Créole seychellois, anglais et français (langues nationales)",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -323,83 +407,168 @@
       "status": "verified",
       "dataKind": "observed",
       "theme": "politique"
+    },
+    {
+      "id": "syc-obs-v11-onu",
+      "countryCode": "SYC",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Seychelles",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-SYC-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "syc-obs-v11-ua",
+      "countryCode": "SYC",
+      "key": "institutions.au_membership",
+      "label": "Membre de l’Union africaine",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Seychelles",
+      "methodology": "Adhésion vérifiée sur le répertoire officiel de l’Union africaine ; pour le Maroc, réadmission en 2017.",
+      "sourceIds": [
+        "S-L01-SYC-A"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "syc-obs-v11-comesa",
+      "countryCode": "SYC",
+      "key": "institutions.comesa",
+      "label": "Membre du COMESA",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Seychelles",
+      "methodology": "Appartenance constatée dans la liste des États membres, à ne pas confondre avec l’application complète de tous les instruments commerciaux.",
+      "sourceIds": [
+        "S-L01-SYC-C"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "syc-obs-v11-coi",
+      "countryCode": "SYC",
+      "key": "institutions.coi",
+      "label": "Membre de la Commission de l’océan Indien",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Seychelles",
+      "methodology": "Appartenance documentée à la Commission de l’océan Indien.",
+      "sourceIds": [
+        "S-L01-SYC-O"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "syc-obs-v11-coast_guard",
+      "countryCode": "SYC",
+      "key": "defense.coast_guard_2026",
+      "label": "Garde-côtes : modernisation de capacités",
+      "value": "Navire Constant intégré à la flotte en septembre 2026",
+      "unit": null,
+      "referencePeriod": "2026-09-08",
+      "geographicScope": "Seychelles",
+      "methodology": "Communiqué officiel de la présidence ; ne constitue pas un inventaire exhaustif d’armement ou d’effectifs.",
+      "sourceIds": [
+        "S-L01-SYC-ADDD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
     }
   ],
   "claims": [
     {
       "id": "syc-claim-1",
       "countryCode": "SYC",
-      "statement": "Régime politique — République présidentielle ; période 2026-12.",
+      "statement": "Patrick Herminie dirige la République des Seychelles depuis son investiture du 26 octobre 2025, dans un régime présidentiel.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-SYC-D"
+        "S-L01-SYC-G"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "syc-claim-2",
       "countryCode": "SYC",
-      "statement": "Chef de l’État — Patrick Herminie ; période 2026-12.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L01-SYC-G"
-      ],
-      "validAsOf": "2026-12-16",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
-    },
-    {
-      "id": "syc-claim-3",
-      "countryCode": "SYC",
-      "statement": "Chef du gouvernement — Patrick Herminie ; période 2026-12.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L01-SYC-G"
-      ],
-      "validAsOf": "2026-12-16",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
-    },
-    {
-      "id": "syc-claim-4",
-      "countryCode": "SYC",
-      "statement": "Entrée en fonction du président — Patrick Herminie a été investi le 26 octobre 2025 ; période 2025-10-26.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L01-SYC-G"
-      ],
-      "validAsOf": "2026-12-16",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
-    },
-    {
-      "id": "syc-claim-5",
-      "countryCode": "SYC",
-      "statement": "Fin du programme FMI EFF/RSF — Programme d’appui de 26 mois achevé en mai 2026 ; période 2026-05.",
+      "statement": "Composées de 115 îles, les Seychelles doivent protéger un territoire maritime étendu malgré un marché intérieur de taille limitée.",
       "claimType": "fact",
       "sourceIds": [
         "S-L01-SYC-W"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
+    },
+    {
+      "id": "syc-claim-3",
+      "countryCode": "SYC",
+      "statement": "L'économie seychelloise reste étroitement liée au tourisme et à la pêche, deux activités sensibles aux évolutions environnementales.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-W"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "syc-claim-4",
+      "countryCode": "SYC",
+      "statement": "Le FMI a achevé en mai 2026 plusieurs étapes de son programme financier et de résilience avec les autorités seychelloises.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-I"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "syc-claim-5",
+      "countryCode": "SYC",
+      "statement": "En septembre 2026, la présidence a annoncé un renforcement des moyens de la garde côtière, avec l'appui de l'ONUDC.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-SYC-ADDD"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
     }
   ],
   "relationships": [
@@ -437,6 +606,24 @@
         "S-L01-SYC-D"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "syc-rel-v11-3",
+      "countryCode": "SYC",
+      "targetCode": "COM",
+      "targetIso2": "KM",
+      "targetName": "Comores",
+      "relationType": "cooperation",
+      "title": "Coopération régionale dans l’océan Indien",
+      "topics": [],
+      "summary": "Seychelles et Comores coopèrent dans le cadre multilatéral de la Commission de l'océan Indien, dont elles sont membres.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-SYC-O"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -503,6 +690,16 @@
             "S-L01-SYC-P"
           ],
           "date": "2026-12-02"
+        },
+        {
+          "id": "syc-timeline-v11-3",
+          "title": "Renforcement des moyens de garde-côtes",
+          "summary": "La Présidence annonce en septembre 2026 l'intégration du navire Constant au dispositif de garde-côtes seychellois.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-ADDD"
+          ],
+          "date": "2026-09-08"
         }
       ]
     },
@@ -565,7 +762,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "La protection des côtes et des milieux marins est cruciale pour la destination.",
+          "situation": "La protection des côtes et des milieux marins est cruciale pour la destination. La résilience écologique soutient directement les revenus du tourisme.",
           "whyStrategic": "La résilience écologique soutient directement les revenus du tourisme.",
           "actors": [],
           "interests": [],
@@ -574,9 +771,9 @@
             "État des récifs et investissements d’adaptation"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "La pression sur les ressources marines doit être suivie avec les captures effectives et la réglementation de la pêche."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "syc-issue-2",
@@ -592,7 +789,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "La pêche dépend de ressources et de règles de gestion durables.",
+          "situation": "La pêche dépend de ressources et de règles de gestion durables. La préservation des stocks détermine la continuité d’exportation.",
           "whyStrategic": "La préservation des stocks détermine la continuité d’exportation.",
           "actors": [],
           "interests": [],
@@ -601,9 +798,9 @@
             "Effort de pêche et captures déclarées"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "La résilience du secteur touristique dépend des flux aériens et de la saisonnalité des arrivées."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "syc-issue-3",
@@ -619,7 +816,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Le programme FMI EFF/RSF de 26 mois s’est achevé en mai 2026.",
+          "situation": "Le programme FMI EFF/RSF de 26 mois s’est achevé en mai 2026. Le maintien de réformes conditionne la capacité de répondre aux chocs.",
           "whyStrategic": "Le maintien de réformes conditionne la capacité de répondre aux chocs.",
           "actors": [],
           "interests": [],
@@ -628,16 +825,16 @@
             "Évolution de la dette et de la situation budgétaire"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Les effets du programme FMI devront être rapprochés des comptes publics et des coûts d'adaptation climatique."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "syc-opportunity-1",
           "title": "Tourisme à forte valeur",
-          "summary": "Une montée en gamme durable pourrait diversifier les emplois locaux.",
+          "summary": "Une stratégie touristique plus durable pourrait renforcer les emplois locaux tout en préservant les milieux marins dont dépend la filière.",
           "tags": [],
           "sourceIds": [
             "S-L01-SYC-T"
@@ -680,7 +877,7 @@
           {
             "id": "syc-swot-strengths-1",
             "title": "Destination touristique internationale",
-            "summary": "Les services liés au tourisme soutiennent une économie à revenu relativement élevé.",
+            "summary": "L’économie de l’archipel bénéficie de revenus liés à l’accueil des visiteurs internationaux.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-W"
@@ -689,7 +886,7 @@
           {
             "id": "syc-swot-strengths-2",
             "title": "Ressources marines",
-            "summary": "La pêche fournit un second pilier de l’économie extérieure.",
+            "summary": "Les activités halieutiques complètent les services touristiques et participent aux revenus extérieurs.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-W"
@@ -700,7 +897,7 @@
           {
             "id": "syc-swot-weaknesses-1",
             "title": "Concentration des activités",
-            "summary": "Le tourisme et la pêche concentrent les revenus internationaux.",
+            "summary": "La concentration des exportations de services dans quelques filières accroît l’exposition aux retournements internationaux.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-W"
@@ -709,7 +906,7 @@
           {
             "id": "syc-swot-weaknesses-2",
             "title": "Exposition insulaire",
-            "summary": "Les installations côtières sont sensibles aux risques climatiques.",
+            "summary": "La localisation des équipements sur le littoral augmente leur sensibilité aux aléas météorologiques et marins.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-T"
@@ -720,7 +917,7 @@
           {
             "id": "syc-swot-opportunities-1",
             "title": "Tourisme à forte valeur",
-            "summary": "Une montée en gamme durable pourrait diversifier les emplois locaux.",
+            "summary": "La diversification des prestations touristiques à faible empreinte écologique pourrait élargir l’emploi et les revenus.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-T"
@@ -729,7 +926,7 @@
           {
             "id": "syc-swot-opportunities-2",
             "title": "Politiques de résilience",
-            "summary": "Le programme FMI achevé en 2026 a soutenu les dispositifs de stabilité financière et climatique.",
+            "summary": "Les dispositifs soutenus par le FMI en 2026 fournissent un cadre de suivi des finances et de la résilience climatique.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-W"
@@ -740,7 +937,7 @@
           {
             "id": "syc-swot-threats-1",
             "title": "Réchauffement et côtes",
-            "summary": "Les dommages à l’environnement marin réduiraient l’attrait touristique.",
+            "summary": "Une dégradation des écosystèmes marins affaiblirait les ressources naturelles qui attirent les visiteurs.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-T"
@@ -749,7 +946,7 @@
           {
             "id": "syc-swot-threats-2",
             "title": "Choc de fréquentation",
-            "summary": "Un recul des voyages internationaux pèserait sur les revenus extérieurs.",
+            "summary": "Un choc sur les voyages longue distance aurait un effet direct sur les revenus des entreprises touristiques.",
             "tags": [],
             "sourceIds": [
               "S-L01-SYC-W"
@@ -858,7 +1055,7 @@
         {
           "id": "syc-vulnerability-1",
           "title": "Concentration des activités",
-          "summary": "Le tourisme et la pêche concentrent les revenus internationaux.",
+          "summary": "Les variations de fréquentation et de captures se transmettent rapidement aux comptes extérieurs de l’archipel.",
           "tags": [],
           "sourceIds": [
             "S-L01-SYC-W"
@@ -867,7 +1064,7 @@
         {
           "id": "syc-vulnerability-2",
           "title": "Réchauffement et côtes",
-          "summary": "Les dommages à l’environnement marin réduiraient l’attrait touristique.",
+          "summary": "La qualité des récifs et des habitats marins conditionne une partie de l’attractivité de la destination.",
           "tags": [],
           "sourceIds": [
             "S-L01-SYC-T"
@@ -876,10 +1073,23 @@
         {
           "id": "syc-vulnerability-3",
           "title": "Choc de fréquentation",
-          "summary": "Un recul des voyages internationaux pèserait sur les revenus extérieurs.",
+          "summary": "La diversification des marchés touristiques pourrait atténuer, sans l’annuler, le risque de baisse de fréquentation.",
           "tags": [],
           "sourceIds": [
             "S-L01-SYC-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "syc-security-v11-3",
+          "title": "Surveillance maritime et garde côtière",
+          "summary": "La présidence a présenté en septembre 2026 le renforcement de la flotte garde-côtière avec le navire Constant.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-SYC-ADDD"
           ]
         }
       ]

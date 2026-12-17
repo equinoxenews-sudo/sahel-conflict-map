@@ -1,6 +1,6 @@
 {
   "countryCode": "SYC",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "sources": [
     {
       "id": "S01-WB-SP.POP.TOTL",
@@ -11,7 +11,7 @@
       "datasetId": "SP.POP.TOTL",
       "datasetVersion": "2026-11-11",
       "publishedAt": "2026-11-11",
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
       "reuse": "allowed",
       "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
@@ -27,7 +27,7 @@
       "datasetId": "NY.GDP.MKTP.CD",
       "datasetVersion": "2026-11-11",
       "publishedAt": "2026-11-11",
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
       "reuse": "allowed",
       "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
@@ -43,7 +43,7 @@
       "datasetId": "NY.GDP.PCAP.CD",
       "datasetVersion": "2026-11-11",
       "publishedAt": "2026-11-11",
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
       "reuse": "allowed",
       "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
@@ -59,7 +59,7 @@
       "datasetId": "NY.GDP.MKTP.KD.ZG",
       "datasetVersion": "2026-11-11",
       "publishedAt": "2026-11-11",
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
       "reuse": "allowed",
       "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
@@ -75,7 +75,7 @@
       "datasetId": "FP.CPI.TOTL.ZG",
       "datasetVersion": "2026-11-11",
       "publishedAt": "2026-11-11",
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
       "reuse": "allowed",
       "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
@@ -91,7 +91,7 @@
       "datasetId": "AG.SRF.TOTL.K2",
       "datasetVersion": "2026-11-11",
       "publishedAt": "2026-11-11",
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
       "reuse": "allowed",
       "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
@@ -107,7 +107,7 @@
       "datasetId": "GB.XPD.RSDV.GD.ZS",
       "datasetVersion": "2026-11-11",
       "publishedAt": "2026-11-11",
-      "accessedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
       "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
       "reuse": "allowed",
       "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
@@ -130,8 +130,8 @@
       "sourceIds": [
         "S01-WB-SP.POP.TOTL"
       ],
-      "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "observed",
       "calculationFormula": null,
@@ -200,8 +200,8 @@
       "sourceIds": [
         "S01-WB-NY.GDP.MKTP.CD"
       ],
-      "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "observed",
       "calculationFormula": null,
@@ -270,8 +270,8 @@
       "sourceIds": [
         "S01-WB-NY.GDP.PCAP.CD"
       ],
-      "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "observed",
       "calculationFormula": null,
@@ -340,8 +340,8 @@
       "sourceIds": [
         "S01-WB-NY.GDP.MKTP.KD.ZG"
       ],
-      "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "observed",
       "calculationFormula": null,
@@ -410,8 +410,8 @@
       "sourceIds": [
         "S01-WB-FP.CPI.TOTL.ZG"
       ],
-      "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "observed",
       "calculationFormula": null,
@@ -480,8 +480,8 @@
       "sourceIds": [
         "S01-WB-AG.SRF.TOTL.K2"
       ],
-      "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "observed",
       "calculationFormula": null,
@@ -550,8 +550,8 @@
       "sourceIds": [
         "S01-WB-GB.XPD.RSDV.GD.ZS"
       ],
-      "collectedAt": "2026-12-16",
-      "verifiedAt": "2026-12-16",
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "observed",
       "calculationFormula": null,

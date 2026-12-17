@@ -6,7 +6,7 @@
   "name": "Maroc",
   "officialName": "Royaume du Maroc",
   "publication": "draft",
-  "lastCheckedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-17",
   "sources": [
     {
       "id": "S-L01-MAR-D",
@@ -77,6 +77,62 @@
       "language": "en",
       "originalPublisher": "Opérations de paix des Nations unies",
       "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-MAR-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-MAR-A",
+      "publisher": "Union africaine",
+      "title": "Liste des États membres et dates d’adhésion",
+      "canonicalUrl": "https://au.int/en/member_states/countryprofiles2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Union africaine",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-MAR-P",
+      "publisher": "Département des opérations de paix de l’ONU",
+      "title": "Contributeurs militaires et policiers aux opérations de maintien de la paix",
+      "canonicalUrl": "https://peacekeeping.un.org/en/troop-and-police-contributors",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Département des opérations de paix de l’ONU",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-MAR-F",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Maroc : relations bilatérales",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/relations-bilaterales",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
     }
   ],
   "observations": [
@@ -120,7 +176,7 @@
       "id": "mar-obs-3",
       "countryCode": "MAR",
       "key": "identity.language",
-      "label": "Langue(s)",
+      "label": "Langue(s) officielle(s)",
       "value": "Arabe et amazighe (langues officielles)",
       "unit": null,
       "referencePeriod": "2026-12",
@@ -323,83 +379,111 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "politique"
+    },
+    {
+      "id": "mar-obs-v11-onu",
+      "countryCode": "MAR",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maroc",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-MAR-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mar-obs-v11-ua",
+      "countryCode": "MAR",
+      "key": "institutions.au_membership",
+      "label": "Membre de l’Union africaine",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Maroc",
+      "methodology": "Adhésion vérifiée sur le répertoire officiel de l’Union africaine ; pour le Maroc, réadmission en 2017.",
+      "sourceIds": [
+        "S-L01-MAR-A"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
     }
   ],
   "claims": [
     {
       "id": "mar-claim-1",
       "countryCode": "MAR",
-      "statement": "Régime politique — Monarchie constitutionnelle ; période 2026-12.",
+      "statement": "Au Maroc, la nouvelle équipe gouvernementale dirigée par Fatima Ezzahra El Mansouri a été nommée par Mohammed VI le 16 octobre 2026.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-MAR-D"
+        "S-L01-MAR-G"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "mar-claim-2",
       "countryCode": "MAR",
-      "statement": "Chef de l’État — Mohammed VI ; période 2026-12.",
+      "statement": "L'accès durable à l'eau constitue un enjeu économique transversal : sécheresse, irrigation et approvisionnement urbain influencent l'agriculture et les investissements.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-MAR-D"
+        "S-L01-MAR-T"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "mar-claim-3",
       "countryCode": "MAR",
-      "statement": "Chef du gouvernement — Fatima Ezzahra El Mansouri ; période 2026-12.",
+      "statement": "Le 30 octobre 2026, le Conseil de sécurité n'a pas reconduit le mandat de la MINURSO, ouvert en 1991 dans le cadre du règlement du conflit du Sahara occidental.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-MAR-G"
+        "S-L01-MAR-R"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "mar-claim-4",
       "countryCode": "MAR",
-      "statement": "Nouvelle équipe gouvernementale — Gouvernement nommé par le roi le 16 octobre 2026 ; période 2026-10-16.",
+      "statement": "La position du Maroc entre Méditerranée et Atlantique, ainsi que ses chaînes industrielles exportatrices, relie son économie aux marchés européens.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-MAR-G"
+        "S-L01-MAR-D"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     },
     {
       "id": "mar-claim-5",
       "countryCode": "MAR",
-      "statement": "Partenariat Banque mondiale 2026–2035 — Cadre de partenariat décennal annoncé en juillet 2026 ; période 2026-07.",
+      "statement": "Le Maroc a réintégré l'Union africaine le 31 janvier 2017, ce qui a modifié son cadre institutionnel de diplomatie continentale.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L01-MAR-W"
+        "S-L01-MAR-A"
       ],
-      "validAsOf": "2026-12-16",
+      "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
-      "caveats": [
-        "Période et définition de l’indicateur à conserver lors de toute réutilisation."
-      ]
+      "caveats": []
     }
   ],
   "relationships": [
@@ -437,6 +521,24 @@
         "S-L01-MAR-D"
       ],
       "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "mar-rel-v11-3",
+      "countryCode": "MAR",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Coopération économique et diplomatique franco-marocaine",
+      "topics": [],
+      "summary": "La France et le Maroc entretiennent une relation bilatérale dans les domaines économique et diplomatique ; les engagements précis doivent être lus dans le contexte des visites et textes officiels.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-MAR-F"
+      ],
+      "lastReviewedAt": "2026-12-17",
       "status": "verified"
     }
   ],
@@ -503,6 +605,16 @@
             "S-L01-MAR-G"
           ],
           "date": "2026-10-16"
+        },
+        {
+          "id": "mar-timeline-v11-3",
+          "title": "Retour du Maroc au sein de l’Union africaine",
+          "summary": "Le Royaume du Maroc est admis à nouveau au sein de l'Union africaine lors du sommet de janvier 2017.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-A"
+          ],
+          "date": "2017-01-31"
         }
       ]
     },
@@ -565,7 +677,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Sécheresses pluriannuelles et pression sur les ressources en eau.",
+          "situation": "Sécheresses pluriannuelles et pression sur les ressources en eau. La sécurité hydrique conditionne agriculture, villes et compétitivité.",
           "whyStrategic": "La sécurité hydrique conditionne agriculture, villes et compétitivité.",
           "actors": [],
           "interests": [],
@@ -574,9 +686,9 @@
             "Volume des réserves et progression du dessalement"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "Le rythme de remplissage des barrages et l'extension effective du dessalement détermineront la réduction du risque hydrique."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "mar-issue-2",
@@ -592,7 +704,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "Les négociations onusiennes demeurent disputées et le mandat MINURSO a expiré en octobre 2026.",
+          "situation": "Les négociations onusiennes demeurent disputées et le mandat MINURSO a expiré en octobre 2026. La question influence les relations du Maroc avec l’Algérie et les partenaires diplomatiques.",
           "whyStrategic": "La question influence les relations du Maroc avec l’Algérie et les partenaires diplomatiques.",
           "actors": [],
           "interests": [],
@@ -601,9 +713,9 @@
             "Décisions futures du Conseil de sécurité"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "L'absence de reconduction du mandat MINURSO en octobre 2026 rend incertain le dispositif opérationnel de suivi du cessez-le-feu."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         },
         {
           "id": "mar-issue-3",
@@ -619,7 +731,7 @@
             "international"
           ],
           "subthemes": [],
-          "situation": "L’investissement public s’accompagne d’un défi de diffusion technologique.",
+          "situation": "L’investissement public s’accompagne d’un défi de diffusion technologique. La capacité des PME à monter en gamme déterminera les effets sur l’emploi.",
           "whyStrategic": "La capacité des PME à monter en gamme déterminera les effets sur l’emploi.",
           "actors": [],
           "interests": [],
@@ -628,16 +740,16 @@
             "Investissement privé et exportations à valeur ajoutée"
           ],
           "uncertainties": [
-            "Trajectoire non déterministe : recouper les nouveaux éléments avant une mise à jour."
+            "L'effet des nouveaux investissements sur la productivité des petites entreprises devra être mesuré séparément de celui des grandes filières exportatrices."
           ],
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       ],
       "opportunities": [
         {
           "id": "mar-opportunity-1",
           "title": "Adaptation de l’eau",
-          "summary": "Le dessalement et l’efficacité hydrique pourraient réduire la dépendance aux précipitations.",
+          "summary": "La diversification des approvisionnements en eau est une piste d’adaptation, mais sa portée doit être évaluée selon le territoire et les coûts d’exploitation.",
           "tags": [],
           "sourceIds": [
             "S-L01-MAR-T"
@@ -680,7 +792,7 @@
           {
             "id": "mar-swot-strengths-1",
             "title": "Plateforme euro-africaine",
-            "summary": "La logistique portuaire et les industries d’exportation relient le pays aux marchés européens.",
+            "summary": "La connexion entre ports, plateformes logistiques et exportateurs industriels facilite l’accès aux chaînes de valeur européennes.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-D"
@@ -689,7 +801,7 @@
           {
             "id": "mar-swot-strengths-2",
             "title": "Investissement public structurant",
-            "summary": "Les infrastructures et l’investissement public contribuent à la dynamique économique de 2026.",
+            "summary": "Les équipements structurants peuvent amortir certains coûts de transport et attirer des investissements productifs.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-W"
@@ -700,7 +812,7 @@
           {
             "id": "mar-swot-weaknesses-1",
             "title": "Stress hydrique récurrent",
-            "summary": "Les sécheresses pèsent sur l’agriculture et la sécurité de l’eau.",
+            "summary": "La dépendance aux précipitations affecte simultanément le secteur agricole et l’approvisionnement en eau.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-T"
@@ -709,7 +821,7 @@
           {
             "id": "mar-swot-weaknesses-2",
             "title": "Écart territorial de productivité",
-            "summary": "L’accès aux gains de croissance reste inégal entre les territoires et secteurs.",
+            "summary": "La diffusion territoriale et sectorielle des bénéfices de l’activité demeure un défi de développement.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-W"
@@ -720,7 +832,7 @@
           {
             "id": "mar-swot-opportunities-1",
             "title": "Adaptation de l’eau",
-            "summary": "Le dessalement et l’efficacité hydrique pourraient réduire la dépendance aux précipitations.",
+            "summary": "Les projets hydriques peuvent sécuriser les usages urbains et agricoles, sous réserve de coûts et de ressources énergétiques maîtrisés.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-T"
@@ -729,7 +841,7 @@
           {
             "id": "mar-swot-opportunities-2",
             "title": "Transformation industrielle",
-            "summary": "L’essor de technologies et de services à valeur ajoutée pourrait soutenir les exportations.",
+            "summary": "Les segments technologiques à plus forte valeur ajoutée ouvrent des débouchés au-delà des exportations traditionnelles.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-W"
@@ -740,7 +852,7 @@
           {
             "id": "mar-swot-threats-1",
             "title": "Variabilité des récoltes",
-            "summary": "Un nouvel épisode de sécheresse affecterait les revenus ruraux et les prix agricoles.",
+            "summary": "La répétition de déficits pluviométriques pourrait dégrader les rendements et augmenter les tensions sur les prix alimentaires.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-T"
@@ -749,7 +861,7 @@
           {
             "id": "mar-swot-threats-2",
             "title": "Blocage diplomatique saharien",
-            "summary": "La non-reconduction du mandat onusien complique l’environnement de médiation.",
+            "summary": "Le non-renouvellement du mandat de la MINURSO en octobre 2026 accroît l’incertitude sur les mécanismes multilatéraux de suivi.",
             "tags": [],
             "sourceIds": [
               "S-L01-MAR-R"
@@ -858,7 +970,7 @@
         {
           "id": "mar-vulnerability-1",
           "title": "Stress hydrique récurrent",
-          "summary": "Les sécheresses pèsent sur l’agriculture et la sécurité de l’eau.",
+          "summary": "L’agriculture restera exposée aux épisodes secs tant que les ressources alternatives en eau ne compenseront pas les déficits pluvieux.",
           "tags": [],
           "sourceIds": [
             "S-L01-MAR-T"
@@ -867,7 +979,7 @@
         {
           "id": "mar-vulnerability-2",
           "title": "Variabilité des récoltes",
-          "summary": "Un nouvel épisode de sécheresse affecterait les revenus ruraux et les prix agricoles.",
+          "summary": "Un déficit hydrique supplémentaire toucherait d’abord les revenus des exploitations vulnérables et le coût de l’alimentation.",
           "tags": [],
           "sourceIds": [
             "S-L01-MAR-T"
@@ -876,7 +988,7 @@
         {
           "id": "mar-vulnerability-3",
           "title": "Blocage diplomatique saharien",
-          "summary": "La non-reconduction du mandat onusien complique l’environnement de médiation.",
+          "summary": "L’évolution du dialogue sur le Sahara occidental doit être suivie après l’échéance du mandat de la MINURSO, sans présumer d’un règlement.",
           "tags": [],
           "sourceIds": [
             "S-L01-MAR-R"
@@ -893,6 +1005,15 @@
           "tags": [],
           "sourceIds": [
             "S-L01-MAR-R"
+          ]
+        },
+        {
+          "id": "mar-security-v11-3",
+          "title": "Participation aux opérations de paix de l’ONU",
+          "summary": "Les forces et personnels marocains participent aux opérations de maintien de la paix ; les effectifs sont disponibles dans les tableaux mensuels de l'ONU et ne sont pas figés ici.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-MAR-P"
           ]
         }
       ]
