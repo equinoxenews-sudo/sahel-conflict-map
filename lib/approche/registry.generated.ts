@@ -8,6 +8,7 @@ import BEN_WORLDBANK from "@/data/approche/BEN.worldbank.json";
 import BFA from "@/data/approche/BFA.json";
 import BFA_WORLDBANK from "@/data/approche/BFA.worldbank.json";
 import BGR from "@/data/approche/BGR.json";
+import BGR_WORLDBANK from "@/data/approche/BGR.worldbank.json";
 import BLR from "@/data/approche/BLR.json";
 import CAF from "@/data/approche/CAF.json";
 import CAF_WORLDBANK from "@/data/approche/CAF.worldbank.json";
@@ -112,7 +113,7 @@ export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unkno
   BDI: { curated: BDI, worldbank: BDI_WORLDBANK },
   BEN: { curated: BEN, worldbank: BEN_WORLDBANK },
   BFA: { curated: BFA, worldbank: BFA_WORLDBANK },
-  BGR: { curated: BGR },
+  BGR: { curated: BGR, worldbank: BGR_WORLDBANK },
   BLR: { curated: BLR },
   CAF: { curated: CAF, worldbank: CAF_WORLDBANK },
   CHN: { curated: CHN, worldbank: CHN_WORLDBANK },

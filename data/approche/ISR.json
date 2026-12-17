@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "fr",
       "originalPublisher": "France Diplomatie",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. La composition gouvernementale est antérieure au changement de décembre."
+      "methodNotes": "La composition gouvernementale est antérieure au changement de décembre."
     },
     {
       "id": "S-L02-ISR-ISRE",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Ministère israélien des Affaires étrangères",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Page sans texte lisible à l’ouverture ; traité indexé."
+      "methodNotes": "Page sans texte lisible à l’ouverture ; traité indexé."
     },
     {
       "id": "S-L02-ISR-ISRJ",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Ministère israélien des Affaires étrangères",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Page sans texte lisible à l’ouverture ; traité indexé."
+      "methodNotes": "Page sans texte lisible à l’ouverture ; traité indexé."
     },
     {
       "id": "S-L02-ISR-ISRL",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Knesset",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Page ouverte sans texte lisible ; article 4 disponible dans le résultat indexé."
+      "methodNotes": "Page ouverte sans texte lisible ; article 4 disponible dans le résultat indexé."
     },
     {
       "id": "S-L02-ISR-ISRO",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OCDE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ISR-ISRP",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence israélienne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": "Page de la présidence rouverte : elle confirme la prestation de serment et l’identité du premier ministre le 10 décembre 2026."
     },
     {
       "id": "S-L02-ISR-PSEEE",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Service européen pour l’action extérieure",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ISR-PSEH",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OCHA",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ISR-UN",
@@ -132,7 +132,21 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    },
+    {
+      "id": "S-L02-ISR-K38",
+      "publisher": "Knesset",
+      "title": "Vote et prestation de serment du 38e gouvernement",
+      "canonicalUrl": "https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx",
+      "publishedAt": "2026-12-10",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Knesset",
+      "methodNotes": "Communiqué officiel indexé confirmant le vote et la prestation de serment de Gadi Eisenkot ; ouverture directe refusée. Corroboré par la présidence, dont la page a été ouverte."
     }
   ],
   "observations": [
@@ -239,7 +253,8 @@
       "geographicScope": "Israël",
       "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
       "sourceIds": [
-        "S-L02-ISR-ISRP"
+        "S-L02-ISR-ISRP",
+        "S-L02-ISR-K38"
       ],
       "collectedAt": "2026-12-17",
       "verifiedAt": "2026-12-17",
@@ -274,7 +289,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Israël",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Israël — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-ISR-UN"
       ],
@@ -293,7 +308,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Israël",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Israël — Membre de l’OCDE : statut documenté par OCDE ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-ISR-ISRO"
       ],
@@ -366,10 +381,11 @@
     {
       "id": "isr-claim-13",
       "countryCode": "ISR",
-      "statement": "La présidence israélienne confirme la présence de Gadi Eisenkot comme premier ministre lors de l’installation du 38e gouvernement le 10 décembre 2026.",
+      "statement": "En Israël, Gadi Eisenkot a pris la tête du 38e gouvernement le 10 décembre 2026, tandis qu’Isaac Herzog exerce la présidence de l’État.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L02-ISR-ISRP"
+        "S-L02-ISR-ISRP",
+        "S-L02-ISR-K38"
       ],
       "validAsOf": "2026-12-17",
       "reviewer": null,
@@ -379,10 +395,11 @@
     {
       "id": "isr-claim-18",
       "countryCode": "ISR",
-      "statement": "Le 38e gouvernement israélien est entré en fonctions le 10 décembre 2026 sous Gadi Eisenkot.",
+      "statement": "La Knesset a approuvé la formation du 38e gouvernement le 10 décembre 2026, avant la prestation de serment des ministres.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L02-ISR-ISRP"
+        "S-L02-ISR-ISRP",
+        "S-L02-ISR-K38"
       ],
       "validAsOf": "2026-12-17",
       "reviewer": null,
@@ -576,10 +593,11 @@
         {
           "id": "isr-timeline-51",
           "title": "Installation du 38e gouvernement",
-          "summary": "La présidence confirme l’entrée en fonctions de l’équipe dirigée par Gadi Eisenkot.",
+          "summary": "La Knesset approuve le nouveau gouvernement ; la présidence confirme l’entrée en fonctions de l’équipe dirigée par Gadi Eisenkot.",
           "tags": [],
           "sourceIds": [
-            "S-L02-ISR-ISRP"
+            "S-L02-ISR-ISRP",
+            "S-L02-ISR-K38"
           ],
           "date": "2026-12-10"
         }
@@ -897,7 +915,7 @@
             "Effet envisagé : la coalition maintient un agenda institutionnel cohérent."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "L’investiture de décembre ne suffit pas à établir la stabilité future de la coalition."
           ]
         },
         {
@@ -922,7 +940,7 @@
             "Effet envisagé : le financement se contracte et les projets sont différés."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les projections d’investissement technologique restent sensibles au financement et au contexte régional."
           ]
         },
         {
@@ -949,7 +967,7 @@
             "Effet envisagé : la détérioration régionale met les relations sous pression."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "La pression sur les relations diplomatiques ne signifie pas automatiquement une remise en cause des traités de paix."
           ]
         }
       ],

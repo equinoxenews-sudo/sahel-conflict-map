@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDACON",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDAD",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "fr",
       "originalPublisher": "France Diplomatie",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDAG",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Moldpres",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDAN",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDAO",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDAP",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence moldave",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDAS",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-MDAW",
@@ -132,7 +132,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Banque mondiale",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-ROD",
@@ -146,7 +146,7 @@
       "reuse": "citation_only",
       "language": "fr",
       "originalPublisher": "France Diplomatie",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-MDA-UN",
@@ -160,7 +160,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
     }
   ],
   "observations": [
@@ -301,7 +301,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Moldavie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Moldavie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-MDA-UN"
       ],
@@ -320,7 +320,7 @@
       "unit": null,
       "referencePeriod": "1992",
       "geographicScope": "Moldavie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Moldavie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 1992.",
       "sourceIds": [
         "S-L02-MDA-MDAO"
       ],
@@ -411,17 +411,17 @@
     {
       "id": "mda-claim-14",
       "countryCode": "MDA",
-      "statement": "La présidence moldave identifie Maia Sandu comme présidente au 16 décembre 2026 ; le titulaire exact de la primature nécessite une nouvelle vérification.",
+      "statement": "Maia Sandu préside la République de Moldavie, engagée dans des négociations d’adhésion à l’Union européenne ouvertes en juin 2024.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-MDA-MDAP",
-        "S-L02-MDA-MDAG"
+        "S-L02-MDA-MDACON"
       ],
       "validAsOf": "2026-12-17",
       "reviewer": null,
       "status": "verified",
       "caveats": [
-        "La fiche ne présente pas le candidat à la primature comme un titulaire confirmé."
+        "Le titulaire de la primature nécessite une nouvelle vérification dans le contexte des consultations du 17 décembre 2026 ; l’observation correspondante reste pending."
       ]
     },
     {
@@ -912,7 +912,7 @@
             "Effet envisagé : les réformes permettent de franchir de nouveaux jalons."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "L’ouverture des groupes de négociation ne fixe pas de date d’adhésion à l’Union européenne."
           ]
         },
         {
@@ -937,7 +937,7 @@
             "Effet envisagé : un choc de prix comprime les revenus et les investissements."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "La sensibilité aux prix de l’énergie varie selon les contrats et les mécanismes de soutien."
           ]
         },
         {
@@ -963,7 +963,7 @@
             "Effet envisagé : les tensions régionales réduisent l’espace de dialogue."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les informations disponibles sur les tensions en Transnistrie ne permettent pas de présumer de leur évolution."
           ]
         }
       ],

@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "PCBS",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; données indexées, à confirmer avant publication."
+      "methodNotes": "Publication PCBS retrouvée dans l’index ; le lien direct, la version arabe et le bulletin mensuel PCBS restent inaccessibles en ouverture directe. Valeur maintenue pending conformément au retour d’intégration."
     },
     {
       "id": "S-L02-PSE-PSED",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "fr",
       "originalPublisher": "France Diplomatie",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-PSE-PSEEE",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Service européen pour l’action extérieure",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-PSE-PSEH",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OCHA",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-PSE-PSEU",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média.  Ouverture directe non aboutie ; résultats indexés consultés."
+      "methodNotes": "Ouverture directe non aboutie ; résultats indexés consultés."
     },
     {
       "id": "S-L02-PSE-PSEUN",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média.  Ouverture directe non aboutie ; résultats indexés consultés."
+      "methodNotes": "Ouverture directe non aboutie ; résultats indexés consultés."
     },
     {
       "id": "S-L02-PSE-PSEUNES",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "UNESCO",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": "Profil de l’État de Palestine rouvert avec succès le 17 décembre ; il confirme l’appartenance à l’UNESCO depuis 2011."
     },
     {
       "id": "S-L02-PSE-PSEW",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Banque mondiale",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     }
   ],
   "observations": [
@@ -278,7 +278,7 @@
       "unit": null,
       "referencePeriod": "2011",
       "geographicScope": "Palestine",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Palestine — Membre de l’UNESCO : statut documenté par UNESCO ; période de référence 2011.",
       "sourceIds": [
         "S-L02-PSE-PSEUNES"
       ],
@@ -409,10 +409,12 @@
     {
       "id": "pse-claim-16",
       "countryCode": "PSE",
-      "statement": "Le 15 décembre 2026, le Service européen pour l’action extérieure a tenu une conférence de presse à Ramallah avec le premier ministre palestinien Mohammad Mustafa.",
+      "statement": "L’État de Palestine bénéficie depuis le 29 novembre 2012 du statut d’État observateur non membre à l’ONU ; en décembre 2026, Mahmoud Abbas exerce la présidence et Mohammad Mustafa dirige le gouvernement palestinien.",
       "claimType": "fact",
       "sourceIds": [
-        "S-L02-PSE-PSEEE"
+        "S-L02-PSE-PSEEE",
+        "S-L02-PSE-PSED",
+        "S-L02-PSE-PSEUN"
       ],
       "validAsOf": "2026-12-17",
       "reviewer": null,
@@ -942,7 +944,7 @@
             "Effet envisagé : l’accès régulier facilite le rétablissement des services."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les besoins recensés ne constituent pas une mesure des capacités de reconstruction effectivement disponibles."
           ]
         },
         {
@@ -967,7 +969,7 @@
             "Effet envisagé : des ruptures de trésorerie compromettent les services."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les conditions de trésorerie et de circulation diffèrent entre la Cisjordanie et Gaza."
           ]
         },
         {
@@ -993,7 +995,7 @@
             "Effet envisagé : les tensions sur le terrain affaiblissent les perspectives de règlement."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les positions diplomatiques exprimées ne garantissent pas la reprise d’un processus de négociation."
           ]
         }
       ],

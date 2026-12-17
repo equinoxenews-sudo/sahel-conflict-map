@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Commission européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-HUNID",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Portail de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-B9",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-COUNCIL",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil européen",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-FLANK",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-HUG",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Gouvernement hongrois",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-HUP",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence hongroise",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-NATO",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-OSCE",
@@ -132,7 +132,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-HUN-UN",
@@ -146,7 +146,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
     }
   ],
   "observations": [
@@ -287,7 +287,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Hongrie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Hongrie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-HUN-UN"
       ],
@@ -306,7 +306,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Hongrie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Hongrie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-HUN-OSCE"
       ],
@@ -325,7 +325,7 @@
       "unit": null,
       "referencePeriod": "2004-05-01",
       "geographicScope": "Hongrie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Hongrie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2004-05-01.",
       "sourceIds": [
         "S-L02-HUN-HUNID"
       ],
@@ -344,7 +344,7 @@
       "unit": null,
       "referencePeriod": "1999-03-12",
       "geographicScope": "Hongrie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Hongrie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 1999-03-12.",
       "sourceIds": [
         "S-L02-HUN-NATO"
       ],
@@ -363,7 +363,7 @@
       "unit": null,
       "referencePeriod": "2007-12-21",
       "geographicScope": "Hongrie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Hongrie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2007-12-21.",
       "sourceIds": [
         "S-L02-HUN-HUNID"
       ],
@@ -469,7 +469,6 @@
       "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "official_statement",
-      "topic": "public_debt",
       "theme": "projections"
     },
     {
@@ -533,9 +532,24 @@
   ],
   "claims": [
     {
+      "id": "hun-claim-21",
+      "countryCode": "HUN",
+      "statement": "En décembre 2026, la Hongrie est une république parlementaire présidée par András Baka, dont le gouvernement est dirigé par Péter Magyar.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-HUN-HUP",
+        "S-L02-HUN-HUG",
+        "S-L02-HUN-HUNID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
       "id": "hun-claim-19",
       "countryCode": "HUN",
-      "statement": "Pour Hongrie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 1,8 % pour l’année 2026.",
+      "statement": "Pour la Hongrie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 1,8 % pour l’année 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-HUN-HUNEC"
@@ -546,20 +560,6 @@
       "caveats": [
         "Prévision, pas une mesure annuelle définitive."
       ]
-    },
-    {
-      "id": "hun-claim-21",
-      "countryCode": "HUN",
-      "statement": "András Baka exerce la fonction de chef de l’État et Péter Magyar celle de premier ministre à la date de référence.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L02-HUN-HUP",
-        "S-L02-HUN-HUG"
-      ],
-      "validAsOf": "2026-12-17",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": []
     },
     {
       "id": "hun-claim-25",
@@ -1044,7 +1044,7 @@
             "Effet envisagé : la montée en production stimule les fournisseurs locaux."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les capacités annoncées dans l’automobile ne correspondent pas nécessairement aux volumes produits."
           ]
         },
         {
@@ -1069,7 +1069,7 @@
             "Effet envisagé : la mise en œuvre ralentit et les capitaux hésitent."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Le déblocage de fonds dépend des décisions européennes et de l’exécution des engagements hongrois."
           ]
         },
         {
@@ -1094,7 +1094,7 @@
             "Effet envisagé : les déficits persistent et renchérissent le crédit."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les projections de déficit restent sensibles aux recettes et aux décisions de dépenses."
           ]
         }
       ],

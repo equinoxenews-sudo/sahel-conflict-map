@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Commission européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-SVKID",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Portail de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-B9",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-COUNCIL",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil européen",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-CZG",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Gouvernement tchèque",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-FLANK",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-NATO",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-OSCE",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-SKG",
@@ -132,7 +132,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Gouvernement slovaque",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-SKP",
@@ -146,7 +146,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence slovaque",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-SVK-UN",
@@ -160,7 +160,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
     }
   ],
   "observations": [
@@ -301,7 +301,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Slovaquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Slovaquie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-SVK-UN"
       ],
@@ -320,7 +320,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Slovaquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Slovaquie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-SVK-OSCE"
       ],
@@ -339,7 +339,7 @@
       "unit": null,
       "referencePeriod": "2004-05-01",
       "geographicScope": "Slovaquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Slovaquie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2004-05-01.",
       "sourceIds": [
         "S-L02-SVK-SVKID"
       ],
@@ -358,7 +358,7 @@
       "unit": null,
       "referencePeriod": "2004-03-29",
       "geographicScope": "Slovaquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Slovaquie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 2004-03-29.",
       "sourceIds": [
         "S-L02-SVK-NATO"
       ],
@@ -377,7 +377,7 @@
       "unit": null,
       "referencePeriod": "2007-12-21",
       "geographicScope": "Slovaquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Slovaquie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2007-12-21.",
       "sourceIds": [
         "S-L02-SVK-SVKID"
       ],
@@ -396,7 +396,7 @@
       "unit": null,
       "referencePeriod": "2009-01-01",
       "geographicScope": "Slovaquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Slovaquie — Membre de la zone euro : statut documenté par Portail de l’Union européenne ; période de référence 2009-01-01.",
       "sourceIds": [
         "S-L02-SVK-SVKID"
       ],
@@ -502,7 +502,6 @@
       "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "official_statement",
-      "topic": "public_debt",
       "theme": "projections"
     },
     {
@@ -566,9 +565,24 @@
   ],
   "claims": [
     {
+      "id": "svk-claim-22",
+      "countryCode": "SVK",
+      "statement": "La Slovaquie est une république parlementaire présidée par Peter Pellegrini, avec Robert Fico à la tête du gouvernement en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-SVK-SKP",
+        "S-L02-SVK-SKG",
+        "S-L02-SVK-SVKID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
       "id": "svk-claim-20",
       "countryCode": "SVK",
-      "statement": "Pour Slovaquie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 0,8 % pour l’année 2026.",
+      "statement": "Pour la Slovaquie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 0,8 % pour l’année 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-SVK-SVKEC"
@@ -579,20 +593,6 @@
       "caveats": [
         "Prévision, pas une mesure annuelle définitive."
       ]
-    },
-    {
-      "id": "svk-claim-22",
-      "countryCode": "SVK",
-      "statement": "Peter Pellegrini exerce la fonction de chef de l’État et Robert Fico celle de premier ministre à la date de référence.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L02-SVK-SKP",
-        "S-L02-SVK-SKG"
-      ],
-      "validAsOf": "2026-12-17",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": []
     },
     {
       "id": "svk-claim-26",
@@ -1087,7 +1087,7 @@
             "Effet envisagé : les capitaux privés prennent le relais des projets publics."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les annonces d’investissement ne mesurent pas les dépenses effectivement engagées."
           ]
         },
         {
@@ -1112,7 +1112,7 @@
             "Effet envisagé : le coût des soutiens entretient les déficits."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les effets budgétaires dépendent des modalités de compensation des prix de l’énergie."
           ]
         },
         {
@@ -1137,7 +1137,7 @@
             "Effet envisagé : les désaccords politiques freinent les programmes."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Le calendrier des programmes communs avec Prague reste soumis aux décisions des deux gouvernements."
           ]
         }
       ],

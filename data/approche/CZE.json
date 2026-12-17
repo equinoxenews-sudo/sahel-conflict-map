@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Commission européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-CZEID",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Portail de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-B9",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-COUNCIL",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil européen",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-CZDE",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence tchèque",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-CZG",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Gouvernement tchèque",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-CZP",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence tchèque",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-NATO",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-OSCE",
@@ -132,7 +132,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-POLG",
@@ -146,7 +146,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Gouvernement polonais",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-CZE-UN",
@@ -160,7 +160,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
     }
   ],
   "observations": [
@@ -301,7 +301,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Tchéquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Tchéquie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-CZE-UN"
       ],
@@ -320,7 +320,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Tchéquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Tchéquie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-CZE-OSCE"
       ],
@@ -339,7 +339,7 @@
       "unit": null,
       "referencePeriod": "2004-05-01",
       "geographicScope": "Tchéquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Tchéquie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2004-05-01.",
       "sourceIds": [
         "S-L02-CZE-CZEID"
       ],
@@ -358,7 +358,7 @@
       "unit": null,
       "referencePeriod": "1999-03-12",
       "geographicScope": "Tchéquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Tchéquie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 1999-03-12.",
       "sourceIds": [
         "S-L02-CZE-NATO"
       ],
@@ -377,7 +377,7 @@
       "unit": null,
       "referencePeriod": "2007-12-21",
       "geographicScope": "Tchéquie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Tchéquie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2007-12-21.",
       "sourceIds": [
         "S-L02-CZE-CZEID"
       ],
@@ -483,7 +483,6 @@
       "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "official_statement",
-      "topic": "public_debt",
       "theme": "projections"
     },
     {
@@ -528,9 +527,23 @@
   ],
   "claims": [
     {
+      "id": "cze-claim-20",
+      "countryCode": "CZE",
+      "statement": "En Tchéquie, république parlementaire, Petr Pavel exerce la présidence et Andrej Babiš dirige le gouvernement en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-CZE-CZP",
+        "S-L02-CZE-CZEID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
       "id": "cze-claim-19",
       "countryCode": "CZE",
-      "statement": "Pour Tchéquie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 1,8 % pour l’année 2026.",
+      "statement": "Pour la Tchéquie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 1,8 % pour l’année 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-CZE-CZEEC"
@@ -541,20 +554,6 @@
       "caveats": [
         "Prévision, pas une mesure annuelle définitive."
       ]
-    },
-    {
-      "id": "cze-claim-20",
-      "countryCode": "CZE",
-      "statement": "Petr Pavel exerce la fonction de chef de l’État et Andrej Babiš celle de premier ministre à la date de référence.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L02-CZE-CZP",
-        "S-L02-CZE-CZP"
-      ],
-      "validAsOf": "2026-12-17",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": []
     },
     {
       "id": "cze-claim-24",
@@ -1040,7 +1039,7 @@
             "Effet envisagé : les carnets de commandes se reconstituent."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "La reprise industrielle dépend aussi de la demande des partenaires commerciaux."
           ]
         },
         {
@@ -1065,7 +1064,7 @@
             "Effet envisagé : les ménages reportent leurs dépenses durables."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "La réaction de la consommation varie selon les revenus et la répercussion des coûts énergétiques."
           ]
         },
         {
@@ -1090,7 +1089,7 @@
             "Effet envisagé : les consultations débouchent sur peu de réalisations."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les annonces bilatérales ne préjugent pas de la mise en œuvre des projets tchéco-slovaques."
           ]
         }
       ],

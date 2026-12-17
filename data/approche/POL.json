@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Commission européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-POLID",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Portail de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-BLRS",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-BLRW",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Banque mondiale",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-COUNCIL",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil européen",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-FLANK",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-NATO",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-OSCE",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-POLG",
@@ -132,7 +132,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Gouvernement polonais",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-POLP",
@@ -146,7 +146,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence polonaise",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-POLU",
@@ -160,7 +160,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Gouvernement polonais",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-POL-UN",
@@ -174,7 +174,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
     }
   ],
   "observations": [
@@ -315,7 +315,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Pologne",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Pologne — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-POL-UN"
       ],
@@ -334,7 +334,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Pologne",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Pologne — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-POL-OSCE"
       ],
@@ -353,7 +353,7 @@
       "unit": null,
       "referencePeriod": "2004-05-01",
       "geographicScope": "Pologne",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Pologne — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2004-05-01.",
       "sourceIds": [
         "S-L02-POL-POLID"
       ],
@@ -372,7 +372,7 @@
       "unit": null,
       "referencePeriod": "1999-03-12",
       "geographicScope": "Pologne",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Pologne — Membre de l’OTAN : statut documenté par OTAN ; période de référence 1999-03-12.",
       "sourceIds": [
         "S-L02-POL-NATO"
       ],
@@ -391,7 +391,7 @@
       "unit": null,
       "referencePeriod": "2007-12-21",
       "geographicScope": "Pologne",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Pologne — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2007-12-21.",
       "sourceIds": [
         "S-L02-POL-POLID"
       ],
@@ -497,7 +497,6 @@
       "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "official_statement",
-      "topic": "public_debt",
       "theme": "projections"
     },
     {
@@ -561,9 +560,24 @@
   ],
   "claims": [
     {
+      "id": "pol-claim-21",
+      "countryCode": "POL",
+      "statement": "La Pologne est une république parlementaire dont le président est Karol Nawrocki et le premier ministre Donald Tusk en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-POL-POLP",
+        "S-L02-POL-POLG",
+        "S-L02-POL-POLID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
       "id": "pol-claim-19",
       "countryCode": "POL",
-      "statement": "Pour Pologne, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 3,5 % pour l’année 2026.",
+      "statement": "Pour la Pologne, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 3,5 % pour l’année 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-POL-POLEC"
@@ -574,20 +588,6 @@
       "caveats": [
         "Prévision, pas une mesure annuelle définitive."
       ]
-    },
-    {
-      "id": "pol-claim-21",
-      "countryCode": "POL",
-      "statement": "Karol Nawrocki exerce la fonction de chef de l’État et Donald Tusk celle de premier ministre à la date de référence.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L02-POL-POLP",
-        "S-L02-POL-POLG"
-      ],
-      "validAsOf": "2026-12-17",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": []
     },
     {
       "id": "pol-claim-25",
@@ -1076,7 +1076,7 @@
             "Effet envisagé : le renouvellement des investissements privés prolonge la croissance."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les commandes et la consommation ne renseignent pas à elles seules sur la réalisation des investissements."
           ]
         },
         {
@@ -1101,7 +1101,7 @@
             "Effet envisagé : les besoins de financement augmentent plus vite que les recettes."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "La trajectoire dépend des arbitrages budgétaires futurs et du coût du service de la dette."
           ]
         },
         {
@@ -1127,7 +1127,7 @@
             "Effet envisagé : des incidents frontaliers accroissent les tensions diplomatiques."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Un incident frontalier isolé ne suffit pas à établir une dégradation durable des relations."
           ]
         }
       ],

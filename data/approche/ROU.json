@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Commission européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-ROUID",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Portail de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-COUNCIL",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil européen",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-FLANK",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-NATO",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-OSCE",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-ROD",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "fr",
       "originalPublisher": "France Diplomatie",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-ROG",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Reuters",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": "Ouverture directe non aboutie lors de la V1.1 ; le titulaire est confirmé par une publication officielle roumaine du 1er décembre."
     },
     {
       "id": "S-L02-ROU-ROP",
@@ -132,7 +132,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence bulgare",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; contenu indexé consulté."
+      "methodNotes": "Ouverture directe impossible ; contenu indexé consulté."
     },
     {
       "id": "S-L02-ROU-SCH",
@@ -146,7 +146,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-ROU-UN",
@@ -160,7 +160,21 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    },
+    {
+      "id": "S-L02-ROU-PREFBV",
+      "publisher": "Préfecture de Brașov",
+      "title": "Fête nationale : message du premier ministre Luca Alexandru Niculescu",
+      "canonicalUrl": "https://bv.prefectura.mai.gov.ro/ziua-nationala-a-romaniei-sarbatorita-la-brasov-printr-un-ceremonial-militar-si-religios-si-un-omagiu-adus-eroilor-in-piata-unirii/",
+      "publishedAt": "2026-12-01",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "ro",
+      "originalPublisher": "Préfecture de Brașov",
+      "methodNotes": "Publication officielle du ministère roumain de l’Intérieur via la préfecture : confirme le titre du premier ministre au 1er décembre 2026."
     }
   ],
   "observations": [
@@ -266,7 +280,8 @@
       "geographicScope": "Roumanie",
       "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
       "sourceIds": [
-        "S-L02-ROU-ROG"
+        "S-L02-ROU-ROG",
+        "S-L02-ROU-PREFBV"
       ],
       "collectedAt": "2026-12-17",
       "verifiedAt": "2026-12-17",
@@ -301,7 +316,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Roumanie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Roumanie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-ROU-UN"
       ],
@@ -320,7 +335,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Roumanie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Roumanie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-ROU-OSCE"
       ],
@@ -339,7 +354,7 @@
       "unit": null,
       "referencePeriod": "2007-01-01",
       "geographicScope": "Roumanie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Roumanie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2007-01-01.",
       "sourceIds": [
         "S-L02-ROU-ROUID"
       ],
@@ -358,7 +373,7 @@
       "unit": null,
       "referencePeriod": "2004-03-29",
       "geographicScope": "Roumanie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Roumanie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 2004-03-29.",
       "sourceIds": [
         "S-L02-ROU-NATO"
       ],
@@ -377,7 +392,7 @@
       "unit": null,
       "referencePeriod": "2024-03-31",
       "geographicScope": "Roumanie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Roumanie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2024-03-31.",
       "sourceIds": [
         "S-L02-ROU-ROUID"
       ],
@@ -483,7 +498,6 @@
       "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "official_statement",
-      "topic": "public_debt",
       "theme": "projections"
     },
     {
@@ -547,9 +561,25 @@
   ],
   "claims": [
     {
+      "id": "rou-claim-21",
+      "countryCode": "ROU",
+      "statement": "La Roumanie est une république semi-présidentielle : Nicușor Dan occupe la présidence et Luca-Alexandru Niculescu dirige le gouvernement en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ROU-COUNCIL",
+        "S-L02-ROU-ROG",
+        "S-L02-ROU-PREFBV",
+        "S-L02-ROU-ROUID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
       "id": "rou-claim-19",
       "countryCode": "ROU",
-      "statement": "Pour Roumanie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de -0,3 % pour l’année 2026.",
+      "statement": "Pour la Roumanie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de -0,3 % pour l’année 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-ROU-ROUEC"
@@ -560,20 +590,6 @@
       "caveats": [
         "Prévision, pas une mesure annuelle définitive."
       ]
-    },
-    {
-      "id": "rou-claim-21",
-      "countryCode": "ROU",
-      "statement": "Nicușor Dan exerce la fonction de chef de l’État et Luca-Alexandru Niculescu celle de premier ministre à la date de référence.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L02-ROU-COUNCIL",
-        "S-L02-ROU-ROG"
-      ],
-      "validAsOf": "2026-12-17",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": []
     },
     {
       "id": "rou-claim-25",
@@ -1070,7 +1086,7 @@
             "Effet envisagé : la désinflation facilite la reprise des achats."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Une baisse de l’inflation ne garantit pas une hausse immédiate du pouvoir d’achat."
           ]
         },
         {
@@ -1095,7 +1111,7 @@
             "Effet envisagé : des retards empêchent les gains attendus sur la balance extérieure."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Le calendrier de Neptun Deep et les volumes commercialisés conditionnent les effets extérieurs."
           ]
         },
         {
@@ -1121,7 +1137,7 @@
             "Effet envisagé : une aggravation des tensions perturbe les activités maritimes."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les conséquences pour les activités maritimes dépendent de la durée et de l’étendue des perturbations en mer Noire."
           ]
         }
       ],

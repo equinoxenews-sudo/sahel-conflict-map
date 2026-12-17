@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Commission européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-BGRID",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Portail de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-B9",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-BGA",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Assemblée nationale bulgare",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Page ouverte sans texte lisible ; contenu indexé consulté. Texte non lisible lors de l’ouverture ; résultat indexé consulté."
+      "methodNotes": "Page ouverte sans texte lisible ; contenu indexé consulté. Texte non lisible lors de l’ouverture ; résultat indexé consulté."
     },
     {
       "id": "S-L02-BGR-BGG",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil des ministres bulgare",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-BGP",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence bulgare",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; contenu indexé consulté."
+      "methodNotes": "Ouverture directe impossible ; contenu indexé consulté."
     },
     {
       "id": "S-L02-BGR-COUNCIL",
@@ -104,7 +104,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil européen",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-FLANK",
@@ -118,7 +118,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-NATO",
@@ -132,7 +132,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OTAN",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-OSCE",
@@ -146,7 +146,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-ROP",
@@ -160,7 +160,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Présidence bulgare",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; contenu indexé consulté."
+      "methodNotes": "Ouverture directe impossible ; contenu indexé consulté."
     },
     {
       "id": "S-L02-BGR-SCH",
@@ -174,7 +174,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BGR-UN",
@@ -188,7 +188,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
     }
   ],
   "observations": [
@@ -329,7 +329,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Bulgarie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Bulgarie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-BGR-UN"
       ],
@@ -348,7 +348,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Bulgarie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Bulgarie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-BGR-OSCE"
       ],
@@ -367,7 +367,7 @@
       "unit": null,
       "referencePeriod": "2007-01-01",
       "geographicScope": "Bulgarie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Bulgarie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2007-01-01.",
       "sourceIds": [
         "S-L02-BGR-BGRID"
       ],
@@ -386,7 +386,7 @@
       "unit": null,
       "referencePeriod": "2004-03-29",
       "geographicScope": "Bulgarie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Bulgarie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 2004-03-29.",
       "sourceIds": [
         "S-L02-BGR-NATO"
       ],
@@ -405,7 +405,7 @@
       "unit": null,
       "referencePeriod": "2024-03-31",
       "geographicScope": "Bulgarie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Bulgarie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2024-03-31.",
       "sourceIds": [
         "S-L02-BGR-BGRID"
       ],
@@ -424,7 +424,7 @@
       "unit": null,
       "referencePeriod": "2026-01-01",
       "geographicScope": "Bulgarie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Bulgarie — Membre de la zone euro : statut documenté par Portail de l’Union européenne ; période de référence 2026-01-01.",
       "sourceIds": [
         "S-L02-BGR-BGRID"
       ],
@@ -530,7 +530,6 @@
       "verifiedAt": "2026-12-17",
       "status": "verified",
       "dataKind": "official_statement",
-      "topic": "public_debt",
       "theme": "projections"
     },
     {
@@ -594,9 +593,24 @@
   ],
   "claims": [
     {
+      "id": "bgr-claim-22",
+      "countryCode": "BGR",
+      "statement": "La Bulgarie, république parlementaire, a pour présidente Iliana Iotova et pour premier ministre Rumen Radev en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BGR-BGP",
+        "S-L02-BGR-BGG",
+        "S-L02-BGR-BGRID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
       "id": "bgr-claim-20",
       "countryCode": "BGR",
-      "statement": "Pour Bulgarie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 2,7 % pour l’année 2026.",
+      "statement": "Pour la Bulgarie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 2,7 % pour l’année 2026.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-BGR-BGREC"
@@ -607,20 +621,6 @@
       "caveats": [
         "Prévision, pas une mesure annuelle définitive."
       ]
-    },
-    {
-      "id": "bgr-claim-22",
-      "countryCode": "BGR",
-      "statement": "Iliana Iotova exerce la fonction de chef de l’État et Rumen Radev celle de premier ministre à la date de référence.",
-      "claimType": "fact",
-      "sourceIds": [
-        "S-L02-BGR-BGP",
-        "S-L02-BGR-BGG"
-      ],
-      "validAsOf": "2026-12-17",
-      "reviewer": null,
-      "status": "verified",
-      "caveats": []
     },
     {
       "id": "bgr-claim-26",
@@ -1144,7 +1144,7 @@
             "Effet envisagé : la conversion facilite les transactions européennes."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les bénéfices de l’adoption de l’euro varient selon les coûts de conversion et les pratiques des entreprises."
           ]
         },
         {
@@ -1169,7 +1169,7 @@
             "Effet envisagé : la fin des financements ralentit les chantiers."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les crédits engagés au titre de la relance ne se confondent pas avec les ouvrages achevés."
           ]
         },
         {
@@ -1195,7 +1195,7 @@
             "Effet envisagé : les infrastructures deviennent le principal goulot d’étranglement."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Le débit des liaisons danubiennes dépend aussi des travaux et des décisions du côté roumain."
           ]
         }
       ],

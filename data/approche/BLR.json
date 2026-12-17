@@ -20,7 +20,7 @@
       "reuse": "citation_only",
       "language": "fr",
       "originalPublisher": "France Diplomatie",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BLR-BLRG",
@@ -34,7 +34,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "DFAT Australie",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": "Page rouverte le 17 décembre : liste australienne des titulaires, corroborée par le protocole de l’ONU."
     },
     {
       "id": "S-L02-BLR-BLRO",
@@ -48,7 +48,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "OSCE",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BLR-BLRS",
@@ -62,7 +62,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Conseil de l’Union européenne",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BLR-BLRW",
@@ -76,7 +76,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Banque mondiale",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BLR-EAE",
@@ -90,7 +90,7 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Union économique eurasiatique",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. "
+      "methodNotes": null
     },
     {
       "id": "S-L02-BLR-UN",
@@ -104,7 +104,21 @@
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "Nations unies",
-      "methodNotes": "Faits paraphrasés ; aucune reproduction de texte ou de média. Ouverture directe impossible ; liste indexée consultée."
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    },
+    {
+      "id": "S-L02-BLR-UNPROTO",
+      "publisher": "Nations unies",
+      "title": "Liste protocolaire des chefs d’État et de gouvernement — Biélorussie",
+      "canonicalUrl": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf#page=5",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "La liste protocolaire nomme Alexandre Tourtchine et indique sa prise de fonctions le 10 mars 2025. Texte du PDF consulté ; rendu image indisponible."
     }
   ],
   "observations": [
@@ -192,7 +206,8 @@
       "geographicScope": "Biélorussie",
       "methodology": "Titulaire constaté dans la source ; ne préjuge pas de la reconnaissance de sa légitimité.",
       "sourceIds": [
-        "S-L02-BLR-BLRG"
+        "S-L02-BLR-BLRG",
+        "S-L02-BLR-UNPROTO"
       ],
       "collectedAt": "2026-12-17",
       "verifiedAt": "2026-12-17",
@@ -210,7 +225,8 @@
       "geographicScope": "Biélorussie",
       "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
       "sourceIds": [
-        "S-L02-BLR-BLRG"
+        "S-L02-BLR-BLRG",
+        "S-L02-BLR-UNPROTO"
       ],
       "collectedAt": "2026-12-17",
       "verifiedAt": "2026-12-17",
@@ -245,7 +261,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Biélorussie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Biélorussie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-BLR-UN"
       ],
@@ -264,7 +280,7 @@
       "unit": null,
       "referencePeriod": "1992",
       "geographicScope": "Biélorussie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Biélorussie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 1992.",
       "sourceIds": [
         "S-L02-BLR-BLRO"
       ],
@@ -283,7 +299,7 @@
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Biélorussie",
-      "methodology": "Participation ou appartenance attestée par l’organisme indiqué ; la période est celle de l’adhésion si connue.",
+      "methodology": "Biélorussie — Membre de l’Union économique eurasiatique : statut documenté par Union économique eurasiatique ; période de référence 2026-12.",
       "sourceIds": [
         "S-L02-BLR-EAE"
       ],
@@ -375,11 +391,13 @@
     {
       "id": "blr-claim-15",
       "countryCode": "BLR",
-      "statement": "Alexandre Tourtchine est identifié comme chef du gouvernement par la diplomatie australienne ; Alexandre Loukachenko exerce la présidence, dont la légitimité est contestée par l’UE.",
+      "statement": "La Biélorussie est un régime présidentiel dirigé par Alexandre Loukachenko, dont la légitimité est contestée par l’Union européenne ; Alexandre Tourtchine exerce la fonction de premier ministre.",
       "claimType": "fact",
       "sourceIds": [
         "S-L02-BLR-BLRG",
-        "S-L02-BLR-BLRD"
+        "S-L02-BLR-BLRD",
+        "S-L02-BLR-UNPROTO",
+        "S-L02-BLR-BLRS"
       ],
       "validAsOf": "2026-12-17",
       "reviewer": null,
@@ -880,7 +898,7 @@
             "Effet envisagé : une diversification des débouchés réduit certaines dépendances."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "La ventilation du commerce par destination ne suffit pas à mesurer les dépendances indirectes envers la Russie."
           ]
         },
         {
@@ -905,7 +923,7 @@
             "Effet envisagé : de nouvelles restrictions augmentent les coûts de transaction."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "L’effet dépend du périmètre et de l’application effective des restrictions européennes."
           ]
         },
         {
@@ -931,7 +949,7 @@
             "Effet envisagé : les difficultés d’approvisionnement affectent les rendements."
           ],
           "limits": [
-            "Analyse conditionnelle, sans probabilité chiffrée ni date de réalisation garantie."
+            "Les données disponibles ne permettent pas de quantifier séparément les ruptures d’intrants et les pertes de productivité."
           ]
         }
       ],
