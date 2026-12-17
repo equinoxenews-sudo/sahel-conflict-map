@@ -52,9 +52,9 @@
 }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
   margin-bottom: 22px;
 }
 
@@ -74,6 +74,40 @@
 }
 .card strong {
   font-size: 15px;
+}
+.cell {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 212px;
+}
+.cardActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.cardActions button {
+  flex: 1 1 auto;
+  white-space: nowrap;
+  padding: 5px 8px;
+  border: 1px solid var(--border-glass, #1c2b3f);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-secondary, #8f9baa);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.cardActions button:hover:not(:disabled) {
+  border-color: var(--accent-gold, #e0b44c);
+  color: var(--text-primary, #f1f4f7);
+}
+.cardActions button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.cardActions input {
+  flex: 1 1 100%;
 }
 
 .form {

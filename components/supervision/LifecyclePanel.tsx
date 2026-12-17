@@ -5,7 +5,7 @@ import { useState } from "react";
 import { lifecycleMessage } from "@/lib/supervision/core/lifecycleMessages";
 import styles from "./Supervision.module.css";
 
-// Cycle de vie de CETTE Supervision : activer, mettre en pause, reprendre, supprimer un brouillon. Chaque action demande une
+// Cycle de vie de CETTE Supervision : activer, mettre en pause, reprendre, supprimer (brouillon, pause ou erreur). Chaque action demande une
 // confirmation qui explique ses conséquences. Un même clic envoie une même clé d'opération : un double clic ou une relance ne fait rien
 // de plus (voir les routes /activate, /pause, /resume). Aucune IA, aucun coût.
 
@@ -31,9 +31,9 @@ const TEXTS: Record<Action, { button: string; title: string; body: string; confi
     confirm: "Reprendre",
   },
   delete: {
-    button: "Supprimer le brouillon",
-    title: "Supprimer ce brouillon ?",
-    body: "Il disparaît de ta liste et libère une place de brouillon. Une Supervision activée ne peut pas être supprimée ici.",
+    button: "Supprimer",
+    title: "Supprimer cette Supervision ?",
+    body: "Elle disparaît de ta liste et du menu de Mon espace, et libère sa place. La dépense d'IA déjà faite reste décomptée du mois. Une Supervision active doit d'abord être mise en pause.",
     confirm: "Supprimer",
   },
 };
@@ -41,9 +41,9 @@ const TEXTS: Record<Action, { button: string; title: string; body: string; confi
 const ACTIONS_BY_STATE: Record<string, Action[]> = {
   draft: ["activate", "delete"],
   initializing: ["activate"],
-  error: ["activate"],
+  error: ["activate", "delete"],
   active: ["pause"],
-  paused: ["resume"],
+  paused: ["resume", "delete"],
 };
 
 const STATE_TEXT: Record<string, string> = {

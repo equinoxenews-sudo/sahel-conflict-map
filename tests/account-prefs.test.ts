@@ -37,3 +37,20 @@ test("seules les clés prévues sont acceptées", () => {
   assert.equal(isAllowedPrefKey("autre"), false);
   assert.equal(isAllowedPrefKey("layout:../x"), false);
 });
+
+test("la photo d'une Supervision : clé reconnue, limite plus large, lecture groupée par compte, photo retirée omise", async () => {
+  const { isCoverKey, listCovers, prefLimit, MAX_COVER_CHARS, MAX_PREF_CHARS } = await import("../lib/accountPrefs");
+  const a = "11111111-1111-4111-8111-111111111111";
+  const b = "22222222-2222-4222-8222-222222222222";
+  assert.equal(isAllowedPrefKey(`supervision-cover:${a}`), true);
+  assert.equal(isAllowedPrefKey("supervision-cover:../x"), false);
+  assert.equal(isCoverKey(`supervision-cover:${a}`), true);
+  assert.equal(prefLimit(`supervision-cover:${a}`), MAX_COVER_CHARS);
+  assert.equal(prefLimit("layout:v1"), MAX_PREF_CHARS);
+  await setPref("alice", `supervision-cover:${a}`, "data:image/png;base64,AAAA");
+  await setPref("alice", `supervision-cover:${b}`, null);
+  await setPref("bruno", `supervision-cover:${b}`, "data:image/png;base64,BBBB");
+  assert.deepEqual(await listCovers("alice"), { [a]: "data:image/png;base64,AAAA" });
+  assert.deepEqual(await listCovers("bruno"), { [b]: "data:image/png;base64,BBBB" });
+  assert.deepEqual(await listCovers(null), {});
+});

@@ -221,3 +221,45 @@ test("isolation : un autre compte ne peut ni activer, ni mettre en pause, ni sup
   const paused = await store.pause(b, id, `pause-${runId}-iso`, acc);
   assert.ok(!paused.ok && paused.code === "not_found");
 });
+
+test("renommer et supprimer : le nom change sans toucher au reste, une Supervision active doit d'abord être mise en pause, un autre compte n'y a pas accès", { skip }, async () => {
+  const o = owner("manage-a");
+  const other = owner("manage-b");
+  const acc = access("pro", { creditLimit: null });
+  const id = await draft(o);
+
+  const renamed = await store.renameSupervision(o, id, "Nouveau nom");
+  assert.ok(renamed.ok, JSON.stringify(renamed));
+  assert.equal((await store.getSupervision(o, id))?.name, "Nouveau nom");
+  assert.equal(await stateOf(o, id), "draft", "le renommage ne change pas l'état");
+  const foreign = await store.renameSupervision(other, id, "Piraté");
+  assert.ok(!foreign.ok && foreign.code === "not_found");
+  assert.equal((await store.getSupervision(o, id))?.name, "Nouveau nom");
+
+  assert.ok((await activateSupervision(o, id, `act-${runId}-manage`, acc, { ...options, client: admin! })).ok);
+  assert.ok((await store.renameSupervision(o, id, "Nom actif")).ok, "une Supervision active se renomme");
+  const refused = await store.deleteSupervision(o, id);
+  assert.ok(!refused.ok && refused.code === "invalid_state" && refused.detail.state === "active", JSON.stringify(refused));
+  const foreignDelete = await store.deleteSupervision(other, id);
+  assert.ok(!foreignDelete.ok && foreignDelete.code === "not_found");
+
+  assert.ok((await store.pause(o, id, `pause-${runId}-manage`, acc)).ok);
+  const removed = await store.deleteSupervision(o, id);
+  assert.ok(removed.ok, JSON.stringify(removed));
+  assert.equal(await store.getSupervision(o, id), null);
+  const gone = await store.renameSupervision(o, id, "Fantôme");
+  assert.ok(!gone.ok && gone.code === "not_found");
+});
+
+test("résumés de vignette : pays, alertes à traiter et dernière actualisation, par compte", { skip }, async () => {
+  const { summarizeSupervisions } = await import("../../lib/supervision/summary");
+  const o = owner("summary-a");
+  const other = owner("summary-b");
+  const id = await draft(o);
+  const mine = await summarizeSupervisions(o);
+  assert.ok(mine[id], "la veille du compte a un résumé");
+  assert.equal(mine[id].toProcess, 0, "un brouillon n'a rien à traiter");
+  assert.equal(mine[id].updatedAt, null, "aucune collecte réussie");
+  assert.equal(typeof mine[id].iso2 === "string" || mine[id].iso2 === null, true);
+  assert.equal((await summarizeSupervisions(other))[id], undefined, "un autre compte ne voit pas ce résumé");
+});

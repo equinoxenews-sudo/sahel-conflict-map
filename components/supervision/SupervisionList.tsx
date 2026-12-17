@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { COUNTRY_CODES } from "@/lib/countryCodes";
@@ -9,6 +8,9 @@ import { TERMS_MAX, TERM_MAX, TERM_MIN } from "@/lib/supervision/core/scopeEdit"
 import { MAX_SOURCES } from "@/lib/supervision/collect/sourceInput";
 import { BRIEF_MAX, BRIEF_MIN, type Suggestions, type VerifiedSource } from "@/lib/supervision/suggest/suggestTypes";
 import { ObjectiveChoice, SourcesEditor, TagEditor } from "./ScopePanel";
+import SupervisionCard, { type SupervisionItem } from "./SupervisionCard";
+import { useSupervisionCovers } from "./useCovers";
+import { useSupervisionSummaries } from "./useSummaries";
 import styles from "./Supervision.module.css";
 
 export const STATE_LABELS: Record<string, string> = {
@@ -22,23 +24,16 @@ export const STATE_LABELS: Record<string, string> = {
   deleted: "Supprimée",
 };
 
-interface Item {
-  id: string;
-  name: string;
-  state: string;
-  createdAt: string;
-}
-
 interface ListResponse {
-  supervisions: Item[];
+  supervisions: SupervisionItem[];
   access: { plan: string; mode: string; activeLimit: number; pausedLimit: number; creditLimit: number | null };
 }
-
-const dateFormat = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" });
 
 export default function SupervisionList() {
   const router = useRouter();
   const [data, setData] = useState<ListResponse | null>(null);
+  const { covers, setCover } = useSupervisionCovers();
+  const summaries = useSupervisionSummaries();
   const [error, setError] = useState<string | null>(null);
   const [name, setName] = useState("");
   const [country, setCountry] = useState("BEN");
@@ -139,11 +134,15 @@ export default function SupervisionList() {
         ) : (
           <div className={styles.grid}>
             {data.supervisions.map((item) => (
-              <Link key={item.id} href={`/mon-espace/supervision/${item.id}`} className={styles.card}>
-                <strong>{item.name}</strong>
-                <span className={styles.badge} data-state={item.state}>{STATE_LABELS[item.state] ?? item.state}</span>
-                <span className={styles.muted}>Créée le {dateFormat.format(new Date(item.createdAt))}</span>
-              </Link>
+              <SupervisionCard
+                key={item.id}
+                item={item}
+                cover={covers[item.id]}
+                summary={summaries[item.id]}
+                onCover={setCover}
+                onRenamed={(id, nextName) => setData((current) => (current ? { ...current, supervisions: current.supervisions.map((entry) => (entry.id === id ? { ...entry, name: nextName } : entry)) } : current))}
+                onDeleted={(id) => setData((current) => (current ? { ...current, supervisions: current.supervisions.filter((entry) => entry.id !== id) } : current))}
+              />
             ))}
           </div>
         )
