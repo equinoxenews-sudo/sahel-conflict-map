@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { useSupervisionCovers } from "@/components/supervision/useCovers";
 import { ESPACE_ROOT } from "@/lib/espace";
 import styles from "@/app/mon-espace/page.module.css";
 
@@ -20,6 +21,7 @@ interface Item {
 export default function SupervisionTiles() {
   const [items, setItems] = useState<Item[] | null>(null);
   const [failed, setFailed] = useState(false);
+  const { covers } = useSupervisionCovers();
   useEffect(() => {
     let cancelled = false;
     (async () => {
@@ -53,7 +55,11 @@ export default function SupervisionTiles() {
       {items.slice(0, 4).map((item) => (
         <li key={item.id}>
           <Link href={`${ESPACE_ROOT}/supervision/${item.id}`} className={styles.watch} data-state={item.state}>
-            <strong>{item.name}</strong>
+            {covers[item.id] ? (
+              // eslint-disable-next-line @next/next/no-img-element -- petite image « data: » du compte
+              <img src={covers[item.id]} alt="" className={styles.watchThumb} draggable={false} />
+            ) : null}
+            <strong className={styles.watchName}>{item.name}</strong>
             <span>{LABELS[item.state] ?? item.state}</span>
           </Link>
         </li>

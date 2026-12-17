@@ -27,6 +27,17 @@ export async function writeRemotePref(key: string, value: unknown): Promise<bool
   return (await call({ method: "PUT", body: JSON.stringify({ key, value }) })) !== null;
 }
 
+/** Photos des Supervisions du compte ({ id : image }). null si le serveur n'a pas répondu. */
+export async function readSupervisionCovers(): Promise<Record<string, string> | null> {
+  const body = await call(undefined, "?covers=1");
+  return body && body.covers && typeof body.covers === "object" ? (body.covers as Record<string, string>) : null;
+}
+
+/** Enregistre (ou retire, avec null) la photo d'une Supervision. */
+export async function writeSupervisionCover(id: string, image: string | null): Promise<boolean> {
+  return writeRemotePref(`supervision-cover:${id}`, image);
+}
+
 /** Dossiers supprimés par ce compte, sur n'importe quel appareil. null si la liste n'a pas pu être lue. */
 export async function readDeletedDossiers(): Promise<string[] | null> {
   const body = await call(undefined, "?key=deleted-dossiers");

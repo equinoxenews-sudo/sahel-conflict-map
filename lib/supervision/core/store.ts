@@ -194,6 +194,28 @@ export async function deleteDraft(ownerId: string, supervisionId: string, now: D
   return existing ? { ok: false, code: "invalid_state", detail: { state: existing.state } } : { ok: false, code: "not_found", detail: {} };
 }
 
+/** Renomme une Supervision du compte (sauf en lecture seule ou en suppression). Le nom n'appartient pas au périmètre : aucune version, aucun crédit. */
+export async function renameSupervision(ownerId: string, supervisionId: string, name: string, client: Db = db()): Promise<Outcome<{ name: string }>> {
+  const { data, error } = await client.from("sv_supervisions").update({ name }).eq("owner_id", ownerId).eq("id", supervisionId).in("state", ["draft", "initializing", "active", "paused", "error"]).select("id");
+  if (error) throw new StoreError(`Renommage impossible : ${error.message}`, error);
+  if ((data ?? []).length === 1) return { ok: true, replay: false, name };
+  const existing = await getSupervision(ownerId, supervisionId, client);
+  return existing ? { ok: false, code: "invalid_state", detail: { state: existing.state } } : { ok: false, code: "not_found", detail: {} };
+}
+
+/**
+ * Supprime une Supervision du compte : un brouillon, une Supervision en pause ou en erreur. Une Supervision ACTIVE doit d'abord être mise en
+ * pause (elle est collectée et consomme de l'IA) ; une Supervision en lecture seule ou en suppression suit ses propres règles de conservation.
+ * Elle sort de la liste et libère sa place ; ses données ne sont pas effacées de la base (purge ultérieure). Une seule instruction gardée par l'état.
+ */
+export async function deleteSupervision(ownerId: string, supervisionId: string, now: Date = new Date(), client: Db = db()): Promise<Outcome<{ state: "deleted" }>> {
+  const { data, error } = await client.from("sv_supervisions").update({ state: "deleted", state_changed_at: now.toISOString() }).eq("owner_id", ownerId).eq("id", supervisionId).in("state", ["draft", "paused", "error"]).select("id");
+  if (error) throw new StoreError(`Suppression impossible : ${error.message}`, error);
+  if ((data ?? []).length === 1) return { ok: true, replay: false, state: "deleted" };
+  const existing = await getSupervision(ownerId, supervisionId, client);
+  return existing ? { ok: false, code: "invalid_state", detail: { state: existing.state } } : { ok: false, code: "not_found", detail: {} };
+}
+
 /**
  * Première activation d'une Supervision : réserve un crédit (statut « pending »). L'appelant lance ensuite l'initialisation puis
  * appelle confirmOperation (succès) ou cancelOperation (échec technique : le crédit est rendu). `key` rend l'opération idempotente.
