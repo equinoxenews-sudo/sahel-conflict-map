@@ -18,6 +18,10 @@ export const ZONE_RSS_FEEDS: Record<string, string[]> = {
     "https://www.rfi.fr/fr/afrique/rss",
     "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
     "https://rss.dw.com/xml/rss-en-africa",
+    // Presse en arabe (ajoutée le 18/12/2026 après l'attaque de Gao, relayée d'abord par Sky News Arabia) : seuls les titres
+    // citant un pays suivi sont gardés (lib/arabicNews.ts). Conditions de réutilisation NON examinées : à valider avant tout lancement commercial.
+    "https://www.skynewsarabia.com/web/rss",
+    "https://feeds.bbci.co.uk/arabic/rss.xml",
   ],
   europe: [
     "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
@@ -34,6 +38,9 @@ export const ZONE_RSS_FEEDS: Record<string, string[]> = {
     "https://www.iranintl.com/en/feed",
     "https://www.haaretz.com/srv/haaretz-latest-headlines",
     "https://www.al-monitor.com/rss",
+    // Presse en arabe (voir la note de la zone Afrique).
+    "https://www.skynewsarabia.com/web/rss",
+    "https://feeds.bbci.co.uk/arabic/rss.xml",
   ],
   indopacifique: [
     "https://feeds.bbci.co.uk/news/world/asia/rss.xml",

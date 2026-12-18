@@ -2,6 +2,7 @@
 // points de situation et analyses premium (« Analyses »). Chaque source échoue seule : un tableau vide, jamais d'erreur.
 import { clampQuery, ilikePattern, MIN_QUERY_LENGTH, queryTokens, type SearchKind, type SearchResult } from "./search";
 import { searchCountries, searchEntities } from "./searchIndex";
+import { containsArabic } from "./arabicNews";
 import { isSportsTitle } from "./sportsFilter";
 import { supabase } from "./supabaseClient";
 import { getZone } from "./zones";
@@ -82,7 +83,7 @@ async function searchArticles(query: string): Promise<SearchResult[]> {
       .limit(PER_SOURCE * 2);
     if (error) return [];
     return ((data ?? []) as { zone_slug: string; title: string; url: string; domain: string | null; published_at: string | null }[])
-      .filter((row) => !isSportsTitle(row.title) && /^https?:\/\//.test(row.url))
+      .filter((row) => !isSportsTitle(row.title) && !containsArabic(row.title) && /^https?:\/\//.test(row.url))
       .slice(0, PER_SOURCE)
       .map((row) => ({
         kind: "actualites" as const,

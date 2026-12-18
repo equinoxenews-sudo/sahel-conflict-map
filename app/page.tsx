@@ -18,6 +18,7 @@ import { fetchNaturalEvents } from "@/lib/layers/naturalEvents";
 import { fetchSatellitePositions } from "@/lib/layers/satellites";
 import { groupBriefsByZone, zoneBriefsSince } from "@/lib/homeZones";
 import { supabase } from "@/lib/supabaseClient";
+import { containsArabic } from "@/lib/arabicNews";
 import { isSportsTitle } from "@/lib/sportsFilter";
 import type { Article } from "@/types/article";
 import type { ZoneBrief } from "@/types/brief";
@@ -100,14 +101,15 @@ async function getHomeArticles(): Promise<Article[]> {
       .from("articles")
       .select("title, url, domain, published_at")
       .order("published_at", { ascending: false })
-      .limit(8);
+      .limit(24);
 
     if (error) {
       console.error("Failed to load home articles:", error.message);
       return [];
     }
 
-    return data ?? [];
+    // Titres arabes : source des synthèses seulement, jamais affichés tels quels.
+    return (data ?? []).filter((a) => !containsArabic(a.title)).slice(0, 8);
   } catch (err) {
     console.error("Failed to reach Supabase:", err);
     return [];

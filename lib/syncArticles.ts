@@ -1,3 +1,4 @@
+import { containsArabic, matchesArabicZone } from "./arabicNews";
 import { fetchFeed, type FeedItem } from "./rss";
 import { ZONE_RSS_FEEDS } from "./rssFeeds";
 import { isSportsTitle } from "./sportsFilter";
@@ -8,7 +9,9 @@ import { ZONE_KEYWORDS } from "./zoneKeywords";
 // categorization (e.g. BBC's Africa feed), but still carry off-topic
 // items (sports, business...) and other tracked-region countries. This
 // keeps only items that actually mention one of the zone's countries.
-function isRelevant(item: FeedItem, keywords: string[]): boolean {
+function isRelevant(item: FeedItem, keywords: string[], zoneSlug = ""): boolean {
+  // Titre arabe (Sky News Arabia, BBC Arabic) : reconnaissance mot à mot (lib/arabicNews.ts), pas de recherche de texte.
+  if (containsArabic(item.title)) return matchesArabicZone(item.title, zoneSlug);
   const title = item.title.toLowerCase();
   // Country-name matching alone lets sports through ("L'Irlande bat Israël
   // 3-0" contains "Israël") : see lib/sportsFilter.ts.
@@ -25,7 +28,7 @@ async function syncZone(
 
   const feedResults = await Promise.all(feedUrls.map((url) => fetchFeed(url)));
   const relevant = [...new Map(feedResults.flat()
-    .filter((item) => isRelevant(item, keywords))
+    .filter((item) => isRelevant(item, keywords, zoneSlug))
     .map((item) => [item.url, item])).values()];
 
   const rows = relevant.map((item) => ({

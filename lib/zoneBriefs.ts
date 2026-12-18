@@ -1,3 +1,4 @@
+import { containsArabic } from "./arabicNews";
 import { isSportsTitle } from "./sportsFilter";
 import { supabase } from "./supabaseClient";
 import type { Article } from "@/types/article";
@@ -53,14 +54,15 @@ export async function getZoneArticles(zoneSlug: string, limit = 6): Promise<Arti
       .select("title, url, domain, published_at")
       .eq("zone_slug", zoneSlug)
       .order("published_at", { ascending: false })
-      .limit(limit);
+      .limit(limit * 3);
 
     if (error) {
       console.error("Failed to load articles:", error.message);
       return [];
     }
 
-    return data ?? [];
+    // Titres arabes (Sky News Arabia, BBC Arabic) : source des synthèses seulement, jamais affichés tels quels.
+    return (data ?? []).filter((a) => !containsArabic(a.title)).slice(0, limit);
   } catch (err) {
     console.error("Failed to reach Supabase:", err);
     return [];
