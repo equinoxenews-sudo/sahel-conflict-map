@@ -1,0 +1,2 @@
+airports.json : extrait des aéroports de OurAirports (https://ourairports.com/data/), données du domaine public.
+Grands et moyens aéroports, et petits aéroports à vols réguliers. Colonnes : code OACI, code IATA, nom, ville, pays (ISO 2), latitude, longitude.

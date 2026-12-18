@@ -37,6 +37,18 @@
       "schedule": "0 17 * * *"
     },
     {
+      "path": "/api/cron/tracking-check",
+      "schedule": "15 6 * * *"
+    },
+    {
+      "path": "/api/cron/tracking-check-midi",
+      "schedule": "15 12 * * *"
+    },
+    {
+      "path": "/api/cron/tracking-check-soir",
+      "schedule": "15 17 * * *"
+    },
+    {
       "path": "/api/sync-gdelt",
       "schedule": "0 4 * * *"
     },
