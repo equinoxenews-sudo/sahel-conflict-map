@@ -54,6 +54,15 @@ jobs:
           #    ignorées, sans appel IA) ;
           #  - un lancement a réussi ou est en cours, ou une relance a déjà eu lieu : il ne fait rien.
           # En cas d'erreur de lecture, on ne saute rien.
+          # GitHub retarde parfois un passage planifié de plusieurs heures, jusqu'au lendemain (constaté : mardi 15/12 à 04 h 57 UTC
+          # et vendredi 11/12 à 01 h 26 UTC pour les passages du lundi et du jeudi). Le contrôle « déjà lancé aujourd'hui »
+          # ne voyait alors rien et refaisait tous les points de situation (Opus) : un jour sans PSIT ne doit jamais rien rédiger.
+          weekday=$(date -u +%u)
+          if [ "$weekday" != "1" ] && [ "$weekday" != "4" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::Passage planifié en retard, hors lundi et jeudi : ignoré (les points de situation ne se rédigent que ces deux jours)."
+            exit 0
+          fi
           today=$(date -u +%F)
           res=$(gh api "repos/${{ github.repository }}/actions/workflows/situation-report.yml/runs?created=>=$today&per_page=30" --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.conclusion != "cancelled")] | "\(length) \([.[] | select(.status != "completed" or .conclusion == "success")] | length)"' 2>/dev/null) || res="0 0"
           total=${res%% *}
