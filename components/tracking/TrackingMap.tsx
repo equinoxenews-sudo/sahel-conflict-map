@@ -7,8 +7,10 @@ import { Circle, MapContainer, Marker, Rectangle, TileLayer, Tooltip, useMap, us
 import { distanceKm, type TrackingZone, type ZoneShape } from "@/lib/tracking/geo";
 
 // Carte du Tracking (Leaflet). Aucune position n'est inventée : seuls les appareils qui émettent sont dessinés. Fond Esri
-// (usage non commercial tant qu'aucun compte Esri n'est ouvert, comme la carte de la Supervision).
-const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}";
+// « gris foncé » (repose les yeux) + calque des noms de lieux ; usage non commercial tant qu'aucun compte Esri n'est ouvert,
+// comme la carte de la Supervision. Les tuiles existent jusqu'au niveau 16 ; au-delà, la carte agrandit la dernière.
+const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}";
+const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
 const CREDIT = "Fond de carte © Esri et ses fournisseurs";
 
 export type MapAircraftKind = "watch" | "flow" | "result";
@@ -44,7 +46,7 @@ function planeIcon(kind: MapAircraftKind, heading: number | null): L.DivIcon {
   let icon = iconCache.get(key);
   if (!icon) {
     const size = kind === "flow" ? 16 : 22;
-    const body = heading === null ? `<circle cx="12" cy="12" r="6" fill="${COLORS[kind]}" stroke="#0b1220" stroke-width="1.5"/>` : `<path d="M12 2 L19 21 L12 17 L5 21 Z" fill="${COLORS[kind]}" stroke="#0b1220" stroke-width="1.5" transform="rotate(${angle} 12 12)"/>`;
+    const body = heading === null ? `<circle cx="12" cy="12" r="6" fill="${COLORS[kind]}" stroke="#f1f4f7" stroke-opacity="0.8" stroke-width="1.2"/>` : `<path d="M12 2 L19 21 L12 17 L5 21 Z" fill="${COLORS[kind]}" stroke="#f1f4f7" stroke-opacity="0.8" stroke-width="1.2" transform="rotate(${angle} 12 12)"/>`;
     icon = L.divIcon({ className: "", html: `<svg width="${size}" height="${size}" viewBox="0 0 24 24">${body}</svg>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2] });
     iconCache.set(key, icon);
   }
@@ -106,8 +108,9 @@ function Drawer({ mode, onDraw }: { mode: DrawMode; onDraw: TrackingMapProps["on
 
 export default function TrackingMap({ aircraft, zones, draw, focus, onDraw, onSelect }: TrackingMapProps) {
   return (
-    <MapContainer center={[25, 15]} zoom={3} minZoom={2} worldCopyJump style={{ height: "100%", width: "100%", cursor: draw ? "crosshair" : undefined }}>
-      <TileLayer url={TILES} attribution={CREDIT} />
+    <MapContainer center={[25, 15]} zoom={3} minZoom={2} maxZoom={18} worldCopyJump style={{ height: "100%", width: "100%", background: "#1b1d21", cursor: draw ? "crosshair" : undefined }}>
+      <TileLayer url={TILES} attribution={CREDIT} maxNativeZoom={16} />
+      <TileLayer url={LABELS} maxNativeZoom={16} zIndex={2} />
       <AutoResize />
       <FlyTo focus={focus} />
       {/* key : changer de forme (ou annuler) repart d'un tracé vierge. */}

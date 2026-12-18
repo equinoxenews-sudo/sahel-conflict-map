@@ -3,10 +3,12 @@
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { TrackedAircraft } from "@/lib/tracking/adsb";
+import { countryName, countryOfHex } from "@/lib/tracking/country";
 import { AIRPORTS_URL, DEFAULT_AIRPORT_RADIUS_KM, airportLabel, searchAirports, type AirportRow } from "@/lib/tracking/airports";
 import { addWatch, addZoneApi, checkNow, loadMilitary, loadState, markRead, removeWatchApi, removeZoneApi, searchAircraftApi, type TrackingState } from "@/lib/tracking/client";
 import type { ZoneShape } from "@/lib/tracking/geo";
 import type { Watch } from "@/lib/tracking/store";
+import AircraftThumb from "./AircraftThumb";
 import type { DrawMode, MapAircraft, TrackingMapProps } from "./TrackingMap";
 import styles from "./Tracking.module.css";
 
@@ -18,8 +20,42 @@ const when = (iso: string | null) => (iso ? dateFormat.format(new Date(iso)) : "
 
 const EVENT_LABEL: Record<string, string> = { moved: "Position", enter: "Entrée", exit: "Sortie", appeared: "Signal", lost: "Perte", emergency: "Urgence" };
 
-function detailOf(a: Pick<TrackedAircraft, "type" | "altitude" | "speed" | "operator">): string {
-  return [a.type, a.operator, a.altitude !== null ? `${a.altitude.toLocaleString("fr-FR")} ft` : null, a.speed !== null ? `${a.speed} kt` : null].filter(Boolean).join(" · ");
+const PAGE_SIZE = 40;
+const ALL = "";
+
+function detailOf(a: Pick<TrackedAircraft, "hex" | "type" | "altitude" | "speed" | "operator">): string {
+  const iso2 = countryOfHex(a.hex);
+  return [iso2 ? countryName(iso2) : null, a.type, a.operator, a.altitude !== null ? `${a.altitude.toLocaleString("fr-FR")} ft` : null, a.speed !== null ? `${a.speed} kt` : null].filter(Boolean).join(" · ");
+}
+
+/** Lignes de description d'un avion pour la liste : type complet, opérateur, altitude et vitesse. */
+function linesOf(a: Pick<TrackedAircraft, "type" | "description" | "operator" | "altitude" | "speed">): string[] {
+  const kind = [a.type, a.description].filter(Boolean).join(" · ");
+  const motion = [a.altitude !== null ? `${a.altitude.toLocaleString("fr-FR")} ft` : null, a.speed !== null ? `${a.speed} kt` : null].filter(Boolean).join(" · ");
+  return [kind, a.operator ?? "", motion].filter(Boolean);
+}
+
+/** Une ligne de liste : vignette (photo ou drapeau), titre, pays, description, et le bouton d'action à droite. */
+function AircraftRow({ hex, title, lines, onFocus, action }: { hex: string; title: string; lines: string[]; onFocus: () => void; action: React.ReactNode }) {
+  const iso2 = countryOfHex(hex);
+  return (
+    <li className={styles.aircraft}>
+      <AircraftThumb hex={hex} iso2={iso2} />
+      <button className={styles.link} onClick={onFocus}>
+        <strong>{title}</strong>
+        {iso2 ? (
+          <span className={styles.country}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={`/flags/${iso2}.svg`} alt="" /> {countryName(iso2)}
+          </span>
+        ) : null}
+        {lines.map((line, index) => (
+          <span key={index} className={styles.line}>{line}</span>
+        ))}
+      </button>
+      {action}
+    </li>
+  );
 }
 
 export default function TrackingWorkspace() {
@@ -40,6 +76,31 @@ export default function TrackingWorkspace() {
   const [radius, setRadius] = useState(DEFAULT_AIRPORT_RADIUS_KM);
   const [focus, setFocus] = useState<TrackingMapProps["focus"]>(null);
   const focusCount = useRef(0);
+  const layoutRef = useRef<HTMLDivElement>(null);
+  const [typeFilter, setTypeFilter] = useState(ALL);
+  const [countryFilter, setCountryFilter] = useState(ALL);
+  const [shown, setShown] = useState(PAGE_SIZE);
+
+  // Tout l'écran sans défiler : la hauteur de la zone carte + liste = la fenêtre moins ce qui est au-dessus, recalculée quand la
+  // fenêtre change. (Sur petit écran, la mise en page repasse en colonne et la hauteur redevient libre : voir le CSS.)
+  useEffect(() => {
+    const fit = () => {
+      const el = layoutRef.current;
+      if (!el) return;
+      if (window.innerWidth <= 900) {
+        el.style.height = "";
+        return;
+      }
+      const MIN = 380;
+      el.style.height = `${Math.max(MIN, Math.floor(window.innerHeight - (el.getBoundingClientRect().top + window.scrollY) - 12))}px`;
+      // La page garde un peu d'espace sous la carte : on retire ce qui dépasse encore, pour ne rien avoir à faire défiler.
+      const overflow = document.documentElement.scrollHeight - window.innerHeight;
+      if (overflow > 0) el.style.height = `${Math.max(MIN, el.offsetHeight - overflow)}px`;
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }, []);
 
   const refresh = useCallback(async () => {
     const result = await loadState();
@@ -89,15 +150,39 @@ export default function TrackingWorkspace() {
   const watchedKeys = useMemo(() => new Set((data?.watches ?? []).map((w) => w.key)), [data]);
   const unread = (data?.events ?? []).filter((e) => !e.read).length;
 
+  // Filtres du flux militaire : types et pays réellement présents en ce moment, avec le nombre d'appareils.
+  const facets = useMemo(() => {
+    const types = new Map<string, { label: string; count: number }>();
+    const countries = new Map<string, { label: string; count: number }>();
+    for (const a of flow) {
+      const typeKey = a.type ?? "?";
+      const known = types.get(typeKey);
+      if (known) known.count++;
+      else types.set(typeKey, { label: a.type ? [a.type, a.description].filter(Boolean).join(" — ") : "Type inconnu", count: 1 });
+      const iso2 = countryOfHex(a.hex) ?? "?";
+      const seen = countries.get(iso2);
+      if (seen) seen.count++;
+      else countries.set(iso2, { label: iso2 === "?" ? "Pays inconnu" : countryName(iso2), count: 1 });
+    }
+    const sorted = (map: Map<string, { label: string; count: number }>) => [...map.entries()].sort((x, y) => y[1].count - x[1].count || x[1].label.localeCompare(y[1].label, "fr"));
+    return { types: sorted(types), countries: sorted(countries) };
+  }, [flow]);
+
+  const filteredFlow = useMemo(
+    () => flow.filter((a) => (typeFilter === ALL || (a.type ?? "?") === typeFilter) && (countryFilter === ALL || (countryOfHex(a.hex) ?? "?") === countryFilter)),
+    [flow, typeFilter, countryFilter],
+  );
+  const filtering = typeFilter !== ALL || countryFilter !== ALL;
+
   const mapAircraft = useMemo<MapAircraft[]>(() => {
     const watched: MapAircraft[] = (data?.watches ?? [])
       .filter((w) => w.lat !== null && w.lon !== null)
       .map((w) => ({ hex: w.key, label: w.label, detail: w.state === "unseen" ? "Dernière position connue (n'émet plus)" : [w.typeCode, w.alt !== null ? `${w.alt.toLocaleString("fr-FR")} ft` : null].filter(Boolean).join(" · "), lat: w.lat as number, lon: w.lon as number, heading: w.heading, kind: "watch" }));
     if (tab === "mon") return watched;
     const found = results.map<MapAircraft>((a) => ({ hex: a.hex, label: a.registration || a.callsign || a.hex.toUpperCase(), detail: detailOf(a), lat: a.lat, lon: a.lon, heading: a.heading, kind: "result" }));
-    const military = flow.filter((a) => !watchedKeys.has(a.hex)).map<MapAircraft>((a) => ({ hex: a.hex, label: a.callsign || a.registration || a.hex.toUpperCase(), detail: detailOf(a), lat: a.lat, lon: a.lon, heading: a.heading, kind: "flow" }));
+    const military = filteredFlow.filter((a) => !watchedKeys.has(a.hex)).map<MapAircraft>((a) => ({ hex: a.hex, label: a.callsign || a.registration || a.hex.toUpperCase(), detail: detailOf(a), lat: a.lat, lon: a.lon, heading: a.heading, kind: "flow" }));
     return [...military, ...found, ...watched];
-  }, [tab, data, flow, results, watchedKeys]);
+  }, [tab, data, filteredFlow, results, watchedKeys]);
 
   const search = async () => {
     const q = query.trim();
@@ -183,7 +268,7 @@ export default function TrackingWorkspace() {
         </button>
       </div>
 
-      <div className={styles.layout}>
+      <div className={styles.layout} ref={layoutRef}>
         <aside className={styles.panel}>
           {notice ? <p className={styles.notice}>{notice}</p> : null}
 
@@ -199,29 +284,51 @@ export default function TrackingWorkspace() {
                 {searched ? (
                   <ul className={styles.list}>
                     {results.map((a) => (
-                      <li key={a.hex}>
-                        <button className={styles.link} onClick={() => flyTo(a.lat, a.lon)}>
-                          <strong>{a.registration || a.callsign || a.hex.toUpperCase()}</strong> <span>{detailOf(a)}</span>
-                        </button>
-                        {watchedKeys.has(a.hex) ? <span className={styles.tag}>Suivi</span> : <button onClick={() => void follow(a.hex)} disabled={busy}>Suivre</button>}
-                      </li>
+                      <AircraftRow
+                        key={a.hex}
+                        hex={a.hex}
+                        title={a.registration || a.callsign || a.hex.toUpperCase()}
+                        lines={linesOf(a)}
+                        onFocus={() => flyTo(a.lat, a.lon)}
+                        action={watchedKeys.has(a.hex) ? <span className={styles.tag}>Suivi</span> : <button onClick={() => void follow(a.hex)} disabled={busy}>Suivre</button>}
+                      />
                     ))}
                   </ul>
                 ) : null}
               </section>
 
               <section>
-                <h2>Avions militaires en vol ({flow.length})</h2>
+                <h2>Avions militaires en vol ({filtering ? `${filteredFlow.length} sur ${flow.length}` : flow.length})</h2>
+                <div className={styles.filters}>
+                  <select value={typeFilter} onChange={(event) => { setTypeFilter(event.target.value); setShown(PAGE_SIZE); }} aria-label="Filtrer par type d'avion">
+                    <option value={ALL}>Tous les types</option>
+                    {facets.types.map(([key, f]) => (
+                      <option key={key} value={key}>{f.label} ({f.count})</option>
+                    ))}
+                  </select>
+                  <select value={countryFilter} onChange={(event) => { setCountryFilter(event.target.value); setShown(PAGE_SIZE); }} aria-label="Filtrer par pays d'immatriculation">
+                    <option value={ALL}>Tous les pays</option>
+                    {facets.countries.map(([key, f]) => (
+                      <option key={key} value={key}>{f.label} ({f.count})</option>
+                    ))}
+                  </select>
+                  {filtering ? <button onClick={() => { setTypeFilter(ALL); setCountryFilter(ALL); setShown(PAGE_SIZE); }}>Tout afficher</button> : null}
+                </div>
+                <p className={styles.hint}>Le pays est celui de l&rsquo;immatriculation (code OACI), pas toujours celui de l&rsquo;armée qui utilise l&rsquo;appareil. Les filtres s&rsquo;appliquent aussi à la carte.</p>
+                {flow.length > 0 && filteredFlow.length === 0 ? <p className={styles.hint}>Aucun avion ne correspond à ces filtres en ce moment.</p> : null}
                 <ul className={styles.list}>
-                  {flow.slice(0, 60).map((a) => (
-                    <li key={a.hex}>
-                      <button className={styles.link} onClick={() => flyTo(a.lat, a.lon)}>
-                        <strong>{a.callsign || a.registration || a.hex.toUpperCase()}</strong> <span>{detailOf(a)}</span>
-                      </button>
-                      {watchedKeys.has(a.hex) ? <span className={styles.tag}>Suivi</span> : <button onClick={() => void follow(a.hex)} disabled={busy}>Suivre</button>}
-                    </li>
+                  {filteredFlow.slice(0, shown).map((a) => (
+                    <AircraftRow
+                      key={a.hex}
+                      hex={a.hex}
+                      title={a.callsign || a.registration || a.hex.toUpperCase()}
+                      lines={linesOf(a)}
+                      onFocus={() => flyTo(a.lat, a.lon)}
+                      action={watchedKeys.has(a.hex) ? <span className={styles.tag}>Suivi</span> : <button onClick={() => void follow(a.hex)} disabled={busy}>Suivre</button>}
+                    />
                   ))}
                 </ul>
+                {filteredFlow.length > shown ? <button onClick={() => setShown((n) => n + PAGE_SIZE)}>Afficher plus ({filteredFlow.length - shown} restants)</button> : null}
               </section>
             </>
           ) : (
@@ -234,13 +341,14 @@ export default function TrackingWorkspace() {
                 {data?.watches.length === 0 ? <p className={styles.hint}>Rien à suivre pour l&rsquo;instant. Cherche un avion dans « Carte générale » et clique sur « Suivre ».</p> : null}
                 <ul className={styles.list}>
                   {data?.watches.map((w) => (
-                    <li key={w.id}>
-                      <button className={styles.link} onClick={() => w.lat !== null && w.lon !== null && flyTo(w.lat, w.lon)}>
-                        <strong>{w.label}</strong>{" "}
-                        <span>{w.state === "seen" ? "émet" : w.state === "unseen" ? "n'émet pas" : "pas encore relevé"} · contrôlé {when(w.lastCheckedAt)}</span>
-                      </button>
-                      <button onClick={() => void unfollow(w)} aria-label={`Retirer ${w.label}`}>Retirer</button>
-                    </li>
+                    <AircraftRow
+                      key={w.id}
+                      hex={w.key}
+                      title={w.label}
+                      lines={[[w.typeCode, w.registration].filter(Boolean).join(" · "), `${w.state === "seen" ? "émet" : w.state === "unseen" ? "n'émet pas" : "pas encore relevé"} · contrôlé ${when(w.lastCheckedAt)}`].filter(Boolean)}
+                      onFocus={() => w.lat !== null && w.lon !== null && flyTo(w.lat, w.lon)}
+                      action={<button onClick={() => void unfollow(w)} aria-label={`Retirer ${w.label}`}>Retirer</button>}
+                    />
                   ))}
                 </ul>
                 <p className={styles.hint}>Contrôle automatique 3 fois par jour (7 h, 13 h, 18 h, heure de Paris), sans IA.</p>
