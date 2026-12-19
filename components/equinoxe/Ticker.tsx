@@ -17,6 +17,8 @@ const itemWidth = (title: string) => title.length * 6.2 + 90 + flagsInText(title
 // Titres épinglés depuis le HQ et titres forts des analystes (lib/tickerItems.ts).
 export default async function Ticker() {
   const news = (await getTickerItems()).map((item) => ({ ...item, flags: flagsInText(item.title, MAX_FLAGS) }));
+  // Aucun titre réel : pas de bandeau plutôt que de fausses nouvelles.
+  if (news.length === 0) return null;
   // duplicate the list so the CSS loop (translateX -50%) is seamless
   const items = [...news, ...news];
   // Durée d'un tour proportionnelle à la longueur des titres : même vitesse quel que soit leur nombre.

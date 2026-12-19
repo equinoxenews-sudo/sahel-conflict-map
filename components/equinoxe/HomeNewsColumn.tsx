@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { mixBriefsAcrossZones } from "@/lib/briefOrdering";
 import { formatDate } from "@/lib/formatDate";
-import { HOME_NEWS } from "@/lib/homeNews";
 import { isValidVeracity, VERACITY_COLORS } from "@/lib/veracity";
 import { getZone } from "@/lib/zones";
 import type { Article } from "@/types/article";
@@ -112,15 +111,7 @@ export default function HomeNewsColumn({ briefs, articles }: HomeNewsColumnProps
                   </div>
                 </article>
               ))
-            : HOME_NEWS.map((item) => (
-                <article key={item.title} className={styles.item}>
-                  <div className={styles.itemBody}>
-                    <span className={styles.date}>{item.date}</span>
-                    <h3 className={styles.title}>{item.title}</h3>
-                    <p className={styles.summary}>{item.summary}</p>
-                  </div>
-                </article>
-              ))}
+            : <p className={styles.empty}>Aucune actualité disponible pour le moment.</p>}
         {useBriefs && filteredBriefs.length === 0 ? (
           <p className={styles.empty}>Aucune synthèse dans cette période.</p>
         ) : null}

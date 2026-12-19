@@ -1,11 +1,10 @@
-import { HOME_NEWS } from "./homeNews";
 import { supabase } from "./supabaseClient";
 
 // Bandeau LATEST de l'accueil. Sans aucun appel d'IA :
 // 1. les titres épinglés par Nicolas depuis ÉQUINOXE HQ (table ticker_items) ;
 // 2. les titres forts des analystes des dernières 36 heures (importance haute ou indice
 //    de confiance élevé), deux au plus par zone ;
-// 3. à défaut, l'ancienne sélection manuelle (lib/homeNews.ts).
+// Sans rien de tout cela, le bandeau reste vide (et disparaît) : on n'affiche jamais de fausses nouvelles de remplacement.
 
 export interface TickerItem {
   title: string;
@@ -74,6 +73,5 @@ export async function getTickerItems(): Promise<TickerItem[]> {
   } catch {
     // Supabase injoignable : repli plus bas.
   }
-  if (!items.length) return HOME_NEWS.map((n) => ({ title: n.title, href: null }));
   return items.slice(0, MAX_ITEMS);
 }

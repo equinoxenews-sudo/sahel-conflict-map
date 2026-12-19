@@ -1,5 +1,6 @@
 // Index statique de la recherche : les pays (une fiche chacun) et les acteurs cités dans les fiches pays.
 // Réservé au serveur (les fiches pèsent plusieurs centaines de Ko) ; construit une seule fois par instance.
+import { isPlaceholderCountry } from "./approche/placeholder";
 import { COUNTRY_PROFILES_LIST } from "./countries";
 import { getResolvedCountryProfile } from "./countryOverlays";
 import { indexEntry, normalizeQuery, searchIndex, type EntityTypeLabelKey, type IndexEntry, type SearchResult } from "./search";
@@ -27,19 +28,23 @@ function buildIndex(): { countries: IndexEntry[]; entities: IndexEntry[] } {
     const profile = getResolvedCountryProfile(base.slug) ?? base;
     const zone = getZone(profile.zoneSlug);
     const href = countryHref(profile.zoneSlug, profile.slug);
+    const placeholder = isPlaceholderCountry(profile);
     countries.push(
       indexEntry(
         {
           kind: "pays",
           label: "Pays",
           title: profile.name,
-          detail: `Fiche pays${zone ? ` · ${zone.name}` : ""}`,
+          detail: `${placeholder ? "Fiche en préparation" : "Fiche pays"}${zone ? ` · ${zone.name}` : ""}`,
           href,
           iso2: profile.iso2,
         },
         [profile.officialName, profile.capital].filter(Boolean).join(" ")
       )
     );
+
+    // Les acteurs d'une fiche de démonstration sont du remplissage : ils ne doivent pas ressortir comme des entités réelles.
+    if (placeholder) continue;
 
     const actors = [profile.keyActors, profile.politics?.actors, profile.security?.armedActors, profile.security?.foreignPresence];
     for (const list of actors) {

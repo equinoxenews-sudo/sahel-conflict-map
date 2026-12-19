@@ -1,4 +1,4 @@
-import { CONFIDENCE_LEVELS, confidenceColor } from "@/lib/confidence";
+import { CONFIDENCE_LEVELS, capForSources, confidenceColor, labelForPercent } from "@/lib/confidence";
 import styles from "./ConfidenceBar.module.css";
 
 interface Props {
@@ -13,8 +13,10 @@ interface Props {
 }
 
 /** Indice de confiance d'une synthèse : barre graduée par tranches et curseur. */
-export default function ConfidenceBar({ percent, label, sourceCount, claimedBy, compact, card }: Props) {
-  const p = Math.max(0, Math.min(100, percent));
+export default function ConfidenceBar({ percent, label: rawLabel, sourceCount, claimedBy, compact, card }: Props) {
+  // « Confirmé » exige deux sources : avec une seule, on affiche « Hautement probable » (y compris pour les anciennes synthèses).
+  const p = capForSources(Math.max(0, Math.min(100, percent)), sourceCount);
+  const label = rawLabel === "Confirmé" && p < 95 ? labelForPercent(p) : rawLabel;
   const color = confidenceColor(label);
   if (card) {
     return (

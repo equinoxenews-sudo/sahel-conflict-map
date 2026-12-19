@@ -1,5 +1,6 @@
 import type { ZoneApprocheContent } from "@/lib/zoneApprocheContent";
 import { getCountryProfile, getCountrySlugByIso3 } from "@/lib/countries";
+import { ZONE_COUNTRIES } from "@/lib/zoneCountries";
 import type { ZoneMapData } from "@/lib/zoneMaps";
 import { getWorldCountryFeature } from "@/lib/worldGeo";
 import ApprocheCategoryIcon from "./ApprocheCategoryIcon";
@@ -52,6 +53,13 @@ export default function ZoneApprochePage({ zoneSlug, content, map }: ZoneApproch
     const name = (slug ? getCountryProfile(slug)?.name : undefined) ?? country.name;
     return [{ id: country.id, name, feature }];
   });
+  // Pays de la zone absents du dessin généré (Cap-Vert, Malte, Arménie…) : on les ajoute depuis le fond de carte du monde.
+  const onMap = new Set(countries.map((country) => country.id));
+  for (const missing of ZONE_COUNTRIES[zoneSlug] ?? []) {
+    if (onMap.has(missing.iso3) || map.countries.some((country) => country.id === missing.iso3)) continue;
+    const feature = getWorldCountryFeature(missing.iso3);
+    if (feature) countries.push({ id: missing.iso3, name: missing.name, feature });
+  }
 
   return (
     <div className={styles.wrap}>

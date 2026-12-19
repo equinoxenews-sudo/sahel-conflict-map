@@ -50,11 +50,9 @@ test("l'index des pays retrouve un pays par son nom, sans accent, ou par sa capi
   assert.equal(soudan.iso2, "SD");
 });
 
-test("l'index des entités reprend les acteurs des fiches, sans les modèles génériques ni les États", () => {
-  const hezbollah = searchEntities("hezbollah");
-  assert.equal(hezbollah[0]?.kind, "entites");
-  assert.equal(hezbollah[0]?.title, "Hezbollah");
-  assert.match(hezbollah[0].href, /\/approche\/pays\/liban$/);
+test("l'index des entités ignore les fiches de démonstration (acteurs fictifs) et les modèles génériques", () => {
+  // Les acteurs des fiches de démonstration (Hezbollah au Liban, etc.) sont du remplissage : ils ne sont plus proposés.
+  assert.deepEqual(searchEntities("hezbollah"), []);
   assert.deepEqual(searchEntities("gouvernement de mali"), []);
   // « Iran » comme acteur étranger est déjà un pays : il n'apparaît pas deux fois.
   assert.ok(!searchEntities("iran").some((r) => r.title === "Iran"));

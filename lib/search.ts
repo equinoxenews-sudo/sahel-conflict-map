@@ -76,13 +76,14 @@ function score(entry: IndexEntry, query: string, tokens: string[]): number {
   return 4;
 }
 
-/** Entrées de l'index qui contiennent tous les mots de la recherche, les plus pertinentes d'abord. */
+/** Entrées de l'index dont chaque mot de la recherche commence un mot du texte, les plus pertinentes d'abord. */
 export function searchIndex(index: readonly IndexEntry[], rawQuery: string, limit = 8): SearchResult[] {
   const query = normalizeQuery(rawQuery);
   const tokens = queryTokens(rawQuery);
   if (query.length < MIN_QUERY_LENGTH || tokens.length === 0) return [];
   return index
-    .filter((entry) => tokens.every((token) => entry.haystack.includes(token)))
+    // Un mot de la recherche doit commencer un mot du texte : « mali » trouve Mali et malien, pas Somalie.
+    .filter((entry) => tokens.every((token) => ` ${entry.haystack}`.includes(` ${token}`)))
     .map((entry) => ({ entry, rank: score(entry, query, tokens) }))
     .sort((a, b) => a.rank - b.rank || a.entry.result.title.localeCompare(b.entry.result.title, "fr"))
     .slice(0, limit)

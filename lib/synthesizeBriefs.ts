@@ -312,7 +312,7 @@ export function parseResponse(
       // Images de presse d'abord, celles de Telegram en dernier recours.
       imageCandidates: [...new Set([...sources.filter((s) => !s.telegram), ...sources.filter((s) => s.telegram)]
         .map((s) => s.imageUrl).filter((u): u is string => !!u))],
-      confidence: analyst ? normalizeConfidence(confidence, confidenceLabel, claimedBy) : null,
+      confidence: analyst ? normalizeConfidence(confidence, confidenceLabel, claimedBy, new Set(citations.values()).size) : null,
       place: analyst ? parsePlace(place) : null,
       countries: analyst ? parseCountryTags(countries).iso3 : [],
       doubt: analyst && typeof doubt === "string" && doubt.trim() ? doubt.trim().slice(0, 500) : null,

@@ -21,8 +21,8 @@ export const ZONE_MAP_VIEWS: Record<string, ZoneMapView> = {
  * Russie s'étend jusqu'à l'antiméridien et dézoomerait toute l'Europe.
  */
 export const ZONE_APPROCHE_BOUNDS: Record<string, [[number, number], [number, number]]> = {
-  europe: [[34, -25], [71, 45]],
-  afrique: [[-35, -18], [37, 52]],
+  europe: [[34, -25], [71, 52]],
+  afrique: [[-35, -27], [37, 52]],
   "moyen-orient": [[12, 24], [42, 64]],
   indopacifique: [[-11, 60], [50, 150]],
   "amerique-du-sud": [[-56, -83], [13, -34]],

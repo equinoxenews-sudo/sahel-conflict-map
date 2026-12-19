@@ -111,6 +111,18 @@ export function psitLabel(periodEnd: string | Date): PsitLabel {
   return { year: thursday.getUTCFullYear(), week, edition, short, full: `POINT DE SITUATION ${short}` };
 }
 
+/** Un seul point de situation par numéro (« S51 - 01 ») : si un passage en retard en a produit un second, on garde le plus récent.
+ *  L'ordre de la liste d'origine est conservé. */
+export function dedupeByEdition<T extends { period_end: string; created_at: string }>(reports: readonly T[]): T[] {
+  const newest = new Map<string, T>();
+  for (const report of reports) {
+    const key = psitLabel(report.period_end).short;
+    const kept = newest.get(key);
+    if (!kept || report.created_at > kept.created_at) newest.set(key, report);
+  }
+  return reports.filter((report) => newest.get(psitLabel(report.period_end).short) === report);
+}
+
 function clip(text: string, max: number): string {
   return text.length > max ? `${text.slice(0, max - 1).trimEnd()}…` : text;
 }

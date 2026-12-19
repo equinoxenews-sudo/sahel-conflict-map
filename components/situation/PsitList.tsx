@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { parisDay, psitLabel, reportThemes, type SituationReport } from "@/lib/situationReport";
+import { dedupeByEdition, parisDay, psitLabel, reportThemes, type SituationReport } from "@/lib/situationReport";
 import { themeShortLabel } from "@/lib/themes";
 import ThemeIcon from "./ThemeIcon";
 import styles from "./PsitList.module.css";
@@ -36,7 +36,7 @@ export default function PsitList({ zoneSlug, reports }: PsitListProps) {
   // lieux et conclusion.
   const prepared = useMemo(
     () =>
-      reports.map((report) => {
+      dedupeByEdition(reports).map((report) => {
         const label = psitLabel(report.period_end);
         const text = normalize(
           [report.title, report.conclusion, ...report.items.map((i) => `${i.text} ${i.place ?? ""}`)].join(" ")

@@ -35,6 +35,15 @@ export function labelForPercent(percent: number): ConfidenceLabel {
   return "Confirmé";
 }
 
+/** Plafond « Confirmé » : un fait n'est confirmé que si au moins deux sources indépendantes le disent.
+ *  Avec une seule source connue, le pourcentage est ramené à 94 % (« Hautement probable »). */
+export const MIN_SOURCES_FOR_CONFIRMED = 2;
+
+export function capForSources(percent: number, sourceCount: number | null | undefined): number {
+  if (sourceCount == null || sourceCount >= MIN_SOURCES_FOR_CONFIRMED) return percent;
+  return Math.min(percent, 94);
+}
+
 export function confidenceColor(label: string | null | undefined): string {
   return CONFIDENCE_LEVELS.find((level) => level.label === label)?.color ?? "#8b96a5";
 }
@@ -51,10 +60,10 @@ export interface Confidence {
  * revendication et ramené dans sa tranche. En cas de valeur manquante ou
  * invalide, on retient la prudence (40 %, « Possible »).
  */
-export function normalizeConfidence(percent: unknown, label: unknown, claimedBy: unknown): Confidence {
+export function normalizeConfidence(percent: unknown, label: unknown, claimedBy: unknown, sourceCount?: number | null): Confidence {
   const claim = typeof claimedBy === "string" && claimedBy.trim() ? claimedBy.trim().slice(0, 120) : null;
   let p = typeof percent === "number" && Number.isFinite(percent) ? Math.round(percent) : 40;
-  p = Math.max(0, Math.min(100, p));
+  p = capForSources(Math.max(0, Math.min(100, p)), sourceCount);
   if (label === "Revendiqué" && claim) {
     p = Math.max(60, Math.min(69, p));
     return { percent: p, label: "Revendiqué", claimedBy: claim };

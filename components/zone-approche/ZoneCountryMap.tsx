@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { getCountrySlugByIso3 } from "@/lib/countries";
+import { getCountryProfile, getCountrySlugByIso3 } from "@/lib/countries";
 import { ZONE_APPROCHE_BOUNDS } from "@/lib/zoneMapViews";
 import type { ApprocheCountry } from "./ZoneCountryLeafletMap";
 import styles from "./ZoneCountryMap.module.css";
@@ -28,7 +28,9 @@ export default function ZoneCountryMap({ zoneSlug, countries, featured }: ZoneCo
   function handleSelect(id: string) {
     const profileSlug = getCountrySlugByIso3(id);
     if (profileSlug) {
-      router.push(`/zones/${zoneSlug}/approche/pays/${profileSlug}`);
+      // La fiche vit dans sa propre zone (l'Égypte est au Moyen-Orient, même vue depuis la carte d'Afrique).
+      const ownZone = getCountryProfile(profileSlug)?.zoneSlug ?? zoneSlug;
+      router.push(`/zones/${ownZone}/approche/pays/${profileSlug}`);
       return;
     }
     setSelected(id);
