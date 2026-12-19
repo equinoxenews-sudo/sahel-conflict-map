@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState, useRef } from "react";
+import { collectMessage } from "@/lib/supervision/collect/messages";
 import styles from "./Supervision.module.css";
 
 // Collecte de publications de CETTE Supervision (sans IA) : bouton « Actualiser », dernier passage et journal.
@@ -110,7 +111,7 @@ export default function CollectPanel({ id, onCollected, blocked = null }: { id: 
       const response = await fetch(`/api/supervision/${id}/collect`, { method: "POST" });
       const body = await response.json().catch(() => ({}));
       if (response.ok) {
-        setMessage(body.status === "partial" ? "Collecte partielle : certaines recherches n'ont rien rendu." : "Collecte terminée.");
+        setMessage(collectMessage(body));
         onCollected();
         void translate();
       } else if (body.code === "too_soon") {

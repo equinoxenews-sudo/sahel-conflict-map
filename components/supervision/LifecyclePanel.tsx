@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { activationMessage } from "@/lib/supervision/collect/messages";
 import { lifecycleMessage } from "@/lib/supervision/core/lifecycleMessages";
 import styles from "./Supervision.module.css";
 
@@ -92,7 +93,7 @@ export default function LifecyclePanel({ id, state, onStateChange }: { id: strin
         return;
       }
       onStateChange(String(body.state));
-      setMessage({ tone: "ok", text: action === "activate" ? "Supervision activée : la première collecte a rempli le tableau." : action === "pause" ? "Supervision mise en pause." : "Supervision reprise." });
+      setMessage({ tone: "ok", text: action === "activate" ? activationMessage(body.collection) : action === "pause" ? "Supervision mise en pause." : "Supervision reprise." });
     } catch {
       setMessage({ tone: "error", text: "Opération impossible : réseau indisponible." });
     } finally {

@@ -121,7 +121,8 @@ export async function collectScheduled(options: ScheduledOptions = {}): Promise<
     }
     processed++;
     try {
-      const outcome = await collectForSupervision(candidate.ownerId, candidate.id, { trigger: "scheduled", minIntervalMinutes: options.minIntervalMinutes ?? SCHEDULED_MIN_INTERVAL_MINUTES, hardStop: started + HARD_LIMIT_MS, deps: { ...options.deps, db, now } });
+      // Sans IA, comme annoncé en tête de fichier : `triage: null` empêche tout tri par modèle, même si la clé d'API existe dans l'environnement.
+      const outcome = await collectForSupervision(candidate.ownerId, candidate.id, { trigger: "scheduled", minIntervalMinutes: options.minIntervalMinutes ?? SCHEDULED_MIN_INTERVAL_MINUTES, hardStop: started + HARD_LIMIT_MS, deps: { ...options.deps, triage: null, db, now } });
       if (outcome.ok) {
         if (outcome.status === "failed") report.failed.push({ id: candidate.id, reason: "Aucune recherche n'a répondu." });
         else report.collected++;

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { redirect } from "next/navigation";
 import { currentAccount } from "@/lib/adminAuth";
 import { safeReturnPath } from "@/lib/siteGate";
@@ -9,6 +9,10 @@ export const metadata: Metadata = {
   title: "Accès — EQUINOXE News",
   robots: { index: false, follow: false },
 };
+
+// Le site est calculé sur 980 px de large sur téléphone (voir app/layout.tsx), ce qui réduisait le formulaire de connexion à des champs minuscules :
+// cette page, simple, s'adapte à la largeur réelle de l'écran.
+export const viewport: Viewport = { width: "device-width", initialScale: 1 };
 
 // Page de connexion de la porte d'entrée (voir proxy.ts) : identifiant et mot de passe du compte.
 export default async function AccessPage({ searchParams }: { searchParams: Promise<{ retour?: string }> }) {
