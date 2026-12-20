@@ -13,6 +13,11 @@ import { parseBlocks } from "./markdownBlocks";
 
 export { parseBlocks, type Block } from "./markdownBlocks";
 
+/** Visuel hébergé par le site (cartes et graphiques des analyses) : jamais rogné, ouvert en grand au clic. */
+function isOwnVisual(src: string): boolean {
+  return /^https:\/\/(sahel-conflict-map\.vercel\.app|equinoxe-news\.com|www\.equinoxe-news\.com)\/premium\//.test(src);
+}
+
 const INLINE =
   /(`[^`]+`)|\*\*(.+?)\*\*|__(.+?)__|\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])|(?<![\w_])_(?!\s)(.+?)(?<!\s)_(?![\w_])|(https?:\/\/[^\s<>()[\]]+[^\s<>()[\].,;:!?'"])/g;
 
@@ -112,9 +117,15 @@ export function Markdown({ source, className }: { source: string; className?: st
           }
           case "image":
             return (
-              <figure key={k} className={`${blockStyles.image}${i === 0 ? ` ${blockStyles.cover}` : ""}`}>
-                {/* Images externes (Wikimedia…) : pas d'optimisation Next, chargement différé. */}
-                <SafeImg src={b.src} width={960} alt={b.alt} eager={i === 0} />
+              <figure key={k} className={`${blockStyles.image}${i === 0 ? ` ${blockStyles.cover}` : ""}${isOwnVisual(b.src) ? ` ${blockStyles.visual}` : ""}`}>
+                {/* Images externes (Wikimedia…) : pas d'optimisation Next, chargement différé. Un visuel du site (carte, graphique) s'ouvre en grand dans un nouvel onglet : lisible et zoomable sur téléphone. */}
+                {isOwnVisual(b.src) ? (
+                  <a href={b.src} target="_blank" rel="noopener" aria-label={`Agrandir : ${b.alt}`}>
+                    <SafeImg src={b.src} width={960} alt={b.alt} eager={i === 0} />
+                  </a>
+                ) : (
+                  <SafeImg src={b.src} width={960} alt={b.alt} eager={i === 0} />
+                )}
                 {b.alt && <figcaption>{b.alt}</figcaption>}
               </figure>
             );

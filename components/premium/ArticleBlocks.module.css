@@ -224,6 +224,17 @@
   text-align: left;
 }
 
+/* Carte ou graphique du site : image entière (pas de recadrage), cliquable pour l'agrandir. */
+.visual img {
+  max-height: none;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.visual a {
+  display: block;
+}
+
 .cover {
   margin-top: 0;
 }
