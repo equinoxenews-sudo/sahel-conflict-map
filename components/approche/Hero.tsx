@@ -1,5 +1,6 @@
 import CountryFlag from "@/components/country-profile/CountryFlag";
 import type { HeroModule, MediaAsset } from "@/lib/approche/modules";
+import type { Silhouette } from "@/lib/approche/silhouette";
 import type { MetricView } from "@/lib/approche/view";
 import HeroSummary from "./HeroSummary";
 import OrgBadge from "./OrgBadge";
@@ -18,6 +19,8 @@ interface HeroProps {
   /** Phrases vérifiées de la fiche (affirmations publiées) : la synthèse affichée. */
   statements: string[];
   metrics: Map<string, MetricView>;
+  /** Contour du pays, montré quand la fiche n'a pas de photographie libre de droits. */
+  silhouette?: Silhouette | null;
 }
 
 /** Appartenances proposées en badges : jamais affichées si leur statut n'est pas vérifié. */
@@ -33,11 +36,11 @@ const BADGES: { key: string; label: string }[] = [
 
 // En-tête immersif d'un pays : image panoramique (ou visuel neutre), dégradé de lecture, drapeau, nom, positionnement, synthèse et
 // badges d'organisations. Générique : tout vient des données (hero, médias, observations) ; rien n'est propre à un pays.
-export default function Hero({ name, officialName, iso2, region, hero, asset, demoActive, statements, metrics }: HeroProps) {
+export default function Hero({ name, officialName, iso2, region, hero, asset, demoActive, statements, metrics, silhouette = null }: HeroProps) {
   const summary = statements.length > 0 ? statements.join(" ") : hero?.summary;
   return (
     <header className={styles.hero}>
-      <Visual asset={asset} demoActive={demoActive} icon="globe" hue={215} priority sizes="100vw" caption className={styles.heroImage} />
+      <Visual asset={asset} demoActive={demoActive} icon="globe" hue={215} priority sizes="100vw" caption className={styles.heroImage} silhouette={silhouette} />
       <div className={styles.heroShade} aria-hidden />
       <div className={styles.heroContent}>
         <span className={styles.heroRegion}>{region}</span>

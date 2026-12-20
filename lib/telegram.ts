@@ -69,6 +69,11 @@ export function parseChannelPage(channel: string, html: string): TelegramPost[] 
 
 /** Derniers messages d'un canal ; tableau vide si la page est indisponible. */
 export async function fetchChannel(channel: string): Promise<TelegramPost[]> {
+  return (await fetchChannelChecked(channel)).posts;
+}
+
+/** Comme fetchChannel, mais `error` est renseigné quand la page n'a pas pu être lue ; sinon une liste vide veut dire « aucun message public ». */
+export async function fetchChannelChecked(channel: string): Promise<{ posts: TelegramPost[]; error: string | null }> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
   try {
@@ -77,10 +82,10 @@ export async function fetchChannel(channel: string): Promise<TelegramPost[]> {
       signal: controller.signal,
       cache: "no-store",
     });
-    if (!res.ok) return [];
-    return parseChannelPage(channel, await res.text());
-  } catch {
-    return [];
+    if (!res.ok) return { posts: [], error: `HTTP ${res.status}` };
+    return { posts: parseChannelPage(channel, await res.text()), error: null };
+  } catch (err) {
+    return { posts: [], error: err instanceof Error && err.name === "AbortError" ? "délai dépassé" : "réseau injoignable" };
   } finally {
     clearTimeout(timer);
   }

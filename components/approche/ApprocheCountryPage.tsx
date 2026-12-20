@@ -8,6 +8,7 @@ import { electricityVintages } from "@/lib/approche/electricity";
 import { formatDate } from "@/lib/approche/formatters";
 import { DefenseModuleSchema, EconomyModuleSchema, IssuesModuleSchema, OutlookModuleSchema, OverviewModuleSchema, RelationsModuleSchema, type Modules } from "@/lib/approche/modules";
 import type { CountryData } from "@/lib/approche/schema";
+import { silhouetteOf } from "@/lib/approche/silhouette";
 import { tabHref, type ApprocheTab } from "@/lib/approche/tabs";
 import { claimViews, conflictViews, metricViews, pendingObservations, relationViews, sourceViewMap } from "@/lib/approche/view";
 import { zoneHomeHref } from "@/lib/homeZones";
@@ -96,6 +97,7 @@ export default function ApprocheCountryPage({ data, iso2, tab, map, modules }: A
           demoActive={demoActive}
           statements={claims.map((claim) => claim.statement)}
           metrics={metrics}
+          silhouette={silhouetteOf(map.main)}
         />
 
         <TabNav basePath={basePath} active={tab} />

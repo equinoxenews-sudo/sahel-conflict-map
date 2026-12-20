@@ -1134,6 +1134,24 @@ button.row:hover {
   color: rgba(255, 255, 255, 0.5);
 }
 
+/* Contour du pays à la place du pictogramme : à droite de l'en-tête, sous le dégradé de lecture. */
+.visualSilhouette {
+  justify-content: flex-end;
+  padding: 28px 6% 28px 0;
+}
+
+.visualSilhouette svg {
+  height: 100%;
+  max-width: 46%;
+}
+
+.visualSilhouette path {
+  fill: rgba(120, 170, 235, 0.24);
+  stroke: rgba(170, 210, 250, 0.85);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+}
+
 .visualCredit {
   position: absolute;
   right: 10px;

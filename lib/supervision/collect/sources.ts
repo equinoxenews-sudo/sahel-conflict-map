@@ -1,9 +1,9 @@
 // Lecture et vérification des sources ajoutées à une veille. Serveur uniquement : les adresses viennent de l'utilisateur et passent
 // par fetchPublicText (jamais de lecture du réseau interne). Sans IA.
 
-import { parseFeedXml, type FeedItem } from "../../rss";
+import { parseFeedXml, type FeedItem, type FeedRead } from "../../rss";
 import { fetchPublicText } from "../../safeFetch";
-import { fetchChannel } from "../../telegram";
+import { fetchChannel, fetchChannelChecked } from "../../telegram";
 import { parseSource, telegramItems } from "./sourceInput";
 
 /** Dernières publications d'une source enregistrée ; liste vide si elle ne répond pas (une source en panne n'arrête pas les autres). */
@@ -13,6 +13,21 @@ export async function fetchSource(url: string): Promise<FeedItem[]> {
   if (source.kind === "telegram") return telegramItems(await fetchChannel(source.handle!));
   const page = await fetchPublicText(source.url, { accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5" });
   return (page?.ok ? parseFeedXml(page.text) : null) ?? [];
+}
+
+/** Comme fetchSource, mais une panne (réseau, refus, page qui n'est pas un flux) est distinguée d'une source lisible sans publication. */
+export async function fetchSourceChecked(url: string): Promise<FeedRead> {
+  const source = parseSource(url);
+  if (!source.ok) return { items: [], error: "adresse invalide" };
+  if (source.kind === "telegram") {
+    const read = await fetchChannelChecked(source.handle!);
+    return { items: telegramItems(read.posts), error: read.error };
+  }
+  const page = await fetchPublicText(source.url, { accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5" });
+  if (!page) return { items: [], error: "injoignable" };
+  if (!page.ok) return { items: [], error: `HTTP ${page.status}` };
+  const items = parseFeedXml(page.text);
+  return items ? { items, error: null } : { items: [], error: "document illisible" };
 }
 
 export type SourceCheck = { ok: true; url: string; kind: "feed" | "telegram"; items: number; discovered: boolean } | { ok: false; error: string };

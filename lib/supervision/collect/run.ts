@@ -5,13 +5,14 @@
 //  - l'ouverture du passage est atomique (sv_begin_collection) : propriétaire vérifié, pas de passage simultané, intervalle minimal ;
 //  - relancer un passage ne crée jamais de doublon (publication unique par adresse canonique, rattachement unique par Supervision) ;
 //  - chaque passage laisse une ligne de journal, même en cas d'échec ;
-//  - un flux en panne n'arrête pas les autres : le passage est alors « partiel », jamais présenté comme complet.
+//  - un flux en panne n'arrête pas les autres : le passage est alors « partiel », jamais présenté comme complet ;
+//  - une PANNE (réseau, refus, document illisible, temps écoulé) n'est jamais confondue avec un flux lu qui ne contient rien de nouveau.
 
 import { fetchPublicText } from "../../safeFetch";
 import { addPagePhotos, type PageReader } from "./photos";
 import { translatePublications } from "../translate/run";
 import { COUNTRY_CODES } from "../../countryCodes";
-import { fetchFeed as realFetchFeed, type FeedItem } from "../../rss";
+import { fetchFeedChecked as realFetchFeedChecked, type FeedItem, type FeedRead } from "../../rss";
 import { GEO_SOURCE, candidateKeys, locate, type Located, type PlaceRow } from "../geo/gazetteer";
 import { StoreError, adminDb, callRpc, getScopeSnapshot, getSupervision, type Db, type FailureCode } from "../core/store";
 import { matchItem, type MatchResult } from "./match";
@@ -21,7 +22,7 @@ import { applyReevaluation, loadStoredMatches, reevaluate } from "./reevaluate";
 import { normalizeFeedItem, type ItemRow } from "./normalize";
 import { buildQueries, type SearchQuery } from "./queries";
 import { MAX_SOURCES, parseSource } from "./sourceInput";
-import { fetchSource as realFetchSource } from "./sources";
+import { fetchSourceChecked as realFetchSourceChecked } from "./sources";
 
 export const DEFAULT_MIN_INTERVAL_MINUTES = 15;
 /** Ancienneté maximale d'une publication rangée. */
@@ -59,7 +60,12 @@ export interface CollectStats {
   /** Publications traduites en français pendant ce passage. */
   translated?: number;
   queries: number;
+  /** Recherches en PANNE (réseau, refus, document illisible, temps écoulé). Une recherche lue sans résultat n'en fait pas partie. */
   failedQueries: number;
+  /** Recherches lues correctement mais sans aucune publication. */
+  emptyQueries: number;
+  /** Détail lisible des pannes de ce passage (au plus 6), par exemple « source t.me/chaine : HTTP 404 ». */
+  failureNotes: string[];
   fetched: number;
   skipped: Record<string, number>;
   rejected: number;
@@ -83,7 +89,10 @@ export interface CollectStats {
   truncated: boolean;
   /** Sources de la veille lues ce passage, et celles qui n'ont rien rendu. */
   sources: number;
+  /** Sources en PANNE ce passage (hors sources lues mais vides). */
   failedSources: number;
+  /** Sources lues correctement mais sans publication. */
+  emptySources: number;
   /** Tri par IA de ce passage : titres jugés, retenus en plus des règles, mis à part, coût en dollars. */
   aiJudged: number;
   aiAdded: number;
@@ -100,6 +109,10 @@ export type CollectOutcome =
 export interface CollectDeps {
   db?: Db;
   fetchFeed?: (url: string) => Promise<FeedItem[]>;
+  /** Lecture d'une recherche qui distingue panne et flux vide ; simulée dans les tests. Prioritaire sur fetchFeed. */
+  fetchFeedChecked?: (url: string) => Promise<FeedRead>;
+  /** Lecture d'une source qui distingue panne et source vide ; simulée dans les tests. Prioritaire sur fetchSource. */
+  fetchSourceChecked?: (url: string) => Promise<FeedRead>;
   /** Lecture d'une source de la veille (flux d'un média, chaîne Telegram) ; simulée dans les tests. */
   fetchSource?: (url: string) => Promise<FeedItem[]>;
   now?: Date;
@@ -143,6 +156,26 @@ async function loadPlaceRows(db: Db, texts: readonly string[], countries: readon
   return { available: true, rows };
 }
 
+const MAX_FAILURE_NOTES = 6;
+
+/** Statut d'un passage : « échec » si plus aucune recherche n'a répondu, « partiel » dès qu'une recherche ou une source est en panne,
+ *  « ok » sinon (y compris quand rien de nouveau n'a été publié : un flux lu et vide n'est pas une panne). */
+export function collectStatus(stats: Pick<CollectStats, "queries" | "failedQueries" | "failedSources">): "ok" | "partial" | "failed" {
+  if (stats.queries > 0 && stats.failedQueries >= stats.queries) return "failed";
+  return stats.failedQueries > 0 || stats.failedSources > 0 ? "partial" : "ok";
+}
+
+/** Nom court d'une source pour le journal : l'adresse complète n'est pas utile et peut contenir des identifiants. */
+function sourceLabel(url: string): string {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname === "t.me") return `t.me/${parsed.pathname.split("/").filter((part) => part && part !== "s")[0] ?? ""}`;
+    return parsed.hostname;
+  } catch {
+    return "adresse invalide";
+  }
+}
+
 const chunks = <T,>(values: readonly T[], size: number): T[][] => Array.from({ length: Math.ceil(values.length / size) }, (_, index) => values.slice(index * size, (index + 1) * size));
 
 export async function collectForSupervision(
@@ -151,7 +184,15 @@ export async function collectForSupervision(
   options: { trigger: "manual" | "scheduled"; minIntervalMinutes?: number; deps?: CollectDeps; /** Heure (ms depuis 1970) à laquelle la fonction doit avoir fini ; absente : 55 s après le début de CE passage. */ hardStop?: number },
 ): Promise<CollectOutcome> {
   const db = options.deps?.db ?? adminDb();
-  const fetchFeed = options.deps?.fetchFeed ?? realFetchFeed;
+  // Un flux simulé ancien (liste seule) ne dit pas pourquoi il est vide : une liste vide y est comptée comme une panne, comme avant.
+  const legacyRead = (read: (url: string) => Promise<FeedItem[]>) => async (url: string): Promise<FeedRead> => {
+    const items = await read(url);
+    return { items, error: items.length === 0 ? "aucun résultat" : null };
+  };
+  const readFeed: (url: string) => Promise<FeedRead> = options.deps?.fetchFeedChecked ?? (options.deps?.fetchFeed ? legacyRead(options.deps.fetchFeed) : realFetchFeedChecked);
+  const readSource: (url: string) => Promise<FeedRead> = options.deps?.fetchSourceChecked ?? (options.deps?.fetchSource ? legacyRead(options.deps.fetchSource) : realFetchSourceChecked);
+  // Le flux est simulé (test) : aucun appel réel à un fournisseur d'IA.
+  const simulatedFeed = Boolean(options.deps?.fetchFeed || options.deps?.fetchFeedChecked);
   const now = options.deps?.now ?? new Date();
 
   const begun = await callRpc<{ run_id: string }>(db, "sv_begin_collection", {
@@ -186,14 +227,25 @@ export async function collectForSupervision(
       return { ok: false, code: "no_queries", detail: {} };
     }
 
-    // 1. Recherche : un flux en panne donne une liste vide (fetchFeed ne lève pas) ; on compte les requêtes sans aucun résultat.
+    // 1. Recherche : on distingue une PANNE (error renseigné) d'un flux lu sans article ; seules les pannes comptent comme échecs.
     const late = () => Date.now() > fetchUntil;
-    const feeds = await mapPool(queries, FETCH_CONCURRENCY, (query) => (late() ? Promise.resolve([] as FeedItem[]) : fetchFeed(query.url)));
+    const timeUp: FeedRead = { items: [], error: "temps écoulé" };
+    const feedReads = await mapPool(queries, FETCH_CONCURRENCY, (query) => (late() ? Promise.resolve(timeUp) : readFeed(query.url).catch((): FeedRead => ({ items: [], error: "lecture impossible" }))));
+    const feeds = feedReads.map((read) => read.items);
     // 1b. Les sources ajoutées à la veille (médias, chaînes Telegram), lues en parallèle ; mêmes règles de correspondance ensuite.
     const watchUrls = [...new Set((snapshot.scope.sources ?? []).flatMap((entry) => { const parsed = parseSource(entry); return parsed.ok ? [parsed.url] : []; }))].slice(0, MAX_SOURCES);
-    const fetchSource = options.deps?.fetchSource ?? realFetchSource;
-    const watchFeeds = await mapPool(watchUrls, WATCH_CONCURRENCY, (url) => (late() ? Promise.resolve([] as FeedItem[]) : fetchSource(url).catch(() => [] as FeedItem[])));
-    const stats: CollectStats = { queries: queries.length, failedQueries: feeds.filter((items) => items.length === 0).length, sources: watchUrls.length, failedSources: watchFeeds.filter((items) => items.length === 0).length, fetched: 0, skipped: {}, rejected: 0, rejectedTopic: 0, uncertain: 0, matched: 0, newItems: 0, newMatches: 0, located: 0, locationAvailable: false, hidden: 0, restored: 0, reevaluationAvailable: false, truncated: false, aiJudged: 0, aiAdded: 0, aiAside: 0, aiCostUsd: 0, aiStopped: null };
+    const watchReads = await mapPool(watchUrls, WATCH_CONCURRENCY, (url) => (late() ? Promise.resolve(timeUp) : readSource(url).catch((): FeedRead => ({ items: [], error: "lecture impossible" }))));
+    const watchFeeds = watchReads.map((read) => read.items);
+    const failureNotes: string[] = [];
+    queries.forEach((query, index) => {
+      const error = feedReads[index].error;
+      if (error && failureNotes.length < MAX_FAILURE_NOTES) failureNotes.push(`recherche « ${query.query.slice(0, 40)} » : ${error}`);
+    });
+    watchUrls.forEach((url, index) => {
+      const error = watchReads[index].error;
+      if (error && failureNotes.length < MAX_FAILURE_NOTES) failureNotes.push(`source ${sourceLabel(url)} : ${error}`);
+    });
+    const stats: CollectStats = { queries: queries.length, failedQueries: feedReads.filter((read) => read.error).length, emptyQueries: feedReads.filter((read) => !read.error && read.items.length === 0).length, failureNotes, sources: watchUrls.length, failedSources: watchReads.filter((read) => read.error).length, emptySources: watchReads.filter((read) => !read.error && read.items.length === 0).length, fetched: 0, skipped: {}, rejected: 0, rejectedTopic: 0, uncertain: 0, matched: 0, newItems: 0, newMatches: 0, located: 0, locationAvailable: false, hidden: 0, restored: 0, reevaluationAvailable: false, truncated: false, aiJudged: 0, aiAdded: 0, aiAside: 0, aiCostUsd: 0, aiStopped: null };
 
     // 2. Normalisation, dédoublonnage par adresse canonique, correspondance.
     type Ai = { ai_key: string; ai_keep: boolean; ai_important: boolean; ai_nature: string };
@@ -228,7 +280,7 @@ export async function collectForSupervision(
     }
     // 2a. Tri par IA des titres pas encore jugés pour ce périmètre. Une exclusion de l'utilisateur n'est jamais soumise ; avec des
     // mots-clés ou des entités choisis, l'IA ne fait que juger ce qui les cite.
-    const config = options.deps?.triage !== undefined ? options.deps.triage : options.deps?.fetchFeed ? null : triageConfig();
+    const config = options.deps?.triage !== undefined ? options.deps.triage : simulatedFeed ? null : triageConfig();
     if (config && !(await db.from("sv_matches").select("ai_key").limit(1)).error) {
       const key = triageKey(snapshot);
       const { data: judgedRows } = await db.from("sv_matches").select("sv_items(url_canonical)").eq("supervision_id", supervisionId).eq("ai_key", key).limit(5000);
@@ -291,7 +343,7 @@ export async function collectForSupervision(
     }
     const fresh = kept.filter((entry) => !known.has(entry.row.url_canonical));
     // Photos manquantes, lues sur la page de l'article quand le lien mène au média (jamais pour un flux simulé).
-    const fetchPage = options.deps?.fetchPage ?? (options.deps?.fetchFeed ? null : fetchPublicText);
+    const fetchPage = options.deps?.fetchPage ?? (simulatedFeed ? null : fetchPublicText);
     if (fetchPage) await addPagePhotos(fresh.map((entry) => entry.row), fetchPage);
     for (const part of chunks(fresh, CHUNK)) {
       const write = (rows: object[]) => db.from("sv_items").upsert(rows, { onConflict: "url_canonical", ignoreDuplicates: true });
@@ -372,14 +424,15 @@ export async function collectForSupervision(
 
     // 3c. Traduction en français des publications retenues (même condition que le tri : jamais sans IA configurée).
     // Jamais d'appel réel quand le flux est simulé.
-    if (config && (options.deps?.translateCall || !options.deps?.fetchFeed)) {
+    if (config && (options.deps?.translateCall || !simulatedFeed)) {
       const translation = await translatePublications({ ownerId, supervisionId, runId }, config, db, { call: options.deps?.translateCall, now, deadline: hardStop - 6_000 });
       stats.translated = translation.translated;
       stats.aiCostUsd = Number(((stats.aiCostUsd ?? 0) + translation.costUsd).toFixed(5));
     }
 
-    // 4. Journal : « partiel » dès qu'une requête n'a rien rendu, « échec » si plus rien n'a répondu.
-    const status = stats.failedQueries === 0 ? "ok" : stats.failedQueries === stats.queries ? "failed" : "partial";
+    // 4. Journal : « partiel » dès qu'une recherche ou une source est en PANNE (jamais présenté comme complet), « échec » si plus aucune
+    // recherche n'a répondu. Une recherche lue sans résultat n'est pas une panne : « terminé », aucune nouvelle publication.
+    const status = collectStatus(stats);
     await finish(status, stats, queries.map((query) => query.query), status === "failed" ? "Aucune recherche n'a répondu." : null);
     return { ok: true, runId, status, stats };
   } catch (error) {

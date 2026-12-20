@@ -150,6 +150,18 @@ export function parseFeedXml(xml: string): FeedItem[] | null {
  * throwing, so one broken feed never blocks the others.
  */
 export async function fetchFeed(url: string): Promise<FeedItem[]> {
+  return (await fetchFeedChecked(url)).items;
+}
+
+/** Résultat d'une lecture : `error` est non nul quand la source n'a pas pu être lue (réseau, HTTP, document illisible) ;
+ *  une liste vide avec `error` nul veut dire « flux lu, rien dedans ». */
+export interface FeedRead {
+  items: FeedItem[];
+  error: string | null;
+}
+
+/** Comme fetchFeed, mais distingue une panne (error renseigné) d'un flux lisible sans article. */
+export async function fetchFeedChecked(url: string): Promise<FeedRead> {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
 
@@ -160,18 +172,18 @@ export async function fetchFeed(url: string): Promise<FeedItem[]> {
     });
     if (!res.ok) {
       console.error(`RSS ${url}: HTTP ${res.status}`);
-      return [];
+      return { items: [], error: `HTTP ${res.status}` };
     }
 
     const items = parseFeedXml(await res.text());
     if (!items) {
       console.error(`RSS ${url}: document non RSS/Atom`);
-      return [];
+      return { items: [], error: "document illisible" };
     }
-    return items;
+    return { items, error: null };
   } catch (err) {
     console.error(`Failed to fetch RSS feed ${url}:`, err);
-    return [];
+    return { items: [], error: err instanceof Error && err.name === "AbortError" ? "délai dépassé" : "réseau injoignable" };
   } finally {
     clearTimeout(timeoutId);
   }

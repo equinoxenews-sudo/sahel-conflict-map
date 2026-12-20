@@ -18,7 +18,8 @@ test("une collecte partielle donne le dénominateur, et les sources ajoutées sa
   const text = collectMessage({ status: "partial", stats: { queries: 6, failedQueries: 2, failedSources: 1, newMatches: 1 } });
   assert.match(text, /partielle/);
   assert.match(text, /2 recherches sur 6/);
-  assert.match(text, /1 source ajoutée sans résultat/);
+  assert.match(text, /1 source ajoutée en panne/);
+  assert.match(text, /incomplet/);
 });
 
 test("l'activation ne prétend pas que le tableau est rempli quand il est vide", () => {
