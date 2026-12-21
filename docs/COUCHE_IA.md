@@ -46,3 +46,22 @@ Disjoncteur par fournisseur : `AI_BREAKER_FAILURES` échecs (5) en `AI_BREAKER_W
 
 Ces trois traitements passent par `generate*`/`openMessageStream` (flux et recherche web propres à Anthropic) : ils n'ont pas encore de repli.
 Le tri, les traductions et synthèses de la Supervision, la veille et la traduction OSINT passent par `run`.
+
+## Évaluer une route avant de la mettre en production (`npm run ai:eval`)
+
+Le jeu de référence (100 articles étiquetés) reste hors du dépôt ; on passe son chemin en argument. Format : liste JSON d'objets
+`{ n, titre, langue, extrait, texte, ref_gravite, ref_zone[], ref_doublon, ref_chine }`.
+
+```
+npm run ai:eval -- --task tri --route mistral:mistral-small-2603 --reference "C:\chemin\reference-eval.json"          # à blanc : coût estimé, aucun appel
+npm run ai:eval -- --task tri --route mistral:mistral-small-2603 --reference "C:\chemin\reference-eval.json" --go 0.5   # appels réels, plafond 0,5 $
+```
+
+- `--task tri` : JSON valide, gravité exacte et à un cran près, trop haut / trop bas, zone, Chine, coût, latence, puis le verdict sur le seuil de
+  mise en production (zones ≥ 90 %, gravité à un cran près ≥ 90 %, écart trop haut / trop bas ≤ 15 points, JSON valide ≥ 99 %).
+  `--variant complet` envoie le texte intégral au lieu du titre et de l'extrait.
+- `--task doublons` : précision et rappel des paires.
+- `--task review --route a --route b` : notes d'analyse pour une relecture humaine à l'aveugle (brèves et points de situation ne se jugent pas
+  automatiquement) : `revue_aveugle.html` à lire, notes à saisir dans `revue_aveugle.csv`, correspondance lettres/modèles à n'ouvrir qu'après.
+- Clés lues dans `.env.local` ou l'environnement ; un plafond de dépense arrête les appels, comme cinq échecs de suite.
+- Le calcul redonne exactement les chiffres du test OpenRouter du 21/12/2026 (Haiku 5.5, titre + extrait : 64 exactes, 94 à un cran près).
