@@ -96,11 +96,14 @@ test("generate : une surcharge (529) est retentée après une pause, avec avis �
   assert.deepEqual(retries, [[529, "overloaded"]]);
 });
 
-test("route : « anthropic:modèle » est compris, un autre fournisseur est refusé sans appel réseau", async (t) => {
+test("route : « anthropic:modèle » est compris ; la recherche web et le flux refusent un autre fournisseur sans appel réseau", async (t) => {
   const sent = fakeApi(t, [json(message("ok"))]);
   await generate({ ...base, model: "anthropic:claude-haiku-5-5" });
   assert.equal(sent[0].body.model, "claude-haiku-5-5");
-  await assert.rejects(generate({ ...base, model: "mistral:mistral-small-2603" }), /pas encore disponible/);
+  await assert.rejects(
+    generateWithTools({ task: "psit", dataClass: "public", apiKey: "cle", model: "mistral:mistral-small-2603", maxOutputTokens: 100, prompt: "x", turnTimeoutMs: 1000, maxContinuations: 1 }),
+    /seul Anthropic/,
+  );
   assert.equal(sent.length, 1);
 });
 

@@ -40,7 +40,13 @@ export interface GenerateRequest {
   system?: string;
   messages: ChatMessage[];
   maxOutputTokens: number;
+  /** Absent : réglage du fournisseur. Les modèles de raisonnement récents (OpenAI GPT-6) refusent parfois une température : n'en fixer que si nécessaire. */
+  temperature?: number;
   reasoning?: ReasoningLevel;
+  /** « json » demande au fournisseur le mode JSON ; la validation du contenu reste à l'appelant (le routeur s'en chargera en phase 3). */
+  output?: { kind: "text" } | { kind: "json" };
+  /** Adresse du point d'accès pour la route « openai-compatible » (par exemple `http://machine:8000/v1`) ; ignorée des autres. */
+  baseUrl?: string;
   /** Données d'un client : seuls les fournisseurs autorisés pour lui pourront les recevoir (appliqué à partir de la phase 3). */
   dataClass: "public" | "client_confidential";
   timeoutMs?: number;
@@ -61,8 +67,10 @@ export interface GenerateResult {
   route: ModelRef;
   latencyMs: number;
   providerRequestId: string | null;
-  /** "length" : la limite de jetons de sortie a été atteinte (réponse probablement coupée). */
+  /** "length" : la limite de jetons de sortie a été atteinte (réponse probablement coupée). "error" : refus du modèle ou filtre de contenu. */
   finishReason: "stop" | "length" | "error";
+  /** Texte de refus du modèle, s'il a refusé de répondre (OpenAI). */
+  refusal?: string;
 }
 
 /** Recherche web demandée au fournisseur (outil côté serveur, Anthropic seulement pour l'instant). */

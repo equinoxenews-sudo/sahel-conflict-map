@@ -46,12 +46,13 @@ interface BodyOptions {
   sanitize?: boolean;
 }
 
-function buildBody(req: Pick<GenerateRequest, "model" | "maxOutputTokens" | "reasoning" | "system" | "messages">, options: BodyOptions = {}) {
+function buildBody(req: Pick<GenerateRequest, "model" | "maxOutputTokens" | "reasoning" | "temperature" | "system" | "messages">, options: BodyOptions = {}) {
   const clean = options.sanitize ? wellFormed : (text: string) => text;
   return {
     model: req.model,
     max_tokens: req.maxOutputTokens,
     ...thinkingParam(req.reasoning),
+    ...(req.temperature !== undefined ? { temperature: req.temperature } : {}),
     ...(req.system ? { system: clean(req.system) } : {}),
     messages: req.messages.map((message) => ({ role: message.role, content: clean(message.content) })),
     ...(options.stream ? { stream: true } : {}),

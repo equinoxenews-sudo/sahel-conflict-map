@@ -60,6 +60,14 @@ const MODEL_PRICES: { match: RegExp; input: number; output: number }[] = [
   { match: /haiku-5/i, input: 0.1, output: 0.5 },
   { match: /haiku-4/i, input: 1, output: 5 },
   { match: /fable|mythos/i, input: 10, output: 50 },
+  // Autres fournisseurs (documentation officielle, relevé du 21/12/2026, tarif standard, contexte court) :
+  // https://developers.openai.com/api/docs/pricing et https://docs.mistral.ai/inference/pricing
+  { match: /gpt-6(\.0)?-luna/i, input: 0.1, output: 0.5 },
+  { match: /gpt-6\.1-terra/i, input: 1, output: 5 },
+  { match: /gpt-6\.2-sol/i, input: 2, output: 10 },
+  { match: /gpt-6\.3-astra/i, input: 8, output: 40 },
+  { match: /mistral-small|mistral-medium-3-5/i, input: 0.15, output: 0.6 },
+  { match: /mistral-large-4/i, input: 0.7, output: 2.1 },
 ];
 
 /** Tarif d'un modèle ; les variables AI_PRICE_* restent prioritaires si elles sont définies. */

@@ -1,4 +1,4 @@
-// Choix de la route d'un appel. Phase 1 : une seule route possible (Anthropic) ; la syntaxe `fournisseur:modèle` est déjà
+// Choix de la route d'un appel. Phase 2 : la route est lue dans le nom du modèle ; la syntaxe `fournisseur:modèle` est déjà
 // comprise pour que la configuration (variables comme BRIEFS_MODEL, table de routes en phase 3) n'ait pas à changer de forme.
 import type { ModelRef, Provider } from "./types";
 
@@ -15,10 +15,10 @@ export function parseModelSpec(spec: string): ModelRef {
   return { provider: "anthropic", model: trimmed };
 }
 
-/** Phase 1 : seul l'adaptateur Anthropic existe ; une autre route est refusée clairement plutôt que d'appeler le mauvais service. */
+/** La recherche web et le flux ne sont écrits que pour Anthropic ; une autre route est refusée clairement plutôt que d'appeler le mauvais service. */
 export function requireAnthropic(ref: ModelRef): string {
   if (ref.provider !== "anthropic") {
-    throw new Error(`Fournisseur « ${ref.provider} » pas encore disponible (phase 2) : route ${ref.provider}:${ref.model}`);
+    throw new Error(`Recherche web et flux : seul Anthropic est pris en charge (route demandée ${ref.provider}:${ref.model}).`);
   }
   return ref.model;
 }
