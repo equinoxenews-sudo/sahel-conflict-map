@@ -21,9 +21,33 @@ import {
   type BudgetMode,
   type ModePolicy,
 } from "./aiBudget";
+import type { GenerateResult } from "./ai/types";
 import { getSupabaseAdmin } from "./supabaseAdmin";
 
-interface RecordInput {
+/** Champs de la couche IA (supabase/add-ai-routes.sql) : fournisseur, profil, routes essayées avant, fin de génération, jetons de cache. */
+export interface RouteFields {
+  provider?: string;
+  profile?: string;
+  fallbackFrom?: { provider: string; model: string }[];
+  finishReason?: string;
+  cacheReadTokens?: number;
+  cacheWriteTokens?: number;
+}
+
+/** Les champs de routage d'un résultat de la couche IA, prêts pour recordUsage (avec le modèle qui a réellement répondu). */
+export function routeFieldsOf(result: Pick<GenerateResult, "route" | "profile" | "fallbackFrom" | "finishReason" | "usage">): RouteFields & { model: string } {
+  return {
+    model: result.route.model,
+    provider: result.route.provider,
+    profile: result.profile,
+    fallbackFrom: result.fallbackFrom,
+    finishReason: result.finishReason,
+    cacheReadTokens: result.usage.cacheReadTokens,
+    cacheWriteTokens: result.usage.cacheWriteTokens,
+  };
+}
+
+interface RecordInput extends RouteFields {
   job: AiJob;
   zoneSlug?: string | null;
   model?: string | null;
@@ -32,11 +56,26 @@ interface RecordInput {
   note?: string;
 }
 
+/** Colonnes ajoutées par supabase/add-ai-routes.sql : absentes tant que Nicolas n'a pas exécuté le script, l'enregistrement se fait alors sans elles. */
+export function usageExtraColumns(input: RouteFields): Record<string, unknown> {
+  const extra: Record<string, unknown> = {};
+  if (input.provider) extra.provider = input.provider;
+  if (input.profile) extra.profile = input.profile;
+  if (input.fallbackFrom?.length) extra.fallback_from = input.fallbackFrom;
+  if (input.finishReason) extra.finish_reason = input.finishReason;
+  if (input.cacheReadTokens) extra.cache_read_tokens = input.cacheReadTokens;
+  if (input.cacheWriteTokens) extra.cache_write_tokens = input.cacheWriteTokens;
+  return extra;
+}
+
+const MISSING_COLUMN = /could not find the .* column|column .* does not exist|schema cache/i;
+export const isMissingColumnError = (message: string): boolean => MISSING_COLUMN.test(message);
+
 /** Enregistre un appel. Ne lève jamais : un défaut de journal ne doit pas bloquer une synthèse. */
 export async function recordUsage(input: RecordInput): Promise<void> {
   try {
     const cost = estimateCostUsd(input.usage, pricingFromEnv(process.env, input.model));
-    const { error } = await getSupabaseAdmin().from("ai_usage").insert({
+    const row = {
       job: input.job,
       zone_slug: input.zoneSlug ?? null,
       model: input.model ?? null,
@@ -46,7 +85,13 @@ export async function recordUsage(input: RecordInput): Promise<void> {
       cost_usd: Number(cost.toFixed(5)),
       ok: input.ok ?? true,
       note: input.note?.slice(0, 300) ?? null,
-    });
+    };
+    const extra = usageExtraColumns(input);
+    let { error } = await getSupabaseAdmin().from("ai_usage").insert({ ...row, ...extra });
+    // Colonnes pas encore créées en base : on enregistre l'appel sans elles plutôt que de perdre la dépense.
+    if (error && Object.keys(extra).length > 0 && isMissingColumnError(error.message)) {
+      ({ error } = await getSupabaseAdmin().from("ai_usage").insert(row));
+    }
     if (error) console.warn(`Journal des appels IA indisponible : ${error.message}`);
   } catch (err) {
     console.warn("Journal des appels IA indisponible :", err instanceof Error ? err.message : err);

@@ -5,7 +5,7 @@
 import { estimateCostUsd, pricingFromEnv } from "../../aiBudget";
 import { retryDelayMs, type ApiErrorKind } from "../../anthropicErrors";
 import { wellFormed } from "../../wellFormed";
-import type { GenerateRequest, GenerateResult, GenerateUsage, ModelRef, Provider, ReasoningLevel } from "../types";
+import { ProviderCallError, type GenerateRequest, type GenerateResult, type GenerateUsage, type ModelRef, type Provider, type ReasoningLevel } from "../types";
 
 export interface ChatProfile {
   provider: Provider;
@@ -161,7 +161,12 @@ export async function chatCompletionsGenerate(profile: ChatProfile, req: Generat
     const pause = retryDelayMs(kind, retry, info.retryAfterMs);
     if (pause === null) {
       const label = info.code ?? info.type;
-      throw new Error(`API ${profile.label} : ${info.status}${label ? ` (${label})` : ""}${kind === "spend_limit" ? " — plafond de dépenses ou crédit épuisé" : ""}`);
+      throw new ProviderCallError(
+        `API ${profile.label} : ${info.status}${label ? ` (${label})` : ""}${kind === "spend_limit" ? " — plafond de dépenses ou crédit épuisé" : ""}`,
+        profile.provider,
+        info.status,
+        kind,
+      );
     }
     req.onRetry?.(info.status, kind, pause);
     await sleep(pause);

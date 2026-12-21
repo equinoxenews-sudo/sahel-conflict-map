@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { pricingFromEnv } from "../lib/aiBudget";
-import { generate, type GenerateRequest } from "../lib/ai";
+import { generate, ProviderCallError, type GenerateRequest } from "../lib/ai";
 import { lowestOpenAiEffort } from "../lib/ai/adapters/openai";
 import { mistralReasoning } from "../lib/ai/adapters/mistral";
 import { contentText } from "../lib/ai/adapters/chatCompletions";
@@ -96,7 +96,12 @@ test("erreurs : requête invalide et quota épuisé ne sont jamais retentés ; l
     failure(400, { code: "unsupported_value", type: "invalid_request_error", message: "reasoning_effort none non pris en charge" }),
     failure(429, { code: "insufficient_quota", type: "insufficient_quota", message: "You exceeded your current quota" }),
   ]);
-  await assert.rejects(generate(base), /^Error: API OpenAI : 400 \(unsupported_value\)$/);
+  await assert.rejects(generate(base), (error: unknown) => {
+    assert.ok(error instanceof ProviderCallError);
+    assert.equal(error.message, "API OpenAI : 400 (unsupported_value)");
+    assert.deepEqual([error.provider, error.status, error.kind], ["openai", 400, "other"]);
+    return true;
+  });
   await assert.rejects(generate(base), /API OpenAI : 429 \(insufficient_quota\) — plafond de dépenses ou crédit épuisé/);
   assert.equal(sent.length, 2);
 });

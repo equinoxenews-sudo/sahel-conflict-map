@@ -3,7 +3,8 @@
 // fournisseur) le tri s'arrête et la collecte continue avec les règles seules.
 
 import { createHash } from "node:crypto";
-import { generate, type TextGenerator } from "../../ai";
+import { run, type TextGenerator } from "../../ai";
+import { accountAiProfile } from "../core/aiProfile";
 import { countryName } from "../collect/terms";
 import { COUNTRY_CODES } from "../../countryCodes";
 import { objectivesOf, type ScopeSnapshot } from "../core/majorChange";
@@ -95,7 +96,8 @@ export async function triageTitles(
   db: Db,
   deps: TriageDeps = {},
 ): Promise<TriageOutcome> {
-  const call = deps.call ?? generate;
+  const call = deps.call ?? run;
+  const profile = await accountAiProfile(db, context.ownerId);
   const now = deps.now ?? new Date();
   const verdicts = new Map<string, TriageVerdict>();
   let costUsd = 0;
@@ -133,7 +135,7 @@ export async function triageTitles(
         let usage = { inputTokens: 0, outputTokens: 0 };
         let ok = false;
         try {
-          const response = await call({ task: "supervision", dataClass: "client_confidential", apiKey: config.apiKey, model: TRIAGE_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, reasoning: "off", timeoutMs: 30_000, messages: [{ role: "user", content: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, feedback: context.feedback, titles: batch.map((item) => item.title) }) }] });
+          const response = await call({ task: "tri", dataClass: "client_confidential", profile, apiKey: config.apiKey, model: TRIAGE_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, reasoning: "off", timeoutMs: 30_000, messages: [{ role: "user", content: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, feedback: context.feedback, titles: batch.map((item) => item.title) }) }] });
           usage = response.usage;
           ok = true;
           for (const verdict of parseTriage(response.text, batch.length)) verdicts.set(batch[verdict.index].id, verdict);

@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { estimateCostUsd, pricingFromEnv, type AiUsage } from "../lib/aiBudget";
-import { generate } from "../lib/ai";
+import { run } from "../lib/ai";
 import type { OsintNode, OsintTranslations } from "../lib/osintFramework";
 import { buildTranslationPrompt, chunk, collectToTranslate, numberBatch, parseTranslationBatch } from "../lib/osintTranslate";
 import { MODEL } from "../lib/synthesizeBriefs";
@@ -23,7 +23,7 @@ const limitArg = process.argv.find((arg) => arg.startsWith("--limit="));
 const LIMIT = limitArg ? Math.max(1, Number(limitArg.slice("--limit=".length)) || 0) : Infinity;
 
 function callModel(apiKey: string, prompt: string) {
-  return generate({
+  return run({
     task: "traduction-osint",
     dataClass: "public",
     apiKey,

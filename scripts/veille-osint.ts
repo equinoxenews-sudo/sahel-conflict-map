@@ -19,8 +19,8 @@ if (process.env.NEXT_PUBLIC_SUPABASE_URL) {
 }
 
 import { fetchArticleContent } from "../lib/articleSummary";
-import { generate } from "../lib/ai";
-import { checkBudget, recordUsage } from "../lib/aiUsage";
+import { run } from "../lib/ai";
+import { checkBudget, recordUsage, routeFieldsOf } from "../lib/aiUsage";
 import { fetchFeed } from "../lib/rss";
 import { getSupabaseAdmin } from "../lib/supabaseAdmin";
 import { MODEL } from "../lib/synthesizeBriefs";
@@ -94,7 +94,7 @@ async function main() {
 
   let result;
   try {
-    result = await generate({
+    result = await run({
       task: "veille-osint",
       dataClass: "public",
       apiKey,
@@ -113,10 +113,10 @@ async function main() {
     picks = parsePicks(result.text, candidates, MAX_PICKS);
   } catch (err) {
     // Le coût est dû dès que le modèle a répondu, même si la réponse est inexploitable.
-    await recordUsage({ job: "veille-osint", model: MODEL, usage: result.usage, ok: false, note: "réponse inexploitable" });
+    await recordUsage({ job: "veille-osint", ...routeFieldsOf(result), usage: result.usage, ok: false, note: "réponse inexploitable" });
     throw err;
   }
-  await recordUsage({ job: "veille-osint", model: MODEL, usage: result.usage, note: `${candidates.length} candidats, ${picks.length} retenus` });
+  await recordUsage({ job: "veille-osint", ...routeFieldsOf(result), usage: result.usage, note: `${candidates.length} candidats, ${picks.length} retenus` });
 
   if (picks.length === 0) {
     notice("Veille OSINT", "Le modèle n'a retenu aucun article cette semaine.");

@@ -6,6 +6,7 @@ import { addUsage, EMPTY_USAGE, estimateCostUsd, pricingFromEnv, usageFromRespon
 import { classifyApiError, parseRetryAfter, retryDelayMs, type ApiErrorInfo } from "../../anthropicErrors";
 import { wellFormed } from "../../wellFormed";
 import {
+  ProviderCallError,
   ProviderRequestError,
   type GenerateRequest,
   type GenerateResult,
@@ -141,7 +142,12 @@ export async function anthropicGenerate(req: GenerateRequest): Promise<GenerateR
     const kind = classifyApiError(info.status, info.type, info.message);
     const pause = retryDelayMs(kind, retry, info.retryAfterMs);
     if (pause === null) {
-      throw new Error(`API Anthropic : ${info.status}${info.type ? ` (${info.type})` : ""}${kind === "spend_limit" ? " — plafond de dépenses ou crédit épuisé" : ""}`);
+      throw new ProviderCallError(
+        `API Anthropic : ${info.status}${info.type ? ` (${info.type})` : ""}${kind === "spend_limit" ? " — plafond de dépenses ou crédit épuisé" : ""}`,
+        "anthropic",
+        info.status,
+        kind,
+      );
     }
     req.onRetry?.(info.status, kind, pause);
     await sleep(pause);

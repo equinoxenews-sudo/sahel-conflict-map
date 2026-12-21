@@ -2,7 +2,8 @@
 // exclusions, un critère d'alerte et des médias à suivre. Principe : l'IA PROPOSE, le serveur VÉRIFIE (un média ou une chaîne qui
 // n'existe pas est retiré), l'utilisateur DÉCIDE (tout est modifiable avant la création). Un appel court, au modèle économique.
 
-import { generate, type TextGenerator } from "../../ai";
+import { run, type TextGenerator } from "../../ai";
+import { accountAiProfile } from "../core/aiProfile";
 import { monthStartUtc } from "../core/budget";
 import { callRpc, type Db } from "../core/store";
 import { MAX_SOURCES, sourceLabel } from "../collect/sourceInput";
@@ -118,7 +119,8 @@ export async function suggestForBrief(
   db: Db,
   deps: { call?: TextGenerator; check?: (input: string) => Promise<SourceCheck>; now?: Date } = {},
 ): Promise<SuggestOutcome> {
-  const call = deps.call ?? generate;
+  const call = deps.call ?? run;
+  const profile = await accountAiProfile(db, context.ownerId);
   const now = deps.now ?? new Date();
   const operationId = `suggest:${context.ownerId}:${now.getTime()}`;
   const reservation = await callRpc(db, "sv_reserve_ai_budget", {
@@ -133,7 +135,7 @@ export async function suggestForBrief(
   let text = "";
   let failed = false;
   try {
-    const response = await call({ task: "supervision", dataClass: "client_confidential", apiKey: config.apiKey, model: SUGGEST_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, messages: [{ role: "user", content: suggestPrompt(request) }], timeoutMs: 30_000, reasoning: "off" });
+    const response = await call({ task: "supervision", dataClass: "client_confidential", profile, apiKey: config.apiKey, model: SUGGEST_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, messages: [{ role: "user", content: suggestPrompt(request) }], timeoutMs: 30_000, reasoning: "off" });
     usage = response.usage;
     text = response.text;
     ok = true;

@@ -1,7 +1,8 @@
 // Supervision V1 : rédaction et conservation d'une synthèse. Mêmes garde-fous que le tri : éteinte sans clé dédiée, budget réservé
 // avant l'appel et réglé après, et rien n'est dépensé si la table de conservation n'existe pas.
 
-import { generate, type TextGenerator } from "../../ai";
+import { run, type TextGenerator } from "../../ai";
+import { accountAiProfile } from "../core/aiProfile";
 import { monthStartUtc } from "../core/budget";
 import { objectivesOf, type ScopeSnapshot } from "../core/majorChange";
 import { objectiveLabels } from "../core/scope";
@@ -45,7 +46,8 @@ export async function generateSynthesis(
   db: Db,
   deps: { call?: TextGenerator; now?: Date } = {},
 ): Promise<SynthesisOutcome> {
-  const call = deps.call ?? generate;
+  const call = deps.call ?? run;
+  const profile = await accountAiProfile(db, context.ownerId);
   const now = deps.now ?? new Date();
   const previous = await latestSynthesis(db, context.supervisionId);
   if (!previous.installed) return { ok: false, code: "not_installed" };
@@ -75,7 +77,7 @@ export async function generateSynthesis(
   let content: Synthesis | null = null;
   let failed = false;
   try {
-    const response = await call({ task: "supervision", dataClass: "client_confidential", apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, messages: [{ role: "user", content: prompt }], timeoutMs: 55_000, reasoning: "off" });
+    const response = await call({ task: "supervision", dataClass: "client_confidential", profile, apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, messages: [{ role: "user", content: prompt }], timeoutMs: 55_000, reasoning: "off" });
     usage = response.usage;
     ok = true;
     content = parseSynthesis(response.text, sources);
