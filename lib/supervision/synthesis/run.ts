@@ -1,7 +1,7 @@
 // Supervision V1 : rédaction et conservation d'une synthèse. Mêmes garde-fous que le tri : éteinte sans clé dédiée, budget réservé
 // avant l'appel et réglé après, et rien n'est dépensé si la table de conservation n'existe pas.
 
-import { callAnthropic } from "../../anthropicCall";
+import { generate, type TextGenerator } from "../../ai";
 import { monthStartUtc } from "../core/budget";
 import { objectivesOf, type ScopeSnapshot } from "../core/majorChange";
 import { objectiveLabels } from "../core/scope";
@@ -43,9 +43,9 @@ export async function generateSynthesis(
   snapshot: ScopeSnapshot,
   config: TriageConfig,
   db: Db,
-  deps: { call?: typeof callAnthropic; now?: Date } = {},
+  deps: { call?: TextGenerator; now?: Date } = {},
 ): Promise<SynthesisOutcome> {
-  const call = deps.call ?? callAnthropic;
+  const call = deps.call ?? generate;
   const now = deps.now ?? new Date();
   const previous = await latestSynthesis(db, context.supervisionId);
   if (!previous.installed) return { ok: false, code: "not_installed" };
@@ -75,7 +75,7 @@ export async function generateSynthesis(
   let content: Synthesis | null = null;
   let failed = false;
   try {
-    const response = await call({ apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxTokens: MAX_OUTPUT_TOKENS, prompt, timeoutMs: 55_000, noThinking: true });
+    const response = await call({ task: "supervision", dataClass: "client_confidential", apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, messages: [{ role: "user", content: prompt }], timeoutMs: 55_000, reasoning: "off" });
     usage = response.usage;
     ok = true;
     content = parseSynthesis(response.text, sources);

@@ -115,7 +115,8 @@ async function draftZone(zoneSlug: string, apiKey: string): Promise<"créé" | "
         SYNTHESIS_ALLOWED_DOMAINS,
         0,
         PSIT_MODEL,
-        PSIT_MAX_TOKENS
+        PSIT_MAX_TOKENS,
+        "psit"
       );
       try {
         content = parseSituationReport(result.text, briefs, zoneSlug);

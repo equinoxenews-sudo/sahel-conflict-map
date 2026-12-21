@@ -2,7 +2,7 @@
 // Usage : npx tsx scripts/synthese-essai.ts "<nom de la supervision>"
 import { createClient } from "@supabase/supabase-js";
 import dotenv from "dotenv";
-import { callAnthropic } from "../lib/anthropicCall";
+import { generate } from "../lib/ai";
 import { objectivesOf, type ScopeSnapshot } from "../lib/supervision/core/majorChange";
 import { objectiveLabels } from "../lib/supervision/core/scope";
 import { getScopeSnapshot, getSupervision } from "../lib/supervision/core/store";
@@ -29,7 +29,7 @@ async function main() {
   const sources = selectSources(board.events, now);
   const prompt = synthesisPrompt({ countries: board.countries.map((c) => c.name).join(", "), objectives: objectiveLabels(objectivesOf(snapshot.scope)), alertBrief: snapshot.scope.alertBrief, today: now.toISOString().slice(0, 10), sources });
   const start = Date.now();
-  const response = await callAnthropic({ apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxTokens: 6000, prompt, timeoutMs: 90_000, noThinking: true });
+  const response = await generate({ task: "essai", dataClass: "public", apiKey: config.apiKey, model: SYNTHESIS_MODEL, maxOutputTokens: 6000, messages: [{ role: "user", content: prompt }], timeoutMs: 90_000, reasoning: "off" });
   const cost = (response.usage.inputTokens * 0.1 + response.usage.outputTokens * 0.5) / 1_000_000;
   console.log(`${sources.length} sources · ${((Date.now() - start) / 1000).toFixed(1)} s · ${response.usage.inputTokens} jetons lus, ${response.usage.outputTokens} écrits · ${cost.toFixed(4)} $`);
   const synthesis = parseSynthesis(response.text, sources);

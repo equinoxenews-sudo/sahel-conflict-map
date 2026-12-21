@@ -1,11 +1,11 @@
 import { createHash } from "node:crypto";
-import { addUsage, EMPTY_USAGE, usageFromResponse, type AiUsage } from "./aiBudget";
+import type { AiUsage } from "./aiBudget";
+import { generateWithTools, ProviderRequestError, type ProviderBlock } from "./ai";
 import { stripMarkup } from "./citationTags";
 import { SYNTHESIS_ALLOWED_DOMAINS } from "./synthesisSources";
 import { resolveTheme, themeLabel } from "./themes";
 import { FRENCH_STYLE_RULES } from "./frenchStyle";
 
-const ANTHROPIC_API_URL = "https://api.anthropic.com/v1/messages";
 // Changeable sans redéploiement via la variable SYNTHESIS_MODEL.
 // GitHub Actions passe une variable absente comme chaîne vide : `||` (et non
 // `??`) pour retomber sur le modèle par défaut dans ce cas aussi.
@@ -63,11 +63,8 @@ export function fingerprintOf(briefs: Pick<InputBrief, "id" | "updated_at">[]): 
 
 export class SynthesisParseError extends Error {}
 
-export class AnthropicRequestError extends Error {
-  constructor(readonly status: number, readonly body: string) {
-    super(`Anthropic API error: ${status} ${body.slice(0, 300)}`);
-  }
-}
+/** Refus de l'API lors d'un appel avec outils (statut et corps conservés). Défini dans la couche IA, nom conservé pour les appelants. */
+export const AnthropicRequestError = ProviderRequestError;
 
 export function buildSynthesisPrompt(
   zoneName: string,
@@ -151,12 +148,7 @@ export function parseSynthesis(text: string): ZoneSynthesisContent {
   return { headline: stripMarkup(headline), sections: checked };
 }
 
-type Block = {
-  type: string;
-  text?: string;
-  citations?: { url?: string; title?: string }[];
-  content?: unknown;
-};
+type Block = ProviderBlock;
 
 function toSource(url: string, title: string | undefined): SynthesisSource | null {
   try {
@@ -208,44 +200,21 @@ export async function callSynthesisModel(
   /** Modèle de l'appel ; les points de situation ont le leur (PSIT_MODEL). */
   model: string = SYNTHESIS_MODEL,
   /** Limite de jetons de la réponse ; les points de situation (Opus, plus verbeux) en demandent davantage. */
-  maxTokens: number = MAX_TOKENS
+  maxTokens: number = MAX_TOKENS,
+  /** Tâche, pour la journalisation de la couche IA : les points de situation passent "psit". */
+  task: "synthese-zone" | "psit" = "synthese-zone"
 ): Promise<{ text: string; sources: SynthesisSource[]; usedWebSearch: boolean; usage: AiUsage; stopReason: string | null }> {
-  const tools = useWebSearch
-    ? [{ type: "web_search_20250305", name: "web_search", max_uses: maxSearches, allowed_domains: [...allowedDomains] }]
-    : undefined;
-
-  const blocks: Block[] = [];
-  let assistantContent: Block[] = [];
-  let usage: AiUsage = { ...EMPTY_USAGE };
-  let stopReason: string | null = null;
-
-  for (let turn = 0; turn <= MAX_CONTINUATIONS; turn++) {
-    const messages: { role: string; content: unknown }[] = [{ role: "user", content: prompt }];
-    // Une recherche longue peut être mise en pause (pause_turn) : on renvoie
-    // le contenu déjà produit pour la reprendre là où elle s'était arrêtée.
-    if (assistantContent.length > 0) messages.push({ role: "assistant", content: assistantContent });
-
-    const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
-    try {
-      const res = await fetch(ANTHROPIC_API_URL, {
-        method: "POST",
-        headers: { "x-api-key": apiKey, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-        body: JSON.stringify({ model, max_tokens: maxTokens, tools, messages }),
-        signal: controller.signal,
-      });
-      if (!res.ok) throw new AnthropicRequestError(res.status, await res.text());
-      const data = (await res.json()) as { content?: Block[]; stop_reason?: string };
-      usage = addUsage(usage, usageFromResponse(data));
-      stopReason = data.stop_reason ?? null;
-      const content = data.content ?? [];
-      blocks.push(...content);
-      assistantContent = [...assistantContent, ...content];
-      if (data.stop_reason !== "pause_turn") break;
-    } finally {
-      clearTimeout(timeoutId);
-    }
-  }
-
-  return { ...extractFromBlocks(blocks), usage, stopReason };
+  const result = await generateWithTools({
+    task,
+    model,
+    apiKey,
+    prompt,
+    maxOutputTokens: maxTokens,
+    dataClass: "public",
+    webSearch: useWebSearch ? { maxUses: maxSearches, allowedDomains } : undefined,
+    turnTimeoutMs: REQUEST_TIMEOUT_MS,
+    maxContinuations: MAX_CONTINUATIONS,
+  });
+  const usage: AiUsage = { inputTokens: result.usage.inputTokens, outputTokens: result.usage.outputTokens, webSearches: result.usage.webSearches };
+  return { ...extractFromBlocks(result.blocks), usage, stopReason: result.rawStopReason };
 }

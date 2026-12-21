@@ -5,7 +5,7 @@
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { config } from "dotenv";
-import { callAnthropic } from "../lib/anthropicCall";
+import { generate } from "../lib/ai";
 import { TRIAGE_BATCH, TRIAGE_MODEL, parseTriage, triagePrompt, type TriageVerdict } from "../lib/supervision/triage/triage";
 
 config({ path: ".env.local", quiet: true });
@@ -46,7 +46,7 @@ async function main() {
       console.log("Plafond atteint : arrêt.");
       break;
     }
-    const { text, usage } = await callAnthropic({ apiKey, model: TRIAGE_MODEL, maxTokens: 3000, noThinking: true, prompt: triagePrompt({ ...SCENARIOS[batch.pays], titles: batch.rows.map((row) => row.titre) }) });
+    const { text, usage } = await generate({ task: "essai", dataClass: "public", apiKey, model: TRIAGE_MODEL, maxOutputTokens: 3000, reasoning: "off", messages: [{ role: "user", content: triagePrompt({ ...SCENARIOS[batch.pays], titles: batch.rows.map((row) => row.titre) }) }] });
     spent += (usage.inputTokens * PRICE.input + usage.outputTokens * PRICE.output) / 1_000_000;
     const verdicts = parseTriage(text, batch.rows.length);
     batch.rows.forEach((row, i) => results.push({ ...row, verdict: verdicts.find((v) => v.index === i) ?? null }));

@@ -7,24 +7,19 @@ import { meetsImportance, type AiUsage } from "./aiBudget";
 import { wellFormed } from "./wellFormed";
 import { findEnglishWord } from "./englishLeak";
 import { findFranglais, FRENCH_STYLE_RULES } from "./frenchStyle";
-import {
-  AnthropicApiError, classifyApiError, describeApiError, parseRetryAfter, retryDelayMs,
-  type ApiErrorInfo, type ApiErrorKind,
-} from "./anthropicErrors";
+import { AnthropicApiError, classifyApiError, describeApiError, retryDelayMs, type ApiErrorKind } from "./anthropicErrors";
+import { openMessageStream, readApiError, usesThinkingByDefault } from "./ai";
 import { partialUsage, readMessageStream, StreamBrokenError, StreamCutError } from "./anthropicStream";
 import { isValidVeracity, type Veracity } from "./veracity";
 import { CONFIDENCE_LEVELS, normalizeConfidence, type Confidence } from "./confidence";
 
-const ANTHROPIC_API_URL = "https://api.anthropic.com/v1/messages";
 // Modifiable sans redéploiement (variable BRIEFS_MODEL) ; ajuster alors les tarifs
 // d'estimation (AI_PRICE_*, lib/aiBudget.ts).
 // Haiku 5.5 depuis le 21/12/2026 : testé sur 5 zones (12 articles chacune), environ dix fois moins cher que Haiku 4.5 pour des brèves de qualité équivalente.
 export const MODEL = process.env.BRIEFS_MODEL?.trim() || "claude-haiku-5-5";
 
-/** Modèles de la famille 5 : la réflexion est active par défaut, il faut la désactiver pour un simple travail de rédaction. */
-export function usesThinkingByDefault(model: string): boolean {
-  return /(haiku|sonnet|opus)-5/i.test(model);
-}
+// Réexporté : la règle (réflexion active par défaut sur la famille 5) vit dans l'adaptateur (lib/ai/adapters/anthropic.ts).
+export { usesThinkingByDefault };
 // Articles plus longs (150 à 400 mots, 18/10/2026) : de la marge pour un lot de 8 sources.
 const MAX_TOKENS = 9000;
 /** Motif d'un groupe écarté par la règle Telegram : un choix éditorial, pas une réponse mal formée. */
@@ -377,25 +372,6 @@ export interface CallFailure {
 }
 
 /** Corps d'une erreur de l'API : `{ "error": { "type", "message" } }`. */
-async function readApiError(res: Response): Promise<ApiErrorInfo> {
-  let type: string | null = null;
-  let message: string | null = null;
-  try {
-    const body = (await res.json()) as { error?: { type?: unknown; message?: unknown } };
-    if (typeof body?.error?.type === "string") type = body.error.type;
-    if (typeof body?.error?.message === "string") message = body.error.message;
-  } catch {
-    // Corps absent ou illisible : le statut suffit.
-  }
-  return {
-    status: res.status,
-    type,
-    message,
-    retryAfterMs: parseRetryAfter(res.headers.get("retry-after")),
-    requestId: res.headers.get("request-id"),
-  };
-}
-
 /** Consigne ajoutée quand le budget du mois est tendu : moins de synthèses, les plus importantes d'abord (moins de jetons en sortie). */
 function importanceRule(minImportance: "medium" | "high" | null): string {
   if (!minImportance) return "";
@@ -461,24 +437,18 @@ export async function synthesizeBriefs(
     const callStarted = Date.now();
 
     try {
-      const res = await fetch(ANTHROPIC_API_URL, {
-        method: "POST",
-        headers: {
-          "x-api-key": apiKey,
-          "anthropic-version": "2023-06-01",
-          "content-type": "application/json",
-        },
-        body: JSON.stringify({
+      const res = await openMessageStream(
+        {
           model: MODEL,
-          max_tokens: MAX_TOKENS,
+          apiKey,
+          maxOutputTokens: MAX_TOKENS,
           // Haiku 5.5 « réfléchit » par défaut et cette réflexion mange la limite de sortie : le JSON arrivait coupé (mesuré le 21/12/2026,
           // 9 000 jetons de sortie, fin « max_tokens »). La rédaction n'a pas besoin de réflexion préalable.
-          ...(usesThinkingByDefault(MODEL) ? { thinking: { type: "disabled" } } : {}),
+          reasoning: usesThinkingByDefault(MODEL) ? "off" : undefined,
           messages: [{ role: "user", content: prompt }],
-          stream: true,
-        }),
-        signal: controller.signal,
-      });
+        },
+        controller.signal,
+      );
 
       if (!res.ok) {
         // Refus de l'API : rien n'est facturé. Une surcharge ou une limite de débit passagère se retente après

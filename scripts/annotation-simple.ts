@@ -3,7 +3,7 @@
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { config } from "dotenv";
-import { callAnthropic } from "../lib/anthropicCall";
+import { generate } from "../lib/ai";
 
 config({ path: ".env.local", quiet: true });
 const COUNT = 50;
@@ -25,7 +25,7 @@ async function main() {
       ...batch.map((item, i) => `${i + 1}. ${item.title.replace(/[<>]/g, " ")}`),
       "</titres>",
     ].join("\n");
-    const { text } = await callAnthropic({ apiKey, model: "claude-haiku-5-5", maxTokens: 3000, noThinking: true, prompt });
+    const { text } = await generate({ task: "essai", dataClass: "public", apiKey, model: "claude-haiku-5-5", maxOutputTokens: 3000, reasoning: "off", messages: [{ role: "user", content: prompt }] });
     const list = JSON.parse(text.slice(text.indexOf("["), text.lastIndexOf("]") + 1)) as string[];
     if (list.length !== batch.length) throw new Error("Traduction incomplète.");
     french.push(...list.map((value) => String(value).replace(/^\d+\.\s*/, "")));

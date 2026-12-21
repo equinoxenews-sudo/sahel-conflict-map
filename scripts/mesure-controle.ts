@@ -5,7 +5,7 @@
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { config } from "dotenv";
-import { callAnthropic } from "../lib/anthropicCall";
+import { generate } from "../lib/ai";
 import { citesCountry } from "../lib/supervision/collect/countries";
 import { countryNames } from "../lib/supervision/collect/queries";
 import { TRIAGE_BATCH, TRIAGE_MODEL, parseTriage, triagePrompt, type TriageVerdict } from "../lib/supervision/triage/triage";
@@ -73,7 +73,7 @@ async function main() {
       for (let start = 0; start < mine.length; start += TRIAGE_BATCH) {
         if (spent + 0.002 > cap) throw new Error("Plafond atteint.");
         const batch = mine.slice(start, start + TRIAGE_BATCH);
-        const { text, usage } = await callAnthropic({ apiKey, model: TRIAGE_MODEL, maxTokens: 3000, noThinking: true, prompt: triagePrompt({ country: GOALS[veille], objective: OBJECTIVES[veille.split(", ")[1]], titles: batch.map((i) => i.title) }) });
+        const { text, usage } = await generate({ task: "essai", dataClass: "public", apiKey, model: TRIAGE_MODEL, maxOutputTokens: 3000, reasoning: "off", messages: [{ role: "user", content: triagePrompt({ country: GOALS[veille], objective: OBJECTIVES[veille.split(", ")[1]], titles: batch.map((i) => i.title) }) }] });
         const one = (usage.inputTokens * PRICE.input + usage.outputTokens * PRICE.output) / 1_000_000;
         spent += one;
         cost += one;

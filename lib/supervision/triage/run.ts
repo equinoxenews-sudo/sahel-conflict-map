@@ -3,7 +3,7 @@
 // fournisseur) le tri s'arrête et la collecte continue avec les règles seules.
 
 import { createHash } from "node:crypto";
-import { callAnthropic } from "../../anthropicCall";
+import { generate, type TextGenerator } from "../../ai";
 import { countryName } from "../collect/terms";
 import { COUNTRY_CODES } from "../../countryCodes";
 import { objectivesOf, type ScopeSnapshot } from "../core/majorChange";
@@ -50,7 +50,7 @@ export interface TriageOutcome {
 }
 
 export interface TriageDeps {
-  call?: typeof callAnthropic;
+  call?: TextGenerator;
   now?: Date;
   /** Heure limite (ms depuis 1970) : aucun nouveau paquet n'est lancé après elle ; le reste sera trié au passage suivant. */
   deadline?: number;
@@ -95,7 +95,7 @@ export async function triageTitles(
   db: Db,
   deps: TriageDeps = {},
 ): Promise<TriageOutcome> {
-  const call = deps.call ?? callAnthropic;
+  const call = deps.call ?? generate;
   const now = deps.now ?? new Date();
   const verdicts = new Map<string, TriageVerdict>();
   let costUsd = 0;
@@ -133,7 +133,7 @@ export async function triageTitles(
         let usage = { inputTokens: 0, outputTokens: 0 };
         let ok = false;
         try {
-          const response = await call({ apiKey: config.apiKey, model: TRIAGE_MODEL, maxTokens: MAX_OUTPUT_TOKENS, noThinking: true, timeoutMs: 30_000, prompt: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, feedback: context.feedback, titles: batch.map((item) => item.title) }) });
+          const response = await call({ task: "supervision", dataClass: "client_confidential", apiKey: config.apiKey, model: TRIAGE_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, reasoning: "off", timeoutMs: 30_000, messages: [{ role: "user", content: triagePrompt({ country: countryLabel(snapshot), objective, alertBrief: snapshot.scope.alertBrief, feedback: context.feedback, titles: batch.map((item) => item.title) }) }] });
           usage = response.usage;
           ok = true;
           for (const verdict of parseTriage(response.text, batch.length)) verdicts.set(batch[verdict.index].id, verdict);

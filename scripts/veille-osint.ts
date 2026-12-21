@@ -19,7 +19,7 @@ if (process.env.NEXT_PUBLIC_SUPABASE_URL) {
 }
 
 import { fetchArticleContent } from "../lib/articleSummary";
-import { callAnthropic } from "../lib/anthropicCall";
+import { generate } from "../lib/ai";
 import { checkBudget, recordUsage } from "../lib/aiUsage";
 import { fetchFeed } from "../lib/rss";
 import { getSupabaseAdmin } from "../lib/supabaseAdmin";
@@ -94,11 +94,13 @@ async function main() {
 
   let result;
   try {
-    result = await callAnthropic({
+    result = await generate({
+      task: "veille-osint",
+      dataClass: "public",
       apiKey,
       model: MODEL,
-      prompt: buildPickPrompt(candidates),
-      maxTokens: 2500,
+      messages: [{ role: "user", content: buildPickPrompt(candidates) }],
+      maxOutputTokens: 2500,
       onRetry: (status, kind, pause) => console.warn(`  refus ${status} (${kind}), nouvel essai dans ${Math.round(pause / 1000)} s`),
     });
   } catch (err) {

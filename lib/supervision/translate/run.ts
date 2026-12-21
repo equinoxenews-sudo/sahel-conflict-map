@@ -2,7 +2,7 @@
 // s'arrête à 70 % du plafond, le reste est gardé pour le tri et la synthèse. Chaque publication n'est traduite qu'une fois (le
 // résultat est rangé sur la publication, partagée entre les comptes). Sans les colonnes SQL, rien ne se passe.
 
-import { callAnthropic } from "../../anthropicCall";
+import { generate, type TextGenerator } from "../../ai";
 import { monthStartUtc } from "../core/budget";
 import { callRpc, type Db } from "../core/store";
 import type { TriageConfig } from "../triage/run";
@@ -48,9 +48,9 @@ export async function translatePublications(
   context: { ownerId: string; supervisionId: string; runId: string },
   config: TriageConfig,
   db: Db,
-  options: { call?: typeof callAnthropic; now?: Date; deadline?: number; limit?: number } = {},
+  options: { call?: TextGenerator; now?: Date; deadline?: number; limit?: number } = {},
 ): Promise<TranslateOutcome> {
-  const call = options.call ?? callAnthropic;
+  const call = options.call ?? generate;
   const now = options.now ?? new Date();
   const outcome: TranslateOutcome = { translated: 0, costUsd: 0, stopped: null, more: false };
   const all = await pendingItems(db, context.supervisionId);
@@ -77,7 +77,7 @@ export async function translatePublications(
       let usage = { inputTokens: 0, outputTokens: 0 };
       let ok = false;
       try {
-        const response = await call({ apiKey: config.apiKey, model: TRIAGE_MODEL, maxTokens: MAX_OUTPUT_TOKENS, noThinking: true, timeoutMs: Math.min(remaining, 15_000), prompt: translationPrompt(batch) });
+        const response = await call({ task: "supervision", dataClass: "client_confidential", apiKey: config.apiKey, model: TRIAGE_MODEL, maxOutputTokens: MAX_OUTPUT_TOKENS, reasoning: "off", timeoutMs: Math.min(remaining, 15_000), messages: [{ role: "user", content: translationPrompt(batch) }] });
         usage = response.usage;
         ok = true;
         const results = await Promise.all(parseTranslation(response.text, batch).map((entry) => db.from("sv_items").update({ title_fr: entry.title, excerpt_fr: entry.excerpt }).eq("id", batch[entry.index].id)));
