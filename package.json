@@ -17,7 +17,8 @@
     "approche:contract": "tsx scripts/approche-contract.ts",
     "approche:schema": "tsx scripts/approche-contract.ts",
     "test:staging": "tsx --test tests/integration/*.test.ts",
-    "ai:eval": "tsx scripts/ai-eval.ts"
+    "ai:eval": "tsx scripts/ai-eval.ts",
+    "ai:souverain": "tsx scripts/ai-souverain-check.ts"
   },
   "dependencies": {
     "@dagrejs/dagre": "^3.1.1",

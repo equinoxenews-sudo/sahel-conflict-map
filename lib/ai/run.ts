@@ -6,6 +6,7 @@ import { generate } from "./generate";
 import { repairPrompt, validateJson } from "./json";
 import { loadRouteRules } from "./routeConfig";
 import { resolveRoutes, type RouteRule } from "./routes";
+import { effectiveProfile } from "./sovereign";
 import {
   AiAllRoutesFailedError,
   AiRouteRefusedError,
@@ -78,7 +79,8 @@ export async function run(req: RunRequest, deps: RunDeps = {}): Promise<Generate
   const breaker = deps.breaker ?? sharedBreaker();
   const callRoute = deps.callRoute ?? generate;
   const log = deps.log ?? ((event) => console.log("[ai]", JSON.stringify(event)));
-  const profile = req.profile ?? "standard";
+  // Une instance souveraine impose son profil à tous les appels, quel que soit celui du compte.
+  const profile = effectiveProfile(req.profile, env);
   const rules = deps.rules ?? (await loadRouteRules());
 
   const resolved = resolveRoutes({ rules, env, task: req.task, profile, defaultModel: req.model, dataClass: req.dataClass, allowedProviders: req.allowedProviders });

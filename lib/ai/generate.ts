@@ -4,6 +4,7 @@ import { mistralGenerate } from "./adapters/mistral";
 import { openaiCompatibleGenerate } from "./adapters/openaiCompatible";
 import { openaiGenerate } from "./adapters/openai";
 import { parseModelSpec, requireAnthropic } from "./router";
+import { assertInstanceAllows } from "./sovereign";
 import type { GenerateRequest, GenerateResult, ToolLoopRequest, ToolLoopResult } from "./types";
 
 /**
@@ -12,6 +13,7 @@ import type { GenerateRequest, GenerateResult, ToolLoopRequest, ToolLoopResult }
  */
 export async function generate(req: GenerateRequest): Promise<GenerateResult> {
   const route = parseModelSpec(req.model);
+  assertInstanceAllows(route.provider, req.task);
   const routed = { ...req, model: route.model };
   switch (route.provider) {
     case "anthropic":
@@ -27,6 +29,7 @@ export async function generate(req: GenerateRequest): Promise<GenerateResult> {
 
 /** Appel avec outils (recherche web, reprise après pause). Utilisé par les synthèses de zone et les points de situation. */
 export async function generateWithTools(req: ToolLoopRequest): Promise<ToolLoopResult> {
+  assertInstanceAllows("anthropic", req.task);
   return anthropicToolLoop({ ...req, model: requireAnthropic(parseModelSpec(req.model)) });
 }
 
@@ -38,5 +41,6 @@ export async function openMessageStream(
   req: Pick<GenerateRequest, "model" | "apiKey" | "maxOutputTokens" | "reasoning" | "system" | "messages">,
   signal: AbortSignal,
 ): Promise<Response> {
+  assertInstanceAllows("anthropic", undefined);
   return anthropicOpenStream({ ...req, model: requireAnthropic(parseModelSpec(req.model)) }, signal);
 }
