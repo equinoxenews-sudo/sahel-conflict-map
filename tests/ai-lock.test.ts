@@ -8,6 +8,8 @@ import test from "node:test";
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SKIPPED_DIRS = new Set(["node_modules", ".next", ".git", ".claude", "data", "public", "tests", "docs"]);
 const ADAPTERS_DIR = path.join(ROOT, "lib", "ai", "adapters");
+// La configuration d'ESLint nomme les SDK interdits : c'est elle qui les interdit.
+const SKIPPED_FILES = new Set(["eslint.config.mjs"]);
 const FORBIDDEN: { pattern: RegExp; why: string }[] = [
   { pattern: /api\.anthropic\.com/, why: "adresse de l'API Anthropic" },
   { pattern: /api\.openai\.com/, why: "adresse de l'API OpenAI" },
@@ -32,7 +34,7 @@ function sourceFiles(dir: string): string[] {
 test("aucune adresse, en-tête ni SDK de fournisseur IA hors de lib/ai/adapters/", () => {
   const violations: string[] = [];
   for (const file of sourceFiles(ROOT)) {
-    if (file.startsWith(ADAPTERS_DIR + path.sep)) continue;
+    if (file.startsWith(ADAPTERS_DIR + path.sep) || SKIPPED_FILES.has(path.relative(ROOT, file))) continue;
     const text = fs.readFileSync(file, "utf8");
     for (const { pattern, why } of FORBIDDEN) {
       if (pattern.test(text)) violations.push(`${path.relative(ROOT, file)} : ${why}`);
