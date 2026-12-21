@@ -18,7 +18,13 @@ import { CONFIDENCE_LEVELS, normalizeConfidence, type Confidence } from "./confi
 const ANTHROPIC_API_URL = "https://api.anthropic.com/v1/messages";
 // Modifiable sans redéploiement (variable BRIEFS_MODEL) ; ajuster alors les tarifs
 // d'estimation (AI_PRICE_*, lib/aiBudget.ts).
-export const MODEL = process.env.BRIEFS_MODEL?.trim() || "claude-haiku-4-5-20251001";
+// Haiku 5.5 depuis le 21/12/2026 : testé sur 5 zones (12 articles chacune), environ dix fois moins cher que Haiku 4.5 pour des brèves de qualité équivalente.
+export const MODEL = process.env.BRIEFS_MODEL?.trim() || "claude-haiku-5-5";
+
+/** Modèles de la famille 5 : la réflexion est active par défaut, il faut la désactiver pour un simple travail de rédaction. */
+export function usesThinkingByDefault(model: string): boolean {
+  return /(haiku|sonnet|opus)-5/i.test(model);
+}
 // Articles plus longs (150 à 400 mots, 18/10/2026) : de la marge pour un lot de 8 sources.
 const MAX_TOKENS = 9000;
 /** Motif d'un groupe écarté par la règle Telegram : un choix éditorial, pas une réponse mal formée. */
@@ -465,6 +471,9 @@ export async function synthesizeBriefs(
         body: JSON.stringify({
           model: MODEL,
           max_tokens: MAX_TOKENS,
+          // Haiku 5.5 « réfléchit » par défaut et cette réflexion mange la limite de sortie : le JSON arrivait coupé (mesuré le 21/12/2026,
+          // 9 000 jetons de sortie, fin « max_tokens »). La rédaction n'a pas besoin de réflexion préalable.
+          ...(usesThinkingByDefault(MODEL) ? { thinking: { type: "disabled" } } : {}),
           messages: [{ role: "user", content: prompt }],
           stream: true,
         }),

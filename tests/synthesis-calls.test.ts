@@ -150,7 +150,10 @@ test("La requête envoyée ne change pas : même modèle, mêmes réglages, mêm
   });
   await synthesizeBriefs("Afrique", sources);
   assert.equal(bodies.length, 1);
-  assert.deepEqual(Object.keys(bodies[0]).sort(), ["max_tokens", "messages", "model", "stream"]);
+  // Haiku 5.5 (modèle par défaut depuis le 21/12/2026) : réflexion désactivée, sinon elle consomme la limite de sortie.
+  assert.equal(bodies[0].model, "claude-haiku-5-5");
+  assert.deepEqual(bodies[0].thinking, { type: "disabled" });
+  assert.deepEqual(Object.keys(bodies[0]).sort(), ["max_tokens", "messages", "model", "stream", "thinking"]);
   assert.equal(bodies[0].max_tokens, 9000);
   assert.equal(bodies[0].stream, true);
   const messages = bodies[0].messages as { role: string; content: string }[];
