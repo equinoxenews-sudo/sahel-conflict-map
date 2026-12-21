@@ -34,14 +34,11 @@ test("le plus petit des plafonds l'emporte : code, mode budget du mois, passage"
   assert.equal(AFTERNOON_BATCHES, 1);
 });
 
-test("les crons Vercel de midi et de fin de journée existent, après celui du matin", () => {
+test("la rédaction des brèves n'a plus qu'un cron Vercel par jour : celui du matin", () => {
   const { crons } = JSON.parse(readFileSync("vercel.json", "utf8")) as { crons: { path: string; schedule: string }[] };
-  const hour = (path: string) => Number(crons.find((c) => c.path.endsWith(path))?.schedule.split(" ")[1]);
-  const afternoon = crons.filter((c) => c.path === "/api/cron/dispatch/sync-briefs-apres-midi");
-  assert.equal(afternoon.length, 1);
-  assert.equal(crons.filter((c) => c.path === "/api/cron/dispatch/sync-briefs-fin-de-journee").length, 1);
-  assert.ok(hour("sync-briefs-fin-de-journee") > hour("sync-briefs-apres-midi"), "midi avant la fin de journée");
-  assert.ok(hour("sync-briefs-apres-midi") > hour("sync-briefs.yml"));
+  assert.equal(crons.filter((c) => c.path.includes("sync-briefs")).length, 1);
+  assert.equal(crons.filter((c) => c.path === "/api/cron/dispatch/sync-briefs.yml").length, 1);
+  assert.equal(crons.filter((c) => c.path.includes("apres-midi") || c.path.includes("fin-de-journee")).length, 0);
   // La synthèse de zone reste à une seule exécution par jour.
   assert.equal(crons.filter((c) => c.path.includes("zone-synthesis")).length, 1);
   // Chaque chemin de vercel.json est reconnu par la route de réveil.
@@ -50,15 +47,11 @@ test("les crons Vercel de midi et de fin de journée existent, après celui du m
   }
 });
 
-test("le workflow ne confond pas les passages : trois fenêtres de garde, un lot par appel, un seul appel aux passages légers", () => {
+test("le workflow : un seul passage planifié par jour, un lot par appel, un seul appel au passage léger manuel", () => {
   const yml = readFileSync(".github/workflows/sync-briefs.yml", "utf8");
   assert.match(yml, /cron: "5 6 \* \* \*"/);
-  assert.match(yml, /cron: "5 11 \* \* \*"/);
-  assert.match(yml, /cron: "5 16 \* \* \*"/);
-  assert.match(yml, /github\.event\.schedule == '5 11 \* \* \*' \|\| github\.event\.schedule == '5 16 \* \* \*'/);
+  assert.equal((yml.match(/^\s*-\s*cron:/gm) ?? []).length, 1);
   assert.match(yml, /T00:00:00Z\.\.\$\{today\}T09:59:59Z/);
-  assert.match(yml, /T10:00:00Z\.\.\$\{today\}T13:59:59Z/);
-  assert.match(yml, /T14:00:00Z\.\.\$\{today\}T23:59:59Z/);
   // Un appel = un lot (4 minutes par réponse de l'IA) ; le matin jusqu'à 3 appels par zone, les passages légers un seul.
   assert.match(yml, /&batches=1/);
   assert.match(yml, /rounds=3/);
