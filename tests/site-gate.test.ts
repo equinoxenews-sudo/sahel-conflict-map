@@ -33,6 +33,18 @@ test("la page de connexion et les routes des machines restent ouvertes", () => {
   }
 });
 
+test("les images des articles premium se chargent sans connexion, mais rien d'autre sous /premium/", () => {
+  assert.equal(gateDecision("/premium/aes-v2/00_couverture.png", false), "allow");
+  assert.equal(gateDecision("/premium/aes-v2/05_matrice_acteurs.png", false), "allow");
+  assert.equal(isOpenPath("/premium/aes-v2/notes.txt"), false);
+  assert.equal(isOpenPath("/premium/aes-v2/../../acces.png"), false);
+  assert.equal(isOpenPath("/premium/aes-v2/"), false);
+  assert.equal(isOpenPath("/premium"), false);
+  assert.equal(isOpenPath("/zones/afrique/analyse/premium/4"), false);
+  // Pas une route de machine : pendant une maintenance, ces images restent hors ligne comme le reste.
+  assert.equal(isMachinePath("/premium/aes-v2/00_couverture.png"), false);
+});
+
 test("une adresse qui ressemble à une adresse ouverte ne l'est pas", () => {
   assert.equal(isOpenPath("/acces-prive"), false);
   assert.equal(isOpenPath("/api/session"), false);

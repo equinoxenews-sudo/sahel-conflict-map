@@ -22,8 +22,15 @@ export function maintenanceOn(env: Readonly<Record<string, string | undefined>>)
   return ["on", "1", "true"].includes(env.SITE_MAINTENANCE?.trim().toLowerCase() ?? "");
 }
 
+/**
+ * Images des articles premium (cartes, graphiques, couvertures), dans public/premium/. Elles sont déjà publiques dans le dépôt
+ * GitHub et doivent se charger même quand la page est ouverte depuis une autre adresse du site (le cookie de connexion
+ * n'accompagne pas une image appelée sur un autre domaine). Images seulement : le texte des articles reste derrière la connexion.
+ */
+const PREMIUM_IMAGE = /^\/premium\/[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*\/[A-Za-z0-9_.-]+\.(png|jpe?g|webp)$/;
+
 export function isOpenPath(pathname: string): boolean {
-  return OPEN_EXACT.has(pathname) || OPEN_PREFIXES.some((prefix) => pathname.startsWith(prefix));
+  return OPEN_EXACT.has(pathname) || OPEN_PREFIXES.some((prefix) => pathname.startsWith(prefix)) || (PREMIUM_IMAGE.test(pathname) && !pathname.includes(".."));
 }
 
 export type GateDecision = "allow" | "login" | "deny";
