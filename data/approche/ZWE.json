@@ -1,0 +1,1005 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ZWE",
+  "slug": "zimbabwe",
+  "zoneSlug": "afrique",
+  "name": "Zimbabwe",
+  "officialName": "République du Zimbabwe",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "S-ZWE-P",
+      "publisher": "Ministère des Affaires étrangères du Zimbabwe",
+      "title": "Zimbabwe in brief — Facts and Figures",
+      "canonicalUrl": "https://www.zimfa.gov.zw/index.php/about-us/zimbabwe-in-brief/facts-and-figures",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ministère des Affaires étrangères du Zimbabwe",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-D",
+      "publisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "title": "Présentation du Zimbabwe",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/zimbabwe/presentation-du-zimbabwe",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Ministère français de l’Europe et des Affaires étrangères",
+      "language": "fr",
+      "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "S-ZWE-W",
+      "publisher": "Banque mondiale",
+      "title": "Zimbabwe | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/zimbabwe",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-R",
+      "publisher": "Reserve Bank of Zimbabwe",
+      "title": "Foreign Exchange Transactions Guidelines — March 2026",
+      "canonicalUrl": "https://www.rbz.co.zw/documents/Regulations_Acts/2026/Foreign_Exchange_Guidelines_FXD5_version_2._March_2026.pdf",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Reserve Bank of Zimbabwe",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-T",
+      "publisher": "Veritas Zimbabwe",
+      "title": "Constitution Watch 9/2026 — Invalidity of the Constitution (Amendment) Act",
+      "canonicalUrl": "https://www.veritaszim.net/node/8108",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Veritas Zimbabwe",
+      "language": "en",
+      "publishedAt": "2026-09-10"
+    },
+    {
+      "id": "S-ZWE-B",
+      "publisher": "Zambezi River Authority",
+      "title": "Background",
+      "canonicalUrl": "https://www.zambezira.org/about-us/background",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Zambezi River Authority",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-LANG-2026",
+      "publisher": "WIPO Lex",
+      "title": "Constitution du Zimbabwe, article 6 – langues reconnues",
+      "canonicalUrl": "https://www.wipo.int/wipolex/en/text/500640",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "WIPO Lex",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-ZWE-RBZ-202611",
+      "publisher": "Reserve Bank of Zimbabwe",
+      "title": "Inflation ZWG et USD – novembre 2026",
+      "canonicalUrl": "https://www.rbz.co.zw/index.php/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Reserve Bank of Zimbabwe",
+      "language": "en",
+      "publishedAt": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "zwe-obs-01",
+      "countryCode": "ZWE",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Harare",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Ville siège des institutions nationales.",
+      "sourceIds": [
+        "S-ZWE-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "zwe-obs-02",
+      "countryCode": "ZWE",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Emmerson D. Mnangagwa",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Président et chef du gouvernement selon la fiche officielle datée du 22 octobre 2026.",
+      "sourceIds": [
+        "S-ZWE-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-obs-03",
+      "countryCode": "ZWE",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle ; révision constitutionnelle promulguée en juillet 2026",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zimbabwe",
+      "methodology": "La réforme reporte le scrutin à 2030 et modifie les modalités de désignation de la présidence.",
+      "sourceIds": [
+        "S-ZWE-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-obs-04",
+      "countryCode": "ZWE",
+      "key": "identity.currency",
+      "label": "Monnaies ayant cours légal",
+      "value": "Zimbabwe Gold (ZiG) et devises étrangères autorisées",
+      "unit": null,
+      "referencePeriod": "2026-03",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Système multidevises selon les directives 2026 de la banque centrale ; ne pas le réduire au seul ZiG.",
+      "sourceIds": [
+        "S-ZWE-R"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "zwe-obs-05",
+      "countryCode": "ZWE",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Membre SADC.",
+      "sourceIds": [
+        "S-ZWE-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "zwe-obs-06",
+      "countryCode": "ZWE",
+      "key": "economy.gdp_growth_2025_wb",
+      "label": "Croissance réelle du PIB, 2025",
+      "value": 8.3,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Rebond de l’agriculture et des mines ; comparaison historique à garder séparée.",
+      "sourceIds": [
+        "S-ZWE-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zwe-obs-07",
+      "countryCode": "ZWE",
+      "key": "economy.gdp_growth_2024_wb",
+      "label": "Croissance réelle du PIB, 2024",
+      "value": 1.7,
+      "unit": "%",
+      "referencePeriod": "2024",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Chiffre historique, même source mais année différente.",
+      "sourceIds": [
+        "S-ZWE-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zwe-obs-08",
+      "countryCode": "ZWE",
+      "key": "economy.inflation_local_aug2026_wb",
+      "label": "Inflation annuelle en monnaie locale, août 2026",
+      "value": 2.9,
+      "unit": "%",
+      "referencePeriod": "2026-08",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Mesure ZiG d’août 2026, 2,9 %, conservée pour l’historique ; le chiffre plus récent de novembre 2026 est 4,25 % (RBZ) pour la même monnaie. Ne pas confondre avec la valeur Banque mondiale 104,7 % en 2022, issue d’un environnement monétaire différent.",
+      "sourceIds": [
+        "S-ZWE-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zwe-obs-09",
+      "countryCode": "ZWE",
+      "key": "politics.election_postponed_2030",
+      "label": "Prochaine présidentielle reportée à 2030 par la réforme",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-07",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Effet présenté par les autorités après la promulgation du 7 juillet ; la validité juridique de l’amendement est contestée par des juristes.",
+      "sourceIds": [
+        "S-ZWE-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-obs-10",
+      "countryCode": "ZWE",
+      "key": "politics.amendment_challenged_sept2026",
+      "label": "Validité de la réforme constitutionnelle contestée par Veritas",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-09",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Position juridique explicitement attribuée à Veritas (10 septembre 2026), non décision d’une juridiction.",
+      "sourceIds": [
+        "S-ZWE-T"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-obs-11",
+      "countryCode": "ZWE",
+      "key": "economy.public_debt_ratio_2025_wb",
+      "label": "Dette publique totale, 2025",
+      "value": 38.0,
+      "unit": "% du PIB",
+      "referencePeriod": "2025",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Ratio publié par la Banque mondiale, à distinguer de l’évaluation qualitative de soutenabilité.",
+      "sourceIds": [
+        "S-ZWE-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zwe-v11-1",
+      "countryCode": "ZWE",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Emmerson D. Mnangagwa",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Le président est également chef du gouvernement dans le régime présidentiel zimbabwéen, sans fonction distincte de Premier ministre.",
+      "sourceIds": [
+        "S-ZWE-D"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-v11-2",
+      "countryCode": "ZWE",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "16 langues officiellement reconnues, dont shona, ndébélé, anglais et langue des signes",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Article 6 de la Constitution : l’énumération comporte 16 langues, dont le shona, le ndébélé et l’anglais. Il ne faut pas réduire le pays à une seule langue.",
+      "sourceIds": [
+        "S-ZWE-LANG-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "zwe-v11-3",
+      "countryCode": "ZWE",
+      "key": "economy.inflation_zig_nov2026_rbz",
+      "label": "Inflation (glissement annuel, ZiG), 2026-11",
+      "value": 4.25,
+      "unit": "%",
+      "referencePeriod": "2026-11",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Inflation annuelle des prix exprimés en ZiG/ZWG en novembre 2026. Ne pas confondre avec la série USD ou les mesures pré-ZiG de 2022.",
+      "sourceIds": [
+        "S-ZWE-RBZ-202611"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "zwe-v11-4",
+      "countryCode": "ZWE",
+      "key": "economy.inflation_usd_nov2026_rbz",
+      "label": "Inflation sur prix exprimés en USD, novembre 2026",
+      "value": 3.41,
+      "unit": "%",
+      "referencePeriod": "2026-11",
+      "geographicScope": "Zimbabwe",
+      "methodology": "Inflation annuelle du panier libellé en dollars américains (USD), distinct du panier libellé en ZiG (4,25 %). La série globale Banque mondiale pour 2022 n’est pas directement comparable.",
+      "sourceIds": [
+        "S-ZWE-RBZ-202611"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "zwe-claim-1",
+      "countryCode": "ZWE",
+      "statement": "La révision constitutionnelle de juillet 2026 reporte la prochaine échéance électorale à 2030 et modifie l’élection du président.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZWE-P",
+        "S-ZWE-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zwe-claim-2",
+      "countryCode": "ZWE",
+      "statement": "Zimbabwe appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZWE-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zwe-claim-3",
+      "countryCode": "ZWE",
+      "statement": "La Banque mondiale décrit pour Zimbabwe des risques macroéconomiques et sociaux qui structurent ce dossier.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-ZWE-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zwe-claim-4",
+      "countryCode": "ZWE",
+      "statement": "Zimbabwe : croissance réelle du pib, 2025 — 8,3 % (période 2025) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-ZWE-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zwe-claim-5",
+      "countryCode": "ZWE",
+      "statement": "L’amendement promulgué en juillet repousse la prochaine échéance présidentielle à 2030 et modifie la procédure de désignation.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-ZWE-D"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "zwe-claim-6",
+      "countryCode": "ZWE",
+      "statement": "Veritas Zimbabwe conteste la validité constitutionnelle de la loi d’amendement de juillet 2026 ; il s’agit d’une analyse juridique, pas d’un jugement.",
+      "claimType": "attributed_position",
+      "sourceIds": [
+        "S-ZWE-T"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "zwe-rel-1",
+      "countryCode": "ZWE",
+      "targetCode": "ZMB",
+      "targetIso2": "ZM",
+      "targetName": "Zambie",
+      "relationType": "cooperation",
+      "title": "Gestion commune de Kariba",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "La Zambezi River Authority est détenue à parts égales par les gouvernements zambien et zimbabwéen.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZWE-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "zwe-rel-2",
+      "countryCode": "ZWE",
+      "targetCode": "ZAF",
+      "targetIso2": "ZA",
+      "targetName": "Afrique du Sud",
+      "relationType": "cooperation",
+      "title": "Échanges via la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les deux États participent aux mécanismes régionaux de commerce et de coordination de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZWE-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "zwe-rel-3",
+      "countryCode": "ZWE",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Zimbabwe participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-ZWE-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "zwe-strength-1",
+          "title": "Agriculture en redressement",
+          "summary": "Le rebond de l’activité agricole a contribué à la reprise de 2025. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        },
+        {
+          "id": "zwe-strength-2",
+          "title": "Ressources minières",
+          "summary": "Les minerais soutiennent les exportations et attirent les investisseurs. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "zwe-challenge-1",
+          "title": "Arriérés et dette",
+          "summary": "La soutenabilité de la dette restreint l’accès au financement concessionnel. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        },
+        {
+          "id": "zwe-challenge-2",
+          "title": "Fragilité de la confiance monétaire",
+          "summary": "La coexistence des devises complique la prévisibilité des transactions. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "zwe-timeline-1",
+          "title": "Promulgation de la réforme constitutionnelle",
+          "summary": "L’amendement allonge les mandats et substitue une élection parlementaire à l’élection présidentielle directe.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-D"
+          ],
+          "date": "2026-07-07"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "zwe-sector-1",
+          "title": "Ressources agricoles",
+          "summary": "La diversification des cultures peut atténuer les fluctuations minières.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        },
+        {
+          "id": "zwe-sector-2",
+          "title": "Minerais exportables",
+          "summary": "Le redressement des prix miniers a soutenu l’économie de 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "zwe-resource-1",
+          "title": "Ressources agricoles",
+          "summary": "La diversification des cultures peut atténuer les fluctuations minières. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "zwe-issue-1",
+          "title": "Révision constitutionnelle de 2026",
+          "summary": "L’amendement promulgué en juillet repousse la prochaine échéance présidentielle à 2030 et modifie la procédure de désignation.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-D"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Le débat sur la légitimité institutionnelle peut peser sur la stabilité politique. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Le débat sur la légitimité institutionnelle peut peser sur la stabilité politique.",
+          "indicators": [
+            "Contentieux juridictionnels et mise en œuvre des nouvelles dispositions"
+          ],
+          "uncertainties": [
+            "Pour « Révision constitutionnelle de 2026 », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de contentieux juridictionnels et mise en œuvre des nouvelles dispositions."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "zwe-issue-2",
+          "title": "Monnaie et crédibilité macroéconomique",
+          "summary": "Les transactions restent multidevises malgré la stabilisation de l’inflation en ZiG observée en 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-R",
+            "S-ZWE-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Le rétablissement d’une monnaie de référence dépend de conditions durables, non d’un calendrier arbitraire. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Le rétablissement d’une monnaie de référence dépend de conditions durables, non d’un calendrier arbitraire.",
+          "indicators": [
+            "Écart de change parallèle et confiance dans la devise locale"
+          ],
+          "uncertainties": [
+            "Pour « Monnaie et crédibilité macroéconomique », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de écart de change parallèle et confiance dans la devise locale."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "zwe-issue-3",
+          "title": "Énergie partagée du Zambèze",
+          "summary": "La gestion binationale de Kariba conditionne une partie de la production hydroélectrique et des arbitrages hydriques.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-B"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Les décisions conjointes avec la Zambie influencent la sécurité d’approvisionnement. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Les décisions conjointes avec la Zambie influencent la sécurité d’approvisionnement.",
+          "indicators": [
+            "Niveaux du lac et maintenance des installations"
+          ],
+          "uncertainties": [
+            "Pour « Énergie partagée du Zambèze », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de niveaux du lac et maintenance des installations."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "zwe-opportunity-1",
+          "title": "Assainissement des finances",
+          "summary": "Une résolution vérifiable des arriérés améliorerait les conditions d’emprunt de l’État et l’investissement à long terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        },
+        {
+          "id": "zwe-opportunity-2",
+          "title": "Coopération énergétique",
+          "summary": "Le renforcement de l’exploitation de Kariba augmenterait la marge de sécurité des réseaux des deux pays riverains.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "zwe-risk-1",
+          "title": "Tensions institutionnelles",
+          "summary": "La judiciarisation de la réforme constitutionnelle pourrait créer de nouvelles incertitudes sur les institutions.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        },
+        {
+          "id": "zwe-risk-2",
+          "title": "Retour des chocs climatiques",
+          "summary": "La production agricole et les recettes d’exportation restent exposées à une nouvelle mauvaise saison climatique.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "zwe-vulnerability-1",
+          "title": "Dette insoutenable",
+          "summary": "Les arriérés compliquent une normalisation durable des relations financières.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        },
+        {
+          "id": "zwe-vulnerability-2",
+          "title": "Risque réglementaire",
+          "summary": "La réforme du mandat présidentiel accroît les incertitudes de gouvernance.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-D"
+          ]
+        },
+        {
+          "id": "zwe-vulnerability-3",
+          "title": "Aléas pluviométriques",
+          "summary": "La volatilité agricole affecte alimentation, énergie et croissance.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "zwe-swot-strengths-1",
+            "title": "Agriculture en redressement",
+            "summary": "Le rebond de l’activité agricole a contribué à la reprise de 2025.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          },
+          {
+            "id": "zwe-swot-strengths-2",
+            "title": "Ressources minières",
+            "summary": "Les minerais soutiennent les exportations et attirent les investisseurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "zwe-swot-weaknesses-1",
+            "title": "Arriérés et dette",
+            "summary": "La soutenabilité de la dette restreint l’accès au financement concessionnel.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          },
+          {
+            "id": "zwe-swot-weaknesses-2",
+            "title": "Fragilité de la confiance monétaire",
+            "summary": "La coexistence des devises complique la prévisibilité des transactions.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "zwe-swot-opportunities-1",
+            "title": "Assainissement des finances",
+            "summary": "Une solution sur les arriérés élargirait l’accès aux financements publics.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          },
+          {
+            "id": "zwe-swot-opportunities-2",
+            "title": "Coopération énergétique",
+            "summary": "La réhabilitation de Kariba pourrait accroître la résilience des deux rives.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "zwe-swot-threats-1",
+            "title": "Tensions institutionnelles",
+            "summary": "Les changements de règles électorales provoquent des contestations juridiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          },
+          {
+            "id": "zwe-swot-threats-2",
+            "title": "Retour des chocs climatiques",
+            "summary": "Une mauvaise campagne agricole annulerait une part du rebond de 2025.",
+            "tags": [],
+            "sourceIds": [
+              "S-ZWE-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "zwe-scenario-1",
+          "title": "Stabilisation monétaire progressive",
+          "summary": "Une inflation faible et des règles monétaires crédibles facilitent les contrats privés.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ],
+          "assumptions": [
+            "Réformes et transparence des marchés de change"
+          ],
+          "triggers": [
+            "Réduction durable de la prime de change"
+          ],
+          "weakSignals": [
+            "Rétablissement de l’épargne et de l’investissement"
+          ],
+          "consequences": [
+            "La stabilité du change faciliterait la fixation des prix et les contrats d’approvisionnement."
+          ],
+          "limits": [
+            "Le scénario « Stabilisation monétaire progressive » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "zwe-scenario-2",
+          "title": "Crise de légitimité institutionnelle",
+          "summary": "Les contestations de l’amendement conduisent à des tensions politiques accrues.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-D"
+          ],
+          "assumptions": [
+            "Contentieux non résolus et restrictions politiques"
+          ],
+          "triggers": [
+            "Mobilisations et décisions judiciaires majeures"
+          ],
+          "weakSignals": [
+            "Retard des investissements et polarisation"
+          ],
+          "consequences": [
+            "L’incertitude politique accentuerait les difficultés d’attraction de financements de long terme."
+          ],
+          "limits": [
+            "Le scénario « Crise de légitimité institutionnelle » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "zwe-scenario-3",
+          "title": "Rechute agricole",
+          "summary": "Une sécheresse réduit les rendements et affaiblit la croissance retrouvée.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ],
+          "assumptions": [
+            "Dépendance à des pluies irrégulières"
+          ],
+          "triggers": [
+            "Révisions des prévisions de récoltes"
+          ],
+          "weakSignals": [
+            "Inflation alimentaire et besoins d’importation"
+          ],
+          "consequences": [
+            "La contraction de l’offre agricole affecterait les prix alimentaires et les besoins de devises."
+          ],
+          "limits": [
+            "Le scénario « Rechute agricole » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "zwe-watch-1",
+          "title": "Stabilisation monétaire progressive",
+          "summary": "Surveiller : rétablissement de l’épargne et de l’investissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        },
+        {
+          "id": "zwe-watch-2",
+          "title": "Crise de légitimité institutionnelle",
+          "summary": "Surveiller : retard des investissements et polarisation.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-D"
+          ]
+        },
+        {
+          "id": "zwe-watch-3",
+          "title": "Rechute agricole",
+          "summary": "Surveiller : inflation alimentaire et besoins d’importation.",
+          "tags": [],
+          "sourceIds": [
+            "S-ZWE-W"
+          ]
+        }
+      ]
+    }
+  }
+}

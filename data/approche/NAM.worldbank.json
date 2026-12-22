@@ -1,0 +1,660 @@
+{
+  "countryCode": "NAM",
+  "fetchedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=NA",
+      "apiUrl": "https://api.worldbank.org/v2/country/NAM/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "nam-demography-population-2025",
+      "countryCode": "NAM",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 3092816,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 2312139
+        },
+        {
+          "period": "2015",
+          "value": 2374300
+        },
+        {
+          "period": "2016",
+          "value": 2439213
+        },
+        {
+          "period": "2017",
+          "value": 2506853
+        },
+        {
+          "period": "2018",
+          "value": 2577327
+        },
+        {
+          "period": "2019",
+          "value": 2650494
+        },
+        {
+          "period": "2020",
+          "value": 2728762
+        },
+        {
+          "period": "2021",
+          "value": 2810548
+        },
+        {
+          "period": "2022",
+          "value": 2889662
+        },
+        {
+          "period": "2023",
+          "value": 2963095
+        },
+        {
+          "period": "2024",
+          "value": 3030131
+        },
+        {
+          "period": "2025",
+          "value": 3092816
+        }
+      ]
+    },
+    {
+      "id": "nam-economy-gdp_nominal_usd-2025",
+      "countryCode": "NAM",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 15080340653.5276,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 12435430969.6301
+        },
+        {
+          "period": "2015",
+          "value": 11335161083.5061
+        },
+        {
+          "period": "2016",
+          "value": 10722018732.0936
+        },
+        {
+          "period": "2017",
+          "value": 12895153370.9132
+        },
+        {
+          "period": "2018",
+          "value": 13682019076.4022
+        },
+        {
+          "period": "2019",
+          "value": 12541928303.48
+        },
+        {
+          "period": "2020",
+          "value": 10583748541.5258
+        },
+        {
+          "period": "2021",
+          "value": 12402486183.6396
+        },
+        {
+          "period": "2022",
+          "value": 12569449123.3661
+        },
+        {
+          "period": "2023",
+          "value": 12522012873.7957
+        },
+        {
+          "period": "2024",
+          "value": 13641190683.4641
+        },
+        {
+          "period": "2025",
+          "value": 15080340653.5276
+        }
+      ]
+    },
+    {
+      "id": "nam-economy-gdp_per_capita_usd-2025",
+      "countryCode": "NAM",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 4875.92558158247,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 5378.32326241205
+        },
+        {
+          "period": "2015",
+          "value": 4774.10650865775
+        },
+        {
+          "period": "2016",
+          "value": 4395.68776162376
+        },
+        {
+          "period": "2017",
+          "value": 5143.96072323076
+        },
+        {
+          "period": "2018",
+          "value": 5308.60813408705
+        },
+        {
+          "period": "2019",
+          "value": 4731.9210318831
+        },
+        {
+          "period": "2020",
+          "value": 3878.58982993966
+        },
+        {
+          "period": "2021",
+          "value": 4412.8355693052
+        },
+        {
+          "period": "2022",
+          "value": 4349.79908493314
+        },
+        {
+          "period": "2023",
+          "value": 4225.99102418102
+        },
+        {
+          "period": "2024",
+          "value": 4501.84849548225
+        },
+        {
+          "period": "2025",
+          "value": 4875.92558158247
+        }
+      ]
+    },
+    {
+      "id": "nam-economy-gdp_growth-2025",
+      "countryCode": "NAM",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 1.73018153842335,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 6.09251915977956
+        },
+        {
+          "period": "2015",
+          "value": 4.26417453763675
+        },
+        {
+          "period": "2016",
+          "value": 0.0337944502063294
+        },
+        {
+          "period": "2017",
+          "value": -1.02724808856709
+        },
+        {
+          "period": "2018",
+          "value": 1.05993949860752
+        },
+        {
+          "period": "2019",
+          "value": -0.839152163419357
+        },
+        {
+          "period": "2020",
+          "value": -8.10140201443319
+        },
+        {
+          "period": "2021",
+          "value": 3.60382919248703
+        },
+        {
+          "period": "2022",
+          "value": 5.3987247803654
+        },
+        {
+          "period": "2023",
+          "value": 4.32498048866805
+        },
+        {
+          "period": "2024",
+          "value": 3.77851723267591
+        },
+        {
+          "period": "2025",
+          "value": 1.73018153842335
+        }
+      ]
+    },
+    {
+      "id": "nam-economy-inflation_cpi-2025",
+      "countryCode": "NAM",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 3.51074539609587,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 5.35016966859602
+        },
+        {
+          "period": "2015",
+          "value": 3.39401538410558
+        },
+        {
+          "period": "2016",
+          "value": 6.72858234593337
+        },
+        {
+          "period": "2017",
+          "value": 6.14579981111164
+        },
+        {
+          "period": "2018",
+          "value": 4.29159105337875
+        },
+        {
+          "period": "2019",
+          "value": 3.72239414422694
+        },
+        {
+          "period": "2020",
+          "value": 2.20938236933469
+        },
+        {
+          "period": "2021",
+          "value": 3.61690530108814
+        },
+        {
+          "period": "2022",
+          "value": 6.08128114112413
+        },
+        {
+          "period": "2023",
+          "value": 5.87993463284274
+        },
+        {
+          "period": "2024",
+          "value": 4.23903922877036
+        },
+        {
+          "period": "2025",
+          "value": 3.51074539609587
+        }
+      ]
+    },
+    {
+      "id": "nam-labour-unemployment_ilo-2025",
+      "countryCode": "NAM",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 19.291,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 18.521
+        },
+        {
+          "period": "2015",
+          "value": 20.791
+        },
+        {
+          "period": "2016",
+          "value": 23.352
+        },
+        {
+          "period": "2017",
+          "value": 21.748
+        },
+        {
+          "period": "2018",
+          "value": 19.877
+        },
+        {
+          "period": "2019",
+          "value": 19.929
+        },
+        {
+          "period": "2020",
+          "value": 21.003
+        },
+        {
+          "period": "2021",
+          "value": 20.931
+        },
+        {
+          "period": "2022",
+          "value": 19.615
+        },
+        {
+          "period": "2023",
+          "value": 19.154
+        },
+        {
+          "period": "2024",
+          "value": 19.157
+        },
+        {
+          "period": "2025",
+          "value": 19.291
+        }
+      ]
+    },
+    {
+      "id": "nam-geography-surface_area-2024",
+      "countryCode": "NAM",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 824292,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 824290
+        },
+        {
+          "period": "2014",
+          "value": 824290
+        },
+        {
+          "period": "2015",
+          "value": 824290
+        },
+        {
+          "period": "2016",
+          "value": 824290
+        },
+        {
+          "period": "2017",
+          "value": 824290
+        },
+        {
+          "period": "2018",
+          "value": 824290
+        },
+        {
+          "period": "2019",
+          "value": 824290
+        },
+        {
+          "period": "2020",
+          "value": 824290
+        },
+        {
+          "period": "2021",
+          "value": 824290
+        },
+        {
+          "period": "2022",
+          "value": 824290
+        },
+        {
+          "period": "2023",
+          "value": 824292
+        },
+        {
+          "period": "2024",
+          "value": 824292
+        }
+      ]
+    },
+    {
+      "id": "nam-research-rd_gdp-2022",
+      "countryCode": "NAM",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.64636,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2022",
+      "geographicScope": "Namibia, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2010",
+          "value": 0.13963
+        },
+        {
+          "period": "2014",
+          "value": 0.34986
+        },
+        {
+          "period": "2022",
+          "value": 0.64636
+        }
+      ]
+    }
+  ]
+}

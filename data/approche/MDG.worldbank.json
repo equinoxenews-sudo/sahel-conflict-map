@@ -1,0 +1,676 @@
+{
+  "countryCode": "MDG",
+  "fetchedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=MG",
+      "apiUrl": "https://api.worldbank.org/v2/country/MDG/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-11-11",
+      "publishedAt": "2026-11-11",
+      "accessedAt": "2026-12-07",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "mdg-demography-population-2025",
+      "countryCode": "MDG",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 32740678,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 24764348
+        },
+        {
+          "period": "2015",
+          "value": 25426702
+        },
+        {
+          "period": "2016",
+          "value": 26099952
+        },
+        {
+          "period": "2017",
+          "value": 26788375
+        },
+        {
+          "period": "2018",
+          "value": 27494926
+        },
+        {
+          "period": "2019",
+          "value": 28219554
+        },
+        {
+          "period": "2020",
+          "value": 28953556
+        },
+        {
+          "period": "2021",
+          "value": 29691083
+        },
+        {
+          "period": "2022",
+          "value": 30437261
+        },
+        {
+          "period": "2023",
+          "value": 31195932
+        },
+        {
+          "period": "2024",
+          "value": 31964956
+        },
+        {
+          "period": "2025",
+          "value": 32740678
+        }
+      ]
+    },
+    {
+      "id": "mdg-economy-gdp_nominal_usd-2025",
+      "countryCode": "MDG",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 19620352035.7899,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 12522957399.2281
+        },
+        {
+          "period": "2015",
+          "value": 11323020701.3017
+        },
+        {
+          "period": "2016",
+          "value": 11848613858.442
+        },
+        {
+          "period": "2017",
+          "value": 13176313593.5509
+        },
+        {
+          "period": "2018",
+          "value": 13760033282.2925
+        },
+        {
+          "period": "2019",
+          "value": 14104664678.5063
+        },
+        {
+          "period": "2020",
+          "value": 13051441204.053
+        },
+        {
+          "period": "2021",
+          "value": 14354731964.3258
+        },
+        {
+          "period": "2022",
+          "value": 15342178598.2475
+        },
+        {
+          "period": "2023",
+          "value": 16036707975.7567
+        },
+        {
+          "period": "2024",
+          "value": 17592832696.1336
+        },
+        {
+          "period": "2025",
+          "value": 19620352035.7899
+        }
+      ]
+    },
+    {
+      "id": "mdg-economy-gdp_per_capita_usd-2025",
+      "countryCode": "MDG",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 599.265294255357,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 505.684922503435
+        },
+        {
+          "period": "2015",
+          "value": 445.320069480568
+        },
+        {
+          "period": "2016",
+          "value": 453.970714522463
+        },
+        {
+          "period": "2017",
+          "value": 491.866848718929
+        },
+        {
+          "period": "2018",
+          "value": 500.45718552916
+        },
+        {
+          "period": "2019",
+          "value": 499.818837622534
+        },
+        {
+          "period": "2020",
+          "value": 450.771615205157
+        },
+        {
+          "period": "2021",
+          "value": 483.469463351195
+        },
+        {
+          "period": "2022",
+          "value": 504.059106969168
+        },
+        {
+          "period": "2023",
+          "value": 514.064076551927
+        },
+        {
+          "period": "2024",
+          "value": 550.37875528856
+        },
+        {
+          "period": "2025",
+          "value": 599.265294255357
+        }
+      ]
+    },
+    {
+      "id": "mdg-economy-gdp_growth-2025",
+      "countryCode": "MDG",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 3.002568866856,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3.33920311195367
+        },
+        {
+          "period": "2015",
+          "value": 3.13229807490305
+        },
+        {
+          "period": "2016",
+          "value": 3.99314606199499
+        },
+        {
+          "period": "2017",
+          "value": 3.93330759462793
+        },
+        {
+          "period": "2018",
+          "value": 3.19435651744398
+        },
+        {
+          "period": "2019",
+          "value": 4.41123212909589
+        },
+        {
+          "period": "2020",
+          "value": -7.13767162064489
+        },
+        {
+          "period": "2021",
+          "value": 4.65068343174309
+        },
+        {
+          "period": "2022",
+          "value": 4.13753534956307
+        },
+        {
+          "period": "2023",
+          "value": 4.23086580696344
+        },
+        {
+          "period": "2024",
+          "value": 4.32283728087992
+        },
+        {
+          "period": "2025",
+          "value": 3.002568866856
+        }
+      ]
+    },
+    {
+      "id": "mdg-economy-inflation_cpi-2025",
+      "countryCode": "MDG",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 8.05052431791227,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 6.08040811088293
+        },
+        {
+          "period": "2015",
+          "value": 7.40419174202129
+        },
+        {
+          "period": "2016",
+          "value": 6.04456028298412
+        },
+        {
+          "period": "2017",
+          "value": 8.59006119668708
+        },
+        {
+          "period": "2018",
+          "value": 8.59795823787684
+        },
+        {
+          "period": "2019",
+          "value": 5.62530573954355
+        },
+        {
+          "period": "2020",
+          "value": 4.19455227376978
+        },
+        {
+          "period": "2021",
+          "value": 5.81087199133074
+        },
+        {
+          "period": "2022",
+          "value": 8.16059031991844
+        },
+        {
+          "period": "2023",
+          "value": 9.87432675044888
+        },
+        {
+          "period": "2024",
+          "value": 7.61335784313723
+        },
+        {
+          "period": "2025",
+          "value": 8.05052431791227
+        }
+      ]
+    },
+    {
+      "id": "mdg-labour-unemployment_ilo-2025",
+      "countryCode": "MDG",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 3.041,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1.385
+        },
+        {
+          "period": "2015",
+          "value": 1.785
+        },
+        {
+          "period": "2016",
+          "value": 1.949
+        },
+        {
+          "period": "2017",
+          "value": 2.123
+        },
+        {
+          "period": "2018",
+          "value": 2.303
+        },
+        {
+          "period": "2019",
+          "value": 2.479
+        },
+        {
+          "period": "2020",
+          "value": 3.292
+        },
+        {
+          "period": "2021",
+          "value": 3.498
+        },
+        {
+          "period": "2022",
+          "value": 3.186
+        },
+        {
+          "period": "2023",
+          "value": 3.044
+        },
+        {
+          "period": "2024",
+          "value": 3.051
+        },
+        {
+          "period": "2025",
+          "value": 3.041
+        }
+      ]
+    },
+    {
+      "id": "mdg-geography-surface_area-2024",
+      "countryCode": "MDG",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 591896,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 587295
+        },
+        {
+          "period": "2014",
+          "value": 587295
+        },
+        {
+          "period": "2015",
+          "value": 587295
+        },
+        {
+          "period": "2016",
+          "value": 587295
+        },
+        {
+          "period": "2017",
+          "value": 587295
+        },
+        {
+          "period": "2018",
+          "value": 587295
+        },
+        {
+          "period": "2019",
+          "value": 587295
+        },
+        {
+          "period": "2020",
+          "value": 587295
+        },
+        {
+          "period": "2021",
+          "value": 587295
+        },
+        {
+          "period": "2022",
+          "value": 587295
+        },
+        {
+          "period": "2023",
+          "value": 587295
+        },
+        {
+          "period": "2024",
+          "value": 591896
+        }
+      ]
+    },
+    {
+      "id": "mdg-research-rd_gdp-2017",
+      "countryCode": "MDG",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.01275,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2017",
+      "geographicScope": "Madagascar, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2008",
+          "value": 0.11764
+        },
+        {
+          "period": "2009",
+          "value": 0.13054
+        },
+        {
+          "period": "2010",
+          "value": 0.09903
+        },
+        {
+          "period": "2011",
+          "value": 0.09067
+        },
+        {
+          "period": "2014",
+          "value": 0.01321
+        },
+        {
+          "period": "2016",
+          "value": 0.01264
+        },
+        {
+          "period": "2017",
+          "value": 0.01275
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MWI",
+  "slug": "malawi",
+  "zoneSlug": "afrique",
+  "name": "Malawi",
+  "officialName": "République du Malawi",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "S-MWI-P",
+      "publisher": "Gouvernement du Malawi",
+      "title": "The Executive",
+      "canonicalUrl": "https://www.malawi.gov.mw/index.php/parliament/executive",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Gouvernement du Malawi",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MWI-W",
+      "publisher": "Banque mondiale",
+      "title": "Malawi | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/malawi",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MWI-M",
+      "publisher": "Banque mondiale",
+      "title": "Malawi Economic Monitor — Building Stability to Unlock Growth",
+      "canonicalUrl": "https://www.worldbank.org/en/brief/2026/09/23/malawi-economic-monitor-building-stability-to-unlock-growth",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": "2026-09-23"
+    },
+    {
+      "id": "S-MWI-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MWI-B",
+      "publisher": "Banque mondiale",
+      "title": "Zambia–Malawi Interconnector to Power Growth, Jobs, and Regional Energy Trade",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/07/23/world-bank-group-supports-zambia-malawi-interconnector-to-power-growth-jobs-and-re",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": "2026-07-23"
+    },
+    {
+      "id": "S-MWI-ID-2026",
+      "publisher": "Gouvernement du Malawi",
+      "title": "Informations officielles – langue et monnaie",
+      "canonicalUrl": "https://www.malawi.gov.mw/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement du Malawi",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-MWI-CPI-202610",
+      "publisher": "National Statistical Office of Malawi",
+      "title": "Consumer Price Index – October 2026",
+      "canonicalUrl": "https://nsomalawi.mw/report-type/consumer-price-index/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "National Statistical Office of Malawi",
+      "language": "en",
+      "publishedAt": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "mwi-obs-01",
+      "countryCode": "MWI",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Lilongwe",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Centre administratif national.",
+      "sourceIds": [
+        "S-MWI-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mwi-obs-02",
+      "countryCode": "MWI",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Arthur Peter Mutharika",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Malawi",
+      "methodology": "Élu en septembre 2025, investi le 4 octobre 2025 ; également chef du gouvernement.",
+      "sourceIds": [
+        "S-MWI-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-obs-03",
+      "countryCode": "MWI",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle multipartite",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Le président cumule les fonctions de chef de l’État et du gouvernement.",
+      "sourceIds": [
+        "S-MWI-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-obs-04",
+      "countryCode": "MWI",
+      "key": "politics.vice_president",
+      "label": "Première vice-présidente",
+      "value": "Jane Ansah",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Malawi",
+      "methodology": "Première vice-présidente selon l’exécutif.",
+      "sourceIds": [
+        "S-MWI-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-obs-05",
+      "countryCode": "MWI",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Membre SADC.",
+      "sourceIds": [
+        "S-MWI-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mwi-obs-06",
+      "countryCode": "MWI",
+      "key": "economy.inflation_2025_wb",
+      "label": "Inflation moyenne annuelle, 2025",
+      "value": 28.4,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Malawi",
+      "methodology": "Inflation annuelle 2025 selon Banque mondiale.",
+      "sourceIds": [
+        "S-MWI-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "mwi-obs-07",
+      "countryCode": "MWI",
+      "key": "economy.inflation_projection_2026_wb",
+      "label": "Inflation projetée, 2026",
+      "value": 23.0,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Projection annuelle Banque mondiale datant de l’ancienne fiche. Elle ne remplace pas l’inflation ponctuelle de 18,6 % observée en octobre 2026 (NSO).",
+      "sourceIds": [
+        "S-MWI-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "mwi-obs-08",
+      "countryCode": "MWI",
+      "key": "economy.fiscal_deficit_fy2025_26_wb",
+      "label": "Déficit budgétaire, exercice 2025/26",
+      "value": 8.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2025/26",
+      "geographicScope": "Malawi",
+      "methodology": "Exercice budgétaire, non année civile.",
+      "sourceIds": [
+        "S-MWI-M"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "mwi-obs-09",
+      "countryCode": "MWI",
+      "key": "energy.zambia_malawi_interconnector_grant_2026",
+      "label": "Subvention IDA interconnexion Zambie–Malawi",
+      "value": 43,
+      "unit": "millions USD",
+      "referencePeriod": "2026-07",
+      "geographicScope": "Malawi",
+      "methodology": "Financement annoncé pour projet binational, pas dépense exclusivement malawite.",
+      "sourceIds": [
+        "S-MWI-B"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "energie"
+    },
+    {
+      "id": "mwi-obs-10",
+      "countryCode": "MWI",
+      "key": "economy.poverty_projection_2026_wb",
+      "label": "Pauvreté projetée, 2026",
+      "value": 76.6,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Estimation prospective de la Banque mondiale ; maintenir la définition de seuil propre au rapport.",
+      "sourceIds": [
+        "S-MWI-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "mwi-v11-1",
+      "countryCode": "MWI",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Arthur Peter Mutharika",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Malawi",
+      "methodology": "La Présidence du Malawi exerce constitutionnellement les fonctions de chef de l’État et du gouvernement ; pas de Premier ministre distinct.",
+      "sourceIds": [
+        "S-MWI-P"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-v11-2",
+      "countryCode": "MWI",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Kwacha malawite (MWK)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Monnaie officielle du Malawi ; distinguer du kwacha de Zambie (ZMW).",
+      "sourceIds": [
+        "S-MWI-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-v11-3",
+      "countryCode": "MWI",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Anglais (officiel) ; chichewa (langue courante)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Malawi",
+      "methodology": "Le portail du Gouvernement indique English comme langue officielle et Chichewa comme common language.",
+      "sourceIds": [
+        "S-MWI-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mwi-v11-4",
+      "countryCode": "MWI",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 18.6,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Malawi",
+      "methodology": "Taux d’inflation annuel national en octobre 2026, contre 19,4 % en septembre; ne pas mélanger avec la projection de moyenne annuelle 2026.",
+      "sourceIds": [
+        "S-MWI-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mwi-claim-1",
+      "countryCode": "MWI",
+      "statement": "Arthur Peter Mutharika est revenu au pouvoir après sa victoire à l’élection présidentielle de septembre 2025.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MWI-P",
+        "S-MWI-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mwi-claim-2",
+      "countryCode": "MWI",
+      "statement": "Malawi appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MWI-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mwi-claim-3",
+      "countryCode": "MWI",
+      "statement": "La Banque mondiale décrit pour Malawi des risques macroéconomiques et sociaux qui structurent ce dossier.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-MWI-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mwi-claim-4",
+      "countryCode": "MWI",
+      "statement": "Malawi : inflation moyenne annuelle, 2025 — 28,4 % (période 2025) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-MWI-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mwi-claim-5",
+      "countryCode": "MWI",
+      "statement": "Le scrutin de septembre 2025 a ramené Peter Mutharika à la présidence avec un programme de stabilisation macroéconomique.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-MWI-P",
+        "S-MWI-M"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "mwi-rel-1",
+      "countryCode": "MWI",
+      "targetCode": "ZMB",
+      "targetIso2": "ZM",
+      "targetName": "Zambie",
+      "relationType": "cooperation",
+      "title": "Interconnexion électrique",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Le projet soutenu par la Banque mondiale relie les marchés de l’électricité malawite et zambienne.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MWI-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "mwi-rel-2",
+      "countryCode": "MWI",
+      "targetCode": "MOZ",
+      "targetIso2": "MZ",
+      "targetName": "Mozambique",
+      "relationType": "cooperation",
+      "title": "Coopération de transit dans la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "La participation commune à la SADC inscrit les échanges bilatéraux dans un cadre d’intégration régionale.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MWI-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "mwi-rel-3",
+      "countryCode": "MWI",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Malawi participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-MWI-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "mwi-strength-1",
+          "title": "Continuité constitutionnelle",
+          "summary": "L’alternance électorale de 2025 a débouché sur un transfert formel du pouvoir. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        },
+        {
+          "id": "mwi-strength-2",
+          "title": "Intégration régionale",
+          "summary": "La proximité des marchés zambien et mozambicain ouvre des débouchés commerciaux. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "mwi-challenge-1",
+          "title": "Inflation persistante",
+          "summary": "Des prix élevés réduisent la consommation et les capacités d’épargne. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        },
+        {
+          "id": "mwi-challenge-2",
+          "title": "Contraintes sur les devises",
+          "summary": "Les tensions externes limitent les importations de facteurs de production. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "mwi-timeline-1",
+          "title": "Investiture de Peter Mutharika",
+          "summary": "Le chef de l’État reprend ses fonctions après l’alternance de septembre 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-P"
+          ],
+          "date": "2025-10-04"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "mwi-sector-1",
+          "title": "Production agricole",
+          "summary": "L’agriculture reste centrale dans l’emploi et la sécurité alimentaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ]
+        },
+        {
+          "id": "mwi-sector-2",
+          "title": "Intégration électrique",
+          "summary": "La liaison régionale ouvre un accès à des échanges d’énergie plus diversifiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-B"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "mwi-resource-1",
+          "title": "Production agricole",
+          "summary": "L’agriculture reste centrale dans l’emploi et la sécurité alimentaire. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "mwi-issue-1",
+          "title": "Retour de Peter Mutharika",
+          "summary": "Le scrutin de septembre 2025 a ramené Peter Mutharika à la présidence avec un programme de stabilisation macroéconomique.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-P",
+            "S-MWI-M"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Le rétablissement de marges publiques conditionne la confiance des ménages. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Le rétablissement de marges publiques conditionne la confiance des ménages.",
+          "indicators": [
+            "Budget, décisions fiscales et mise en œuvre des réformes"
+          ],
+          "uncertainties": [
+            "Pour « Retour de Peter Mutharika », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de budget, décisions fiscales et mise en œuvre des réformes."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "mwi-issue-2",
+          "title": "Inflation et sécurité alimentaire",
+          "summary": "L’érosion du pouvoir d’achat et l’exposition climatique touchent directement les ménages ruraux.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W",
+            "S-MWI-M"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La sensibilité des prix à l’alimentation rend le redressement social fragile. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La sensibilité des prix à l’alimentation rend le redressement social fragile.",
+          "indicators": [
+            "Inflation alimentaire et récoltes annuelles"
+          ],
+          "uncertainties": [
+            "Pour « Inflation et sécurité alimentaire », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de inflation alimentaire et récoltes annuelles."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "mwi-issue-3",
+          "title": "Accès à l’électricité régionale",
+          "summary": "L’interconnexion avec la Zambie diversifierait les sources d’approvisionnement en électricité.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-B"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La fiabilité du réseau est un levier pour les petites industries. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La fiabilité du réseau est un levier pour les petites industries.",
+          "indicators": [
+            "Avancement des lignes et échanges commerciaux d’énergie"
+          ],
+          "uncertainties": [
+            "Pour « Accès à l’électricité régionale », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de avancement des lignes et échanges commerciaux d’énergie."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "mwi-opportunity-1",
+          "title": "Interconnexion électrique",
+          "summary": "Les investissements dans le raccordement électrique régional offrent des débouchés aux activités productives aujourd’hui contraintes par l’offre.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        },
+        {
+          "id": "mwi-opportunity-2",
+          "title": "Productivité agricole",
+          "summary": "Les gains agricoles exigent des infrastructures d’irrigation et des circuits commerciaux permettant de stabiliser l’offre.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "mwi-risk-1",
+          "title": "Chocs climatiques",
+          "summary": "Une baisse des récoltes augmenterait les besoins d’achats extérieurs de nourriture et la demande de devises.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        },
+        {
+          "id": "mwi-risk-2",
+          "title": "Retard de restructuration",
+          "summary": "Un programme de restructuration trop lent conserverait des charges d’intérêts élevées pour le budget national.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "mwi-vulnerability-1",
+          "title": "Inflation alimentaire",
+          "summary": "La cherté des denrées fragilise les revenus ruraux et urbains.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ]
+        },
+        {
+          "id": "mwi-vulnerability-2",
+          "title": "Dette domestique",
+          "summary": "Les charges d’intérêt pèsent sur les moyens consacrés aux services publics.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-W"
+          ]
+        },
+        {
+          "id": "mwi-vulnerability-3",
+          "title": "Variabilité climatique",
+          "summary": "La dépendance aux récoltes pluviales amplifie les chocs sur l’offre.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "mwi-swot-strengths-1",
+            "title": "Continuité constitutionnelle",
+            "summary": "L’alternance électorale de 2025 a débouché sur un transfert formel du pouvoir.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          },
+          {
+            "id": "mwi-swot-strengths-2",
+            "title": "Intégration régionale",
+            "summary": "La proximité des marchés zambien et mozambicain ouvre des débouchés commerciaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "mwi-swot-weaknesses-1",
+            "title": "Inflation persistante",
+            "summary": "Des prix élevés réduisent la consommation et les capacités d’épargne.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          },
+          {
+            "id": "mwi-swot-weaknesses-2",
+            "title": "Contraintes sur les devises",
+            "summary": "Les tensions externes limitent les importations de facteurs de production.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "mwi-swot-opportunities-1",
+            "title": "Interconnexion électrique",
+            "summary": "Le nouvel axe avec la Zambie renforcerait la sécurité d’approvisionnement.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          },
+          {
+            "id": "mwi-swot-opportunities-2",
+            "title": "Productivité agricole",
+            "summary": "L’amélioration de l’irrigation et des intrants pourrait limiter la précarité alimentaire.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "mwi-swot-threats-1",
+            "title": "Chocs climatiques",
+            "summary": "Les pluies irrégulières peuvent provoquer des crises alimentaires et de devises.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          },
+          {
+            "id": "mwi-swot-threats-2",
+            "title": "Retard de restructuration",
+            "summary": "Un ajustement budgétaire incomplet maintiendrait des charges financières fortes.",
+            "tags": [],
+            "sourceIds": [
+              "S-MWI-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "mwi-scenario-1",
+          "title": "Désinflation graduelle",
+          "summary": "La discipline budgétaire et des récoltes meilleures réduisent les tensions sur les prix.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ],
+          "assumptions": [
+            "Politique monétaire et budgétaire suivie"
+          ],
+          "triggers": [
+            "Ralentissement confirmé de l’inflation alimentaire"
+          ],
+          "weakSignals": [
+            "Amélioration du pouvoir d’achat"
+          ],
+          "consequences": [
+            "La baisse des prix alimentaires et l’amélioration des recettes publiques réduiraient certains besoins de financement."
+          ],
+          "limits": [
+            "Le scénario « Désinflation graduelle » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "mwi-scenario-2",
+          "title": "Nouveau choc sur les récoltes",
+          "summary": "Une campagne agricole dégradée accentue les besoins d’importation et l’inflation.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ],
+          "assumptions": [
+            "Pluies insuffisantes ou inondations"
+          ],
+          "triggers": [
+            "Révisions négatives des récoltes"
+          ],
+          "weakSignals": [
+            "Pression sur les réserves de change"
+          ],
+          "consequences": [
+            "La facture d’importation augmenterait et les ménages les plus précaires verraient leur sécurité alimentaire se dégrader."
+          ],
+          "limits": [
+            "Le scénario « Nouveau choc sur les récoltes » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "mwi-scenario-3",
+          "title": "Réseau électrique toujours fragile",
+          "summary": "Les interconnexions avancent moins vite que les besoins industriels.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-B"
+          ],
+          "assumptions": [
+            "Retards de construction ou de financement"
+          ],
+          "triggers": [
+            "Report des mises en service"
+          ],
+          "weakSignals": [
+            "Coûts élevés pour les entreprises"
+          ],
+          "consequences": [
+            "Le coût de l’énergie resterait un obstacle à la transformation agro-industrielle."
+          ],
+          "limits": [
+            "Le scénario « Réseau électrique toujours fragile » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "mwi-watch-1",
+          "title": "Désinflation graduelle",
+          "summary": "Surveiller : amélioration du pouvoir d’achat.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ]
+        },
+        {
+          "id": "mwi-watch-2",
+          "title": "Nouveau choc sur les récoltes",
+          "summary": "Surveiller : pression sur les réserves de change.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-M"
+          ]
+        },
+        {
+          "id": "mwi-watch-3",
+          "title": "Réseau électrique toujours fragile",
+          "summary": "Surveiller : coûts élevés pour les entreprises.",
+          "tags": [],
+          "sourceIds": [
+            "S-MWI-B"
+          ]
+        }
+      ]
+    }
+  }
+}

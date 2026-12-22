@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "SWZ",
+  "slug": "eswatini",
+  "zoneSlug": "afrique",
+  "name": "Eswatini",
+  "officialName": "Royaume d’Eswatini",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "S-SWZ-P",
+      "publisher": "Parlement du Royaume d’Eswatini",
+      "title": "Prime Minister & Minister for Parliamentary Affairs",
+      "canonicalUrl": "https://parliament.gov.sz/about/pm/",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Parlement du Royaume d’Eswatini",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-D",
+      "publisher": "Département australien des Affaires étrangères",
+      "title": "Eswatini — Heads of Government",
+      "canonicalUrl": "https://www.dfat.gov.au/geo/heads-of-government/eswatini",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Département australien des Affaires étrangères",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-W",
+      "publisher": "Banque mondiale",
+      "title": "Eswatini | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/eswatini",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-C",
+      "publisher": "Southern African Customs Union",
+      "title": "About SACU",
+      "canonicalUrl": "https://www.sacu.int/about-sacu",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Southern African Customs Union",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-ID-2026",
+      "publisher": "Parlement d’Eswatini",
+      "title": "Parliament FAQs – official languages and currency",
+      "canonicalUrl": "https://parliament.gov.sz/about/faqs/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Parlement d’Eswatini",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-SWZ-CPI-202610",
+      "publisher": "Times of Eswatini (donnée du Central Statistical Office)",
+      "title": "October 2026 CPI – 3.4 %",
+      "canonicalUrl": "https://times.co.sz/48660/business/fuel-utilities-push-inflation-up-to-3-4/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Times of Eswatini (donnée du Central Statistical Office)",
+      "language": "en",
+      "publishedAt": "2026-11-16"
+    }
+  ],
+  "observations": [
+    {
+      "id": "swz-obs-01",
+      "countryCode": "SWZ",
+      "key": "identity.capital",
+      "label": "Capitale administrative",
+      "value": "Mbabane",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Siège administratif ; Lobamba a des fonctions royales et législatives.",
+      "sourceIds": [
+        "S-SWZ-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "swz-obs-02",
+      "countryCode": "SWZ",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Mswati III",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Eswatini",
+      "methodology": "Monarque du Royaume d’Eswatini.",
+      "sourceIds": [
+        "S-SWZ-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "swz-obs-03",
+      "countryCode": "SWZ",
+      "key": "politics.head_of_government",
+      "label": "Premier ministre",
+      "value": "Russell Mmiso Dlamini",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Eswatini",
+      "methodology": "Nommé le 3 novembre 2023, fonction distincte de la monarchie.",
+      "sourceIds": [
+        "S-SWZ-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "swz-obs-04",
+      "countryCode": "SWZ",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie à pouvoir royal prépondérant",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Formulation descriptive des fonctions institutionnelles ; éviter « monarchie constitutionnelle » si elle minimise les pouvoirs du roi.",
+      "sourceIds": [
+        "S-SWZ-D"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "swz-obs-05",
+      "countryCode": "SWZ",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Membre SADC.",
+      "sourceIds": [
+        "S-SWZ-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "swz-obs-06",
+      "countryCode": "SWZ",
+      "key": "institutions.sacu",
+      "label": "Membre de la SACU",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Réseau douanier commun avec l’Afrique du Sud.",
+      "sourceIds": [
+        "S-SWZ-C"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "swz-obs-07",
+      "countryCode": "SWZ",
+      "key": "economy.youth_unemployment_2025_wb",
+      "label": "Chômage des 15–24 ans, 2025",
+      "value": 52.2,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini",
+      "methodology": "Taux des jeunes, non chômage total.",
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "swz-obs-08",
+      "countryCode": "SWZ",
+      "key": "economy.poverty_2025_4usd20_ppp",
+      "label": "Pauvreté sous 4,20 USD/jour PPA 2021, 2025",
+      "value": 54.0,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini",
+      "methodology": "Seuil de 4,20 USD/jour en PPA 2021, ne pas comparer à un taux de pauvreté national.",
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "swz-obs-09",
+      "countryCode": "SWZ",
+      "key": "economy.growth_projection_2026_wb",
+      "label": "Croissance du PIB projetée pour 2026",
+      "value": 3.8,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Prévision Banque mondiale.",
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "swz-obs-10",
+      "countryCode": "SWZ",
+      "key": "energy.electricity_import_share_southafrica_wb",
+      "label": "Électricité importée d’Afrique du Sud",
+      "value": 70.0,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Estimation structurante « 70 % », selon la synthèse Banque mondiale ; ne pas extrapoler à toutes les années.",
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "energie"
+    },
+    {
+      "id": "swz-obs-11",
+      "countryCode": "SWZ",
+      "key": "economy.inflation_jul2026_yoy_wb",
+      "label": "Inflation, juillet 2026",
+      "value": 2.5,
+      "unit": "%",
+      "referencePeriod": "2026-07",
+      "geographicScope": "Eswatini",
+      "methodology": "Inflation annuelle de juillet 2026 de 2,5 % ; conserve son millésime et sa source. Un chiffre national plus récent pour octobre 2026 (3,4 %) est fourni séparément et ne remplace pas une série annuelle.",
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "swz-obs-12",
+      "countryCode": "SWZ",
+      "key": "economy.fiscal_deficit_2025_wb",
+      "label": "Déficit budgétaire estimé, 2025",
+      "value": 5.0,
+      "unit": "% du PIB",
+      "referencePeriod": "2025",
+      "geographicScope": "Eswatini",
+      "methodology": "Estimation Banque mondiale, différence possible avec le budget initial.",
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "swz-v11-1",
+      "countryCode": "SWZ",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Lilangeni (SZL), pluriel emalangeni ; à parité avec le rand",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Monnaie du royaume d’Eswatini ; taux de parité statutaire avec le rand sud-africain.",
+      "sourceIds": [
+        "S-SWZ-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "swz-v11-2",
+      "countryCode": "SWZ",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "SiSwati et anglais (langues officielles)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Eswatini",
+      "methodology": "Les deux langues officielles sont citées sur le site du Parlement.",
+      "sourceIds": [
+        "S-SWZ-ID-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "swz-v11-3",
+      "countryCode": "SWZ",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 3.4,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Eswatini",
+      "methodology": "Inflation globale annuelle d’octobre 2026, donnée du CSO reprise par le journal; source indirecte, rechercher le communiqué statistique original lors de la relecture.",
+      "sourceIds": [
+        "S-SWZ-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "swz-claim-1",
+      "countryCode": "SWZ",
+      "statement": "L’Eswatini est gouverné par un roi, Mswati III, et un Premier ministre nommé, Russell Mmiso Dlamini.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-SWZ-P",
+        "S-SWZ-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "swz-claim-2",
+      "countryCode": "SWZ",
+      "statement": "Eswatini appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-SWZ-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "swz-claim-3",
+      "countryCode": "SWZ",
+      "statement": "Eswatini appartient à l’union douanière d’Afrique australe (SACU), distincte de la SADC.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-SWZ-C"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "swz-claim-4",
+      "countryCode": "SWZ",
+      "statement": "Eswatini : chômage des 15–24 ans, 2025 — 52,2 % (période 2025) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "swz-claim-5",
+      "countryCode": "SWZ",
+      "statement": "Le roi Mswati III concentre un rôle politique important ; le Premier ministre Russell Dlamini conduit l’administration gouvernementale.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-SWZ-D",
+        "S-SWZ-P"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "swz-rel-1",
+      "countryCode": "SWZ",
+      "targetCode": "ZAF",
+      "targetIso2": "ZA",
+      "targetName": "Afrique du Sud",
+      "relationType": "cooperation",
+      "title": "Énergie et douanes",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "L’Eswatini importe une grande partie de son électricité d’Afrique du Sud, les deux pays partageant aussi la SACU.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-SWZ-W"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "swz-rel-2",
+      "countryCode": "SWZ",
+      "targetCode": "LSO",
+      "targetIso2": "LS",
+      "targetName": "Lesotho",
+      "relationType": "cooperation",
+      "title": "Union douanière SACU",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les deux États sont membres de l’accord douanier régional.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-SWZ-C"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "swz-rel-3",
+      "countryCode": "SWZ",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Eswatini participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-SWZ-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "swz-strength-1",
+          "title": "Industries manufacturières",
+          "summary": "Une production industrielle régionale soutient les exportations. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-strength-2",
+          "title": "Intégration SACU",
+          "summary": "La libre circulation douanière facilite les chaînes d’approvisionnement. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "swz-challenge-1",
+          "title": "Dépendance électrique",
+          "summary": "L’essentiel de l’énergie importée provient du réseau sud-africain. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-challenge-2",
+          "title": "Chômage des jeunes",
+          "summary": "L’insertion professionnelle reste l’un des principaux points faibles. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "swz-timeline-1",
+          "title": "Nomination du Premier ministre",
+          "summary": "Russell Dlamini est nommé à la tête du gouvernement par le roi Mswati III.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-P"
+          ],
+          "date": "2023-11-03"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "swz-sector-1",
+          "title": "Industrie manufacturière",
+          "summary": "La production manufacturière représente une part significative de la valeur ajoutée.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-sector-2",
+          "title": "Accords douaniers",
+          "summary": "La SACU facilite les échanges sans droits internes entre membres.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-C"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "swz-resource-1",
+          "title": "Industrie manufacturière",
+          "summary": "La production manufacturière représente une part significative de la valeur ajoutée. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "swz-issue-1",
+          "title": "Monarchie et gouvernance",
+          "summary": "Le roi Mswati III concentre un rôle politique important ; le Premier ministre Russell Dlamini conduit l’administration gouvernementale.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-D",
+            "S-SWZ-P"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La lecture des pouvoirs doit distinguer le souverain du chef du gouvernement. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La lecture des pouvoirs doit distinguer le souverain du chef du gouvernement.",
+          "indicators": [
+            "Composition gouvernementale et débats parlementaires"
+          ],
+          "uncertainties": [
+            "Pour « Monarchie et gouvernance », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de composition gouvernementale et débats parlementaires."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "swz-issue-2",
+          "title": "Marché de l’emploi des jeunes",
+          "summary": "Le chômage des 15–24 ans atteint 52,2 % en 2025 selon la Banque mondiale et freine l’inclusion.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La prospérité du pays dépend de la capacité à offrir des débouchés hors secteur public. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La prospérité du pays dépend de la capacité à offrir des débouchés hors secteur public.",
+          "indicators": [
+            "Emploi des jeunes et insertion dans l’industrie"
+          ],
+          "uncertainties": [
+            "Pour « Marché de l’emploi des jeunes », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de emploi des jeunes et insertion dans l’industrie."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "swz-issue-3",
+          "title": "Énergie et union douanière",
+          "summary": "Une partie majeure de l’électricité est importée d’Afrique du Sud, tandis que les recettes SACU influencent le budget.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W",
+            "S-SWZ-C"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La diversification énergétique est indissociable de la coopération avec le voisin. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La diversification énergétique est indissociable de la coopération avec le voisin.",
+          "indicators": [
+            "Échanges d’énergie, investissements de production et transferts SACU"
+          ],
+          "uncertainties": [
+            "Pour « Énergie et union douanière », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de échanges d’énergie, investissements de production et transferts sacu."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "swz-opportunity-1",
+          "title": "Production énergétique locale",
+          "summary": "Des investissements dans la production nationale et le réseau réduiraient progressivement le recours à l’électricité importée.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-opportunity-2",
+          "title": "Chaînes agro-industrielles",
+          "summary": "La transformation des produits agricoles à plus forte valeur offrirait des emplois hors du secteur public.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "swz-risk-1",
+          "title": "Recettes douanières volatiles",
+          "summary": "Une baisse des recettes SACU associée à des dépenses récurrentes rigides creuserait le besoin de financement.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-risk-2",
+          "title": "Tensions sociales",
+          "summary": "Le manque de débouchés de formation professionnelle augmenterait le risque de tensions sociales chez les jeunes.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "swz-vulnerability-1",
+          "title": "Dépendance énergétique",
+          "summary": "Des difficultés sur le réseau sud-africain se transmettent à l’économie domestique.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-vulnerability-2",
+          "title": "Pression budgétaire",
+          "summary": "La rigidité des salaires publics limite la réaction aux chocs fiscaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-vulnerability-3",
+          "title": "Jeunesse sans emploi",
+          "summary": "Le manque de débouchés productifs reste un facteur social de long terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "swz-swot-strengths-1",
+            "title": "Industries manufacturières",
+            "summary": "Une production industrielle régionale soutient les exportations.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          },
+          {
+            "id": "swz-swot-strengths-2",
+            "title": "Intégration SACU",
+            "summary": "La libre circulation douanière facilite les chaînes d’approvisionnement.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "swz-swot-weaknesses-1",
+            "title": "Dépendance électrique",
+            "summary": "L’essentiel de l’énergie importée provient du réseau sud-africain.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          },
+          {
+            "id": "swz-swot-weaknesses-2",
+            "title": "Chômage des jeunes",
+            "summary": "L’insertion professionnelle reste l’un des principaux points faibles.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "swz-swot-opportunities-1",
+            "title": "Production énergétique locale",
+            "summary": "Le développement de nouvelles capacités réduirait les importations d’électricité.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          },
+          {
+            "id": "swz-swot-opportunities-2",
+            "title": "Chaînes agro-industrielles",
+            "summary": "Des investissements dans la transformation peuvent élargir les emplois.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "swz-swot-threats-1",
+            "title": "Recettes douanières volatiles",
+            "summary": "Une baisse SACU réduit directement les ressources de l’État.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          },
+          {
+            "id": "swz-swot-threats-2",
+            "title": "Tensions sociales",
+            "summary": "Le manque d’emplois de qualité peut renforcer les contestations.",
+            "tags": [],
+            "sourceIds": [
+              "S-SWZ-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "swz-scenario-1",
+          "title": "Diversification de l’approvisionnement électrique",
+          "summary": "Des investissements domestiques diminuent la vulnérabilité aux importations énergétiques.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ],
+          "assumptions": [
+            "Financement de projets de production"
+          ],
+          "triggers": [
+            "Mises en service et baisse du taux d’importation"
+          ],
+          "weakSignals": [
+            "Coûts industriels plus prévisibles"
+          ],
+          "consequences": [
+            "Les coûts de production deviendraient moins sensibles aux évolutions du réseau sud-africain."
+          ],
+          "limits": [
+            "Le scénario « Diversification de l’approvisionnement électrique » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "swz-scenario-2",
+          "title": "Forte tension sur les finances",
+          "summary": "La baisse des recettes SACU et une masse salariale rigide réduisent les marges budgétaires.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ],
+          "assumptions": [
+            "Dépendance forte aux transferts douaniers"
+          ],
+          "triggers": [
+            "Décisions d’ajustement ou d’endettement"
+          ],
+          "weakSignals": [
+            "Ralentissement des dépenses d’investissement"
+          ],
+          "consequences": [
+            "L’ajustement du budget pourrait peser sur les services et l’investissement."
+          ],
+          "limits": [
+            "Le scénario « Forte tension sur les finances » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "swz-scenario-3",
+          "title": "Persistance du sous-emploi",
+          "summary": "L’économie se développe mais les jeunes ne trouvent pas assez de travail.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ],
+          "assumptions": [
+            "Inadéquation formation-emploi"
+          ],
+          "triggers": [
+            "Chômage des 15–24 ans durablement élevé"
+          ],
+          "weakSignals": [
+            "Accroissement des tensions sociales"
+          ],
+          "consequences": [
+            "La faible insertion des diplômés prolongerait les disparités de revenus."
+          ],
+          "limits": [
+            "Le scénario « Persistance du sous-emploi » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "swz-watch-1",
+          "title": "Diversification de l’approvisionnement électrique",
+          "summary": "Surveiller : coûts industriels plus prévisibles.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-watch-2",
+          "title": "Forte tension sur les finances",
+          "summary": "Surveiller : ralentissement des dépenses d’investissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        },
+        {
+          "id": "swz-watch-3",
+          "title": "Persistance du sous-emploi",
+          "summary": "Surveiller : accroissement des tensions sociales.",
+          "tags": [],
+          "sourceIds": [
+            "S-SWZ-W"
+          ]
+        }
+      ]
+    }
+  }
+}

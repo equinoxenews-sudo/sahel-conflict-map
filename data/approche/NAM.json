@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NAM",
+  "slug": "namibie",
+  "zoneSlug": "afrique",
+  "name": "Namibie",
+  "officialName": "République de Namibie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "S-NAM-P",
+      "publisher": "Présidence de Namibie",
+      "title": "The President",
+      "canonicalUrl": "https://op.gov.na/president",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Présidence de Namibie",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-W",
+      "publisher": "Banque mondiale",
+      "title": "Namibia | World Bank Group",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/namibia",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Banque mondiale",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-G",
+      "publisher": "Parlement namibien",
+      "title": "General Information",
+      "canonicalUrl": "https://www.parliament.na/general-information/",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Parlement namibien",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-S",
+      "publisher": "Communauté de développement de l’Afrique australe",
+      "title": "États membres de la SADC",
+      "canonicalUrl": "https://www.sadc.int/fr/member-states",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Communauté de développement de l’Afrique australe",
+      "language": "fr",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-C",
+      "publisher": "Southern African Customs Union",
+      "title": "About SACU",
+      "canonicalUrl": "https://www.sacu.int/about-sacu",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Southern African Customs Union",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-B",
+      "publisher": "Commission économique des Nations unies pour l’Europe",
+      "title": "Botswana’s water resources in a transboundary space",
+      "canonicalUrl": "https://unece.org/sites/default/files/2023-11/Session%206%20Roadmap%20to%20Accession.pdf",
+      "accessedAt": "2026-11-14",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Référence de faits, sans reproduction du texte ni d’image ; statut commercial des œuvres distinct de la citation factuelle.",
+      "originalPublisher": "Commission économique des Nations unies pour l’Europe",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-PM-2026",
+      "publisher": "Gouvernement namibien / Public Service Commission",
+      "title": "Présentation officielle du Premier ministre, mars 2026",
+      "canonicalUrl": "https://www.oshanarc.gov.na/web/psc",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Gouvernement namibien / Public Service Commission",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-CPI-202610",
+      "publisher": "Namibia Statistics Agency",
+      "title": "Namibia CPI – October 2026",
+      "canonicalUrl": "https://nsa.org.na/statistics/product/ncpi/releases/ncpi-october-2026",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Source de faits institutionnels ou statistiques citée avec attribution, sans reproduction de contenus protégés. Droits de réutilisation des œuvres non présumés.",
+      "originalPublisher": "Namibia Statistics Agency",
+      "language": "en",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "id": "S-NAM-LFS-2023",
+      "publisher": "Namibia Statistics Agency",
+      "title": "NaLMIS – unemployment 2023, définition stricte 19e CIST",
+      "canonicalUrl": "https://lmisportal.nsa.org.na/",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Chômage officiel 36,9 % en 2023, d’après le recensement de 2023 et la définition stricte selon la 19e CIST. Source primaire : NSA.",
+      "originalPublisher": "Namibia Statistics Agency",
+      "language": "en",
+      "publishedAt": null
+    },
+    {
+      "id": "S-NAM-WB-ILOEST",
+      "publisher": "Banque mondiale (données modélisées OIT/ILOSTAT)",
+      "title": "Unemployment, total (% of labour force), modeled ILO estimate – Namibia",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NA",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "methodNotes": "Série internationale estimée/modélisée par l’OIT (ILOEST), diffusée par la Banque mondiale. Les valeurs 2025 sont des estimations modélisées, non le recensement NSA 2023.",
+      "originalPublisher": "Banque mondiale (données modélisées OIT/ILOSTAT)",
+      "language": "en",
+      "publishedAt": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "nam-obs-01",
+      "countryCode": "NAM",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Windhoek",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Namibie",
+      "methodology": "Le Parlement est la source du repère géographique, mais sa fiche sur les dirigeants n’est pas actualisée.",
+      "sourceIds": [
+        "S-NAM-G"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "nam-obs-02",
+      "countryCode": "NAM",
+      "key": "politics.head_of_state",
+      "label": "Cheffe de l’État",
+      "value": "Netumbo Nandi-Ndaitwah",
+      "unit": null,
+      "referencePeriod": "2026-11",
+      "geographicScope": "Namibie",
+      "methodology": "Présidente entrée en fonction en mars 2025.",
+      "sourceIds": [
+        "S-NAM-P"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "nam-obs-03",
+      "countryCode": "NAM",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle multipartite",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Namibie",
+      "methodology": "Les institutions démocratiques sont décrites dans l’aperçu Banque mondiale.",
+      "sourceIds": [
+        "S-NAM-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "nam-obs-04",
+      "countryCode": "NAM",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dollar namibien (NAD)",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Namibie",
+      "methodology": "Aucune cotation de change reprise.",
+      "sourceIds": [
+        "S-NAM-G"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "nam-obs-05",
+      "countryCode": "NAM",
+      "key": "identity.language",
+      "label": "Langue officielle",
+      "value": "Anglais",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Namibie",
+      "methodology": "La langue officielle ne décrit pas toute la diversité linguistique.",
+      "sourceIds": [
+        "S-NAM-G"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "nam-obs-06",
+      "countryCode": "NAM",
+      "key": "institutions.sadc",
+      "label": "Membre de la SADC",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Namibie",
+      "methodology": "Membre de la Communauté de développement de l’Afrique australe.",
+      "sourceIds": [
+        "S-NAM-S"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "nam-obs-07",
+      "countryCode": "NAM",
+      "key": "institutions.sacu",
+      "label": "Membre de la SACU",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Namibie",
+      "methodology": "Membre de l’union douanière régionale.",
+      "sourceIds": [
+        "S-NAM-C"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "nam-obs-08",
+      "countryCode": "NAM",
+      "key": "demography.population_estimate_wb",
+      "label": "Population, estimation",
+      "value": 3100000,
+      "unit": "habitants",
+      "referencePeriod": "2025-2026",
+      "geographicScope": "Namibie",
+      "methodology": "Valeur arrondie publiée comme « just over 3.1 million » ; ne pas traiter comme recensement annuel exact.",
+      "sourceIds": [
+        "S-NAM-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "demographie"
+    },
+    {
+      "id": "nam-obs-09",
+      "countryCode": "NAM",
+      "key": "economy.unemployment_official_nsa_strict_2023",
+      "label": "Chômage officiel (NSA, définition stricte, recensement 2023)",
+      "value": 36.9,
+      "unit": "%",
+      "referencePeriod": "2023",
+      "geographicScope": "Namibie",
+      "methodology": "36,9 % selon le recensement namibien 2023, calcul national NSA conforme aux standards de la 19e Conférence internationale des statisticiens du travail : chômeurs / population active; travaux de subsistance traités selon la nouvelle méthodologie. NE PAS comparer directement au 19,3 % de la série modélisée OIT/Banque mondiale de 2025 : période, source et construction statistique diffèrent.",
+      "sourceIds": [
+        "S-NAM-LFS-2023"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "nam-obs-10",
+      "countryCode": "NAM",
+      "key": "economy.poverty_2025_wb_3usd",
+      "label": "Pauvreté au seuil de 3 USD/jour (PPA)",
+      "value": 28.3,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Namibie",
+      "methodology": "Seuil international de 3 USD par personne et par jour ; ne pas comparer au seuil national.",
+      "sourceIds": [
+        "S-NAM-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement"
+    },
+    {
+      "id": "nam-obs-11",
+      "countryCode": "NAM",
+      "key": "geography.area_wb",
+      "label": "Superficie selon la Banque mondiale",
+      "value": 825229,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Namibie",
+      "methodology": "Surface selon le descriptif de la Banque mondiale ; ne pas mélanger sans méthode avec les autres superficies.",
+      "sourceIds": [
+        "S-NAM-W"
+      ],
+      "collectedAt": "2026-11-14",
+      "verifiedAt": "2026-11-14",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "geographie"
+    },
+    {
+      "id": "nam-v11-1",
+      "countryCode": "NAM",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Tjitunga Elijah Ngurare",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Namibie",
+      "methodology": "Premier ministre nommé par la présidente Netumbo Nandi-Ndaitwah en mars 2025 ; titulaire toujours identifié en mars 2026 sur un site institutionnel namibien. La présidente demeure chef de l’État.",
+      "sourceIds": [
+        "S-NAM-PM-2026"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "nam-v11-2",
+      "countryCode": "NAM",
+      "key": "economy.inflation_yoy_oct2026_national",
+      "label": "Inflation (glissement annuel, IPC national), 2026-10",
+      "value": 5.6,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Namibie",
+      "methodology": "Variation annuelle de l’indice des prix à la consommation national; valeur publiée le 5 novembre 2026.",
+      "sourceIds": [
+        "S-NAM-CPI-202610"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "nam-v11-3",
+      "countryCode": "NAM",
+      "key": "economy.unemployment_modelled_ilo_2025_wb",
+      "label": "Chômage modélisé OIT/Banque mondiale (2025)",
+      "value": 19.3,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Namibie",
+      "methodology": "Environ 19,3 %, estimation modélisée internationale OIT (ILOEST) reprise par la Banque mondiale (2025). Ce n’est pas le taux officiel issu du recensement NSA de 2023 (36,9 %). Les bases et les millésimes diffèrent; aucune évolution ni divergence statistique en pourcentage ne doit être calculée entre eux.",
+      "sourceIds": [
+        "S-NAM-WB-ILOEST"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "nam-claim-1",
+      "countryCode": "NAM",
+      "statement": "Netumbo Nandi-Ndaitwah est devenue en mars 2025 la première femme à présider la Namibie.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-NAM-P",
+        "S-NAM-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "nam-claim-2",
+      "countryCode": "NAM",
+      "statement": "Namibie appartient à la Communauté de développement de l’Afrique australe (SADC).",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-NAM-S"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "nam-claim-3",
+      "countryCode": "NAM",
+      "statement": "Namibie appartient à l’union douanière d’Afrique australe (SACU), distincte de la SADC.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-NAM-C"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "nam-claim-4",
+      "countryCode": "NAM",
+      "statement": "Namibie : population, estimation — 3100000 habitants (période 2025-2026) selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-NAM-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "nam-claim-5",
+      "countryCode": "NAM",
+      "statement": "Les perspectives énergétiques nécessitent d’investir dans l’eau, l’électricité et les compétences avant de produire un effet industriel durable.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-NAM-W"
+      ],
+      "validAsOf": "2026-11-14",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "nam-rel-1",
+      "countryCode": "NAM",
+      "targetCode": "BWA",
+      "targetIso2": "BW",
+      "targetName": "Botswana",
+      "relationType": "cooperation",
+      "title": "Gestion du bassin de l’Okavango",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Le Botswana et la Namibie partagent la coordination du bassin de l’Okavango au sein d’OKACOM.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-NAM-B"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "nam-rel-2",
+      "countryCode": "NAM",
+      "targetCode": "ZAF",
+      "targetIso2": "ZA",
+      "targetName": "Afrique du Sud",
+      "relationType": "cooperation",
+      "title": "Union douanière partagée",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Les deux pays participent à la SACU et à son cadre de circulation des marchandises.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-NAM-C"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    },
+    {
+      "id": "nam-rel-3",
+      "countryCode": "NAM",
+      "targetCode": null,
+      "targetIso2": null,
+      "targetName": "SADC",
+      "relationType": "cooperation",
+      "title": "Participation à la SADC",
+      "topics": [
+        "intégration régionale"
+      ],
+      "summary": "Namibie participe aux institutions régionales de développement économique et de sécurité de la SADC.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-NAM-S"
+      ],
+      "lastReviewedAt": "2026-11-14",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "nam-strength-1",
+          "title": "Accès à l’Atlantique",
+          "summary": "Les installations portuaires ouvrent un débouché logistique aux voisins enclavés. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-strength-2",
+          "title": "Institutions consolidées",
+          "summary": "Les alternances présidentielles et les plans nationaux renforcent la continuité administrative. Cet atout peut contribuer à la stratégie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "nam-challenge-1",
+          "title": "Chômage élevé",
+          "summary": "Le marché du travail ne crée pas assez de débouchés pour les nouveaux actifs. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-challenge-2",
+          "title": "Contrainte hydrique",
+          "summary": "L’aridité accroît les coûts d’équipement des territoires et des industries. Il exige des réponses de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "nam-timeline-1",
+          "title": "Entrée en fonction de Netumbo Nandi-Ndaitwah",
+          "summary": "La nouvelle présidente prend ses fonctions après les élections de novembre 2024.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ],
+          "date": "2025-03-21"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "nam-sector-1",
+          "title": "Ports atlantiques",
+          "summary": "Walvis Bay constitue une porte vers les marchés intérieurs régionaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-sector-2",
+          "title": "Plan national de développement",
+          "summary": "Le sixième plan national oriente les priorités de formation et de transformation.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "nam-resource-1",
+          "title": "Ports atlantiques",
+          "summary": "Walvis Bay constitue une porte vers les marchés intérieurs régionaux. Développement et pérennité à surveiller.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": []
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "nam-issue-1",
+          "title": "Hydrogène et industrialisation",
+          "summary": "Les perspectives énergétiques nécessitent d’investir dans l’eau, l’électricité et les compétences avant de produire un effet industriel durable.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "Le passage des annonces à la capacité opérationnelle est la principale incertitude. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "Le passage des annonces à la capacité opérationnelle est la principale incertitude.",
+          "indicators": [
+            "Décisions finales d’investissement et construction des infrastructures"
+          ],
+          "uncertainties": [
+            "Pour « Hydrogène et industrialisation », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de décisions finales d’investissement et construction des infrastructures."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "nam-issue-2",
+          "title": "Inégalités et emploi",
+          "summary": "Un chômage de 36,9 % selon la définition citée par la Banque mondiale limite l’inclusion des jeunes dans la croissance.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La transition productive doit réduire le chômage pour renforcer la cohésion. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La transition productive doit réduire le chômage pour renforcer la cohésion.",
+          "indicators": [
+            "Emplois formels créés et écarts de revenus"
+          ],
+          "uncertainties": [
+            "Pour « Inégalités et emploi », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de emplois formels créés et écarts de revenus."
+          ],
+          "updatedAt": "2026-11-14"
+        },
+        {
+          "id": "nam-issue-3",
+          "title": "Eau et régions arides",
+          "summary": "Le déficit hydrique conditionne la localisation des investissements et l’activité rurale.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W",
+            "S-NAM-B"
+          ],
+          "horizon": "2026–2028",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "situation": "La sécurité hydrique est un déterminant économique et diplomatique. La source documente le contexte, sans prédire l’issue de ce dossier.",
+          "whyStrategic": "La sécurité hydrique est un déterminant économique et diplomatique.",
+          "indicators": [
+            "Niveaux des réservoirs et décisions d’allocation transfrontalière"
+          ],
+          "uncertainties": [
+            "Pour « Eau et régions arides », distinguer les indicateurs mesurés des interprétations de causalité et vérifier les mises à jour de niveaux des réservoirs et décisions d’allocation transfrontalière."
+          ],
+          "updatedAt": "2026-11-14"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "nam-opportunity-1",
+          "title": "Projets énergétiques",
+          "summary": "La commande locale et la formation technique peuvent donner aux entreprises namibiennes une part des projets énergétiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-opportunity-2",
+          "title": "Services portuaires",
+          "summary": "La logistique de Walvis Bay peut capter des flux supplémentaires si les liaisons intérieures deviennent plus efficaces.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "nam-risk-1",
+          "title": "Rareté de l’eau",
+          "summary": "Des pénuries hydriques imposeraient des priorités concurrentes entre alimentation des villes et projets industriels.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-risk-2",
+          "title": "Décalage investissement-emploi",
+          "summary": "L’augmentation du PIB tirée par quelques grands chantiers ne garantit pas des créations d’emplois pérennes.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "domains": [
+        {
+          "id": "nam-vulnerability-1",
+          "title": "Chômage persistant",
+          "summary": "La qualité des emplois reste le critère décisif de l’inclusion de la croissance.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-vulnerability-2",
+          "title": "Pression sur l’eau",
+          "summary": "Les investissements miniers et énergétiques intensifient les arbitrages hydriques.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-vulnerability-3",
+          "title": "Inégalités territoriales",
+          "summary": "Les disparités héritées de l’histoire compliquent la diffusion des revenus.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ],
+      "swot": {
+        "strengths": [
+          {
+            "id": "nam-swot-strengths-1",
+            "title": "Accès à l’Atlantique",
+            "summary": "Les installations portuaires ouvrent un débouché logistique aux voisins enclavés.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          },
+          {
+            "id": "nam-swot-strengths-2",
+            "title": "Institutions consolidées",
+            "summary": "Les alternances présidentielles et les plans nationaux renforcent la continuité administrative.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "nam-swot-weaknesses-1",
+            "title": "Chômage élevé",
+            "summary": "Le marché du travail ne crée pas assez de débouchés pour les nouveaux actifs.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          },
+          {
+            "id": "nam-swot-weaknesses-2",
+            "title": "Contrainte hydrique",
+            "summary": "L’aridité accroît les coûts d’équipement des territoires et des industries.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "nam-swot-opportunities-1",
+            "title": "Projets énergétiques",
+            "summary": "Une montée en puissance encadrée des investissements pourrait diversifier l’économie.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          },
+          {
+            "id": "nam-swot-opportunities-2",
+            "title": "Services portuaires",
+            "summary": "L’amélioration du transit accroîtrait les recettes logistiques régionales.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "nam-swot-threats-1",
+            "title": "Rareté de l’eau",
+            "summary": "Une sécheresse durable compromettrait ménages, agriculture et industrie.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          },
+          {
+            "id": "nam-swot-threats-2",
+            "title": "Décalage investissement-emploi",
+            "summary": "Des projets capitalistiques peuvent produire peu d’emplois locaux à court terme.",
+            "tags": [],
+            "sourceIds": [
+              "S-NAM-W"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "nam-scenario-1",
+          "title": "Conversion des projets en emplois",
+          "summary": "Des investissements énergétiques et logistiques soutiennent les PME namibiennes.",
+          "kind": "reinforcement",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ],
+          "assumptions": [
+            "Formation locale et réseaux eau-électricité fonctionnels"
+          ],
+          "triggers": [
+            "Attributions de marchés aux sous-traitants locaux"
+          ],
+          "weakSignals": [
+            "Revenus et emplois hors secteur public en hausse"
+          ],
+          "consequences": [
+            "Une part accrue des dépenses d’investissement et des emplois techniques serait captée localement."
+          ],
+          "limits": [
+            "Le scénario « Conversion des projets en emplois » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "nam-scenario-2",
+          "title": "Rationnement hydrique accru",
+          "summary": "L’allocation de l’eau devient un frein explicite à de nouveaux projets.",
+          "kind": "pressure",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ],
+          "assumptions": [
+            "Déficits pluviométriques répétés"
+          ],
+          "triggers": [
+            "Restriction de l’usage industriel de l’eau"
+          ],
+          "weakSignals": [
+            "Coûts d’investissement plus élevés"
+          ],
+          "consequences": [
+            "Les entreprises intensives en eau différeraient leurs implantations et des arbitrages de distribution se multiplieraient."
+          ],
+          "limits": [
+            "Le scénario « Rationnement hydrique accru » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        },
+        {
+          "id": "nam-scenario-3",
+          "title": "Croissance sans réduction des écarts",
+          "summary": "L’activité liée aux ressources progresse sans changement sensible des inégalités.",
+          "kind": "fragility",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ],
+          "assumptions": [
+            "Création limitée d’emplois qualifiés locaux"
+          ],
+          "triggers": [
+            "Dissociation persistante entre PIB et emploi"
+          ],
+          "weakSignals": [
+            "Pression sociale dans les villes"
+          ],
+          "consequences": [
+            "Les inégalités de revenu se maintiendraient malgré une augmentation des grands investissements."
+          ],
+          "limits": [
+            "Le scénario « Croissance sans réduction des écarts » reste conditionnel : ses facteurs explicatifs sont sourcés, mais la probabilité de réalisation n’est pas estimée."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "nam-watch-1",
+          "title": "Conversion des projets en emplois",
+          "summary": "Surveiller : revenus et emplois hors secteur public en hausse.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-watch-2",
+          "title": "Rationnement hydrique accru",
+          "summary": "Surveiller : coûts d’investissement plus élevés.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        },
+        {
+          "id": "nam-watch-3",
+          "title": "Croissance sans réduction des écarts",
+          "summary": "Surveiller : pression sociale dans les villes.",
+          "tags": [],
+          "sourceIds": [
+            "S-NAM-W"
+          ]
+        }
+      ]
+    }
+  }
+}
