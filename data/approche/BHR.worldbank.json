@@ -1,0 +1,660 @@
+{
+  "countryCode": "BHR",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=BH",
+      "apiUrl": "https://api.worldbank.org/v2/country/BHR/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "bhr-demography-population-2025",
+      "countryCode": "BHR",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 1603260,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1314562
+        },
+        {
+          "period": "2015",
+          "value": 1370322
+        },
+        {
+          "period": "2016",
+          "value": 1423726
+        },
+        {
+          "period": "2017",
+          "value": 1501116
+        },
+        {
+          "period": "2018",
+          "value": 1503091
+        },
+        {
+          "period": "2019",
+          "value": 1483756
+        },
+        {
+          "period": "2020",
+          "value": 1472204
+        },
+        {
+          "period": "2021",
+          "value": 1504365
+        },
+        {
+          "period": "2022",
+          "value": 1524693
+        },
+        {
+          "period": "2023",
+          "value": 1577059
+        },
+        {
+          "period": "2024",
+          "value": 1588670
+        },
+        {
+          "period": "2025",
+          "value": 1603260
+        }
+      ]
+    },
+    {
+      "id": "bhr-economy-gdp_nominal_usd-2025",
+      "countryCode": "BHR",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 48965725531.9149,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 34772526595.7447
+        },
+        {
+          "period": "2015",
+          "value": 32523297872.3404
+        },
+        {
+          "period": "2016",
+          "value": 33884680851.0638
+        },
+        {
+          "period": "2017",
+          "value": 37204813829.7872
+        },
+        {
+          "period": "2018",
+          "value": 39567978723.4043
+        },
+        {
+          "period": "2019",
+          "value": 40446808510.6383
+        },
+        {
+          "period": "2020",
+          "value": 35837632978.7234
+        },
+        {
+          "period": "2021",
+          "value": 40840212765.9574
+        },
+        {
+          "period": "2022",
+          "value": 46458191489.3617
+        },
+        {
+          "period": "2023",
+          "value": 46192260638.2979
+        },
+        {
+          "period": "2024",
+          "value": 47210732712.766
+        },
+        {
+          "period": "2025",
+          "value": 48965725531.9149
+        }
+      ]
+    },
+    {
+      "id": "bhr-economy-gdp_per_capita_usd-2025",
+      "countryCode": "BHR",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 30541.3504558929,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 26451.7965647453
+        },
+        {
+          "period": "2015",
+          "value": 23734.0551143019
+        },
+        {
+          "period": "2016",
+          "value": 23800.001440631
+        },
+        {
+          "period": "2017",
+          "value": 24784.7693514607
+        },
+        {
+          "period": "2018",
+          "value": 26324.4066549559
+        },
+        {
+          "period": "2019",
+          "value": 27259.7438599327
+        },
+        {
+          "period": "2020",
+          "value": 24342.8444554718
+        },
+        {
+          "period": "2021",
+          "value": 27147.8083882286
+        },
+        {
+          "period": "2022",
+          "value": 30470.5219276023
+        },
+        {
+          "period": "2023",
+          "value": 29290.1284215098
+        },
+        {
+          "period": "2024",
+          "value": 29717.1424605273
+        },
+        {
+          "period": "2025",
+          "value": 30541.3504558929
+        }
+      ]
+    },
+    {
+      "id": "bhr-economy-gdp_growth-2025",
+      "countryCode": "BHR",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 3.48137573668635,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 4.30885692657077
+        },
+        {
+          "period": "2015",
+          "value": 2.50787205267615
+        },
+        {
+          "period": "2016",
+          "value": 3.81499327422425
+        },
+        {
+          "period": "2017",
+          "value": 4.95383534123657
+        },
+        {
+          "period": "2018",
+          "value": 2.05258864979861
+        },
+        {
+          "period": "2019",
+          "value": 2.05287774418655
+        },
+        {
+          "period": "2020",
+          "value": -5.9113629524152
+        },
+        {
+          "period": "2021",
+          "value": 4.35004091668986
+        },
+        {
+          "period": "2022",
+          "value": 6.18016125475185
+        },
+        {
+          "period": "2023",
+          "value": 3.87811614845566
+        },
+        {
+          "period": "2024",
+          "value": 2.89710543153512
+        },
+        {
+          "period": "2025",
+          "value": 3.48137573668635
+        }
+      ]
+    },
+    {
+      "id": "bhr-economy-inflation_cpi-2025",
+      "countryCode": "BHR",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": -0.137708855447901,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 2.64755321246188
+        },
+        {
+          "period": "2015",
+          "value": 1.84862742374976
+        },
+        {
+          "period": "2016",
+          "value": 2.78679347602044
+        },
+        {
+          "period": "2017",
+          "value": 1.38671830576406
+        },
+        {
+          "period": "2018",
+          "value": 2.08766938046978
+        },
+        {
+          "period": "2019",
+          "value": 1.00582004702136
+        },
+        {
+          "period": "2020",
+          "value": -2.31770629331378
+        },
+        {
+          "period": "2021",
+          "value": -0.60631938514085
+        },
+        {
+          "period": "2022",
+          "value": 3.62574104304482
+        },
+        {
+          "period": "2023",
+          "value": 0.0746206782192255
+        },
+        {
+          "period": "2024",
+          "value": 0.919635459817651
+        },
+        {
+          "period": "2025",
+          "value": -0.137708855447901
+        }
+      ]
+    },
+    {
+      "id": "bhr-labour-unemployment_ilo-2025",
+      "countryCode": "BHR",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 1.102,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1.144
+        },
+        {
+          "period": "2015",
+          "value": 1.164
+        },
+        {
+          "period": "2016",
+          "value": 1.19
+        },
+        {
+          "period": "2017",
+          "value": 1.18
+        },
+        {
+          "period": "2018",
+          "value": 1.188
+        },
+        {
+          "period": "2019",
+          "value": 1.217
+        },
+        {
+          "period": "2020",
+          "value": 1.765
+        },
+        {
+          "period": "2021",
+          "value": 1.548
+        },
+        {
+          "period": "2022",
+          "value": 1.265
+        },
+        {
+          "period": "2023",
+          "value": 1.049
+        },
+        {
+          "period": "2024",
+          "value": 1.084
+        },
+        {
+          "period": "2025",
+          "value": 1.102
+        }
+      ]
+    },
+    {
+      "id": "bhr-geography-surface_area-2024",
+      "countryCode": "BHR",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 800,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 770
+        },
+        {
+          "period": "2014",
+          "value": 771
+        },
+        {
+          "period": "2015",
+          "value": 778
+        },
+        {
+          "period": "2016",
+          "value": 779
+        },
+        {
+          "period": "2017",
+          "value": 780
+        },
+        {
+          "period": "2018",
+          "value": 780
+        },
+        {
+          "period": "2019",
+          "value": 783
+        },
+        {
+          "period": "2020",
+          "value": 785
+        },
+        {
+          "period": "2021",
+          "value": 790
+        },
+        {
+          "period": "2022",
+          "value": 790
+        },
+        {
+          "period": "2023",
+          "value": 800
+        },
+        {
+          "period": "2024",
+          "value": 800
+        }
+      ]
+    },
+    {
+      "id": "bhr-research-rd_gdp-2025",
+      "countryCode": "BHR",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.21955,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Bahrain, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 0.09713
+        },
+        {
+          "period": "2024",
+          "value": 0.19543
+        },
+        {
+          "period": "2025",
+          "value": 0.21955
+        }
+      ]
+    }
+  ]
+}

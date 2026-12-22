@@ -9,6 +9,7 @@ import { ARGENTINE } from "./argentine";
 import { ARMENIE } from "./armenie";
 import { AUTRICHE } from "./autriche";
 import { AZERBAIDJAN } from "./azerbaidjan";
+import { BAHREIN } from "./bahrein";
 import { BELGIQUE } from "./belgique";
 import { BENIN } from "./benin";
 import { BIELORUSSIE } from "./bielorussie";
@@ -66,6 +67,7 @@ import { ISRAEL } from "./israel";
 import { ITALIE } from "./italie";
 import { JAPON } from "./japon";
 import { JORDANIE } from "./jordanie";
+import { KAZAKHSTAN } from "./kazakhstan";
 import { KENYA } from "./kenya";
 import { KOSOVO } from "./kosovo";
 import { KOWEIT } from "./koweit";
@@ -155,6 +157,7 @@ const COUNTRY_PROFILES: Record<string, CountryProfile> = {
   iran: IRAN,
   "arabie-saoudite": ARABIE_SAOUDITE,
   yemen: YEMEN,
+  bahrein: BAHREIN,
   koweit: KOWEIT,
   qatar: QATAR,
   "emirats-arabes-unis": EMIRATS_ARABES_UNIS,
@@ -167,6 +170,7 @@ const COUNTRY_PROFILES: Record<string, CountryProfile> = {
   "coree-du-nord": COREE_DU_NORD,
   taiwan: TAIWAN,
   mongolie: MONGOLIE,
+  kazakhstan: KAZAKHSTAN,
   myanmar: MYANMAR,
   thailande: THAILANDE,
   vietnam: VIETNAM,

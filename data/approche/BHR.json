@@ -1,0 +1,1342 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BHR",
+  "slug": "bahrein",
+  "zoneSlug": "moyen-orient",
+  "name": "Bahreïn",
+  "officialName": "Royaume de Bahreïn",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-BHR-BHRD",
+      "publisher": "MEAE",
+      "title": "Présentation du Bahreïn",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bahrein/presentation-du-bahrein",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-BHRP",
+      "publisher": "Cabinet du prince héritier de Bahreïn",
+      "title": "Cérémonie du 17 décembre 2026",
+      "canonicalUrl": "https://www.crownprince.bh/en/news/105553/",
+      "publishedAt": "2026-12-17",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Cabinet du prince héritier de Bahreïn",
+      "methodNotes": "Extrait officiel indexé ; ouverture directe non aboutie, recoupement MEAE."
+    },
+    {
+      "id": "S-L04-BHR-BHRUSA",
+      "publisher": "Département d’État américain",
+      "title": "Accord C-SIPA de 2023",
+      "canonicalUrl": "https://2021-2025.state.gov/bahrain-23-1020/",
+      "publishedAt": "2023-09-13",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Département d’État américain",
+      "methodNotes": "Archives ; ouverture directe incomplète."
+    },
+    {
+      "id": "S-L04-BHR-BHRW",
+      "publisher": "FMI",
+      "title": "Profil WEO Bahreïn — octobre 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/BHR",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Valeurs indexées ; rendu dynamique non consultable directement."
+    },
+    {
+      "id": "S-L04-BHR-GCC",
+      "publisher": "Conseil de coopération du Golfe",
+      "title": "Charte du CCG",
+      "canonicalUrl": "https://gcc-sg.org/en/AboutUs/Pages/PrimaryLaw.aspx",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de coopération du Golfe",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-GULF",
+      "publisher": "FMI",
+      "title": "Intervention auprès des ministres des finances du CCG, 1 octobre 2026",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/10/01/sp10012026-managing-director-remarks-meeting-gulf-cooperation-council",
+      "publishedAt": "2026-10-01",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-BHR-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-MNNA",
+      "publisher": "Département d’État américain",
+      "title": "Statut d’allié majeur hors OTAN",
+      "canonicalUrl": "https://2021-2025.state.gov/major-non-nato-ally-status/",
+      "publishedAt": "2021-05-23",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Département d’État américain",
+      "methodNotes": "Archive consultée par index ; pas de garantie de défense collective."
+    },
+    {
+      "id": "S-L04-BHR-OIC",
+      "publisher": "OCI",
+      "title": "États membres",
+      "canonicalUrl": "https://www.oic-oci.org/en/members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-BHR-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-WEOCH",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — chapitre 1",
+      "canonicalUrl": "https://www.elibrary.imf.org/display/book/9798229055079/CH001.xml",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Extrait indexé consulté ; accès direct non abouti."
+    },
+    {
+      "id": "S-L04-BHR-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-BHR-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-BHR-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-BHR-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "bhr-obs-1",
+      "countryCode": "BHR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Manama",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-BHR-BHRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bhr-obs-2",
+      "countryCode": "BHR",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Arabe",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-BHR-BHRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bhr-obs-3",
+      "countryCode": "BHR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dinar bahreïnien (BHD)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-BHR-BHRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bhr-obs-4",
+      "countryCode": "BHR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-BHR-BHRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bhr-obs-5",
+      "countryCode": "BHR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Hamad ben Issa Al Khalifa (roi)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-BHR-BHRP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bhr-obs-6",
+      "countryCode": "BHR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Salman ben Hamad Al Khalifa (Premier ministre et prince héritier)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-BHR-BHRP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bhr-obs-7",
+      "countryCode": "BHR",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 760,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Archipel ; mesure MEAE susceptible de varier avec les remblaiements",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-BHR-BHRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "bhr-obs-8",
+      "countryCode": "BHR",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-9",
+      "countryCode": "BHR",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-10",
+      "countryCode": "BHR",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-11",
+      "countryCode": "BHR",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-12",
+      "countryCode": "BHR",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-13",
+      "countryCode": "BHR",
+      "key": "institutions.gcc",
+      "label": "Conseil de coopération du Golfe",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-GCC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-14",
+      "countryCode": "BHR",
+      "key": "institutions.oic",
+      "label": "Organisation de la coopération islamique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-OIC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-15",
+      "countryCode": "BHR",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-BHR-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bhr-obs-16",
+      "countryCode": "BHR",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.911,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Bahreïn",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-BHR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "bhr-obs-17",
+      "countryCode": "BHR",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 81.6,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Bahreïn",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-BHR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "bhr-obs-18",
+      "countryCode": "BHR",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 15.6,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Bahreïn",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-BHR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "bhr-obs-19",
+      "countryCode": "BHR",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 11.5,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Bahreïn",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-BHR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "bhr-obs-20",
+      "countryCode": "BHR",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 64029,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Bahreïn",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-BHR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "bhr-obs-21",
+      "countryCode": "BHR",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": -11.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Bahreïn",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-BHR-BHRW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "bhr-obs-22",
+      "countryCode": "BHR",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne — prévision FMI",
+      "value": 2.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Bahreïn",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-BHR-BHRW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation"
+    },
+    {
+      "id": "bhr-obs-23",
+      "countryCode": "BHR",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — prévision FMI",
+      "value": 3.6,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Bahreïn",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-BHR-BHRW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "bhr-obs-24",
+      "countryCode": "BHR",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute",
+      "value": 162.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Bahreïn",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-BHR-BHRW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "bhr-obs-25",
+      "countryCode": "BHR",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 3.5,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Bahreïn",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-BHR-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "bhr-obs-26",
+      "countryCode": "BHR",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 13.9,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Bahreïn",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-BHR-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "bhr-obs-27",
+      "countryCode": "BHR",
+      "key": "defense.mnna",
+      "label": "Allié majeur des États-Unis hors OTAN",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bahreïn",
+      "methodology": "Statut américain documenté ; ne constitue pas un engagement automatique de défense collective.",
+      "sourceIds": [
+        "S-L04-BHR-MNNA",
+        "S-L04-BHR-BHRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    }
+  ],
+  "claims": [
+    {
+      "id": "bhr-claim-28",
+      "countryCode": "BHR",
+      "statement": "Le souverain Hamad ben Issa Al Khalifa conserve la direction de la monarchie ; le prince héritier Salman dirige le gouvernement.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-BHR-BHRD",
+        "S-L04-BHR-BHRP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bhr-claim-29",
+      "countryCode": "BHR",
+      "statement": "Le partenariat sécuritaire avec Washington est institutionnalisé, notamment par l’accord C-SIPA de 2023.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-BHR-BHRUSA",
+        "S-L04-BHR-BHRD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bhr-claim-30",
+      "countryCode": "BHR",
+      "statement": "La diversification économique s’appuie notamment sur la finance, l’aluminium et les activités de services.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-BHR-BHRD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bhr-claim-31",
+      "countryCode": "BHR",
+      "statement": "Le FMI anticipe une contraction du PIB réel de 11,3 % en 2026, dans un environnement régional qui perturbe les échanges.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-BHR-BHRW",
+        "S-L04-BHR-GULF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bhr-claim-32",
+      "countryCode": "BHR",
+      "statement": "Le poids de la dette publique brute projetée par le FMI contraint la marge budgétaire de Manama.",
+      "claimType": "analysis",
+      "sourceIds": [
+        "S-L04-BHR-BHRW"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "bhr-rel-33",
+      "countryCode": "BHR",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "treaty",
+      "title": "Partenariat sécuritaire",
+      "topics": [],
+      "summary": "L’accord C-SIPA signé en 2023 approfondit la coopération de défense et de sécurité ; il ne constitue pas un traité d’adhésion à l’OTAN.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-BHR-BHRUSA",
+        "S-L04-BHR-BHRD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "bhr-rel-34",
+      "countryCode": "BHR",
+      "targetCode": "SAU",
+      "targetIso2": "SA",
+      "targetName": "Arabie saoudite",
+      "relationType": "cooperation",
+      "title": "Interdépendance du Golfe",
+      "topics": [],
+      "summary": "Les flux commerciaux, touristiques et de soutien économique entre les deux monarchies jouent un rôle majeur pour Bahreïn.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-BHR-BHRD",
+        "S-L04-BHR-GCC"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "bhr-rel-35",
+      "countryCode": "BHR",
+      "targetCode": "GBR",
+      "targetIso2": "GB",
+      "targetName": "Royaume-Uni",
+      "relationType": "cooperation",
+      "title": "Relation historique",
+      "topics": [],
+      "summary": "Les liens bilatéraux perdurent au-delà du protectorat britannique, terminé en 1971.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-BHR-BHRD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "bhr-timeline-36",
+          "title": "Admission à l’ONU",
+          "summary": "L’archipel indépendant rejoint les Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-UN"
+          ],
+          "date": "1971-09-21"
+        },
+        {
+          "id": "bhr-timeline-37",
+          "title": "Accord C-SIPA",
+          "summary": "Manama et Washington signent un instrument de coopération sécuritaire et économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRUSA"
+          ],
+          "date": "2023-09-13"
+        },
+        {
+          "id": "bhr-timeline-38",
+          "title": "Continuité institutionnelle",
+          "summary": "Le prince héritier et Premier ministre représente le roi lors d’une cérémonie nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRP"
+          ],
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "bhr-sector-39",
+          "title": "Finance",
+          "summary": "La banque et les services financiers participent à l’activité hors pétrole.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD"
+          ]
+        },
+        {
+          "id": "bhr-sector-40",
+          "title": "Aluminium",
+          "summary": "La transformation industrielle de l’aluminium est un axe de la diversification productive.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD"
+          ]
+        },
+        {
+          "id": "bhr-sector-41",
+          "title": "Tourisme et services",
+          "summary": "La fréquentation régionale soutient les activités de service mais reste sensible aux perturbations du Golfe.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD",
+            "S-L04-BHR-GULF"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "bhr-resource-42",
+          "title": "Hydrocarbures",
+          "summary": "Les recettes fiscales et d’exportation demeurent exposées au pétrole.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD",
+            "S-L04-BHR-GULF"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "bhr-framework-43",
+          "title": "Coopération avec Washington",
+          "summary": "Le C-SIPA complète les mécanismes bilatéraux de défense et de sécurité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRUSA"
+          ]
+        },
+        {
+          "id": "bhr-framework-44",
+          "title": "Allié majeur hors OTAN",
+          "summary": "Le statut américain facilite certaines formes de coopération, sans adhésion à l’Alliance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-MNNA",
+            "S-L04-BHR-BHRD"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "bhr-security-45",
+          "title": "Cohésion politique",
+          "summary": "Les difficultés d’intégration de la communauté chiite et les restrictions de l’espace politique sont des sujets de suivi institutionnel.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD"
+          ]
+        },
+        {
+          "id": "bhr-security-46",
+          "title": "Continuité économique",
+          "summary": "Le contexte régional de 2026 a accru les besoins de résilience des flux commerciaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-GULF"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "bhr-issue-56",
+          "title": "Compétitivité hors pétrole",
+          "summary": "La continuité des services et des flux de visiteurs est décisive pour une économie de petite taille.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-GULF",
+            "S-L04-BHR-BHRD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : normalisation progressive des échanges.",
+          "whyStrategic": "Intérêts principaux : capacité de diversification ; recettes fiscales non pétrolières.",
+          "actors": [
+            "Gouvernement",
+            "opérateurs touristiques",
+            "banques"
+          ],
+          "interests": [
+            "Capacité de diversification",
+            "recettes fiscales non pétrolières"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Fréquentation et activité hors pétrole"
+          ],
+          "uncertainties": [
+            "La reprise dépend aussi du pouvoir d’achat régional."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "bhr-issue-59",
+          "title": "Soutenabilité des finances publiques",
+          "summary": "L’ampleur de la dette limite le financement de nouveaux dispositifs de soutien.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : contraction persistante et dette lourde.",
+          "whyStrategic": "Intérêts principaux : stabilité budgétaire ; maîtrise du refinancement.",
+          "actors": [
+            "Ministère des finances",
+            "créanciers",
+            "ménages"
+          ],
+          "interests": [
+            "Stabilité budgétaire",
+            "maîtrise du refinancement"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Dette et solde budgétaire publiés"
+          ],
+          "uncertainties": [
+            "Le soutien des partenaires modifierait l’ajustement."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "bhr-issue-62",
+          "title": "Investissements et emploi",
+          "summary": "La transformation industrielle doit produire des débouchés durables pour les résidents.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD",
+            "S-L04-BHR-GULF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : incidence prolongée du conflit sur les services.",
+          "whyStrategic": "Intérêts principaux : emploi ; développement industriel.",
+          "actors": [
+            "Secteur privé",
+            "autorités économiques"
+          ],
+          "interests": [
+            "Emploi",
+            "développement industriel"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Investissement privé et indicateurs d’emploi"
+          ],
+          "uncertainties": [
+            "Les annonces d’investissement ne préjugent pas leur exécution."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "bhr-swot-47",
+            "title": "Plateforme financière",
+            "summary": "L’activité bancaire fournit une base de services indépendante de la vente directe de pétrole.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-BHRD"
+            ]
+          },
+          {
+            "id": "bhr-swot-48",
+            "title": "Appui régional",
+            "summary": "Les partenariats du CCG peuvent contribuer à amortir les chocs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-GCC",
+              "S-L04-BHR-BHRD"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "bhr-swot-49",
+            "title": "Dette élevée",
+            "summary": "Le poids des engagements réduit la latitude pour financer des mesures de soutien prolongées.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-BHRW"
+            ]
+          },
+          {
+            "id": "bhr-swot-50",
+            "title": "Marché intérieur étroit",
+            "summary": "La taille de l’archipel rend ses activités dépendantes de la clientèle régionale.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-BHRD"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "bhr-swot-51",
+            "title": "Diversification industrielle",
+            "summary": "Le développement de la transformation et des services peut élargir les recettes non pétrolières.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-BHRD"
+            ]
+          },
+          {
+            "id": "bhr-swot-52",
+            "title": "Normalisation maritime",
+            "summary": "La fluidification des échanges favoriserait la reprise de l’activité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-GULF"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "bhr-swot-53",
+            "title": "Perturbations énergétiques",
+            "summary": "Un choc prolongé sur les exportations fragiliserait encore les finances publiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-WEOCH",
+              "S-L04-BHR-BHRW"
+            ]
+          },
+          {
+            "id": "bhr-swot-54",
+            "title": "Tensions sociopolitiques",
+            "summary": "Une aggravation des divisions internes pourrait limiter la portée des réformes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-BHR-BHRD"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "bhr-scenario-55",
+          "title": "Reprise des services",
+          "summary": "Une diminution des perturbations régionales pourrait soutenir le tourisme et les transactions financières.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-GULF",
+            "S-L04-BHR-BHRD"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Normalisation progressive des échanges"
+          ],
+          "triggers": [
+            "Reprise des flux commerciaux et de visiteurs"
+          ],
+          "weakSignals": [
+            "Fréquentation et activité hors pétrole"
+          ],
+          "consequences": [
+            "Hausse des recettes non pétrolières"
+          ],
+          "limits": [
+            "La reprise dépend aussi du pouvoir d’achat régional."
+          ]
+        },
+        {
+          "id": "bhr-scenario-58",
+          "title": "Ajustement budgétaire prolongé",
+          "summary": "Si le coût du financement reste élevé, l’État pourrait arbitrer plus strictement ses dépenses.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRW"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Contraction persistante et dette lourde"
+          ],
+          "triggers": [
+            "Nouveaux arbitrages budgétaires"
+          ],
+          "weakSignals": [
+            "Dette et solde budgétaire publiés"
+          ],
+          "consequences": [
+            "Report de dépenses discrétionnaires"
+          ],
+          "limits": [
+            "Le soutien des partenaires modifierait l’ajustement."
+          ]
+        },
+        {
+          "id": "bhr-scenario-61",
+          "title": "Diversification incomplète",
+          "summary": "Les investissements hors hydrocarbures pourraient progresser moins vite en cas de faible demande.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD",
+            "S-L04-BHR-GULF"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Incidence prolongée du conflit sur les services"
+          ],
+          "triggers": [
+            "Reports de projets industriels ou touristiques"
+          ],
+          "weakSignals": [
+            "Investissement privé et indicateurs d’emploi"
+          ],
+          "consequences": [
+            "Moindre création de débouchés"
+          ],
+          "limits": [
+            "Les annonces d’investissement ne préjugent pas leur exécution."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "bhr-watch-57",
+          "title": "Veille : Compétitivité hors pétrole",
+          "summary": "Indicateur à suivre : fréquentation et activité hors pétrole.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-GULF",
+            "S-L04-BHR-BHRD"
+          ]
+        },
+        {
+          "id": "bhr-watch-60",
+          "title": "Veille : Soutenabilité des finances publiques",
+          "summary": "Indicateur à suivre : dette et solde budgétaire publiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRW"
+          ]
+        },
+        {
+          "id": "bhr-watch-63",
+          "title": "Veille : Investissements et emploi",
+          "summary": "Indicateur à suivre : investissement privé et indicateurs d’emploi.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-BHR-BHRD",
+            "S-L04-BHR-GULF"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

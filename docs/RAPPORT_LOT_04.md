@@ -10,11 +10,9 @@ Archive `EQUINOXE_APPROCHE_LOT_04_V1.zip` + `NOTE_LOT_04.md`. Dix fiches livrée
 - `approche:smoke` (serveur local avec la préversion des brouillons) : 8 fiches × 6 onglets répondent 200, tous les libellés d'observations retrouvés dans les pages.
 - Publication : `draft` pour les huit. Le bandeau « livraison documentaire en attente de relecture… Ne pas diffuser » s'affiche ; en production elles ne sont pas servies.
 
-## Refusé : Bahreïn (BHR) et Kazakhstan (KAZ)
+## Bahreïn (BHR) et Kazakhstan (KAZ) : refusés, puis ajoutés avec l'accord de Nicolas (22/12/2026)
 
-L'import refuse un pays sans fiche « ancien modèle » (`lib/countries/`) ni configuration de carte (`lib/countryGeoConfig.ts`). Même cas que le Cap-Vert et São Tomé-et-Príncipe en novembre : **décision de Nicolas attendue** avant de créer ces éléments.
-- KAZ : le contour existe déjà dans `public/data/world-countries.geo.json`.
-- BHR : **aucun contour** dans le fond de carte (à télécharger, Natural Earth 50 m, domaine public, comme pour le Cap-Vert).
+L'import refusait ces deux pays : ni fiche « ancien modèle » (`lib/countries/`) ni configuration de carte (`lib/countryGeoConfig.ts`). Après accord, ajoutés : `lib/countries/bahrein.ts` et `kazakhstan.ts` (contenu de démonstration, comme les autres), configuration de carte, listes de zone régénérées (Bahreïn : Moyen-Orient ; Kazakhstan : Indo-Pacifique), et le **contour de Bahreïn** (Natural Earth 50 m, domaine public, absent du fond de carte ; celui du Kazakhstan existait). `BHR.json` et `KAZ.json` importés tels que livrés (identiques à l'archive), `draft`, 0 erreur, séries Banque mondiale générées, 6 onglets × 2 contrôlés, carte de Bahreïn vérifiée visuellement.
 
 ## Audit contradictoire
 

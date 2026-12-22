@@ -293,3 +293,19 @@ test("São Tomé-et-Príncipe a de quoi s'afficher : fiche de l'ancien modèle, 
   assert.ok(fs.readFileSync("lib/zoneCountries.ts", "utf8").includes('"slug":"sao-tome-et-principe","name":"São Tomé-et-Príncipe","iso3":"STP"'), "listé dans la zone Afrique");
   assert.ok(fs.readFileSync("lib/countryGeoConfig.ts", "utf8").includes('"sao-tome-et-principe": { mainIso3: "STP"'), "configuration de carte");
 });
+
+test("Bahreïn et le Kazakhstan ont de quoi s'afficher : fiche de l'ancien modèle, configuration de carte, liste de leur zone et contour dans le fond de carte du site", () => {
+  const world = JSON.parse(fs.readFileSync("public/data/world-countries.geo.json", "utf8")) as { features: { id: string; geometry: { type: string } }[] };
+  assert.equal(world.features.find((feature) => feature.id === "BHR")?.geometry.type, "Polygon", "contour de Bahreïn (Natural Earth 50 m, domaine public)");
+  assert.ok(world.features.find((feature) => feature.id === "KAZ"), "contour du Kazakhstan");
+  const zones = fs.readFileSync("lib/zoneCountries.ts", "utf8");
+  assert.ok(zones.includes('"slug":"bahrein","name":"Bahreïn","iso3":"BHR"'), "Bahreïn listé dans la zone Moyen-Orient");
+  assert.ok(zones.includes('"slug":"kazakhstan","name":"Kazakhstan","iso3":"KAZ"'), "Kazakhstan listé dans la zone Indo-Pacifique");
+  const geo = fs.readFileSync("lib/countryGeoConfig.ts", "utf8");
+  assert.ok(geo.includes('bahrein: { mainIso3: "BHR"'), "configuration de carte de Bahreïn");
+  assert.ok(geo.includes('kazakhstan: { mainIso3: "KAZ"'), "configuration de carte du Kazakhstan");
+  for (const code of ["BHR", "KAZ"]) {
+    assert.ok(COUNTRY_FILES[code], `${code} enregistré`);
+    assert.equal(read(code).publication, "draft", `${code} reste en brouillon`);
+  }
+});

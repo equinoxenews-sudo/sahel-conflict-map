@@ -176,6 +176,8 @@ export const COUNTRY_GEO_CONFIG: Record<string, CountryGeoConfig> = {
   "coree-du-sud": { mainIso3: "KOR", neighbors: { CHN: "Chine", JPN: "Japon", PRK: "Corée du Nord" }, cities: [] },
   "coree-du-nord": { mainIso3: "PRK", neighbors: { CHN: "Chine", JPN: "Japon", KOR: "Corée du Sud", RUS: "Russie" }, cities: [] },
   taiwan: { mainIso3: "TWN", neighbors: { CHN: "Chine" }, cities: [] },
+  kazakhstan: { mainIso3: "KAZ", neighbors: { CHN: "Chine", KGZ: "Kirghizistan", RUS: "Russie", TKM: "Turkménistan", UZB: "Ouzbékistan" }, cities: [] },
+  bahrein: { mainIso3: "BHR", neighbors: { SAU: "Arabie saoudite", QAT: "Qatar" }, cities: [] },
   mongolie: { mainIso3: "MNG", neighbors: { CHN: "Chine", KAZ: "Kazakhstan", RUS: "Russie" }, cities: [] },
   myanmar: { mainIso3: "MMR", neighbors: { BGD: "Bangladesh", BTN: "Bhoutan", CHN: "Chine", IND: "Inde", KHM: "Cambodge", LAO: "Laos", THA: "Thaïlande", VNM: "Vietnam" }, cities: [] },
   thailande: { mainIso3: "THA", neighbors: { CHN: "Chine", IDN: "Indonésie", IND: "Inde", KHM: "Cambodge", LAO: "Laos", MMR: "Myanmar", MYS: "Malaisie", VNM: "Vietnam" }, cities: [] },

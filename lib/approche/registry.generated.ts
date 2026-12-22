@@ -13,6 +13,8 @@ import BFA from "@/data/approche/BFA.json";
 import BFA_WORLDBANK from "@/data/approche/BFA.worldbank.json";
 import BGR from "@/data/approche/BGR.json";
 import BGR_WORLDBANK from "@/data/approche/BGR.worldbank.json";
+import BHR from "@/data/approche/BHR.json";
+import BHR_WORLDBANK from "@/data/approche/BHR.worldbank.json";
 import BLR from "@/data/approche/BLR.json";
 import BWA from "@/data/approche/BWA.json";
 import BWA_WORLDBANK from "@/data/approche/BWA.worldbank.json";
@@ -66,6 +68,8 @@ import HUN from "@/data/approche/HUN.json";
 import ISR from "@/data/approche/ISR.json";
 import JPN from "@/data/approche/JPN.json";
 import JPN_WORLDBANK from "@/data/approche/JPN.worldbank.json";
+import KAZ from "@/data/approche/KAZ.json";
+import KAZ_WORLDBANK from "@/data/approche/KAZ.worldbank.json";
 import KEN from "@/data/approche/KEN.json";
 import KEN_WORLDBANK from "@/data/approche/KEN.worldbank.json";
 import KWT from "@/data/approche/KWT.json";
@@ -152,6 +156,7 @@ export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unkno
   BEN: { curated: BEN, worldbank: BEN_WORLDBANK },
   BFA: { curated: BFA, worldbank: BFA_WORLDBANK },
   BGR: { curated: BGR, worldbank: BGR_WORLDBANK },
+  BHR: { curated: BHR, worldbank: BHR_WORLDBANK },
   BLR: { curated: BLR },
   BWA: { curated: BWA, worldbank: BWA_WORLDBANK },
   CAF: { curated: CAF, worldbank: CAF_WORLDBANK },
@@ -180,6 +185,7 @@ export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unkno
   HUN: { curated: HUN },
   ISR: { curated: ISR },
   JPN: { curated: JPN, worldbank: JPN_WORLDBANK },
+  KAZ: { curated: KAZ, worldbank: KAZ_WORLDBANK },
   KEN: { curated: KEN, worldbank: KEN_WORLDBANK },
   KWT: { curated: KWT, worldbank: KWT_WORLDBANK },
   LBR: { curated: LBR, worldbank: LBR_WORLDBANK },

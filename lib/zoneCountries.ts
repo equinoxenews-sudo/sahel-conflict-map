@@ -54,6 +54,7 @@ export const ZONE_COUNTRIES: Record<string, readonly ZoneCountry[]> = {
   ],
   "moyen-orient": [
     {"slug":"arabie-saoudite","name":"Arabie saoudite","iso3":"SAU"},
+    {"slug":"bahrein","name":"Bahreïn","iso3":"BHR"},
     {"slug":"egypte","name":"Égypte","iso3":"EGY"},
     {"slug":"emirats-arabes-unis","name":"Émirats arabes unis","iso3":"ARE"},
     {"slug":"irak","name":"Irak","iso3":"IRQ"},
@@ -133,6 +134,7 @@ export const ZONE_COUNTRIES: Record<string, readonly ZoneCountry[]> = {
     {"slug":"coree-du-sud","name":"Corée du Sud","iso3":"KOR"},
     {"slug":"indonesie","name":"Indonésie","iso3":"IDN"},
     {"slug":"japon","name":"Japon","iso3":"JPN"},
+    {"slug":"kazakhstan","name":"Kazakhstan","iso3":"KAZ"},
     {"slug":"laos","name":"Laos","iso3":"LAO"},
     {"slug":"malaisie","name":"Malaisie","iso3":"MYS"},
     {"slug":"mongolie","name":"Mongolie","iso3":"MNG"},

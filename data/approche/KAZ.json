@@ -1,0 +1,1494 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "KAZ",
+  "slug": "kazakhstan",
+  "zoneSlug": "indopacifique",
+  "name": "Kazakhstan",
+  "officialName": "République du Kazakhstan",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-KAZ-CSTO",
+      "publisher": "OTSC",
+      "title": "Anniversaire de la signature de la Charte",
+      "canonicalUrl": "https://en.odkb-csto.org/news/news_odkb/k-godovshchine-podpisaniya-ustava-odkb/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTSC",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-EAEU",
+      "publisher": "Union économique eurasiatique",
+      "title": "États membres",
+      "canonicalUrl": "https://eaeunion.org/?lang=en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Union économique eurasiatique",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-KAZ-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-KAZC",
+      "publisher": "Gouvernement kazakh",
+      "title": "Présentation institutionnelle, mise à jour 12 juillet 2026",
+      "canonicalUrl": "https://www.gov.kz/article/19305?lang=en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement kazakh",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-KAZD",
+      "publisher": "MEAE",
+      "title": "Présentation du Kazakhstan",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/kazakhstan/presentation-du-kazakhstan",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-KAZG",
+      "publisher": "Gouvernement kazakh",
+      "title": "Actualités du Premier ministre, décembre 2026",
+      "canonicalUrl": "https://primeminister.kz/en?lang=kz",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement kazakh",
+      "methodNotes": "Extrait officiel indexé, ouverture directe non aboutie."
+    },
+    {
+      "id": "S-L04-KAZ-KAZP",
+      "publisher": "Présidence du Kazakhstan",
+      "title": "Rencontre informelle des chefs d’État de la CEI, 21 décembre 2026",
+      "canonicalUrl": "https://www.akorda.kz/en/president-kassym-jomart-tokayev-participates-in-an-informal-meeting-of-the-cis-heads-of-state-2111630",
+      "publishedAt": "2026-12-21",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence du Kazakhstan",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-KAZW",
+      "publisher": "FMI",
+      "title": "Profil WEO Kazakhstan — octobre 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/KAZ/WEO",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Valeurs indexées ; rendu dynamique."
+    },
+    {
+      "id": "S-L04-KAZ-OIC",
+      "publisher": "OCI",
+      "title": "États membres",
+      "canonicalUrl": "https://www.oic-oci.org/en/members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-OTS",
+      "publisher": "Organisation des États turciques",
+      "title": "Structure et États membres",
+      "canonicalUrl": "https://turkicstates.org/en/organization-chart",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Organisation des États turciques",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-SCO",
+      "publisher": "Organisation de coopération de Shanghai",
+      "title": "Présentation générale et membres",
+      "canonicalUrl": "https://eng.sectsco.org/20260306/2185609.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Organisation de coopération de Shanghai",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-TRIPP",
+      "publisher": "Gouvernement arménien",
+      "title": "Déclaration sur les accords TRIPP, 15 décembre 2026",
+      "canonicalUrl": "https://www.primeminister.am/en/press-release/item/2026/12/15/Nikol-Pashinyan-Signing-of-the-Declaration/",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement arménien",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-KAZ-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-KAZ-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-KAZ-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KAZ-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "kaz-obs-1",
+      "countryCode": "KAZ",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Astana",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kaz-obs-2",
+      "countryCode": "KAZ",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Kazakh (langue d’État) ; russe utilisé officiellement dans les institutions publiques",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kaz-obs-3",
+      "countryCode": "KAZ",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Tengué kazakhstanais (KZT)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kaz-obs-4",
+      "countryCode": "KAZ",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kaz-obs-5",
+      "countryCode": "KAZ",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Kassym-Jomart Tokaïev (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kaz-obs-6",
+      "countryCode": "KAZ",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Oljas Bektenov (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kaz-obs-7",
+      "countryCode": "KAZ",
+      "key": "geography.area.gouvernement",
+      "label": "Superficie",
+      "value": 2724900,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "kaz-obs-8",
+      "countryCode": "KAZ",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-9",
+      "countryCode": "KAZ",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-10",
+      "countryCode": "KAZ",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-11",
+      "countryCode": "KAZ",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-12",
+      "countryCode": "KAZ",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-13",
+      "countryCode": "KAZ",
+      "key": "institutions.eaeu",
+      "label": "Union économique eurasiatique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-EAEU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-14",
+      "countryCode": "KAZ",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-15",
+      "countryCode": "KAZ",
+      "key": "institutions.sco",
+      "label": "Organisation de coopération de Shanghai",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-SCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-16",
+      "countryCode": "KAZ",
+      "key": "institutions.oic",
+      "label": "Organisation de la coopération islamique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-OIC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-17",
+      "countryCode": "KAZ",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-18",
+      "countryCode": "KAZ",
+      "key": "institutions.csto",
+      "label": "Organisation du traité de sécurité collective",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-CSTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-19",
+      "countryCode": "KAZ",
+      "key": "institutions.ots",
+      "label": "Organisation des États turciques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KAZ-OTS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kaz-obs-20",
+      "countryCode": "KAZ",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.863,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Kazakhstan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KAZ-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kaz-obs-21",
+      "countryCode": "KAZ",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 74.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Kazakhstan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KAZ-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kaz-obs-22",
+      "countryCode": "KAZ",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 16.1,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Kazakhstan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KAZ-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kaz-obs-23",
+      "countryCode": "KAZ",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 12.4,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Kazakhstan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KAZ-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kaz-obs-24",
+      "countryCode": "KAZ",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 36084,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Kazakhstan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KAZ-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kaz-obs-25",
+      "countryCode": "KAZ",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 4.4,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "kaz-obs-26",
+      "countryCode": "KAZ",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne — prévision FMI",
+      "value": 10.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation"
+    },
+    {
+      "id": "kaz-obs-27",
+      "countryCode": "KAZ",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — prévision FMI",
+      "value": 0.5,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "kaz-obs-28",
+      "countryCode": "KAZ",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute",
+      "value": 23.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "kaz-obs-29",
+      "countryCode": "KAZ",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Chômage — prévision FMI",
+      "value": 4.6,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Projection du FMI d’octobre 2026 ; taux de chômage FMI, distinct de la série OIT automatique. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "kaz-obs-30",
+      "countryCode": "KAZ",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 6.5,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-KAZ-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "kaz-obs-31",
+      "countryCode": "KAZ",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 4.9,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-KAZ-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "kaz-obs-32",
+      "countryCode": "KAZ",
+      "key": "politics.constitution_entry",
+      "label": "Entrée en vigueur de la nouvelle Constitution",
+      "value": "2026-07-01",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Kazakhstan",
+      "methodology": "Référendum du 15 mars 2026 ; entrée en vigueur du 1er juillet.",
+      "sourceIds": [
+        "S-L04-KAZ-KAZC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "kaz-claim-33",
+      "countryCode": "KAZ",
+      "statement": "Une nouvelle Constitution adoptée par référendum le 15 mars 2026 est entrée en vigueur le 1er juillet.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KAZ-KAZC"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kaz-claim-34",
+      "countryCode": "KAZ",
+      "statement": "Le président Tokaïev et le Premier ministre Bektenov restent en fonction selon les communications officielles de décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KAZ-KAZP",
+        "S-L04-KAZ-KAZG"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kaz-claim-35",
+      "countryCode": "KAZ",
+      "statement": "Le Kazakhstan inscrit sa politique extérieure dans une approche multivectorielle et participe à l’UEEA ainsi qu’à l’Organisation de coopération de Shanghai.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KAZ-KAZD",
+        "S-L04-KAZ-EAEU",
+        "S-L04-KAZ-SCO"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kaz-claim-36",
+      "countryCode": "KAZ",
+      "statement": "La rente issue des ressources naturelles demeure importante, et le désenclavement constitue un enjeu stratégique.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KAZ-KAZD",
+        "S-L04-KAZ-TRIPP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kaz-claim-37",
+      "countryCode": "KAZ",
+      "statement": "Le FMI prévoit une croissance réelle de 4,4 % et une inflation moyenne de 10,3 % en 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KAZ-KAZW"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "kaz-rel-38",
+      "countryCode": "KAZ",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "cooperation",
+      "title": "Intégration eurasiatique",
+      "topics": [],
+      "summary": "Les deux États partagent le cadre de l’UEEA ; la présidence kazakhe participe également aux réunions de la CEI.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-KAZ-EAEU",
+        "S-L04-KAZ-KAZP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "kaz-rel-39",
+      "countryCode": "KAZ",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Cadre eurasiatique",
+      "topics": [],
+      "summary": "Les deux pays sont membres de l’OCS et entretiennent des liens économiques régionaux.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-KAZ-SCO",
+        "S-L04-KAZ-KAZD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "kaz-rel-40",
+      "countryCode": "KAZ",
+      "targetCode": "ARM",
+      "targetIso2": "AM",
+      "targetName": "Arménie",
+      "relationType": "cooperation",
+      "title": "Route TRIPP et UEEA",
+      "topics": [],
+      "summary": "Les deux États participent à l’UEEA et à la déclaration sur la connectivité signée en décembre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-KAZ-EAEU",
+        "S-L04-KAZ-TRIPP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "kaz-timeline-41",
+          "title": "Indépendance",
+          "summary": "Le Kazakhstan devient un État indépendant.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZC"
+          ],
+          "date": "1991-12-16"
+        },
+        {
+          "id": "kaz-timeline-42",
+          "title": "Admission à l’ONU",
+          "summary": "Le pays rejoint les Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-UN"
+          ],
+          "date": "1992-03-02"
+        },
+        {
+          "id": "kaz-timeline-43",
+          "title": "Élection présidentielle",
+          "summary": "Kassym-Jomart Tokaïev est réélu.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZD"
+          ],
+          "date": "2022-11-20"
+        },
+        {
+          "id": "kaz-timeline-44",
+          "title": "Nouvelle Constitution",
+          "summary": "Le nouveau texte constitutionnel entre en vigueur.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZC"
+          ],
+          "date": "2026-07-01"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "kaz-sector-45",
+          "title": "Hydrocarbures",
+          "summary": "Le pétrole constitue un axe essentiel des recettes et des relations commerciales extérieures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZD"
+          ]
+        },
+        {
+          "id": "kaz-sector-46",
+          "title": "Industries extractives",
+          "summary": "Les ressources minérales participent à la diversification des débouchés internationaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZD"
+          ]
+        },
+        {
+          "id": "kaz-sector-47",
+          "title": "Logistique",
+          "summary": "La connectivité entre Asie centrale, Caucase et Europe est un levier économique recherché.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-TRIPP",
+            "S-L04-KAZ-KAZD"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "kaz-resource-48",
+          "title": "Ressources pétrolières",
+          "summary": "La capacité d’exportation dépend partiellement d’itinéraires traversant d’autres territoires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZD"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "kaz-framework-49",
+          "title": "OTSC",
+          "summary": "L’Organisation du traité de sécurité collective constitue un cadre de coopération de défense.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-CSTO",
+            "S-L04-KAZ-KAZD"
+          ]
+        },
+        {
+          "id": "kaz-framework-50",
+          "title": "Dialogue régional OCS",
+          "summary": "L’Organisation de coopération de Shanghai fournit un espace de dialogue politique et de sécurité multilatéral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-SCO"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "kaz-security-51",
+          "title": "Cohésion sociale",
+          "summary": "Les troubles de janvier 2022 ont mis en évidence des attentes économiques et politiques durables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZD"
+          ]
+        },
+        {
+          "id": "kaz-security-52",
+          "title": "Réorganisation institutionnelle",
+          "summary": "L’application de la Constitution entrée en vigueur en juillet 2026 doit être suivie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZC"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "kaz-issue-62",
+          "title": "Accès aux marchés extérieurs",
+          "summary": "La fonction de transit doit réduire les contraintes liées à l’enclavement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-TRIPP",
+            "S-L04-KAZ-KAZD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : investissements et coopération transfrontalière.",
+          "whyStrategic": "Intérêts principaux : flux commerciaux ; continuité des exportations.",
+          "actors": [
+            "Gouvernement",
+            "compagnies logistiques",
+            "États partenaires"
+          ],
+          "interests": [
+            "Flux commerciaux",
+            "continuité des exportations"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Volumes de transit et projets réalisés"
+          ],
+          "uncertainties": [
+            "Les engagements ne préjugent pas des coûts ou volumes futurs."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "kaz-issue-65",
+          "title": "Inflation et demande intérieure",
+          "summary": "Le rythme élevé des prix peut entraver la consommation et l’investissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : hausses de prix persistantes.",
+          "whyStrategic": "Intérêts principaux : stabilité monétaire ; revenus réels.",
+          "actors": [
+            "Banque centrale",
+            "gouvernement",
+            "entreprises"
+          ],
+          "interests": [
+            "Stabilité monétaire",
+            "revenus réels"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Inflation, croissance et conditions monétaires"
+          ],
+          "uncertainties": [
+            "Les fluctuations des cours des matières premières peuvent modifier les perspectives."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "kaz-issue-68",
+          "title": "Application constitutionnelle",
+          "summary": "Le nouveau texte de 2026 modifie le cadre institutionnel et doit être suivi dans sa mise en œuvre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZC",
+            "S-L04-KAZ-KAZD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : application progressive du nouveau cadre.",
+          "whyStrategic": "Intérêts principaux : prévisibilité des institutions ; légitimité.",
+          "actors": [
+            "Présidence",
+            "Kurultai",
+            "société civile"
+          ],
+          "interests": [
+            "Prévisibilité des institutions",
+            "légitimité"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Calendrier législatif et fonctionnement du Kurultai"
+          ],
+          "uncertainties": [
+            "Une réforme institutionnelle ne signifie pas automatiquement instabilité."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "kaz-swot-53",
+            "title": "Ressources exportables",
+            "summary": "Les hydrocarbures et autres matières premières apportent des débouchés extérieurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-KAZD"
+            ]
+          },
+          {
+            "id": "kaz-swot-54",
+            "title": "Diplomatie multivectorielle",
+            "summary": "Des cadres de coopération différents permettent de diversifier les partenaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-KAZD",
+              "S-L04-KAZ-EAEU",
+              "S-L04-KAZ-SCO"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "kaz-swot-55",
+            "title": "Enclavement",
+            "summary": "L’accès aux marchés lointains dépend de l’organisation des corridors terrestres et maritimes régionaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-KAZD",
+              "S-L04-KAZ-TRIPP"
+            ]
+          },
+          {
+            "id": "kaz-swot-56",
+            "title": "Inflation",
+            "summary": "La hausse moyenne des prix prévue pour 2026 pèse sur la stabilité des coûts.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-KAZW"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "kaz-swot-57",
+            "title": "Corridors alternatifs",
+            "summary": "Des partenariats de connectivité peuvent élargir les options de transit.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-TRIPP"
+            ]
+          },
+          {
+            "id": "kaz-swot-58",
+            "title": "Réforme institutionnelle",
+            "summary": "La nouvelle Constitution peut modifier le fonctionnement des institutions selon sa mise en œuvre.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-KAZC"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "kaz-swot-59",
+            "title": "Perturbation des flux",
+            "summary": "Une interruption des débouchés énergétiques pourrait affecter les recettes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-KAZD"
+            ]
+          },
+          {
+            "id": "kaz-swot-60",
+            "title": "Pressions des partenaires",
+            "summary": "L’équilibre entre puissances régionales peut être mis à l’épreuve par leurs divergences.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KAZ-KAZD",
+              "S-L04-KAZ-SCO",
+              "S-L04-KAZ-EAEU"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "kaz-scenario-61",
+          "title": "Connectivité renforcée",
+          "summary": "Des accords de transport effectifs pourraient diversifier les débouchés commerciaux du Kazakhstan.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-TRIPP",
+            "S-L04-KAZ-KAZD"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Investissements et coopération transfrontalière"
+          ],
+          "triggers": [
+            "Mise en exploitation de capacités nouvelles"
+          ],
+          "weakSignals": [
+            "Volumes de transit et projets réalisés"
+          ],
+          "consequences": [
+            "Diminution de la concentration des itinéraires"
+          ],
+          "limits": [
+            "Les engagements ne préjugent pas des coûts ou volumes futurs."
+          ]
+        },
+        {
+          "id": "kaz-scenario-64",
+          "title": "Inflation durable",
+          "summary": "Une désinflation insuffisante pourrait peser sur les achats des ménages et les projets d’entreprise.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZW"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hausses de prix persistantes"
+          ],
+          "triggers": [
+            "Révisions à la hausse des prévisions"
+          ],
+          "weakSignals": [
+            "Inflation, croissance et conditions monétaires"
+          ],
+          "consequences": [
+            "Pression sur la demande intérieure"
+          ],
+          "limits": [
+            "Les fluctuations des cours des matières premières peuvent modifier les perspectives."
+          ]
+        },
+        {
+          "id": "kaz-scenario-67",
+          "title": "Arbitrages institutionnels",
+          "summary": "La transition constitutionnelle peut susciter des divergences sur le fonctionnement des nouveaux organes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZC",
+            "S-L04-KAZ-KAZD"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Application progressive du nouveau cadre"
+          ],
+          "triggers": [
+            "Textes et nominations contestés ou retardés"
+          ],
+          "weakSignals": [
+            "Calendrier législatif et fonctionnement du Kurultai"
+          ],
+          "consequences": [
+            "Incertitude politique accrue"
+          ],
+          "limits": [
+            "Une réforme institutionnelle ne signifie pas automatiquement instabilité."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "kaz-watch-63",
+          "title": "Veille : Accès aux marchés extérieurs",
+          "summary": "Indicateur à suivre : volumes de transit et projets réalisés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-TRIPP",
+            "S-L04-KAZ-KAZD"
+          ]
+        },
+        {
+          "id": "kaz-watch-66",
+          "title": "Veille : Inflation et demande intérieure",
+          "summary": "Indicateur à suivre : inflation, croissance et conditions monétaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZW"
+          ]
+        },
+        {
+          "id": "kaz-watch-69",
+          "title": "Veille : Application constitutionnelle",
+          "summary": "Indicateur à suivre : calendrier législatif et fonctionnement du Kurultai.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KAZ-KAZC",
+            "S-L04-KAZ-KAZD"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}
