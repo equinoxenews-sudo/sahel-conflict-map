@@ -1,0 +1,1417 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "JPN",
+  "slug": "japon",
+  "zoneSlug": "indopacifique",
+  "name": "Japon",
+  "officialName": "Japon",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-JPN-APEC",
+      "publisher": "APEC",
+      "title": "Économies membres",
+      "canonicalUrl": "https://www.apec.org/who-we-are/our-members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "APEC",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-G20",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Composition du G20",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/press/press-releases/2025/11/19/president-costa-to-travel-to-johannesburg-south-africa-for-the-g20-summit-and-leaders-meeting-with-president-ramaphosa/pdf/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Liste officielle des membres dans la communication de novembre 2025."
+    },
+    {
+      "id": "S-L04-JPN-G7",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Sommet du G7, Évian, juin 2026",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/06/15-17/?trk=public_post_comment-text",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-JPN-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-JPNAP",
+      "publisher": "Cabinet de la Première ministre du Japon",
+      "title": "Désignation de Sanae Takaichi, 18 février 2026",
+      "canonicalUrl": "https://japan.kantei.go.jp/105/actions/202602/_00001.html",
+      "publishedAt": "2026-02-18",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Cabinet de la Première ministre du Japon",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-JPND",
+      "publisher": "MEAE",
+      "title": "Présentation du Japon",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/japon/presentation-du-japon",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-JPNDEF",
+      "publisher": "Ministère de la Défense du Japon",
+      "title": "Livre blanc de la défense 2026",
+      "canonicalUrl": "https://www.mod.go.jp/j/press/wp/wp2026/pdf/DOJ2026_EN_Reference.pdf#page=25",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère de la Défense du Japon",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-JPNK",
+      "publisher": "Ministère des Affaires étrangères du Japon",
+      "title": "Réunion trilatérale Japon–États-Unis–Corée du Sud, 30 octobre 2026",
+      "canonicalUrl": "https://www.mofa.go.jp/fp/unp/pageite_000001_00008.html",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères du Japon",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-JPNP",
+      "publisher": "Cabinet de la Première ministre du Japon",
+      "title": "Cérémonie ONU, 18 décembre 2026",
+      "canonicalUrl": "https://japan.kantei.go.jp/105/actions/202612/18kokuren70shukiten.html",
+      "publishedAt": "2026-12-18",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Cabinet de la Première ministre du Japon",
+      "methodNotes": "Extrait officiel indexé, ouverture directe non aboutie."
+    },
+    {
+      "id": "S-L04-JPN-JPNU",
+      "publisher": "Ministère des Affaires étrangères du Japon",
+      "title": "Dialogue Japon–États-Unis sur l’Indopacifique, 12 octobre 2026",
+      "canonicalUrl": "https://www.mofa.go.jp/press/release/pressite_000001_02727.html",
+      "publishedAt": "2026-10-12",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères du Japon",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-JPNW",
+      "publisher": "FMI",
+      "title": "Profil WEO Japon — octobre 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/JPN/WEO",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Valeurs indexées ; rendu dynamique."
+    },
+    {
+      "id": "S-L04-JPN-OECDJ",
+      "publisher": "OCDE",
+      "title": "Japon et l’OCDE",
+      "canonicalUrl": "https://www.oecd.org/en/countries/japan.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCDE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-JPN-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-JPN-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-JPN-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-JPN-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "jpn-obs-1",
+      "countryCode": "JPN",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Tokyo",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "jpn-obs-2",
+      "countryCode": "JPN",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Japonais",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "jpn-obs-3",
+      "countryCode": "JPN",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Yen (JPY)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "jpn-obs-4",
+      "countryCode": "JPN",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "jpn-obs-5",
+      "countryCode": "JPN",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Naruhito (empereur, fonction symbolique)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "jpn-obs-6",
+      "countryCode": "JPN",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Sanae Takaichi (Première ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-JPN-JPNP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "jpn-obs-7",
+      "countryCode": "JPN",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 377000,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Japon",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "jpn-obs-8",
+      "countryCode": "JPN",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-9",
+      "countryCode": "JPN",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-10",
+      "countryCode": "JPN",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-11",
+      "countryCode": "JPN",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-12",
+      "countryCode": "JPN",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-13",
+      "countryCode": "JPN",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-14",
+      "countryCode": "JPN",
+      "key": "institutions.oecd",
+      "label": "Organisation de coopération et de développement économiques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-OECDJ"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-15",
+      "countryCode": "JPN",
+      "key": "institutions.g7",
+      "label": "G7",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-G7"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-16",
+      "countryCode": "JPN",
+      "key": "institutions.g20",
+      "label": "G20",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-G20"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-17",
+      "countryCode": "JPN",
+      "key": "institutions.apec",
+      "label": "Coopération économique pour l’Asie-Pacifique (économie membre)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Japon",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-JPN-APEC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "jpn-obs-18",
+      "countryCode": "JPN",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.93,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Japon",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-JPN-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "jpn-obs-19",
+      "countryCode": "JPN",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 85.0,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Japon",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-JPN-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "jpn-obs-20",
+      "countryCode": "JPN",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 15.4,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Japon",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-JPN-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "jpn-obs-21",
+      "countryCode": "JPN",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 13.0,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Japon",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-JPN-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "jpn-obs-22",
+      "countryCode": "JPN",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 48994,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Japon",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-JPN-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "jpn-obs-23",
+      "countryCode": "JPN",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 0.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Japon",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-JPN-JPNW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "jpn-obs-24",
+      "countryCode": "JPN",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne — prévision FMI",
+      "value": 2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Japon",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-JPN-JPNW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation"
+    },
+    {
+      "id": "jpn-obs-25",
+      "countryCode": "JPN",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — prévision FMI",
+      "value": 4.6,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Japon",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-JPN-JPNW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "jpn-obs-26",
+      "countryCode": "JPN",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute",
+      "value": 199.4,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Japon",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-JPN-JPNW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "jpn-obs-27",
+      "countryCode": "JPN",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Chômage — prévision FMI",
+      "value": 2.5,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Japon",
+      "methodology": "Projection du FMI d’octobre 2026 ; taux de chômage FMI, distinct de la série OIT automatique. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-JPN-JPNW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "jpn-obs-28",
+      "countryCode": "JPN",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 1.2,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Japon",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-JPN-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "jpn-obs-29",
+      "countryCode": "JPN",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 0.7,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Japon",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-JPN-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    }
+  ],
+  "claims": [
+    {
+      "id": "jpn-claim-30",
+      "countryCode": "JPN",
+      "statement": "L’empereur Naruhito remplit une fonction symbolique tandis que Sanae Takaichi dirige le gouvernement.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-JPN-JPND",
+        "S-L04-JPN-JPNP",
+        "S-L04-JPN-JPNAP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "jpn-claim-31",
+      "countryCode": "JPN",
+      "statement": "L’alliance avec les États-Unis reste centrale pour la politique de sécurité japonaise.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-JPN-JPND",
+        "S-L04-JPN-JPNU"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "jpn-claim-32",
+      "countryCode": "JPN",
+      "statement": "La coopération trilatérale avec Washington et Séoul a été réaffirmée lors de la réunion ministérielle du 30 octobre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-JPN-JPNK"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "jpn-claim-33",
+      "countryCode": "JPN",
+      "statement": "Le Japon associe une industrie avancée à une forte insertion dans les échanges internationaux.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "jpn-claim-34",
+      "countryCode": "JPN",
+      "statement": "Le FMI projette une dette brute des administrations publiques de 199,4 % du PIB en 2026, distincte de la dette nette.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-JPN-JPNW"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "jpn-rel-35",
+      "countryCode": "JPN",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "treaty",
+      "title": "Alliance et Indopacifique",
+      "topics": [],
+      "summary": "Les partenaires coordonnent leurs initiatives régionales, dont le dialogue FOIP du 12 octobre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-JPN-JPNU",
+        "S-L04-JPN-JPND"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "jpn-rel-36",
+      "countryCode": "JPN",
+      "targetCode": "KOR",
+      "targetIso2": "KR",
+      "targetName": "Corée du Sud",
+      "relationType": "cooperation",
+      "title": "Coopération trilatérale",
+      "topics": [],
+      "summary": "Le rapprochement diplomatique et le format trilatéral contribuent au dialogue régional.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-JPN-JPNK",
+        "S-L04-JPN-JPND"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "jpn-rel-37",
+      "countryCode": "JPN",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "tension",
+      "title": "Coexistence économique et différends",
+      "topics": [],
+      "summary": "Les liens commerciaux et les préoccupations de sécurité en Asie orientale caractérisent une relation ambivalente.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-JPN-JPND"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "jpn-timeline-38",
+          "title": "Admission à l’ONU",
+          "summary": "Le Japon rejoint les Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-UN"
+          ],
+          "date": "1956-12-18"
+        },
+        {
+          "id": "jpn-timeline-39",
+          "title": "Avènement de Naruhito",
+          "summary": "Le nouvel empereur succède à Akihito.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND"
+          ],
+          "date": "2019-05-01"
+        },
+        {
+          "id": "jpn-timeline-40",
+          "title": "Nouvelle désignation de la Première ministre",
+          "summary": "La Diète désigne Sanae Takaichi comme 105e Première ministre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNAP"
+          ],
+          "date": "2026-02-18"
+        },
+        {
+          "id": "jpn-timeline-41",
+          "title": "Réunion trilatérale",
+          "summary": "Les ministres des trois pays tiennent un échange sur leurs coopérations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNK"
+          ],
+          "date": "2026-10-30"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "jpn-sector-42",
+          "title": "Industrie manufacturière",
+          "summary": "Les activités industrielles et technologiques participent à la capacité d’exportation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND"
+          ]
+        },
+        {
+          "id": "jpn-sector-43",
+          "title": "Services",
+          "summary": "Le secteur tertiaire contribue à la demande intérieure d’une économie avancée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND"
+          ]
+        },
+        {
+          "id": "jpn-sector-44",
+          "title": "Technologies et commerce",
+          "summary": "La participation aux chaînes de valeur asiatiques rend l’environnement commercial stratégique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND",
+            "S-L04-JPN-JPNU"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "jpn-resource-45",
+          "title": "Approvisionnement extérieur",
+          "summary": "Le recours aux importations de ressources impose de veiller à la continuité des chaînes de commerce.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND",
+            "S-L04-JPN-JPNU"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "jpn-framework-46",
+          "title": "Forces d’autodéfense",
+          "summary": "Le Livre blanc 2026 décrit le cadre national d’autodéfense et les conditions légales de ses missions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNDEF"
+          ]
+        },
+        {
+          "id": "jpn-framework-47",
+          "title": "Alliance américaine",
+          "summary": "Le dialogue de sécurité et de résilience dans l’Indopacifique complète le cadre bilatéral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNU",
+            "S-L04-JPN-JPND"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "jpn-security-48",
+          "title": "Vieillissement démographique",
+          "summary": "La contraction et le vieillissement de la population influencent les services, le marché du travail et la capacité de réponse aux crises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND"
+          ]
+        },
+        {
+          "id": "jpn-security-49",
+          "title": "Résilience territoriale",
+          "summary": "Les risques naturels imposent une culture durable de préparation et de continuité civile.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "jpn-issue-59",
+          "title": "Chaînes de valeur résilientes",
+          "summary": "L’industrie et les services japonais dépendent d’échanges et d’approvisionnements internationaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNU",
+            "S-L04-JPN-JPND"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : coopérations sectorielles appliquées.",
+          "whyStrategic": "Intérêts principaux : sûreté économique ; diversification commerciale.",
+          "actors": [
+            "Gouvernement",
+            "entreprises et partenaires indopacifiques"
+          ],
+          "interests": [
+            "Sûreté économique",
+            "diversification commerciale"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Commerce et investissements par partenaire"
+          ],
+          "uncertainties": [
+            "La diversification peut accroître les coûts à court terme."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "jpn-issue-62",
+          "title": "Arbitrage des finances publiques",
+          "summary": "La dette brute et le coût de son financement pèsent sur les possibilités de réaction à moyen terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : coûts de refinancement croissants.",
+          "whyStrategic": "Intérêts principaux : soutenabilité ; financement public.",
+          "actors": [
+            "Ministère des finances",
+            "Banque du Japon"
+          ],
+          "interests": [
+            "Soutenabilité",
+            "financement public"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Dette brute, service de la dette, recettes"
+          ],
+          "uncertainties": [
+            "Le ratio de dette brute ne mesure pas à lui seul la soutenabilité."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "jpn-issue-65",
+          "title": "Stabilité en Asie orientale",
+          "summary": "La coordination diplomatique avec Séoul et Washington s’inscrit dans un environnement régional complexe.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND",
+            "S-L04-JPN-JPNK"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : rupture du dialogue ou nouveaux différends.",
+          "whyStrategic": "Intérêts principaux : coopération de sécurité ; commerce.",
+          "actors": [
+            "Japon",
+            "voisins d’Asie orientale",
+            "États-Unis"
+          ],
+          "interests": [
+            "Coopération de sécurité",
+            "commerce"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués multilatéraux et échanges commerciaux"
+          ],
+          "uncertainties": [
+            "Les échanges économiques peuvent perdurer malgré les tensions politiques."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "jpn-swot-50",
+            "title": "Base industrielle",
+            "summary": "Les savoir-faire manufacturiers et technologiques soutiennent l’insertion commerciale.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-JPND"
+            ]
+          },
+          {
+            "id": "jpn-swot-51",
+            "title": "Capital humain",
+            "summary": "Le niveau de développement humain témoigne de capacités éducatives et sanitaires élevées.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-HDI"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "jpn-swot-52",
+            "title": "Dette publique brute",
+            "summary": "La taille des engagements budgétaires rend les coûts de financement importants pour les arbitrages futurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-JPNW"
+            ]
+          },
+          {
+            "id": "jpn-swot-53",
+            "title": "Vieillissement",
+            "summary": "Le recul démographique peut contraindre le renouvellement de la main-d’œuvre.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-JPND"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "jpn-swot-54",
+            "title": "Coopérations technologiques",
+            "summary": "La coordination avec les partenaires de l’Indopacifique peut favoriser des chaînes de valeur résilientes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-JPNU"
+            ]
+          },
+          {
+            "id": "jpn-swot-55",
+            "title": "Productivité",
+            "summary": "Des progrès technologiques peuvent contribuer à compenser certaines contraintes démographiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-JPND",
+              "S-L04-JPN-HDI"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "jpn-swot-56",
+            "title": "Instabilité régionale",
+            "summary": "Les tensions en Asie orientale sont susceptibles d’affecter le commerce et le dialogue politique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-JPND",
+              "S-L04-JPN-JPNK"
+            ]
+          },
+          {
+            "id": "jpn-swot-57",
+            "title": "Chocs de financement",
+            "summary": "Une augmentation durable des charges d’intérêt réduirait les marges budgétaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-JPN-JPNW"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "jpn-scenario-58",
+          "title": "Renforcement de la résilience commerciale",
+          "summary": "Des partenariats économiques et technologiques plus diversifiés pourraient réduire la dépendance à certains fournisseurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNU",
+            "S-L04-JPN-JPND"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Coopérations sectorielles appliquées"
+          ],
+          "triggers": [
+            "Création de capacités et accords concrets"
+          ],
+          "weakSignals": [
+            "Commerce et investissements par partenaire"
+          ],
+          "consequences": [
+            "Meilleure continuité des approvisionnements"
+          ],
+          "limits": [
+            "La diversification peut accroître les coûts à court terme."
+          ]
+        },
+        {
+          "id": "jpn-scenario-61",
+          "title": "Charges de financement en hausse",
+          "summary": "Une augmentation persistante des coûts d’intérêt pourrait réduire les possibilités de dépenses supplémentaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNW"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Coûts de refinancement croissants"
+          ],
+          "triggers": [
+            "Arbitrages budgétaires plus contraints"
+          ],
+          "weakSignals": [
+            "Dette brute, service de la dette, recettes"
+          ],
+          "consequences": [
+            "Pression sur les finances publiques"
+          ],
+          "limits": [
+            "Le ratio de dette brute ne mesure pas à lui seul la soutenabilité."
+          ]
+        },
+        {
+          "id": "jpn-scenario-64",
+          "title": "Pressions régionales",
+          "summary": "Une dégradation des relations en Asie orientale pourrait accroître l’incertitude pour les acteurs industriels et diplomatiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND",
+            "S-L04-JPN-JPNK"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Rupture du dialogue ou nouveaux différends"
+          ],
+          "triggers": [
+            "Détérioration des contacts officiels"
+          ],
+          "weakSignals": [
+            "Communiqués multilatéraux et échanges commerciaux"
+          ],
+          "consequences": [
+            "Risque de reports d’investissement"
+          ],
+          "limits": [
+            "Les échanges économiques peuvent perdurer malgré les tensions politiques."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "jpn-watch-60",
+          "title": "Veille : Chaînes de valeur résilientes",
+          "summary": "Indicateur à suivre : commerce et investissements par partenaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNU",
+            "S-L04-JPN-JPND"
+          ]
+        },
+        {
+          "id": "jpn-watch-63",
+          "title": "Veille : Arbitrage des finances publiques",
+          "summary": "Indicateur à suivre : dette brute, service de la dette, recettes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPNW"
+          ]
+        },
+        {
+          "id": "jpn-watch-66",
+          "title": "Veille : Stabilité en Asie orientale",
+          "summary": "Indicateur à suivre : communiqués multilatéraux et échanges commerciaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-JPN-JPND",
+            "S-L04-JPN-JPNK"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

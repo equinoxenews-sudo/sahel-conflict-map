@@ -1,0 +1,1372 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "AZE",
+  "slug": "azerbaidjan",
+  "zoneSlug": "europe",
+  "name": "Azerbaïdjan",
+  "officialName": "République d’Azerbaïdjan",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-AZE-ARMD",
+      "publisher": "MEAE",
+      "title": "Présentation de l’Arménie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/armenie/presentation-de-l-armenie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-AZED",
+      "publisher": "MEAE",
+      "title": "Présentation de l’Azerbaïdjan",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/azerbaidjan/presentation-de-l-azerbaidjan",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-AZEG",
+      "publisher": "Conseil des ministres d’Azerbaïdjan",
+      "title": "Entretien Asadov–Pezeshkian, 4 décembre 2026",
+      "canonicalUrl": "https://www.nk.gov.az/en/xeberler/matbuat-xidmatinin-malumati/bas-nazir-eli-esedov-tehranda-iran-prezidenti-mesu-3591",
+      "publishedAt": "2026-12-04",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil des ministres d’Azerbaïdjan",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-AZEP",
+      "publisher": "Présidence azerbaïdjanaise",
+      "title": "Rencontre Aliyev–Overchuk, 18 décembre 2026",
+      "canonicalUrl": "https://president.az/en/articles/view/75215/print",
+      "publishedAt": "2026-12-18",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence azerbaïdjanaise",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-AZEW",
+      "publisher": "FMI",
+      "title": "Profil WEO Azerbaïdjan — octobre 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/AZE",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Valeurs indexées ; rendu dynamique."
+    },
+    {
+      "id": "S-L04-AZE-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-AZE-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-OIC",
+      "publisher": "OCI",
+      "title": "États membres",
+      "canonicalUrl": "https://www.oic-oci.org/en/members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-OTS",
+      "publisher": "Organisation des États turciques",
+      "title": "Structure et États membres",
+      "canonicalUrl": "https://turkicstates.org/en/organization-chart",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Organisation des États turciques",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-SHUSHA",
+      "publisher": "Ministère de la Défense d’Azerbaïdjan",
+      "title": "Déclaration de Choucha du 15 juin 2021",
+      "canonicalUrl": "https://mod.gov.az/images/pdf/07495b8098a8917919cfa150b18e2502.pdf#page=6",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère de la Défense d’Azerbaïdjan",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-TRIPPA",
+      "publisher": "Présidence azerbaïdjanaise",
+      "title": "Texte de la déclaration sur les accords TRIPP, 15 décembre 2026",
+      "canonicalUrl": "https://president.az/en/articles/view/75137/print",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence azerbaïdjanaise",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-AZE-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-AZE-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-AZE-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-AZE-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "aze-obs-1",
+      "countryCode": "AZE",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Bakou",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-AZE-AZED"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "aze-obs-2",
+      "countryCode": "AZE",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Azerbaïdjanais (azéri)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-AZE-AZED"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "aze-obs-3",
+      "countryCode": "AZE",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Manat azerbaïdjanais (AZN)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-AZE-AZED"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "aze-obs-4",
+      "countryCode": "AZE",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-AZE-AZED"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "aze-obs-5",
+      "countryCode": "AZE",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Ilham Aliyev (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-AZE-AZEP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "aze-obs-6",
+      "countryCode": "AZE",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Ali Asadov (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-AZE-AZEG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "aze-obs-7",
+      "countryCode": "AZE",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 86600,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Territoire national internationalement reconnu",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-AZE-AZED"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "aze-obs-8",
+      "countryCode": "AZE",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-9",
+      "countryCode": "AZE",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-10",
+      "countryCode": "AZE",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-11",
+      "countryCode": "AZE",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-12",
+      "countryCode": "AZE",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-13",
+      "countryCode": "AZE",
+      "key": "institutions.oic",
+      "label": "Organisation de la coopération islamique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-OIC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-14",
+      "countryCode": "AZE",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-15",
+      "countryCode": "AZE",
+      "key": "institutions.ots",
+      "label": "Organisation des États turciques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-AZE-OTS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "aze-obs-16",
+      "countryCode": "AZE",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.798,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-AZE-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "aze-obs-17",
+      "countryCode": "AZE",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 74.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-AZE-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "aze-obs-18",
+      "countryCode": "AZE",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 13.1,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-AZE-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "aze-obs-19",
+      "countryCode": "AZE",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 11.1,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-AZE-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "aze-obs-20",
+      "countryCode": "AZE",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 23010,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-AZE-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "aze-obs-21",
+      "countryCode": "AZE",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 1.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-AZE-AZEW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "aze-obs-22",
+      "countryCode": "AZE",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — prévision FMI",
+      "value": 11.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-AZE-AZEW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "aze-obs-23",
+      "countryCode": "AZE",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute",
+      "value": 16.5,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-AZE-AZEW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "aze-obs-24",
+      "countryCode": "AZE",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Chômage — prévision FMI",
+      "value": 5.3,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Projection du FMI d’octobre 2026 ; taux de chômage FMI, distinct de la série OIT automatique. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-AZE-AZEW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "aze-obs-25",
+      "countryCode": "AZE",
+      "key": "economy.wto_observer",
+      "label": "Statut auprès de l’OMC",
+      "value": "Gouvernement observateur",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Statut d’observateur, non membre ; pas de badge institutions.",
+      "sourceIds": [
+        "S-L04-AZE-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "aze-obs-26",
+      "countryCode": "AZE",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 1.4,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-AZE-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "aze-obs-27",
+      "countryCode": "AZE",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 2.3,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Azerbaïdjan",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-AZE-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    }
+  ],
+  "claims": [
+    {
+      "id": "aze-claim-28",
+      "countryCode": "AZE",
+      "statement": "Le président Ilham Aliyev et le Premier ministre Ali Asadov sont confirmés par des communications officielles de décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-AZE-AZEP",
+        "S-L04-AZE-AZEG"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "aze-claim-29",
+      "countryCode": "AZE",
+      "statement": "Bakou a rétabli son contrôle sur l’ensemble du Haut-Karabagh en septembre 2023 ; les conséquences humaines de ce conflit restent distinctes de la question du contrôle territorial.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-AZE-AZED"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "aze-claim-30",
+      "countryCode": "AZE",
+      "statement": "L’Azerbaïdjan et l’Arménie ont paraphé un texte de paix en août 2025 et signé une déclaration sur la route TRIPP en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-AZE-ARMD",
+        "S-L04-AZE-TRIPPA"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Déclaration politique ; ne prouve pas l’exécution intégrale des accords."
+      ]
+    },
+    {
+      "id": "aze-claim-31",
+      "countryCode": "AZE",
+      "statement": "La déclaration de Choucha de juin 2021 encadre le rapprochement avec la Turquie.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-AZE-SHUSHA",
+        "S-L04-AZE-AZED"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "aze-claim-32",
+      "countryCode": "AZE",
+      "statement": "La production et les exportations d’hydrocarbures restent une composante majeure de la situation économique du pays.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-AZE-AZED",
+        "S-L04-AZE-AZEW"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "aze-rel-33",
+      "countryCode": "AZE",
+      "targetCode": "ARM",
+      "targetIso2": "AM",
+      "targetName": "Arménie",
+      "relationType": "cooperation",
+      "title": "Normalisation",
+      "topics": [],
+      "summary": "Les engagements de 2025 et la déclaration de décembre 2026 ouvrent une perspective de connectivité sans établir une mise en œuvre complète.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-AZE-ARMD",
+        "S-L04-AZE-TRIPPA"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "aze-rel-34",
+      "countryCode": "AZE",
+      "targetCode": "TUR",
+      "targetIso2": "TR",
+      "targetName": "Turquie",
+      "relationType": "treaty",
+      "title": "Déclaration de Choucha",
+      "topics": [],
+      "summary": "La déclaration de 2021 formalise le rapprochement de Bakou et Ankara.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-AZE-SHUSHA",
+        "S-L04-AZE-AZED"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "aze-rel-35",
+      "countryCode": "AZE",
+      "targetCode": "IRN",
+      "targetIso2": "IR",
+      "targetName": "Iran",
+      "relationType": "cooperation",
+      "title": "Dialogue de voisinage",
+      "topics": [],
+      "summary": "Le Premier ministre Asadov a rencontré le président iranien le 4 décembre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-AZE-AZEG"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "aze-timeline-36",
+          "title": "Admission à l’ONU",
+          "summary": "L’État azerbaïdjanais indépendant est admis aux Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-UN"
+          ],
+          "date": "1992-03-02"
+        },
+        {
+          "id": "aze-timeline-37",
+          "title": "Déclaration de Choucha",
+          "summary": "Bakou et Ankara signent un instrument de partenariat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-SHUSHA"
+          ],
+          "date": "2021-06-15"
+        },
+        {
+          "id": "aze-timeline-38",
+          "title": "Scrutin présidentiel",
+          "summary": "Ilham Aliyev est réélu à la présidence.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED"
+          ],
+          "date": "2024-02-07"
+        },
+        {
+          "id": "aze-timeline-39",
+          "title": "Déclaration TRIPP",
+          "summary": "L’Azerbaïdjan signe le texte sur la connectivité régionale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-TRIPPA"
+          ],
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "aze-sector-40",
+          "title": "Hydrocarbures",
+          "summary": "Les activités pétrolières et gazières sont un moteur des recettes extérieures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED"
+          ]
+        },
+        {
+          "id": "aze-sector-41",
+          "title": "Transport et transit",
+          "summary": "Les programmes de connectivité peuvent renforcer le rôle économique du Caucase.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-TRIPPA"
+          ]
+        },
+        {
+          "id": "aze-sector-42",
+          "title": "Services et industrie hors pétrole",
+          "summary": "La diversification est importante pour limiter la dépendance à la conjoncture des hydrocarbures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED",
+            "S-L04-AZE-AZEW"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "aze-resource-43",
+          "title": "Pétrole et gaz",
+          "summary": "Les ressources énergétiques de la Caspienne soutiennent la balance extérieure et les partenariats.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "aze-framework-44",
+          "title": "Partenariat turc",
+          "summary": "La déclaration de Choucha est un jalon de la relation stratégique avec Ankara.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-SHUSHA"
+          ]
+        },
+        {
+          "id": "aze-framework-45",
+          "title": "Normalisation régionale",
+          "summary": "L’accord de principe avec Erevan vise à transformer le cadre de relations bilatérales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-ARMD",
+            "S-L04-AZE-TRIPPA"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "aze-security-46",
+          "title": "Droits et libertés",
+          "summary": "Le MEAE relève un environnement politique restrictif pour l’opposition et les journalistes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED"
+          ]
+        },
+        {
+          "id": "aze-security-47",
+          "title": "Réintégration territoriale",
+          "summary": "Les suites du conflit du Karabagh nécessitent une gestion durable des enjeux civils et de reconstruction.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "aze-issue-57",
+          "title": "Exécution des accords du Caucase",
+          "summary": "Le partenariat régional doit se traduire en modalités juridiques et logistiques précises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-TRIPPA"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : accords techniques entre parties et respect de la juridiction territoriale.",
+          "whyStrategic": "Intérêts principaux : connectivité ; stabilité du voisinage.",
+          "actors": [
+            "Bakou",
+            "Erevan",
+            "partenaires TRIPP"
+          ],
+          "interests": [
+            "Connectivité",
+            "stabilité du voisinage"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Textes signés et flux commerciaux"
+          ],
+          "uncertainties": [
+            "Un engagement politique ne garantit pas la livraison d’infrastructures."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "aze-issue-60",
+          "title": "Sortie de la concentration énergétique",
+          "summary": "La capacité des activités non pétrolières à contribuer aux recettes extérieures reste déterminante.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED",
+            "S-L04-AZE-AZEW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : conjoncture énergétique défavorable.",
+          "whyStrategic": "Intérêts principaux : diversification ; revenus extérieurs.",
+          "actors": [
+            "Ministères économiques",
+            "opérateurs privés"
+          ],
+          "interests": [
+            "Diversification",
+            "revenus extérieurs"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Structure des exportations et solde courant"
+          ],
+          "uncertainties": [
+            "Les volumes et les prix évoluent parfois en sens opposés."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "aze-issue-63",
+          "title": "Équilibre entre partenaires régionaux",
+          "summary": "Les relations avec l’Arménie, la Turquie et l’Iran exigent des arbitrages différenciés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-ARMD",
+            "S-L04-AZE-AZEG",
+            "S-L04-AZE-TRIPPA"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : désaccord sur les modalités d’application.",
+          "whyStrategic": "Intérêts principaux : dialogue ; coopération économique.",
+          "actors": [
+            "États du Caucase",
+            "Turquie",
+            "Iran"
+          ],
+          "interests": [
+            "Dialogue",
+            "coopération économique"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués conjoints et rencontres bilatérales"
+          ],
+          "uncertainties": [
+            "Le maintien du dialogue n’exclut pas des désaccords."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "aze-swot-48",
+            "title": "Ressources énergétiques",
+            "summary": "Les exportations d’hydrocarbures apportent des recettes en devises.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-AZED"
+            ]
+          },
+          {
+            "id": "aze-swot-49",
+            "title": "Partenaire turc",
+            "summary": "La relation avec Ankara offre des débouchés et un cadre de coopération.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-SHUSHA",
+              "S-L04-AZE-AZED"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "aze-swot-50",
+            "title": "Concentration sectorielle",
+            "summary": "Le poids des hydrocarbures expose les finances aux fluctuations des prix.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-AZED"
+            ]
+          },
+          {
+            "id": "aze-swot-51",
+            "title": "Concurrence politique restreinte",
+            "summary": "Les limitations de l’espace civique peuvent affaiblir la qualité du débat public.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-AZED"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "aze-swot-52",
+            "title": "Nouveaux corridors",
+            "summary": "L’exécution de la déclaration pourrait accroître les flux transfrontaliers.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-TRIPPA"
+            ]
+          },
+          {
+            "id": "aze-swot-53",
+            "title": "Commerce non pétrolier",
+            "summary": "Des activités de transit et de services pourraient étoffer la base économique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-TRIPPA",
+              "S-L04-AZE-AZED"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "aze-swot-54",
+            "title": "Normalisation différée",
+            "summary": "Des différends avec Erevan peuvent retarder les avantages commerciaux attendus.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-TRIPPA",
+              "S-L04-AZE-ARMD"
+            ]
+          },
+          {
+            "id": "aze-swot-55",
+            "title": "Chocs énergétiques",
+            "summary": "Une baisse des revenus pétro-gaziers pèserait sur les ressources disponibles pour les investissements.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-AZE-AZEW",
+              "S-L04-AZE-AZED"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "aze-scenario-56",
+          "title": "Connectivité mise en œuvre",
+          "summary": "Les accords de circulation pourraient compléter les échanges existants via le Caucase.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-TRIPPA"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Accords techniques entre parties et respect de la juridiction territoriale"
+          ],
+          "triggers": [
+            "Travaux et dispositifs de transit effectivement mis en place"
+          ],
+          "weakSignals": [
+            "Textes signés et flux commerciaux"
+          ],
+          "consequences": [
+            "Accès facilité à des débouchés régionaux"
+          ],
+          "limits": [
+            "Un engagement politique ne garantit pas la livraison d’infrastructures."
+          ]
+        },
+        {
+          "id": "aze-scenario-59",
+          "title": "Rente énergétique sous pression",
+          "summary": "Un recul des recettes des hydrocarbures pourrait compliquer le financement du développement hors pétrole.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED",
+            "S-L04-AZE-AZEW"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Conjoncture énergétique défavorable"
+          ],
+          "triggers": [
+            "Baisse documentée des recettes"
+          ],
+          "weakSignals": [
+            "Structure des exportations et solde courant"
+          ],
+          "consequences": [
+            "Moindre capacité de financement"
+          ],
+          "limits": [
+            "Les volumes et les prix évoluent parfois en sens opposés."
+          ]
+        },
+        {
+          "id": "aze-scenario-62",
+          "title": "Divergences diplomatiques",
+          "summary": "La persistance des différends régionaux pourrait limiter les effets de la normalisation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-ARMD",
+            "S-L04-AZE-AZEG",
+            "S-L04-AZE-TRIPPA"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Désaccord sur les modalités d’application"
+          ],
+          "triggers": [
+            "Gel ou report de négociations"
+          ],
+          "weakSignals": [
+            "Communiqués conjoints et rencontres bilatérales"
+          ],
+          "consequences": [
+            "Moindre visibilité pour les projets"
+          ],
+          "limits": [
+            "Le maintien du dialogue n’exclut pas des désaccords."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "aze-watch-58",
+          "title": "Veille : Exécution des accords du Caucase",
+          "summary": "Indicateur à suivre : textes signés et flux commerciaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-TRIPPA"
+          ]
+        },
+        {
+          "id": "aze-watch-61",
+          "title": "Veille : Sortie de la concentration énergétique",
+          "summary": "Indicateur à suivre : structure des exportations et solde courant.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-AZED",
+            "S-L04-AZE-AZEW"
+          ]
+        },
+        {
+          "id": "aze-watch-64",
+          "title": "Veille : Équilibre entre partenaires régionaux",
+          "summary": "Indicateur à suivre : communiqués conjoints et rencontres bilatérales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-AZE-ARMD",
+            "S-L04-AZE-AZEG",
+            "S-L04-AZE-TRIPPA"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "countryCode": "KWT",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=KW",
+      "apiUrl": "https://api.worldbank.org/v2/country/KWT/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "kwt-demography-population-2025",
+      "countryCode": "KWT",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 4865298,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3665876
+        },
+        {
+          "period": "2015",
+          "value": 3834574
+        },
+        {
+          "period": "2016",
+          "value": 4004096
+        },
+        {
+          "period": "2017",
+          "value": 4154812
+        },
+        {
+          "period": "2018",
+          "value": 4323515
+        },
+        {
+          "period": "2019",
+          "value": 4442316
+        },
+        {
+          "period": "2020",
+          "value": 4400267
+        },
+        {
+          "period": "2021",
+          "value": 4360865
+        },
+        {
+          "period": "2022",
+          "value": 4589643
+        },
+        {
+          "period": "2023",
+          "value": 4853420
+        },
+        {
+          "period": "2024",
+          "value": 4897263
+        },
+        {
+          "period": "2025",
+          "value": 4865298
+        }
+      ]
+    },
+    {
+      "id": "kwt-economy-gdp_nominal_usd-2025",
+      "countryCode": "KWT",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 157209026926.418,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 162650450684.725
+        },
+        {
+          "period": "2015",
+          "value": 114585555688.511
+        },
+        {
+          "period": "2016",
+          "value": 109406674124.652
+        },
+        {
+          "period": "2017",
+          "value": 120687539805.505
+        },
+        {
+          "period": "2018",
+          "value": 138646316350.727
+        },
+        {
+          "period": "2019",
+          "value": 140856394860.529
+        },
+        {
+          "period": "2020",
+          "value": 111045470605.715
+        },
+        {
+          "period": "2021",
+          "value": 148350671489.144
+        },
+        {
+          "period": "2022",
+          "value": 183502046693.878
+        },
+        {
+          "period": "2023",
+          "value": 165462656226.772
+        },
+        {
+          "period": "2024",
+          "value": 160903106639.233
+        },
+        {
+          "period": "2025",
+          "value": 157209026926.418
+        }
+      ]
+    },
+    {
+      "id": "kwt-economy-gdp_per_capita_usd-2025",
+      "countryCode": "KWT",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 32312.3119953634,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 44368.7813457751
+        },
+        {
+          "period": "2015",
+          "value": 29882.2126495698
+        },
+        {
+          "period": "2016",
+          "value": 27323.6890735517
+        },
+        {
+          "period": "2017",
+          "value": 29047.6536135703
+        },
+        {
+          "period": "2018",
+          "value": 32067.9623756889
+        },
+        {
+          "period": "2019",
+          "value": 31707.8737443551
+        },
+        {
+          "period": "2020",
+          "value": 25236.0755848941
+        },
+        {
+          "period": "2021",
+          "value": 34018.6342592913
+        },
+        {
+          "period": "2022",
+          "value": 39981.7691035833
+        },
+        {
+          "period": "2023",
+          "value": 34091.9714813002
+        },
+        {
+          "period": "2024",
+          "value": 32855.7209688827
+        },
+        {
+          "period": "2025",
+          "value": 32312.3119953634
+        }
+      ]
+    },
+    {
+      "id": "kwt-economy-gdp_growth-2025",
+      "countryCode": "KWT",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 2.731825804492,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 0.500914669444924
+        },
+        {
+          "period": "2015",
+          "value": 0.592770817217982
+        },
+        {
+          "period": "2016",
+          "value": 2.92607584256388
+        },
+        {
+          "period": "2017",
+          "value": -4.71222270495362
+        },
+        {
+          "period": "2018",
+          "value": 2.74333045031415
+        },
+        {
+          "period": "2019",
+          "value": 2.26381706595791
+        },
+        {
+          "period": "2020",
+          "value": -4.81731593381585
+        },
+        {
+          "period": "2021",
+          "value": 1.67213054307859
+        },
+        {
+          "period": "2022",
+          "value": 6.75866711966617
+        },
+        {
+          "period": "2023",
+          "value": -1.64087799968877
+        },
+        {
+          "period": "2024",
+          "value": -1.47401818168846
+        },
+        {
+          "period": "2025",
+          "value": 2.731825804492
+        }
+      ]
+    },
+    {
+      "id": "kwt-economy-inflation_cpi-2025",
+      "countryCode": "KWT",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 2.36195936682045,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 2.90892672858624
+        },
+        {
+          "period": "2015",
+          "value": 3.27170166092133
+        },
+        {
+          "period": "2016",
+          "value": 3.19839776658373
+        },
+        {
+          "period": "2017",
+          "value": 2.17183298510005
+        },
+        {
+          "period": "2018",
+          "value": 0.543133148199566
+        },
+        {
+          "period": "2019",
+          "value": 1.09184802655856
+        },
+        {
+          "period": "2020",
+          "value": 2.101729548274
+        },
+        {
+          "period": "2021",
+          "value": 3.42362947609188
+        },
+        {
+          "period": "2022",
+          "value": 3.98064961990313
+        },
+        {
+          "period": "2023",
+          "value": 3.64216403030708
+        },
+        {
+          "period": "2024",
+          "value": 2.89855072463762
+        },
+        {
+          "period": "2025",
+          "value": 2.36195936682045
+        }
+      ]
+    },
+    {
+      "id": "kwt-labour-unemployment_ilo-2025",
+      "countryCode": "KWT",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 2.181,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 2.9
+        },
+        {
+          "period": "2015",
+          "value": 2.2
+        },
+        {
+          "period": "2016",
+          "value": 2.16
+        },
+        {
+          "period": "2017",
+          "value": 2.23
+        },
+        {
+          "period": "2018",
+          "value": 2.202
+        },
+        {
+          "period": "2019",
+          "value": 2.213
+        },
+        {
+          "period": "2020",
+          "value": 3.489
+        },
+        {
+          "period": "2021",
+          "value": 2.97
+        },
+        {
+          "period": "2022",
+          "value": 2.133
+        },
+        {
+          "period": "2023",
+          "value": 2.08
+        },
+        {
+          "period": "2024",
+          "value": 2.151
+        },
+        {
+          "period": "2025",
+          "value": 2.181
+        }
+      ]
+    },
+    {
+      "id": "kwt-geography-surface_area-2024",
+      "countryCode": "KWT",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 17820,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 17820
+        },
+        {
+          "period": "2014",
+          "value": 17820
+        },
+        {
+          "period": "2015",
+          "value": 17820
+        },
+        {
+          "period": "2016",
+          "value": 17820
+        },
+        {
+          "period": "2017",
+          "value": 17820
+        },
+        {
+          "period": "2018",
+          "value": 17820
+        },
+        {
+          "period": "2019",
+          "value": 17820
+        },
+        {
+          "period": "2020",
+          "value": 17820
+        },
+        {
+          "period": "2021",
+          "value": 17820
+        },
+        {
+          "period": "2022",
+          "value": 17820
+        },
+        {
+          "period": "2023",
+          "value": 17820
+        },
+        {
+          "period": "2024",
+          "value": 17820
+        }
+      ]
+    },
+    {
+      "id": "kwt-research-rd_gdp-2024",
+      "countryCode": "KWT",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.08916,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Kuwait, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2012",
+          "value": 0.09721
+        },
+        {
+          "period": "2013",
+          "value": 0.30153
+        },
+        {
+          "period": "2014",
+          "value": 0.42705
+        },
+        {
+          "period": "2015",
+          "value": 0.0966
+        },
+        {
+          "period": "2016",
+          "value": 0.07985
+        },
+        {
+          "period": "2017",
+          "value": 0.0804
+        },
+        {
+          "period": "2018",
+          "value": 0.06329
+        },
+        {
+          "period": "2019",
+          "value": 0.18512
+        },
+        {
+          "period": "2020",
+          "value": 0.17805
+        },
+        {
+          "period": "2022",
+          "value": 0.0801
+        },
+        {
+          "period": "2023",
+          "value": 0.09542
+        },
+        {
+          "period": "2024",
+          "value": 0.08916
+        }
+      ]
+    }
+  ]
+}

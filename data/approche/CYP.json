@@ -1,0 +1,1374 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CYP",
+  "slug": "chypre",
+  "zoneSlug": "europe",
+  "name": "Chypre",
+  "officialName": "République de Chypre",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-CYP-COMMON",
+      "publisher": "Commonwealth",
+      "title": "Profil de Chypre",
+      "canonicalUrl": "https://thecommonwealth.org/our-member-countries/cyprus",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commonwealth",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-CYPD",
+      "publisher": "MEAE",
+      "title": "Présentation de Chypre",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/chypre/presentation-de-chypre",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-CYPF",
+      "publisher": "Commission européenne",
+      "title": "Évaluation budgétaire de Chypre — tableau 13.1 (automne 2026)",
+      "canonicalUrl": "https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_ga?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf#page=51",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission européenne",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-CYPGUARD",
+      "publisher": "Ministère des Affaires étrangères de Chypre",
+      "title": "Guide des Chypriotes de l’étranger, service dans la Garde nationale",
+      "canonicalUrl": "https://www.mfa.gov.cy/mfa/consulate/consulate_thessaloniki.nsf/All/EF2A0ACB8F0BB3CFC22577340021DAE9/%24file/Handbook%20of%20Overseas%20Cypriots%20%281%29.pdf#page=38",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères de Chypre",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-CYPP",
+      "publisher": "Présidence de Chypre",
+      "title": "Conseil des ministres, 17 décembre 2026",
+      "canonicalUrl": "https://www.gov.cy/en/event/president-of-the-republic-of-cyprus-council-of-ministers-85/",
+      "publishedAt": "2026-12-17",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence de Chypre",
+      "methodNotes": "Extrait officiel indexé, ouverture directe non aboutie."
+    },
+    {
+      "id": "S-L04-CYP-EU",
+      "publisher": "Union européenne",
+      "title": "Profil de Chypre",
+      "canonicalUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Union européenne",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-CYP-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-TURD",
+      "publisher": "MEAE",
+      "title": "Présentation de la Turquie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/presentation-de-la-turquie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-CYP-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-UNF",
+      "publisher": "ONU",
+      "title": "Résolution 2815 (2026) — mandat UNFICYP",
+      "canonicalUrl": "https://mandates.un.org/mandate/S/RES/2815%20%282026%29?budget_location=%5B%22entity%22%2C%22UNFICYP%22%5D",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-WEOG",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/GMB?year=2026",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table indexée consultée ; rendu direct dynamique."
+    },
+    {
+      "id": "S-L04-CYP-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-CYP-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-CYP-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-CYP-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "cyp-obs-1",
+      "countryCode": "CYP",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Nicosie",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-CYP-CYPD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cyp-obs-2",
+      "countryCode": "CYP",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Grec et turc",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-CYP-CYPD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cyp-obs-3",
+      "countryCode": "CYP",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Euro (EUR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-CYP-CYPD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cyp-obs-4",
+      "countryCode": "CYP",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-CYP-CYPD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "cyp-obs-5",
+      "countryCode": "CYP",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Nikos Christodoulides (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-CYP-CYPP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "cyp-obs-6",
+      "countryCode": "CYP",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 9251,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Île de Chypre ; superficie totale, contrôle effectif distinct",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-CYP-CYPD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "cyp-obs-7",
+      "countryCode": "CYP",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-8",
+      "countryCode": "CYP",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-9",
+      "countryCode": "CYP",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-10",
+      "countryCode": "CYP",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-11",
+      "countryCode": "CYP",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-12",
+      "countryCode": "CYP",
+      "key": "institutions.eu_membership",
+      "label": "Union européenne",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-EU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-13",
+      "countryCode": "CYP",
+      "key": "institutions.euro_area",
+      "label": "Zone euro",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-EU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-14",
+      "countryCode": "CYP",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-15",
+      "countryCode": "CYP",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-16",
+      "countryCode": "CYP",
+      "key": "institutions.commonwealth",
+      "label": "Commonwealth",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-CYP-COMMON"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cyp-obs-17",
+      "countryCode": "CYP",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.935,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Chypre",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-CYP-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "cyp-obs-18",
+      "countryCode": "CYP",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 82.0,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Chypre",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-CYP-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "cyp-obs-19",
+      "countryCode": "CYP",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 17.6,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Chypre",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-CYP-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "cyp-obs-20",
+      "countryCode": "CYP",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 12.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Chypre",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-CYP-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "cyp-obs-21",
+      "countryCode": "CYP",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 48806,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Chypre",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-CYP-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "cyp-obs-22",
+      "countryCode": "CYP",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 2.9,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Chypre",
+      "methodology": "Projection WEO octobre 2026 ; PIB réel.",
+      "sourceIds": [
+        "S-L04-CYP-WEOG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "cyp-obs-23",
+      "countryCode": "CYP",
+      "key": "economy.ec_growth_2026",
+      "label": "Croissance réelle — prévision Commission européenne",
+      "value": 3.4,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Chypre",
+      "methodology": "Prévision COM automne 2026, distincte du WEO.",
+      "sourceIds": [
+        "S-L04-CYP-CYPF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "cyp-obs-24",
+      "countryCode": "CYP",
+      "key": "economy.ec_inflation_2026",
+      "label": "Inflation IPCH — prévision Commission européenne",
+      "value": 3.9,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Chypre",
+      "methodology": "Moyenne annuelle IPCH, prévision COM automne 2026.",
+      "sourceIds": [
+        "S-L04-CYP-CYPF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation"
+    },
+    {
+      "id": "cyp-obs-25",
+      "countryCode": "CYP",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute — prévision Commission européenne",
+      "value": 46.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Chypre",
+      "methodology": "Dette brute des administrations publiques, prévision COM automne 2026 ; PIB révisé en octobre.",
+      "sourceIds": [
+        "S-L04-CYP-CYPF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "cyp-obs-26",
+      "countryCode": "CYP",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 3.8,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Chypre",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-CYP-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "cyp-obs-27",
+      "countryCode": "CYP",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 3.2,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Chypre",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-CYP-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "cyp-obs-28",
+      "countryCode": "CYP",
+      "key": "politics.schengen_status",
+      "label": "Cadre Schengen",
+      "value": "Processus d’adhésion en cours",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Chypre",
+      "methodology": "La fiche UE n’indique pas de pleine appartenance à Schengen ; aucun badge.",
+      "sourceIds": [
+        "S-L04-CYP-EU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cyp-claim-29",
+      "countryCode": "CYP",
+      "statement": "La République de Chypre est membre de l’UE depuis 2004 et de la zone euro depuis 2008.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-CYP-EU"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "cyp-claim-30",
+      "countryCode": "CYP",
+      "statement": "L’île est divisée de facto ; le droit de l’Union est suspendu dans les zones où le gouvernement de la République n’exerce pas de contrôle effectif.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-CYP-EU",
+        "S-L04-CYP-CYPD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "cyp-claim-31",
+      "countryCode": "CYP",
+      "statement": "Le président Nikos Christodoulides préside l’exécutif sans Premier ministre distinct.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-CYP-CYPD",
+        "S-L04-CYP-CYPP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "cyp-claim-32",
+      "countryCode": "CYP",
+      "statement": "La résolution 2815 du Conseil de sécurité prolonge le mandat de l’UNFICYP jusqu’au 31 janvier 2027.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-CYP-UNF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "cyp-claim-33",
+      "countryCode": "CYP",
+      "statement": "Pour 2026, la Commission européenne projette une dette brute de 46,3 % du PIB, selon ses propres méthodes.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-CYP-CYPF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "cyp-rel-34",
+      "countryCode": "CYP",
+      "targetCode": "GRC",
+      "targetIso2": "GR",
+      "targetName": "Grèce",
+      "relationType": "cooperation",
+      "title": "Partenariat étroit",
+      "topics": [],
+      "summary": "Les deux États coopèrent dans le cadre européen et à travers des formats régionaux.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-CYP-CYPD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "cyp-rel-35",
+      "countryCode": "CYP",
+      "targetCode": "TUR",
+      "targetIso2": "TR",
+      "targetName": "Turquie",
+      "relationType": "tension",
+      "title": "Question chypriote",
+      "topics": [],
+      "summary": "Ankara reconnaît l’entité du nord de l’île, contrairement aux autres États ; les négociations demeurent un enjeu politique central.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-CYP-CYPD",
+        "S-L04-CYP-TURD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "cyp-rel-36",
+      "countryCode": "CYP",
+      "targetCode": "EGY",
+      "targetIso2": "EG",
+      "targetName": "Égypte",
+      "relationType": "cooperation",
+      "title": "Formats méditerranéens",
+      "topics": [],
+      "summary": "Nicosie et Athènes développent des coopérations trilatérales avec Le Caire.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-CYP-CYPD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "cyp-timeline-37",
+          "title": "Admission à l’ONU",
+          "summary": "La République indépendante entre aux Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-UN"
+          ],
+          "date": "1960-09-20"
+        },
+        {
+          "id": "cyp-timeline-38",
+          "title": "Adhésion à l’UE",
+          "summary": "L’île rejoint l’Union dans un contexte de division de fait.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-EU"
+          ],
+          "date": "2004-05-01"
+        },
+        {
+          "id": "cyp-timeline-39",
+          "title": "Adoption de l’euro",
+          "summary": "La monnaie unique remplace la livre chypriote.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-EU"
+          ],
+          "date": "2008-01-01"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "cyp-sector-40",
+          "title": "Tourisme",
+          "summary": "Les services liés aux visiteurs contribuent à la forte ouverture extérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPD"
+          ]
+        },
+        {
+          "id": "cyp-sector-41",
+          "title": "Services maritimes",
+          "summary": "La position méditerranéenne soutient les activités commerciales et de transport maritime.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-EU",
+            "S-L04-CYP-CYPD"
+          ]
+        },
+        {
+          "id": "cyp-sector-42",
+          "title": "Services aux entreprises",
+          "summary": "La base de services est intégrée au marché européen.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-EU",
+            "S-L04-CYP-CYPF"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "cyp-resource-43",
+          "title": "Énergie",
+          "summary": "Les perspectives de coopération énergétique en Méditerranée orientale se heurtent aux différends de juridiction.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPD"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "cyp-framework-44",
+          "title": "Garde nationale",
+          "summary": "Le service dans la Garde nationale relève du cadre national de défense.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPGUARD"
+          ]
+        },
+        {
+          "id": "cyp-framework-45",
+          "title": "UNFICYP",
+          "summary": "La mission de maintien de la paix des Nations unies dispose d’un mandat temporaire renouvelé.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-UNF"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "cyp-security-46",
+          "title": "Division de fait",
+          "summary": "La séparation territoriale crée des contraintes administratives et sociales pour les communautés de l’île.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPD",
+            "S-L04-CYP-EU"
+          ]
+        },
+        {
+          "id": "cyp-security-47",
+          "title": "Sécurité des échanges",
+          "summary": "Les tensions régionales peuvent affecter la fréquentation et les transports vers l’île.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPD",
+            "S-L04-CYP-CYPF"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "cyp-issue-57",
+          "title": "Processus intercommunautaire",
+          "summary": "La division de l’île et le rôle de l’ONU structurent les relations politiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-UNF",
+            "S-L04-CYP-CYPD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : dialogue soutenu sous les auspices de l’ONU.",
+          "whyStrategic": "Intérêts principaux : règlement politique ; circulation.",
+          "actors": [
+            "Communautés chypriotes",
+            "ONU",
+            "États garants"
+          ],
+          "interests": [
+            "Règlement politique",
+            "circulation"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués ONU et négociations"
+          ],
+          "uncertainties": [
+            "Des accords sectoriels ne constituent pas une réunification."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "cyp-issue-60",
+          "title": "Marge budgétaire",
+          "summary": "Le recul prévu du ratio de dette constitue un enjeu de résilience dans une économie ouverte.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : moindre croissance et recettes affaiblies.",
+          "whyStrategic": "Intérêts principaux : financement public ; résistance aux chocs.",
+          "actors": [
+            "Gouvernement",
+            "Commission européenne",
+            "entreprises"
+          ],
+          "interests": [
+            "Financement public",
+            "résistance aux chocs"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Dette et recettes publiques"
+          ],
+          "uncertainties": [
+            "La révision du PIB modifie aussi les ratios de dette."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "cyp-issue-63",
+          "title": "Partenariats méditerranéens",
+          "summary": "Les différends régionaux pourraient modifier la faisabilité des projets de coopération.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : divergences durables entre partenaires.",
+          "whyStrategic": "Intérêts principaux : commerce maritime ; dialogue diplomatique.",
+          "actors": [
+            "Chypre",
+            "Turquie",
+            "Grèce",
+            "partenaires méditerranéens"
+          ],
+          "interests": [
+            "Commerce maritime",
+            "dialogue diplomatique"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués et accords de coopération"
+          ],
+          "uncertainties": [
+            "Les projets économiques peuvent progresser malgré les désaccords politiques."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "cyp-swot-48",
+            "title": "Appartenance à l’UE",
+            "summary": "L’intégration au marché européen facilite les échanges économiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-EU"
+            ]
+          },
+          {
+            "id": "cyp-swot-49",
+            "title": "Services à forte ouverture",
+            "summary": "Le secteur tertiaire crée une capacité d’exportation de services.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-CYPD"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "cyp-swot-50",
+            "title": "Division territoriale",
+            "summary": "L’absence de solution d’ensemble restreint les possibilités d’intégration de l’île.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-CYPD",
+              "S-L04-CYP-EU"
+            ]
+          },
+          {
+            "id": "cyp-swot-51",
+            "title": "Exposition à la demande extérieure",
+            "summary": "L’activité touristique dépend de la conjoncture et des transports.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-CYPF",
+              "S-L04-CYP-CYPD"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "cyp-swot-52",
+            "title": "Dialogue intercommunautaire",
+            "summary": "Des mesures de confiance pourraient améliorer les conditions d’échange.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-UNF",
+              "S-L04-CYP-CYPD"
+            ]
+          },
+          {
+            "id": "cyp-swot-53",
+            "title": "Réduction de la dette",
+            "summary": "Une trajectoire budgétaire favorable élargirait les possibilités de réaction à des chocs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-CYPF"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "cyp-swot-54",
+            "title": "Blocage politique",
+            "summary": "Un gel des négociations pérenniserait la séparation de fait.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-CYPD"
+            ]
+          },
+          {
+            "id": "cyp-swot-55",
+            "title": "Chocs énergétiques",
+            "summary": "L’énergie chère peut réduire les marges du secteur des services.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-CYP-CYPF"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "cyp-scenario-56",
+          "title": "Approfondissement des mesures de confiance",
+          "summary": "Des avancées pragmatiques entre communautés pourraient faciliter la circulation et les échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-UNF",
+            "S-L04-CYP-CYPD"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Dialogue soutenu sous les auspices de l’ONU"
+          ],
+          "triggers": [
+            "Mesures de confiance documentées"
+          ],
+          "weakSignals": [
+            "Communiqués ONU et négociations"
+          ],
+          "consequences": [
+            "Réduction de certaines frictions"
+          ],
+          "limits": [
+            "Des accords sectoriels ne constituent pas une réunification."
+          ]
+        },
+        {
+          "id": "cyp-scenario-59",
+          "title": "Marge budgétaire sous pression",
+          "summary": "Un choc sur l’énergie et la demande de services pourrait ralentir la baisse prévue du ratio de dette.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPF"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Moindre croissance et recettes affaiblies"
+          ],
+          "triggers": [
+            "Révision défavorable des finances publiques"
+          ],
+          "weakSignals": [
+            "Dette et recettes publiques"
+          ],
+          "consequences": [
+            "Moindre capacité de soutien aux secteurs exposés"
+          ],
+          "limits": [
+            "La révision du PIB modifie aussi les ratios de dette."
+          ]
+        },
+        {
+          "id": "cyp-scenario-62",
+          "title": "Blocage méditerranéen",
+          "summary": "La persistance des différends régionaux pourrait limiter de nouveaux partenariats.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPD"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Divergences durables entre partenaires"
+          ],
+          "triggers": [
+            "Report des accords ou négociations"
+          ],
+          "weakSignals": [
+            "Communiqués et accords de coopération"
+          ],
+          "consequences": [
+            "Incertitude pour les projets régionaux"
+          ],
+          "limits": [
+            "Les projets économiques peuvent progresser malgré les désaccords politiques."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "cyp-watch-58",
+          "title": "Veille : Processus intercommunautaire",
+          "summary": "Indicateur à suivre : communiqués ONU et négociations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-UNF",
+            "S-L04-CYP-CYPD"
+          ]
+        },
+        {
+          "id": "cyp-watch-61",
+          "title": "Veille : Marge budgétaire",
+          "summary": "Indicateur à suivre : dette et recettes publiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPF"
+          ]
+        },
+        {
+          "id": "cyp-watch-64",
+          "title": "Veille : Partenariats méditerranéens",
+          "summary": "Indicateur à suivre : communiqués et accords de coopération.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-CYP-CYPD"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

@@ -1,0 +1,1365 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ARM",
+  "slug": "armenie",
+  "zoneSlug": "europe",
+  "name": "Arménie",
+  "officialName": "République d’Arménie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-ARM-ARMD",
+      "publisher": "MEAE",
+      "title": "Présentation de l’Arménie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/armenie/presentation-de-l-armenie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-ARMP",
+      "publisher": "Présidence arménienne",
+      "title": "Nomination de Nikol Pachinian, 2 août 2026",
+      "canonicalUrl": "https://president.am/en/press-release/item/2026/08/02/President-Vahagn-Khachaturyan-Nikol-Pashinyan/",
+      "publishedAt": "2026-08-02",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence arménienne",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-ARMW",
+      "publisher": "FMI",
+      "title": "Profil WEO Arménie — octobre 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/ARM",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Valeurs indexées ; rendu dynamique."
+    },
+    {
+      "id": "S-L04-ARM-EAEU",
+      "publisher": "Union économique eurasiatique",
+      "title": "États membres",
+      "canonicalUrl": "https://eaeunion.org/?lang=en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Union économique eurasiatique",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-EUMA",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Relations UE–Arménie et missions civiles",
+      "canonicalUrl": "https://www.consilium.europa.eu/fr/policies/armenia/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-ARM-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-TRIPP",
+      "publisher": "Gouvernement arménien",
+      "title": "Déclaration sur les accords TRIPP, 15 décembre 2026",
+      "canonicalUrl": "https://www.primeminister.am/en/press-release/item/2026/12/15/Nikol-Pashinyan-Signing-of-the-Declaration/",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement arménien",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-TRIPPA",
+      "publisher": "Présidence azerbaïdjanaise",
+      "title": "Texte de la déclaration sur les accords TRIPP, 15 décembre 2026",
+      "canonicalUrl": "https://president.az/en/articles/view/75137/print",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence azerbaïdjanaise",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-ARM-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-WEOG",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/GMB?year=2026",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table indexée consultée ; rendu direct dynamique."
+    },
+    {
+      "id": "S-L04-ARM-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-ARM-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-ARM-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-ARM-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "arm-obs-1",
+      "countryCode": "ARM",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Erevan",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-ARM-ARMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "arm-obs-2",
+      "countryCode": "ARM",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Arménien",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-ARM-ARMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "arm-obs-3",
+      "countryCode": "ARM",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dram arménien (AMD)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-ARM-ARMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "arm-obs-4",
+      "countryCode": "ARM",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-ARM-ARMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "arm-obs-5",
+      "countryCode": "ARM",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Vahagn Khatchatourian (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-ARM-ARMP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "arm-obs-6",
+      "countryCode": "ARM",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Nikol Pachinian (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-ARM-TRIPP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "arm-obs-7",
+      "countryCode": "ARM",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 29800,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Arménie",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-ARM-ARMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "arm-obs-8",
+      "countryCode": "ARM",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-9",
+      "countryCode": "ARM",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-10",
+      "countryCode": "ARM",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-11",
+      "countryCode": "ARM",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-12",
+      "countryCode": "ARM",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-13",
+      "countryCode": "ARM",
+      "key": "institutions.eaeu",
+      "label": "Union économique eurasiatique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-EAEU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-14",
+      "countryCode": "ARM",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-15",
+      "countryCode": "ARM",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-ARM-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "arm-obs-16",
+      "countryCode": "ARM",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.811,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Arménie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-ARM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "arm-obs-17",
+      "countryCode": "ARM",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 76.0,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Arménie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-ARM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "arm-obs-18",
+      "countryCode": "ARM",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 14.0,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Arménie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-ARM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "arm-obs-19",
+      "countryCode": "ARM",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 11.6,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Arménie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-ARM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "arm-obs-20",
+      "countryCode": "ARM",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 19757,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Arménie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-ARM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "arm-obs-21",
+      "countryCode": "ARM",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 5.5,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Arménie",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-ARM-WEOG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "arm-obs-22",
+      "countryCode": "ARM",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute",
+      "value": 48.1,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Arménie",
+      "methodology": "Projection WEO octobre 2026, administrations publiques.",
+      "sourceIds": [
+        "S-L04-ARM-ARMW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "arm-obs-23",
+      "countryCode": "ARM",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — prévision FMI",
+      "value": -8.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Arménie",
+      "methodology": "Projection WEO octobre 2026.",
+      "sourceIds": [
+        "S-L04-ARM-ARMW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "arm-obs-24",
+      "countryCode": "ARM",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Chômage — prévision FMI",
+      "value": 12.8,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Arménie",
+      "methodology": "Projection WEO octobre 2026.",
+      "sourceIds": [
+        "S-L04-ARM-ARMW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "arm-obs-25",
+      "countryCode": "ARM",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 7.1,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Arménie",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-ARM-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "arm-obs-26",
+      "countryCode": "ARM",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 5.5,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Arménie",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-ARM-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "arm-obs-27",
+      "countryCode": "ARM",
+      "key": "defense.euma",
+      "label": "Mission civile de l’UE",
+      "value": "Mandat en cours, échéance en février 2027",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Arménie",
+      "methodology": "Mandat civil, pas une alliance.",
+      "sourceIds": [
+        "S-L04-ARM-EUMA"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    }
+  ],
+  "claims": [
+    {
+      "id": "arm-claim-28",
+      "countryCode": "ARM",
+      "statement": "Nikol Pachinian a été reconduit comme Premier ministre par décret du président Khatchatourian le 2 août 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-ARM-ARMP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "arm-claim-29",
+      "countryCode": "ARM",
+      "statement": "Le sommet du 8 août 2025 à Washington a permis le paraphe du projet de traité de paix entre Erevan et Bakou.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-ARM-ARMD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "arm-claim-30",
+      "countryCode": "ARM",
+      "statement": "La déclaration TRIPP du 15 décembre 2026 porte sur la coopération et la connectivité régionale, dans le respect de la souveraineté.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-ARM-TRIPP",
+        "S-L04-ARM-TRIPPA"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Déclaration politique ; ne prouve pas l’exécution intégrale des accords."
+      ]
+    },
+    {
+      "id": "arm-claim-31",
+      "countryCode": "ARM",
+      "statement": "La mission civile EUMA et la coopération avec l’UE accompagnent la diversification des partenaires de sécurité.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-ARM-EUMA"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "arm-claim-32",
+      "countryCode": "ARM",
+      "statement": "Le pays reste membre de l’Union économique eurasiatique ; cette appartenance ne dit pas à elle seule son orientation diplomatique.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-ARM-EAEU",
+        "S-L04-ARM-ARMD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "arm-rel-33",
+      "countryCode": "ARM",
+      "targetCode": "AZE",
+      "targetIso2": "AZ",
+      "targetName": "Azerbaïdjan",
+      "relationType": "cooperation",
+      "title": "Processus de normalisation",
+      "topics": [],
+      "summary": "Le traité de paix paraphé en 2025 et la déclaration TRIPP de 2026 sont des étapes politiques, non des preuves d’exécution intégrale.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-ARM-ARMD",
+        "S-L04-ARM-TRIPP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "arm-rel-34",
+      "countryCode": "ARM",
+      "targetCode": "TUR",
+      "targetIso2": "TR",
+      "targetName": "Turquie",
+      "relationType": "cooperation",
+      "title": "Désenclavement",
+      "topics": [],
+      "summary": "La normalisation avec Ankara et le cadre TRIPP pourraient réduire les obstacles à la connectivité.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-ARM-ARMD",
+        "S-L04-ARM-TRIPP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "arm-rel-35",
+      "countryCode": "ARM",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "cooperation",
+      "title": "Liens économiques institutionnels",
+      "topics": [],
+      "summary": "L’Arménie et la Russie appartiennent à l’UEEA ; Erevan cherche parallèlement à diversifier ses partenaires.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-ARM-EAEU",
+        "S-L04-ARM-ARMD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "arm-timeline-36",
+          "title": "Admission à l’ONU",
+          "summary": "La République arménienne indépendante intègre l’organisation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-UN"
+          ],
+          "date": "1992-03-02"
+        },
+        {
+          "id": "arm-timeline-37",
+          "title": "Sommet de Washington",
+          "summary": "L’Arménie et l’Azerbaïdjan paraphent un projet de traité de paix.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD"
+          ],
+          "date": "2025-08-08"
+        },
+        {
+          "id": "arm-timeline-38",
+          "title": "Reconduction du Premier ministre",
+          "summary": "Le président signe le décret de nomination après les élections de juin.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMP",
+            "S-L04-ARM-ARMD"
+          ],
+          "date": "2026-08-02"
+        },
+        {
+          "id": "arm-timeline-39",
+          "title": "Déclaration sur la route TRIPP",
+          "summary": "Plusieurs États signent un engagement politique relatif à la connectivité du Caucase.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-TRIPP"
+          ],
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "arm-sector-40",
+          "title": "Services et technologies",
+          "summary": "La diversification des activités et des partenaires peut soutenir les recettes de services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD"
+          ]
+        },
+        {
+          "id": "arm-sector-41",
+          "title": "Commerce régional",
+          "summary": "L’enclavement et les relations frontalières déterminent les possibilités de commerce.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-TRIPP"
+          ]
+        },
+        {
+          "id": "arm-sector-42",
+          "title": "Industrie",
+          "summary": "La croissance dépend notamment de secteurs productifs exposés aux marchés extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-WEOG"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "arm-resource-43",
+          "title": "Corridors",
+          "summary": "La connectivité transfrontalière compte parmi les priorités de désenclavement du gouvernement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-TRIPP"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "arm-framework-44",
+          "title": "Mission civile EUMA",
+          "summary": "Les observateurs européens ont un mandat de veille et de rapport, non de défense collective.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-EUMA"
+          ]
+        },
+        {
+          "id": "arm-framework-45",
+          "title": "Diversification sécuritaire",
+          "summary": "La politique extérieure cherche de nouveaux partenaires pour consolider l’intégrité territoriale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-EUMA"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "arm-security-46",
+          "title": "Intégration des déplacés",
+          "summary": "Les conséquences humaines de la crise du Karabagh restent un enjeu de politique publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD"
+          ]
+        },
+        {
+          "id": "arm-security-47",
+          "title": "Réformes institutionnelles",
+          "summary": "Le renouvellement du Parlement et de l’exécutif en 2026 structure les arbitrages du gouvernement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-ARMP"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "arm-issue-57",
+          "title": "Désenclavement souverain",
+          "summary": "La circulation régionale est au cœur de la normalisation avec les États voisins.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-TRIPP",
+            "S-L04-ARM-ARMD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : textes techniques respectant la souveraineté.",
+          "whyStrategic": "Intérêts principaux : intégrité territoriale ; accès commercial.",
+          "actors": [
+            "Erevan",
+            "Bakou",
+            "Ankara",
+            "opérateurs"
+          ],
+          "interests": [
+            "Intégrité territoriale",
+            "accès commercial"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Échanges officiels et volumes commerciaux"
+          ],
+          "uncertainties": [
+            "La déclaration de décembre n’est pas une preuve de mise en service."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "arm-issue-60",
+          "title": "Diversification des partenaires",
+          "summary": "L’articulation de plusieurs cadres de coopération conditionne les options de développement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-EUMA",
+            "S-L04-ARM-EAEU"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : exigences concurrentes de partenaires.",
+          "whyStrategic": "Intérêts principaux : autonomie décisionnelle ; résilience.",
+          "actors": [
+            "Gouvernement",
+            "UE",
+            "UEEA"
+          ],
+          "interests": [
+            "Autonomie décisionnelle",
+            "résilience"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Accords et composition des échanges"
+          ],
+          "uncertainties": [
+            "Les liens avec différents partenaires ne sont pas nécessairement incompatibles."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "arm-issue-63",
+          "title": "Consolidation du processus de paix",
+          "summary": "Le paraphe de 2025 et la déclaration de 2026 doivent être distingués des actes d’exécution.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-TRIPP"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : désaccord sur les modalités d’application.",
+          "whyStrategic": "Intérêts principaux : stabilité frontalière ; échanges.",
+          "actors": [
+            "Gouvernements arménien et azerbaïdjanais",
+            "médiateurs"
+          ],
+          "interests": [
+            "Stabilité frontalière",
+            "échanges"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués des parties et calendrier"
+          ],
+          "uncertainties": [
+            "Les pourparlers peuvent se poursuivre malgré un report."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "arm-swot-48",
+            "title": "Capacité de dialogue",
+            "summary": "Les engagements de normalisation ouvrent une possibilité de coopération régionale.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-TRIPP",
+              "S-L04-ARM-ARMD"
+            ]
+          },
+          {
+            "id": "arm-swot-49",
+            "title": "Partenariats multiples",
+            "summary": "Les liens avec l’UEEA et les nouveaux partenaires permettent plusieurs canaux économiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-EAEU",
+              "S-L04-ARM-ARMD"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "arm-swot-50",
+            "title": "Enclavement",
+            "summary": "Les échanges internationaux dépendent fortement des possibilités de circulation terrestre.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-ARMD"
+            ]
+          },
+          {
+            "id": "arm-swot-51",
+            "title": "Vulnérabilité externe",
+            "summary": "Le déficit courant prévu par le FMI indique un besoin de financement extérieur.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-ARMW"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "arm-swot-52",
+            "title": "Connectivité",
+            "summary": "La mise en œuvre du cadre TRIPP pourrait améliorer l’accès aux marchés.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-TRIPP"
+            ]
+          },
+          {
+            "id": "arm-swot-53",
+            "title": "Coopération européenne",
+            "summary": "Les missions civiles et le rapprochement institutionnel peuvent soutenir les réformes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-EUMA"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "arm-swot-54",
+            "title": "Normalisation inachevée",
+            "summary": "Une absence d’accord d’exécution maintiendrait les obstacles frontaliers.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-ARMD",
+              "S-L04-ARM-TRIPP"
+            ]
+          },
+          {
+            "id": "arm-swot-55",
+            "title": "Pressions politiques",
+            "summary": "La rivalité des partenaires extérieurs peut compliquer l’équilibre diplomatique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-ARM-ARMD",
+              "S-L04-ARM-EAEU"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "arm-scenario-56",
+          "title": "Normalisation opérationnelle",
+          "summary": "L’application d’accords de circulation pourrait réduire les contraintes liées à l’enclavement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-TRIPP",
+            "S-L04-ARM-ARMD"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Textes techniques respectant la souveraineté"
+          ],
+          "triggers": [
+            "Accords d’exécution et ouverture effective"
+          ],
+          "weakSignals": [
+            "Échanges officiels et volumes commerciaux"
+          ],
+          "consequences": [
+            "Accès accru aux marchés"
+          ],
+          "limits": [
+            "La déclaration de décembre n’est pas une preuve de mise en service."
+          ]
+        },
+        {
+          "id": "arm-scenario-59",
+          "title": "Diversification sous contrainte",
+          "summary": "Les divergences entre cadres de coopération pourraient compliquer les arbitrages économiques et diplomatiques d’Erevan.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-EUMA",
+            "S-L04-ARM-EAEU"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Exigences concurrentes de partenaires"
+          ],
+          "triggers": [
+            "Reports de partenariats sectoriels"
+          ],
+          "weakSignals": [
+            "Accords et composition des échanges"
+          ],
+          "consequences": [
+            "Diversification plus lente"
+          ],
+          "limits": [
+            "Les liens avec différents partenaires ne sont pas nécessairement incompatibles."
+          ]
+        },
+        {
+          "id": "arm-scenario-62",
+          "title": "Retard du processus de paix",
+          "summary": "Des différends d’interprétation pourraient retarder les bénéfices attendus de la normalisation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-TRIPP"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Désaccord sur les modalités d’application"
+          ],
+          "triggers": [
+            "Report des négociations techniques"
+          ],
+          "weakSignals": [
+            "Communiqués des parties et calendrier"
+          ],
+          "consequences": [
+            "Persistance des barrières commerciales"
+          ],
+          "limits": [
+            "Les pourparlers peuvent se poursuivre malgré un report."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "arm-watch-58",
+          "title": "Veille : Désenclavement souverain",
+          "summary": "Indicateur à suivre : échanges officiels et volumes commerciaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-TRIPP",
+            "S-L04-ARM-ARMD"
+          ]
+        },
+        {
+          "id": "arm-watch-61",
+          "title": "Veille : Diversification des partenaires",
+          "summary": "Indicateur à suivre : accords et composition des échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-EUMA",
+            "S-L04-ARM-EAEU"
+          ]
+        },
+        {
+          "id": "arm-watch-64",
+          "title": "Veille : Consolidation du processus de paix",
+          "summary": "Indicateur à suivre : communiqués des parties et calendrier.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-ARM-ARMD",
+            "S-L04-ARM-TRIPP"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

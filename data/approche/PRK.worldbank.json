@@ -1,0 +1,266 @@
+{
+  "countryCode": "PRK",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KP",
+      "apiUrl": "https://api.worldbank.org/v2/country/PRK/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KP",
+      "apiUrl": "https://api.worldbank.org/v2/country/PRK/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=KP",
+      "apiUrl": "https://api.worldbank.org/v2/country/PRK/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "prk-demography-population-2025",
+      "countryCode": "PRK",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 26571036,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Korea, Dem. People's Rep., périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 25451262
+        },
+        {
+          "period": "2015",
+          "value": 25575350
+        },
+        {
+          "period": "2016",
+          "value": 25698326
+        },
+        {
+          "period": "2017",
+          "value": 25817709
+        },
+        {
+          "period": "2018",
+          "value": 25931147
+        },
+        {
+          "period": "2019",
+          "value": 26037632
+        },
+        {
+          "period": "2020",
+          "value": 26136312
+        },
+        {
+          "period": "2021",
+          "value": 26232534
+        },
+        {
+          "period": "2022",
+          "value": 26328845
+        },
+        {
+          "period": "2023",
+          "value": 26418204
+        },
+        {
+          "period": "2024",
+          "value": 26498823
+        },
+        {
+          "period": "2025",
+          "value": 26571036
+        }
+      ]
+    },
+    {
+      "id": "prk-labour-unemployment_ilo-2025",
+      "countryCode": "PRK",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 3.545,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Korea, Dem. People's Rep., périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3.509
+        },
+        {
+          "period": "2015",
+          "value": 3.523
+        },
+        {
+          "period": "2016",
+          "value": 3.574
+        },
+        {
+          "period": "2017",
+          "value": 3.498
+        },
+        {
+          "period": "2018",
+          "value": 3.409
+        },
+        {
+          "period": "2019",
+          "value": 3.439
+        },
+        {
+          "period": "2020",
+          "value": 3.624
+        },
+        {
+          "period": "2021",
+          "value": 3.692
+        },
+        {
+          "period": "2022",
+          "value": 3.457
+        },
+        {
+          "period": "2023",
+          "value": 3.463
+        },
+        {
+          "period": "2024",
+          "value": 3.539
+        },
+        {
+          "period": "2025",
+          "value": 3.545
+        }
+      ]
+    },
+    {
+      "id": "prk-geography-surface_area-2024",
+      "countryCode": "PRK",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 120540,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Korea, Dem. People's Rep., périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 120540
+        },
+        {
+          "period": "2014",
+          "value": 120540
+        },
+        {
+          "period": "2015",
+          "value": 120540
+        },
+        {
+          "period": "2016",
+          "value": 120540
+        },
+        {
+          "period": "2017",
+          "value": 120540
+        },
+        {
+          "period": "2018",
+          "value": 120540
+        },
+        {
+          "period": "2019",
+          "value": 120540
+        },
+        {
+          "period": "2020",
+          "value": 120540
+        },
+        {
+          "period": "2021",
+          "value": 120540
+        },
+        {
+          "period": "2022",
+          "value": 120540
+        },
+        {
+          "period": "2023",
+          "value": 120540
+        },
+        {
+          "period": "2024",
+          "value": 120540
+        }
+      ]
+    }
+  ]
+}

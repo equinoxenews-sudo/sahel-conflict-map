@@ -1,0 +1,696 @@
+{
+  "countryCode": "CYP",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=CY",
+      "apiUrl": "https://api.worldbank.org/v2/country/CYP/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "cyp-demography-population-2025",
+      "countryCode": "CYP",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 1370754,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1201801
+        },
+        {
+          "period": "2015",
+          "value": 1219502
+        },
+        {
+          "period": "2016",
+          "value": 1237112
+        },
+        {
+          "period": "2017",
+          "value": 1254275
+        },
+        {
+          "period": "2018",
+          "value": 1270737
+        },
+        {
+          "period": "2019",
+          "value": 1286671
+        },
+        {
+          "period": "2020",
+          "value": 1302247
+        },
+        {
+          "period": "2021",
+          "value": 1317309
+        },
+        {
+          "period": "2022",
+          "value": 1331370
+        },
+        {
+          "period": "2023",
+          "value": 1344976
+        },
+        {
+          "period": "2024",
+          "value": 1358282
+        },
+        {
+          "period": "2025",
+          "value": 1370754
+        }
+      ]
+    },
+    {
+      "id": "cyp-economy-gdp_nominal_usd-2025",
+      "countryCode": "CYP",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 43294241719.7725,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 23225912183.4991
+        },
+        {
+          "period": "2015",
+          "value": 19909269064.8473
+        },
+        {
+          "period": "2016",
+          "value": 21046452117.3759
+        },
+        {
+          "period": "2017",
+          "value": 22946583375.5506
+        },
+        {
+          "period": "2018",
+          "value": 25754011492.2204
+        },
+        {
+          "period": "2019",
+          "value": 26196655082.7451
+        },
+        {
+          "period": "2020",
+          "value": 25555084551.0351
+        },
+        {
+          "period": "2021",
+          "value": 30372641061.3561
+        },
+        {
+          "period": "2022",
+          "value": 31271953656.6733
+        },
+        {
+          "period": "2023",
+          "value": 35837935019.5693
+        },
+        {
+          "period": "2024",
+          "value": 39288365316.5391
+        },
+        {
+          "period": "2025",
+          "value": 43294241719.7725
+        }
+      ]
+    },
+    {
+      "id": "cyp-economy-gdp_per_capita_usd-2025",
+      "countryCode": "CYP",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 43879.5078125,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 26993.095703125
+        },
+        {
+          "period": "2015",
+          "value": 23088.4296875
+        },
+        {
+          "period": "2016",
+          "value": 24280.044921875
+        },
+        {
+          "period": "2017",
+          "value": 26247.46484375
+        },
+        {
+          "period": "2018",
+          "value": 29120.38671875
+        },
+        {
+          "period": "2019",
+          "value": 29227.16015625
+        },
+        {
+          "period": "2020",
+          "value": 28130.33203125
+        },
+        {
+          "period": "2021",
+          "value": 32937.83984375
+        },
+        {
+          "period": "2022",
+          "value": 33288.43359375
+        },
+        {
+          "period": "2023",
+          "value": 37419.859375
+        },
+        {
+          "period": "2024",
+          "value": 40373.81640625
+        },
+        {
+          "period": "2025",
+          "value": 43879.5078125
+        }
+      ]
+    },
+    {
+      "id": "cyp-economy-gdp_growth-2025",
+      "countryCode": "CYP",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 4.78558426929739,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": -1.77605867728616
+        },
+        {
+          "period": "2015",
+          "value": 3.41892038889013
+        },
+        {
+          "period": "2016",
+          "value": 6.57359080924678
+        },
+        {
+          "period": "2017",
+          "value": 5.75083236554525
+        },
+        {
+          "period": "2018",
+          "value": 6.27166360056404
+        },
+        {
+          "period": "2019",
+          "value": 5.87561845603007
+        },
+        {
+          "period": "2020",
+          "value": -3.22065086496821
+        },
+        {
+          "period": "2021",
+          "value": 11.397567911265
+        },
+        {
+          "period": "2022",
+          "value": 8.88049712169961
+        },
+        {
+          "period": "2023",
+          "value": 6.00997348268073
+        },
+        {
+          "period": "2024",
+          "value": 6.61345871919741
+        },
+        {
+          "period": "2025",
+          "value": 4.78558426929739
+        }
+      ]
+    },
+    {
+      "id": "cyp-economy-inflation_cpi-2025",
+      "countryCode": "CYP",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 0.126528851920188,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": -1.35498885446314
+        },
+        {
+          "period": "2015",
+          "value": -2.09699769053119
+        },
+        {
+          "period": "2016",
+          "value": -1.42916666666665
+        },
+        {
+          "period": "2017",
+          "value": 0.531766496174467
+        },
+        {
+          "period": "2018",
+          "value": 1.43549119531759
+        },
+        {
+          "period": "2019",
+          "value": 0.250370996758493
+        },
+        {
+          "period": "2020",
+          "value": -0.638422797978861
+        },
+        {
+          "period": "2021",
+          "value": 2.44608867175473
+        },
+        {
+          "period": "2022",
+          "value": 8.39548297993333
+        },
+        {
+          "period": "2023",
+          "value": 3.54134188751645
+        },
+        {
+          "period": "2024",
+          "value": 1.80023018624823
+        },
+        {
+          "period": "2025",
+          "value": 0.126528851920188
+        }
+      ]
+    },
+    {
+      "id": "cyp-labour-unemployment_ilo-2025",
+      "countryCode": "CYP",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 4.924,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 16.277
+        },
+        {
+          "period": "2015",
+          "value": 15.026
+        },
+        {
+          "period": "2016",
+          "value": 13.006
+        },
+        {
+          "period": "2017",
+          "value": 11.155
+        },
+        {
+          "period": "2018",
+          "value": 8.504
+        },
+        {
+          "period": "2019",
+          "value": 7.155
+        },
+        {
+          "period": "2020",
+          "value": 7.755
+        },
+        {
+          "period": "2021",
+          "value": 7.513
+        },
+        {
+          "period": "2022",
+          "value": 6.806
+        },
+        {
+          "period": "2023",
+          "value": 5.835
+        },
+        {
+          "period": "2024",
+          "value": 4.9
+        },
+        {
+          "period": "2025",
+          "value": 4.924
+        }
+      ]
+    },
+    {
+      "id": "cyp-geography-surface_area-2024",
+      "countryCode": "CYP",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 9250,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 9250
+        },
+        {
+          "period": "2014",
+          "value": 9251
+        },
+        {
+          "period": "2015",
+          "value": 9251
+        },
+        {
+          "period": "2016",
+          "value": 9251
+        },
+        {
+          "period": "2017",
+          "value": 9251
+        },
+        {
+          "period": "2018",
+          "value": 9250
+        },
+        {
+          "period": "2019",
+          "value": 9250
+        },
+        {
+          "period": "2020",
+          "value": 9250
+        },
+        {
+          "period": "2021",
+          "value": 9250
+        },
+        {
+          "period": "2022",
+          "value": 9250
+        },
+        {
+          "period": "2023",
+          "value": 9250
+        },
+        {
+          "period": "2024",
+          "value": 9250
+        }
+      ]
+    },
+    {
+      "id": "cyp-research-rd_gdp-2023",
+      "countryCode": "CYP",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.65836,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2023",
+      "geographicScope": "Cyprus, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2012",
+          "value": 0.43765
+        },
+        {
+          "period": "2013",
+          "value": 0.48485
+        },
+        {
+          "period": "2014",
+          "value": 0.51205
+        },
+        {
+          "period": "2015",
+          "value": 0.47529
+        },
+        {
+          "period": "2016",
+          "value": 0.5197
+        },
+        {
+          "period": "2017",
+          "value": 0.54259
+        },
+        {
+          "period": "2018",
+          "value": 0.61032
+        },
+        {
+          "period": "2019",
+          "value": 0.70269
+        },
+        {
+          "period": "2020",
+          "value": 0.82581
+        },
+        {
+          "period": "2021",
+          "value": 0.77686
+        },
+        {
+          "period": "2022",
+          "value": 0.6983
+        },
+        {
+          "period": "2023",
+          "value": 0.65836
+        }
+      ]
+    }
+  ]
+}

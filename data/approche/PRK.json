@@ -1,0 +1,1248 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "PRK",
+  "slug": "coree-du-nord",
+  "zoneSlug": "indopacifique",
+  "name": "Corée du Nord",
+  "officialName": "République populaire démocratique de Corée",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-PRK-FAO",
+      "publisher": "FAO",
+      "title": "FAO en RPDC",
+      "canonicalUrl": "https://www.fao.org/democratic-peoples-republic-of-korea/fao-in-dpr-korea/en/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FAO",
+      "methodNotes": "Extrait institutionnel indexé ; accès direct non abouti."
+    },
+    {
+      "id": "S-L04-PRK-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-PRK-ICAO",
+      "publisher": "OACI",
+      "title": "Liste des États membres, annexe A du manuel CORSIA",
+      "canonicalUrl": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CCRRegistryMaterials/CCR_UserManual_3rd_Ed-2024-web.pdf#page=150",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OACI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-IMO",
+      "publisher": "OMI",
+      "title": "États membres non représentés, décembre 2026",
+      "canonicalUrl": "https://wwwcdn.imo.org/localresources/en/About/Careers/Documents/Unrepresented%20Member%20States_Dec%202026.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-PRKBOK",
+      "publisher": "Banque de Corée",
+      "title": "Estimation du PIB nord-coréen en 2025, 31 juillet 2026",
+      "canonicalUrl": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?date=&depth=400423&depth2=400417&depth3=400423&edate=&menuNo=400423&nttId=11063397&oldMenuNo=400423&pageIndex=1&pageUnit=10&programType=newsDataEng&sdate=&searchCnd=1&searchKwd=&sort=1",
+      "publishedAt": "2026-07-31",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque de Corée",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-PRKD",
+      "publisher": "MEAE",
+      "title": "Présentation de la Corée du Nord",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/coree-du-nord/presentation-de-la-coree-du-nord",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Page actualisée en octobre 2026, plusieurs éléments du corps datés de 2023 ; ne pas assimiler à des données 2026."
+    },
+    {
+      "id": "S-L04-PRK-PRKFM",
+      "publisher": "FMI",
+      "title": "Fiscal Monitor — base de données",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/datasets/FM",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Aucune valeur récente et comparable de dette publique de la RPDC identifiée ; ne pas assimiler absence de données à dette nulle."
+    },
+    {
+      "id": "S-L04-PRK-PRKHR",
+      "publisher": "HCDH",
+      "title": "Déclaration sur les droits humains en RPDC, 16 mars 2026",
+      "canonicalUrl": "https://seoul.ohchr.org/sites/default/files/2026-03/16%20March%20HC%20to%20HRC%20on%20DPRK_ENG_0.pdf#page=1",
+      "publishedAt": "2026-03-16",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "HCDH",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-PRKPROTO",
+      "publisher": "ONU — Service du protocole",
+      "title": "Chefs d’État et de gouvernement — RPDC",
+      "canonicalUrl": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf#page=12",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Service du protocole",
+      "methodNotes": "Liste du protocole établie sur les renseignements des missions permanentes ; PDF consulté."
+    },
+    {
+      "id": "S-L04-PRK-PRKRUS",
+      "publisher": "États du MSMT (document diffusé à l’ONU)",
+      "title": "Document S/2025/340 — coopération Russie–RPDC",
+      "canonicalUrl": "https://digitallibrary.un.org/record/4083743/files/S_2025_340-RU.pdf#page=6",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "États du MSMT (document diffusé à l’ONU)",
+      "methodNotes": "Rapport transmis à l’ONU, appréciations attribuées à ses auteurs, pas à l’ONU elle-même."
+    },
+    {
+      "id": "S-L04-PRK-PRKSAN",
+      "publisher": "ONU",
+      "title": "Résolution 1718 (2006)",
+      "canonicalUrl": "https://main.un.org/securitycouncil/en/s/res/1718-%282006%29",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-PRKSTAT",
+      "publisher": "Banque de Corée",
+      "title": "Séries macroéconomiques RPDC, base 2020, 12 août 2026",
+      "canonicalUrl": "https://www.bok.or.kr/imer/bbs/P0002240/view.do?menuNo=500766&nttId=10085023&pageIndex=1",
+      "publishedAt": "2026-08-12",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque de Corée",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-PRKWEOG",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance (Corée du Nord : non disponible)",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/WEOWORLD/KAZ/KGZ",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table indexée : absence de données pour Korea, Dem. People’s Rep. of ; interface dynamique."
+    },
+    {
+      "id": "S-L04-PRK-PRKWFP",
+      "publisher": "PAM",
+      "title": "Situation alimentaire de la RPDC",
+      "canonicalUrl": "https://www.wfp.org/countries/democratic-peoples-republic-korea",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PAM",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-PRK-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-PRK-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    }
+  ],
+  "observations": [
+    {
+      "id": "prk-obs-1",
+      "countryCode": "PRK",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Pyongyang",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-PRK-PRKD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "prk-obs-2",
+      "countryCode": "PRK",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Coréen",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-PRK-PRKD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "prk-obs-3",
+      "countryCode": "PRK",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Won nord-coréen (KPW)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-PRK-PRKD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "prk-obs-4",
+      "countryCode": "PRK",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Régime autoritaire à parti dominant ; pouvoir concentré autour du Parti du travail",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-PRK-PRKD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "prk-obs-5",
+      "countryCode": "PRK",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Kim Jong-un (président des affaires d’État)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-PRK-PRKPROTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "prk-obs-6",
+      "countryCode": "PRK",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Pak Thae-song (Premier ministre du Cabinet)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-PRK-PRKPROTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "prk-obs-7",
+      "countryCode": "PRK",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 120500,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-PRK-PRKD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "prk-obs-8",
+      "countryCode": "PRK",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-PRK-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "prk-obs-9",
+      "countryCode": "PRK",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-PRK-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "prk-obs-10",
+      "countryCode": "PRK",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-PRK-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "prk-obs-11",
+      "countryCode": "PRK",
+      "key": "institutions.fao",
+      "label": "Organisation des Nations unies pour l’alimentation et l’agriculture",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-PRK-FAO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "prk-obs-12",
+      "countryCode": "PRK",
+      "key": "institutions.icao",
+      "label": "Organisation de l’aviation civile internationale",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-PRK-ICAO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "prk-obs-13",
+      "countryCode": "PRK",
+      "key": "institutions.imo",
+      "label": "Organisation maritime internationale",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-PRK-IMO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "prk-obs-14",
+      "countryCode": "PRK",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": null,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Valeur absente du tableau 1 du PNUD 2026 ; aucune substitution inventée.",
+      "sourceIds": [
+        "S-L04-PRK-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "prk-obs-15",
+      "countryCode": "PRK",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 73.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Nord",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-PRK-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "prk-obs-16",
+      "countryCode": "PRK",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 12.2,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Nord",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-PRK-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "prk-obs-17",
+      "countryCode": "PRK",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": null,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Valeur absente du tableau 1 du PNUD 2026 ; aucune substitution inventée.",
+      "sourceIds": [
+        "S-L04-PRK-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "prk-obs-18",
+      "countryCode": "PRK",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": null,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Valeur absente du tableau 1 du PNUD 2026 ; aucune substitution inventée.",
+      "sourceIds": [
+        "S-L04-PRK-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "prk-obs-19",
+      "countryCode": "PRK",
+      "key": "economy.bok_growth_2025",
+      "label": "Croissance réelle 2025 — estimation externe",
+      "value": 3.5,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Estimation annuelle de la Banque de Corée du Sud, pas un chiffre officiel de Pyongyang.",
+      "sourceIds": [
+        "S-L04-PRK-PRKBOK"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "prk-obs-20",
+      "countryCode": "PRK",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute",
+      "value": null,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Aucune valeur récente et comparable de dette publique identifiée ; contexte documentaire FMI.",
+      "sourceIds": [
+        "S-L04-PRK-PRKFM"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "prk-obs-21",
+      "countryCode": "PRK",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": null,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Aucune projection WEO disponible pour la RPDC.",
+      "sourceIds": [
+        "S-L04-PRK-PRKWEOG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "prk-obs-22",
+      "countryCode": "PRK",
+      "key": "demography.bok_population_2025",
+      "label": "Population — estimation Banque de Corée",
+      "value": 25917200,
+      "unit": "habitants",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Nord",
+      "methodology": "Estimation externe ; valeurs en milliers d’habitants converties en habitants. Ne pas substituer à la population Banque mondiale.",
+      "sourceIds": [
+        "S-L04-PRK-PRKSTAT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "demographie",
+      "topic": "population"
+    }
+  ],
+  "claims": [
+    {
+      "id": "prk-claim-23",
+      "countryCode": "PRK",
+      "statement": "Le service du protocole des Nations unies identifie Kim Jong-un comme président des affaires d’État de la RPDC et secrétaire général du Parti du travail.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-PRK-PRKPROTO"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Le répertoire du protocole dépend des renseignements communiqués par les missions permanentes."
+      ]
+    },
+    {
+      "id": "prk-claim-24",
+      "countryCode": "PRK",
+      "statement": "Pak Thae-song figure comme Premier ministre du Cabinet dans le répertoire officiel des chefs de gouvernement de l’ONU.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-PRK-PRKPROTO"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Le répertoire du protocole dépend des renseignements communiqués par les missions permanentes."
+      ]
+    },
+    {
+      "id": "prk-claim-25",
+      "countryCode": "PRK",
+      "statement": "Les sanctions internationales liées au programme nucléaire et balistique s’inscrivent notamment dans le cadre de la résolution 1718 du Conseil de sécurité.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-PRK-PRKSAN"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "prk-claim-26",
+      "countryCode": "PRK",
+      "statement": "Le PNUD ne calcule pas d’IDH pour la Corée du Nord dans son tableau 2026, faute de composantes suffisantes.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-PRK-HDI"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "prk-claim-27",
+      "countryCode": "PRK",
+      "statement": "La Banque de Corée du Sud estime à 3,5 % la croissance réelle nord-coréenne de 2025 ; cette donnée est une estimation externe.",
+      "claimType": "attributed_position",
+      "sourceIds": [
+        "S-L04-PRK-PRKBOK"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Estimation externe, pas un compte national officiel de la RPDC."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "prk-rel-28",
+      "countryCode": "PRK",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "cooperation",
+      "title": "Rapprochement stratégique",
+      "topics": [],
+      "summary": "Le rapport multilatéral S/2025/340 transmis au Conseil de sécurité documente l’approfondissement des liens entre Moscou et Pyongyang à partir de 2024.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-PRK-PRKRUS"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "prk-rel-29",
+      "countryCode": "PRK",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "tension",
+      "title": "Dossier nucléaire",
+      "topics": [],
+      "summary": "Les échanges diplomatiques de 2018–2019 n’ont pas abouti à un accord sur la dénucléarisation.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-PRK-PRKD",
+        "S-L04-PRK-PRKSAN"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "prk-rel-30",
+      "countryCode": "PRK",
+      "targetCode": "KOR",
+      "targetIso2": "KR",
+      "targetName": "Corée du Sud",
+      "relationType": "tension",
+      "title": "Relations intercoréennes",
+      "topics": [],
+      "summary": "Le dialogue bilatéral a alterné entre rapprochements et tensions ; les relations restent liées au dossier de sécurité de la péninsule.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-PRK-PRKD",
+        "S-L04-PRK-PRKSAN"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "prk-timeline-31",
+          "title": "Proclamation de la RPDC",
+          "summary": "La République populaire démocratique de Corée est proclamée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKD"
+          ],
+          "date": "1948-09-09"
+        },
+        {
+          "id": "prk-timeline-32",
+          "title": "Admission à l’ONU",
+          "summary": "La RPDC et la République de Corée sont admises la même année.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-UN"
+          ],
+          "date": "1991-09-17"
+        },
+        {
+          "id": "prk-timeline-33",
+          "title": "Sommet de Singapour",
+          "summary": "Les dirigeants nord-coréen et américain se rencontrent dans le cadre du dialogue bilatéral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKD"
+          ],
+          "date": "2018-06-12"
+        },
+        {
+          "id": "prk-timeline-34",
+          "title": "Évaluation des droits humains",
+          "summary": "Le Haut-Commissaire des Nations unies présente une nouvelle déclaration sur les droits humains en RPDC devant le Conseil des droits de l’homme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKHR"
+          ],
+          "date": "2026-03-16"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "prk-sector-35",
+          "title": "Agriculture",
+          "summary": "Le PAM indique que la production alimentaire peine à couvrir les besoins de la population.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKWFP"
+          ]
+        },
+        {
+          "id": "prk-sector-36",
+          "title": "Industrie",
+          "summary": "Les estimations de la Banque de Corée évaluent la production en l’absence de comptes nationaux transparents.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKBOK"
+          ]
+        },
+        {
+          "id": "prk-sector-37",
+          "title": "Échanges extérieurs",
+          "summary": "Le cadre de sanctions contraint une partie importante des échanges internationaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKSAN"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "prk-resource-38",
+          "title": "Sécurité alimentaire",
+          "summary": "Les déficits de consommation et les capacités agricoles limitées demeurent structurels selon le PAM.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKWFP"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "prk-framework-39",
+          "title": "Cadre de sanctions",
+          "summary": "Le Conseil de sécurité impose des mesures relatives aux programmes d’armement prohibés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKSAN"
+          ]
+        },
+        {
+          "id": "prk-framework-40",
+          "title": "Coopération russe",
+          "summary": "Le rapprochement entre Pyongyang et Moscou est documenté par les auteurs du rapport S/2025/340.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKRUS"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "prk-security-41",
+          "title": "Droits humains",
+          "summary": "Le Haut-Commissaire des Nations unies a signalé en mars 2026 une répression persistante et de graves violations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKHR"
+          ]
+        },
+        {
+          "id": "prk-security-42",
+          "title": "Accès humanitaire",
+          "summary": "Le PAM décrit des difficultés alimentaires et de nutrition persistantes, avec une visibilité limitée sur certaines populations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKWFP"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "prk-issue-52",
+          "title": "Évaluation des besoins humanitaires",
+          "summary": "L’insuffisance des données et la qualité de l’accès au terrain compliquent le ciblage de l’assistance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKWFP",
+            "S-L04-PRK-PRKHR"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : accès et autorisations effectifs.",
+          "whyStrategic": "Intérêts principaux : nutrition ; accès humanitaire.",
+          "actors": [
+            "Autorités nord-coréennes",
+            "PAM",
+            "organismes humanitaires"
+          ],
+          "interests": [
+            "Nutrition",
+            "accès humanitaire"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Rapports PAM et missions de terrain"
+          ],
+          "uncertainties": [
+            "L’accès partiel ne garantit pas une mesure représentative du pays entier."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "prk-issue-55",
+          "title": "Relations extérieures sous sanctions",
+          "summary": "Les échanges avec certains partenaires se poursuivent dans un contexte où des restrictions internationales s’appliquent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKRUS",
+            "S-L04-PRK-PRKSAN"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : sanctions persistantes et échanges concentrés.",
+          "whyStrategic": "Intérêts principaux : dialogue ; conformité aux obligations internationales.",
+          "actors": [
+            "Pyongyang",
+            "Moscou",
+            "institutions internationales"
+          ],
+          "interests": [
+            "Dialogue",
+            "conformité aux obligations internationales"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués et accords documentés"
+          ],
+          "uncertainties": [
+            "Les données commerciales nord-coréennes sont rarement accessibles directement."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "prk-issue-58",
+          "title": "Désescalade péninsulaire",
+          "summary": "La persistance du dossier nucléaire empêche une normalisation complète.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKSAN",
+            "S-L04-PRK-PRKD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : absence de mécanisme de désescalade.",
+          "whyStrategic": "Intérêts principaux : stabilité régionale ; dialogue diplomatique.",
+          "actors": [
+            "RPDC",
+            "Corée du Sud",
+            "États-Unis",
+            "Conseil de sécurité"
+          ],
+          "interests": [
+            "Stabilité régionale",
+            "dialogue diplomatique"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Déclarations diplomatiques et résolutions"
+          ],
+          "uncertainties": [
+            "L’accès indépendant aux informations reste limité."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "prk-swot-43",
+            "title": "Continuité institutionnelle",
+            "summary": "L’administration s’organise durablement autour des fonctions du Parti du travail et du Cabinet.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-PRKD",
+              "S-L04-PRK-PRKPROTO"
+            ]
+          },
+          {
+            "id": "prk-swot-44",
+            "title": "Canaux diplomatiques maintenus",
+            "summary": "Les relations avec Moscou fournissent des interlocuteurs économiques et diplomatiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-PRKRUS"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "prk-swot-45",
+            "title": "Opacité statistique",
+            "summary": "Le manque de séries nationales accessibles réduit fortement la capacité d’évaluation économique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-HDI",
+              "S-L04-PRK-PRKBOK"
+            ]
+          },
+          {
+            "id": "prk-swot-46",
+            "title": "Fragilité alimentaire",
+            "summary": "Les déficits agricoles et nutritionnels limitent la résilience des ménages.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-PRKWFP"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "prk-swot-47",
+            "title": "Dialogue humanitaire",
+            "summary": "Une facilitation de l’accès des acteurs humanitaires pourrait améliorer le suivi des besoins et l’assistance.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-PRKWFP",
+              "S-L04-PRK-PRKHR"
+            ]
+          },
+          {
+            "id": "prk-swot-48",
+            "title": "Relance diplomatique",
+            "summary": "Une reprise d’échanges internationaux pourrait favoriser des mécanismes de désescalade.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-PRKD",
+              "S-L04-PRK-PRKSAN"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "prk-swot-49",
+            "title": "Isolement économique",
+            "summary": "Le maintien ou l’aggravation des tensions et sanctions limite la marge de coopération internationale.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-PRKSAN"
+            ]
+          },
+          {
+            "id": "prk-swot-50",
+            "title": "Détérioration humanitaire",
+            "summary": "Une mauvaise récolte ou un accès réduit à l’aide pourrait accentuer les vulnérabilités nutritionnelles.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-PRK-PRKWFP"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "prk-scenario-51",
+          "title": "Accès humanitaire amélioré",
+          "summary": "Une coopération avec les organisations internationales pourrait faciliter le suivi des populations en difficulté.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKWFP",
+            "S-L04-PRK-PRKHR"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Accès et autorisations effectifs"
+          ],
+          "triggers": [
+            "Reprise de programmes vérifiables"
+          ],
+          "weakSignals": [
+            "Rapports PAM et missions de terrain"
+          ],
+          "consequences": [
+            "Amélioration de l’évaluation des besoins"
+          ],
+          "limits": [
+            "L’accès partiel ne garantit pas une mesure représentative du pays entier."
+          ]
+        },
+        {
+          "id": "prk-scenario-54",
+          "title": "Dépendance externe accrue",
+          "summary": "Un rapprochement concentré sur quelques partenaires pourrait accroître la dépendance de l’économie nord-coréenne à leurs décisions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKRUS",
+            "S-L04-PRK-PRKSAN"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Sanctions persistantes et échanges concentrés"
+          ],
+          "triggers": [
+            "Reconfiguration des accords bilatéraux"
+          ],
+          "weakSignals": [
+            "Communiqués et accords documentés"
+          ],
+          "consequences": [
+            "Marge de négociation extérieure réduite"
+          ],
+          "limits": [
+            "Les données commerciales nord-coréennes sont rarement accessibles directement."
+          ]
+        },
+        {
+          "id": "prk-scenario-57",
+          "title": "Maintien des tensions nucléaires",
+          "summary": "Un dialogue durablement bloqué pourrait prolonger la pression diplomatique sur Pyongyang.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKSAN",
+            "S-L04-PRK-PRKD"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Absence de mécanisme de désescalade"
+          ],
+          "triggers": [
+            "Échec ou report de discussions officielles"
+          ],
+          "weakSignals": [
+            "Déclarations diplomatiques et résolutions"
+          ],
+          "consequences": [
+            "Persistance de l’isolement"
+          ],
+          "limits": [
+            "L’accès indépendant aux informations reste limité."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "prk-watch-53",
+          "title": "Veille : Évaluation des besoins humanitaires",
+          "summary": "Indicateur à suivre : rapports PAM et missions de terrain.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKWFP",
+            "S-L04-PRK-PRKHR"
+          ]
+        },
+        {
+          "id": "prk-watch-56",
+          "title": "Veille : Relations extérieures sous sanctions",
+          "summary": "Indicateur à suivre : communiqués et accords documentés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKRUS",
+            "S-L04-PRK-PRKSAN"
+          ]
+        },
+        {
+          "id": "prk-watch-59",
+          "title": "Veille : Désescalade péninsulaire",
+          "summary": "Indicateur à suivre : déclarations diplomatiques et résolutions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-PRK-PRKSAN",
+            "S-L04-PRK-PRKD"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

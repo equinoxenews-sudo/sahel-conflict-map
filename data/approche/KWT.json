@@ -1,0 +1,1358 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "KWT",
+  "slug": "koweit",
+  "zoneSlug": "moyen-orient",
+  "name": "Koweït",
+  "officialName": "État du Koweït",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-KWT-GCC",
+      "publisher": "Conseil de coopération du Golfe",
+      "title": "Charte du CCG",
+      "canonicalUrl": "https://gcc-sg.org/en/AboutUs/Pages/PrimaryLaw.aspx",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de coopération du Golfe",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-GULF",
+      "publisher": "FMI",
+      "title": "Intervention auprès des ministres des finances du CCG, 1 octobre 2026",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/10/01/sp10012026-managing-director-remarks-meeting-gulf-cooperation-council",
+      "publishedAt": "2026-10-01",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-KWT-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-KWIRQ",
+      "publisher": "KUNA",
+      "title": "Entretiens entre les Premiers ministres koweïtien et irakien, 14 décembre 2026",
+      "canonicalUrl": "https://www.kuna.net.kw/en/News?newsId=3343071",
+      "publishedAt": "2026-12-14",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "KUNA",
+      "methodNotes": "Extrait de l’agence officielle ; rendu direct incomplet."
+    },
+    {
+      "id": "S-L04-KWT-KWTD",
+      "publisher": "MEAE",
+      "title": "Présentation du Koweït",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/koweit/presentation-du-koweit",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-KWTFRA",
+      "publisher": "MEAE",
+      "title": "Relations bilatérales France–Koweït",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/koweit/relations-bilaterales",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-KWTIV",
+      "publisher": "FMI",
+      "title": "Rapport pays 26/52 — tableau 1, février 2026",
+      "canonicalUrl": "https://www.imf.org/_next/data/QUjzBoI7IlSWld0ujG2VL/en/-/media/files/publications/cr/2026/english/1kwtea2026001-source-pdf.pdf.json#page=5",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Lire les cinq colonnes 2023–2027 du tableau original ; dette brute 2026 projetée avant le choc régional, 24,2 %. URL rendue via le JSON de l’index FMI."
+    },
+    {
+      "id": "S-L04-KWT-KWTP",
+      "publisher": "Diwan du prince héritier du Koweït",
+      "title": "Le prince héritier reçoit le Premier ministre et les ministres, 13 décembre 2026",
+      "canonicalUrl": "https://www.cpd.gov.kw/En/NewsDetails.aspx?id=725",
+      "publishedAt": "2026-12-13",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Diwan du prince héritier du Koweït",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-MNNA",
+      "publisher": "Département d’État américain",
+      "title": "Statut d’allié majeur hors OTAN",
+      "canonicalUrl": "https://2021-2025.state.gov/major-non-nato-ally-status/",
+      "publishedAt": "2021-05-23",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Département d’État américain",
+      "methodNotes": "Archive consultée par index ; pas de garantie de défense collective."
+    },
+    {
+      "id": "S-L04-KWT-OIC",
+      "publisher": "OCI",
+      "title": "États membres",
+      "canonicalUrl": "https://www.oic-oci.org/en/members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-KWT-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-WEOG",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/GMB?year=2026",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table indexée consultée ; rendu direct dynamique."
+    },
+    {
+      "id": "S-L04-KWT-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-KWT-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-KWT-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-KWT-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "kwt-obs-1",
+      "countryCode": "KWT",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Koweït (Kuwait City)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kwt-obs-2",
+      "countryCode": "KWT",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Arabe",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kwt-obs-3",
+      "countryCode": "KWT",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dinar koweïtien (KWD)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kwt-obs-4",
+      "countryCode": "KWT",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle ; Parlement suspendu depuis mai 2024",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kwt-obs-5",
+      "countryCode": "KWT",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Mechal Al-Ahmad Al-Jaber Al-Sabah (émir)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kwt-obs-6",
+      "countryCode": "KWT",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Ahmad Abdullah Al-Ahmad Al-Sabah (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-KWT-KWTP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kwt-obs-7",
+      "countryCode": "KWT",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 17818,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Koweït",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "kwt-obs-8",
+      "countryCode": "KWT",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-9",
+      "countryCode": "KWT",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-10",
+      "countryCode": "KWT",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-11",
+      "countryCode": "KWT",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-12",
+      "countryCode": "KWT",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-13",
+      "countryCode": "KWT",
+      "key": "institutions.gcc",
+      "label": "Conseil de coopération du Golfe",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-GCC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-14",
+      "countryCode": "KWT",
+      "key": "institutions.oic",
+      "label": "Organisation de la coopération islamique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-OIC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-15",
+      "countryCode": "KWT",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-16",
+      "countryCode": "KWT",
+      "key": "institutions.opec",
+      "label": "Organisation des pays exportateurs de pétrole",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kwt-obs-17",
+      "countryCode": "KWT",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.857,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Koweït",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KWT-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kwt-obs-18",
+      "countryCode": "KWT",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 80.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Koweït",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KWT-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kwt-obs-19",
+      "countryCode": "KWT",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 15.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Koweït",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KWT-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kwt-obs-20",
+      "countryCode": "KWT",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 7.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Koweït",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KWT-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kwt-obs-21",
+      "countryCode": "KWT",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 57206,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Koweït",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-KWT-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "kwt-obs-22",
+      "countryCode": "KWT",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": -16.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Koweït",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-KWT-WEOG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "kwt-obs-23",
+      "countryCode": "KWT",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute — projection de février 2026",
+      "value": 24.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Koweït",
+      "methodology": "Dette brute du gouvernement dans le tableau 1 de la consultation FMI, projection antérieure au choc régional ; ne pas assimiler au WEO d’octobre.",
+      "sourceIds": [
+        "S-L04-KWT-KWTIV"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "kwt-obs-24",
+      "countryCode": "KWT",
+      "key": "economy.oil_export_share",
+      "label": "Part des hydrocarbures dans les exportations",
+      "value": 92,
+      "unit": "%",
+      "referencePeriod": "2023",
+      "geographicScope": "Koweït",
+      "methodology": "Part sectorielle des exportations en 2023 selon le MEAE.",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "ressources"
+    },
+    {
+      "id": "kwt-obs-25",
+      "countryCode": "KWT",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 2.7,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Koweït",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-KWT-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "kwt-obs-26",
+      "countryCode": "KWT",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 17.1,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Koweït",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-KWT-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "kwt-obs-27",
+      "countryCode": "KWT",
+      "key": "defense.mnna",
+      "label": "Allié majeur des États-Unis hors OTAN",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Koweït",
+      "methodology": "Statut américain documenté ; ne constitue pas un engagement automatique de défense collective.",
+      "sourceIds": [
+        "S-L04-KWT-MNNA",
+        "S-L04-KWT-KWTD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    }
+  ],
+  "claims": [
+    {
+      "id": "kwt-claim-28",
+      "countryCode": "KWT",
+      "statement": "Depuis la suspension du Parlement en mai 2024, l’émir dispose d’une latitude exécutive accrue.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kwt-claim-29",
+      "countryCode": "KWT",
+      "statement": "La rente pétrolière domine les recettes extérieures, tandis que le fonds souverain constitue un amortisseur patrimonial.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KWT-KWTD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kwt-claim-30",
+      "countryCode": "KWT",
+      "statement": "Le FMI prévoit une récession marquée pour 2026, largement liée aux perturbations des flux énergétiques régionaux.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KWT-WEOG",
+        "S-L04-KWT-GULF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kwt-claim-31",
+      "countryCode": "KWT",
+      "statement": "Les relations avec l’Irak font l’objet de contacts politiques au plus haut niveau, dont les entretiens du 14 décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KWT-KWIRQ"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kwt-claim-32",
+      "countryCode": "KWT",
+      "statement": "La France et le Koweït entretiennent une coopération de défense formalisée depuis 1992.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-KWT-KWTFRA"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "kwt-rel-33",
+      "countryCode": "KWT",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "cooperation",
+      "title": "Appui de sécurité",
+      "topics": [],
+      "summary": "Les États-Unis demeurent le partenaire central de la sécurité extérieure du Koweït ; le statut MNNA est distinct d’une garantie multilatérale.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-KWT-KWTD",
+        "S-L04-KWT-MNNA"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "kwt-rel-34",
+      "countryCode": "KWT",
+      "targetCode": "IRQ",
+      "targetIso2": "IQ",
+      "targetName": "Irak",
+      "relationType": "cooperation",
+      "title": "Dialogue de voisinage",
+      "topics": [],
+      "summary": "Les chefs de gouvernement ont échangé le 14 décembre 2026 ; le contentieux de délimitation maritime demeure un enjeu distinct.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-KWT-KWIRQ",
+        "S-L04-KWT-KWTD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "kwt-rel-35",
+      "countryCode": "KWT",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "treaty",
+      "title": "Accord de défense",
+      "topics": [],
+      "summary": "La coopération bilatérale est structurée par l’accord de 1992 et ses compléments.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-KWT-KWTFRA"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "kwt-timeline-36",
+          "title": "Admission à l’ONU",
+          "summary": "L’émirat devient membre des Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-UN"
+          ],
+          "date": "1963-05-14"
+        },
+        {
+          "id": "kwt-timeline-37",
+          "title": "Suspension du Parlement",
+          "summary": "Un décret émiral suspend le fonctionnement parlementaire et ouvre une séquence de réforme institutionnelle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD"
+          ],
+          "date": "2024-05-10"
+        },
+        {
+          "id": "kwt-timeline-38",
+          "title": "Contacts avec Bagdad",
+          "summary": "Les deux Premiers ministres tiennent des entretiens officiels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWIRQ"
+          ],
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "kwt-sector-39",
+          "title": "Pétrole",
+          "summary": "L’extraction et les exportations d’hydrocarbures structurent les revenus de l’émirat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD"
+          ]
+        },
+        {
+          "id": "kwt-sector-40",
+          "title": "Investissements souverains",
+          "summary": "Les actifs détenus par le fonds souverain constituent une capacité financière distincte du budget courant.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD"
+          ]
+        },
+        {
+          "id": "kwt-sector-41",
+          "title": "Infrastructures et services",
+          "summary": "Le programme New Kuwait 2035 vise une économie moins dépendante de la rente.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "kwt-resource-42",
+          "title": "Hydrocarbures",
+          "summary": "Les recettes pétrolières ont représenté la très grande majorité des recettes publiques en 2023.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "kwt-framework-43",
+          "title": "Partenariat américain",
+          "summary": "Le statut américain de partenaire majeur hors OTAN soutient les échanges de défense.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-MNNA",
+            "S-L04-KWT-KWTD"
+          ]
+        },
+        {
+          "id": "kwt-framework-44",
+          "title": "Coopération française",
+          "summary": "Le cadre de 1992 a été complété en 2009 et 2022.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTFRA"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "kwt-security-45",
+          "title": "Réforme des institutions",
+          "summary": "Le calendrier de révision constitutionnelle et le statut du Parlement sont des enjeux de stabilité politique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD"
+          ]
+        },
+        {
+          "id": "kwt-security-46",
+          "title": "Questions de nationalité",
+          "summary": "Le MEAE signale une politique importante de retraits de nationalité engagée en 2024.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "kwt-issue-56",
+          "title": "Continuité de la rente",
+          "summary": "La dépendance aux ventes de pétrole est amplifiée par les perturbations maritimes de 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-GULF",
+            "S-L04-KWT-WEOG"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : apaisement régional et transport régulier.",
+          "whyStrategic": "Intérêts principaux : recettes en devises ; stabilité des exportations.",
+          "actors": [
+            "Autorités pétrolières",
+            "ministère des finances"
+          ],
+          "interests": [
+            "Recettes en devises",
+            "stabilité des exportations"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Exportations et production officielles"
+          ],
+          "uncertainties": [
+            "Les recettes dépendent également des prix et quotas."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "kwt-issue-59",
+          "title": "Réorganisation de l’État",
+          "summary": "Le Parlement suspendu et les projets New Kuwait 2035 changent l’environnement institutionnel.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD",
+            "S-L04-KWT-GULF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : croissance faible et arbitrages publics difficiles.",
+          "whyStrategic": "Intérêts principaux : prévisibilité réglementaire ; diversification.",
+          "actors": [
+            "Émir",
+            "gouvernement",
+            "entreprises"
+          ],
+          "interests": [
+            "Prévisibilité réglementaire",
+            "diversification"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Calendrier législatif et exécution des projets"
+          ],
+          "uncertainties": [
+            "Les actifs souverains peuvent atténuer la contrainte."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "kwt-issue-62",
+          "title": "Mobilisation du patrimoine souverain",
+          "summary": "Le patrimoine financier peut absorber une partie du choc, avec des contraintes de liquidité et de gouvernance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-GULF",
+            "S-L04-KWT-KWTIV",
+            "S-L04-KWT-WEOG"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : maintien des obstacles commerciaux.",
+          "whyStrategic": "Intérêts principaux : préservation du capital public ; continuité budgétaire.",
+          "actors": [
+            "Ministère des finances",
+            "fonds souverain"
+          ],
+          "interests": [
+            "Préservation du capital public",
+            "continuité budgétaire"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Données budgétaires et mobilisation des actifs"
+          ],
+          "uncertainties": [
+            "La liquidité des actifs et leur traitement budgétaire sont déterminants."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "kwt-swot-47",
+            "title": "Actifs financiers",
+            "summary": "Le patrimoine souverain permet d’amortir certains chocs macroéconomiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-KWTD"
+            ]
+          },
+          {
+            "id": "kwt-swot-48",
+            "title": "Réseau d’alliances",
+            "summary": "Les liens avec les puissances partenaires consolident le cadre de défense.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-KWTD",
+              "S-L04-KWT-KWTFRA"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "kwt-swot-49",
+            "title": "Rente concentrée",
+            "summary": "La forte dépendance du commerce au pétrole amplifie les variations de l’activité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-KWTD"
+            ]
+          },
+          {
+            "id": "kwt-swot-50",
+            "title": "Poids du secteur public",
+            "summary": "La création d’emplois privés pour les nationaux reste un défi structurel.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-KWTD"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "kwt-swot-51",
+            "title": "Économie hors pétrole",
+            "summary": "La mise en œuvre du programme de diversification offrirait des débouchés nouveaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-KWTD"
+            ]
+          },
+          {
+            "id": "kwt-swot-52",
+            "title": "Dialogue irakien",
+            "summary": "Le suivi des échanges bilatéraux pourrait permettre une gestion plus prévisible des différends.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-KWIRQ",
+              "S-L04-KWT-KWTD"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "kwt-swot-53",
+            "title": "Ruptures maritimes",
+            "summary": "La circulation perturbée dans le Golfe affecte la valorisation de la production.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-GULF",
+              "S-L04-KWT-WEOG"
+            ]
+          },
+          {
+            "id": "kwt-swot-54",
+            "title": "Déficit et dépenses",
+            "summary": "Le soutien économique dans un contexte de récession peut réduire les marges budgétaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-KWT-GULF",
+              "S-L04-KWT-KWTIV"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "kwt-scenario-55",
+          "title": "Rebond des exportations",
+          "summary": "La reprise des flux énergétiques pourrait rétablir les revenus extérieurs de l’émirat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-GULF",
+            "S-L04-KWT-WEOG"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Apaisement régional et transport régulier"
+          ],
+          "triggers": [
+            "Rétablissement progressif de l’activité pétrolière"
+          ],
+          "weakSignals": [
+            "Exportations et production officielles"
+          ],
+          "consequences": [
+            "Amélioration du solde extérieur"
+          ],
+          "limits": [
+            "Les recettes dépendent également des prix et quotas."
+          ]
+        },
+        {
+          "id": "kwt-scenario-58",
+          "title": "Réformes sous contrainte",
+          "summary": "L’efficacité des programmes de modernisation pourrait se heurter à la récession et aux besoins de financement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD",
+            "S-L04-KWT-GULF"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Croissance faible et arbitrages publics difficiles"
+          ],
+          "triggers": [
+            "Révision des budgets de développement"
+          ],
+          "weakSignals": [
+            "Calendrier législatif et exécution des projets"
+          ],
+          "consequences": [
+            "Ralentissement de la diversification"
+          ],
+          "limits": [
+            "Les actifs souverains peuvent atténuer la contrainte."
+          ]
+        },
+        {
+          "id": "kwt-scenario-61",
+          "title": "Choc prolongé sur la rente",
+          "summary": "Des flux énergétiques durablement limités accentueraient les arbitrages financiers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-GULF",
+            "S-L04-KWT-KWTIV",
+            "S-L04-KWT-WEOG"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Maintien des obstacles commerciaux"
+          ],
+          "triggers": [
+            "Détérioration des recettes effectives"
+          ],
+          "weakSignals": [
+            "Données budgétaires et mobilisation des actifs"
+          ],
+          "consequences": [
+            "Pression sur dépenses et investissements"
+          ],
+          "limits": [
+            "La liquidité des actifs et leur traitement budgétaire sont déterminants."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "kwt-watch-57",
+          "title": "Veille : Continuité de la rente",
+          "summary": "Indicateur à suivre : exportations et production officielles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-GULF",
+            "S-L04-KWT-WEOG"
+          ]
+        },
+        {
+          "id": "kwt-watch-60",
+          "title": "Veille : Réorganisation de l’État",
+          "summary": "Indicateur à suivre : calendrier législatif et exécution des projets.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-KWTD",
+            "S-L04-KWT-GULF"
+          ]
+        },
+        {
+          "id": "kwt-watch-63",
+          "title": "Veille : Mobilisation du patrimoine souverain",
+          "summary": "Indicateur à suivre : données budgétaires et mobilisation des actifs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-KWT-GULF",
+            "S-L04-KWT-KWTIV",
+            "S-L04-KWT-WEOG"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

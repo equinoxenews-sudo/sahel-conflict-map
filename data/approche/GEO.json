@@ -1,0 +1,1277 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GEO",
+  "slug": "georgie",
+  "zoneSlug": "europe",
+  "name": "Géorgie",
+  "officialName": "Géorgie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-GEO-EUMM",
+      "publisher": "EUMM",
+      "title": "Renouvellement de la mission, 3 décembre 2026",
+      "canonicalUrl": "https://eumm.eu/en/press_and_public_information/press_releases/37780/?month=1&print=yes&year=2026",
+      "publishedAt": "2026-12-03",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "EUMM",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-GEOD",
+      "publisher": "MEAE",
+      "title": "Présentation de la Géorgie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/georgie/presentation-de-la-georgie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-GEOG",
+      "publisher": "Ministère des Affaires étrangères de Géorgie",
+      "title": "Rencontre du Premier ministre géorgien avec le président des Émirats, 8 décembre 2026",
+      "canonicalUrl": "https://uae.mfa.gov.ge/en/news/564582-saqartvelos-premier-ministri-irakli-kobakhidze-arabta-gaertianebuli-saamiroebis-prezidents-sheikh-mo",
+      "publishedAt": "2026-12-08",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères de Géorgie",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-GEOIV",
+      "publisher": "FMI",
+      "title": "Rapport pays 26/133 — analyse de soutenabilité, mai 2026",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/cr/2026/english/1geoea2026001.pdf#page=45",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-GEOP",
+      "publisher": "Ministère des Affaires étrangères de Géorgie",
+      "title": "Rencontre Kavelachvili–Erdoğan, 12 novembre 2026",
+      "canonicalUrl": "https://turkey.mfa.gov.ge/en/news/784503-mikheil-kavelashvili-rejeph-taiph-erdoghans-shekhvda",
+      "publishedAt": "2026-11-12",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères de Géorgie",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-GEUE",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Géorgie et processus d’adhésion",
+      "canonicalUrl": "https://www.consilium.europa.eu/fr/policies/georgia/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-GEO-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-GEO-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-WEOG",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/GMB?year=2026",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table indexée consultée ; rendu direct dynamique."
+    },
+    {
+      "id": "S-L04-GEO-WEOG25",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2025",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/ARE?year=2025",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-GEO-WEOG27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance du PIB réel 2027",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/AGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-GEO-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-GEO-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "geo-obs-1",
+      "countryCode": "GEO",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Tbilissi",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-GEO-GEOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "geo-obs-2",
+      "countryCode": "GEO",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Géorgien",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-GEO-GEOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "geo-obs-3",
+      "countryCode": "GEO",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Lari (GEL)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-GEO-GEOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "geo-obs-4",
+      "countryCode": "GEO",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-GEO-GEOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "geo-obs-5",
+      "countryCode": "GEO",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Mikheil Kavelachvili (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-GEO-GEOP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "geo-obs-6",
+      "countryCode": "GEO",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Irakli Kobakhidzé (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Chef du gouvernement : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-GEO-GEOG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "geo-obs-7",
+      "countryCode": "GEO",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 69700,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Territoire internationalement reconnu, incluant les territoires hors contrôle effectif",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-GEO-GEOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "geo-obs-8",
+      "countryCode": "GEO",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-GEO-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "geo-obs-9",
+      "countryCode": "GEO",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-GEO-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "geo-obs-10",
+      "countryCode": "GEO",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-GEO-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "geo-obs-11",
+      "countryCode": "GEO",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-GEO-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "geo-obs-12",
+      "countryCode": "GEO",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-GEO-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "geo-obs-13",
+      "countryCode": "GEO",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-GEO-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "geo-obs-14",
+      "countryCode": "GEO",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-GEO-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "geo-obs-15",
+      "countryCode": "GEO",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.854,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Géorgie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-GEO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "geo-obs-16",
+      "countryCode": "GEO",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 74.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Géorgie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-GEO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "geo-obs-17",
+      "countryCode": "GEO",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 16.4,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Géorgie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-GEO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "geo-obs-18",
+      "countryCode": "GEO",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 12.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Géorgie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-GEO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "geo-obs-19",
+      "countryCode": "GEO",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 25704,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Géorgie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-GEO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "geo-obs-20",
+      "countryCode": "GEO",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 7.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Géorgie",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-GEO-WEOG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "geo-obs-21",
+      "countryCode": "GEO",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique — projection FMI de mai 2026",
+      "value": 33.6,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Géorgie",
+      "methodology": "Analyse de soutenabilité du FMI, scénario de référence ; projection de mai, pas WEO octobre.",
+      "sourceIds": [
+        "S-L04-GEO-GEOIV"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "geo-obs-22",
+      "countryCode": "GEO",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 7.5,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Géorgie",
+      "methodology": "Millésime 2025 du WEO octobre 2026 ; séries historiques sujettes à révision.",
+      "sourceIds": [
+        "S-L04-GEO-WEOG25"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth"
+    },
+    {
+      "id": "geo-obs-23",
+      "countryCode": "GEO",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 5.7,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Géorgie",
+      "methodology": "Prévision WEO octobre 2026, scénario conditionnel ; non réalisée.",
+      "sourceIds": [
+        "S-L04-GEO-WEOG27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "geo-obs-24",
+      "countryCode": "GEO",
+      "key": "politics.eu_candidate_status",
+      "label": "Statut européen",
+      "value": "Pays candidat ; processus d’adhésion à l’arrêt de facto",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Géorgie",
+      "methodology": "Candidature non assimilée à une appartenance à l’UE.",
+      "sourceIds": [
+        "S-L04-GEO-GEUE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "geo-claim-25",
+      "countryCode": "GEO",
+      "statement": "Le président Kavelachvili et le Premier ministre Kobakhidzé occupent les fonctions centrales du régime parlementaire.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-GEO-GEOD",
+        "S-L04-GEO-GEOP",
+        "S-L04-GEO-GEOG"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "geo-claim-26",
+      "countryCode": "GEO",
+      "statement": "La Géorgie a obtenu le statut de candidat à l’Union européenne en décembre 2023, mais le processus est à l’arrêt de facto depuis 2024.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-GEO-GEUE"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "geo-claim-27",
+      "countryCode": "GEO",
+      "statement": "L’UE a reconduit la mission EUMM le 3 décembre 2026 pour deux ans supplémentaires.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-GEO-EUMM"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "geo-claim-28",
+      "countryCode": "GEO",
+      "statement": "L’Abkhazie et l’Ossétie du Sud restent hors du contrôle effectif des autorités géorgiennes ; leur statut est contesté.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-GEO-GEOD",
+        "S-L04-GEO-EUMM"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "geo-claim-29",
+      "countryCode": "GEO",
+      "statement": "Le WEO d’octobre 2026 anticipe une croissance réelle de 7,2 % en 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-GEO-WEOG"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "geo-rel-30",
+      "countryCode": "GEO",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "tension",
+      "title": "Litiges territoriaux",
+      "topics": [],
+      "summary": "La rupture diplomatique après la guerre de 2008 coexiste avec des relations économiques.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-GEO-GEOD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "geo-rel-31",
+      "countryCode": "GEO",
+      "targetCode": "TUR",
+      "targetIso2": "TR",
+      "targetName": "Turquie",
+      "relationType": "cooperation",
+      "title": "Voisinage et échanges",
+      "topics": [],
+      "summary": "La rencontre des présidents lors de la COP31 en novembre 2026 confirme la poursuite des relations politiques.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-GEO-GEOP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "geo-rel-32",
+      "countryCode": "GEO",
+      "targetCode": "ARE",
+      "targetIso2": "AE",
+      "targetName": "Émirats arabes unis",
+      "relationType": "cooperation",
+      "title": "Dialogue économique",
+      "topics": [],
+      "summary": "Le Premier ministre géorgien a rencontré le président émirati le 8 décembre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-GEO-GEOG"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "geo-timeline-33",
+          "title": "Admission à l’ONU",
+          "summary": "La Géorgie rejoint l’Organisation des Nations unies.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-UN"
+          ],
+          "date": "1992-07-31"
+        },
+        {
+          "id": "geo-timeline-34",
+          "title": "Statut de candidat à l’UE",
+          "summary": "Le Conseil européen accorde le statut de candidat sous conditions de réformes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ],
+          "date": "2023-12-14"
+        },
+        {
+          "id": "geo-timeline-35",
+          "title": "Suspension du processus politique",
+          "summary": "Le gouvernement annonce le report de sa démarche d’adhésion jusqu’en 2028.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD",
+            "S-L04-GEO-GEUE"
+          ],
+          "date": "2024-11-28"
+        },
+        {
+          "id": "geo-timeline-36",
+          "title": "Renouvellement EUMM",
+          "summary": "Le Conseil de l’UE renouvelle la mission civile de surveillance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-EUMM"
+          ],
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "geo-sector-37",
+          "title": "Transit et logistique",
+          "summary": "Les échanges entre mer Noire et Caucase soutiennent le rôle de corridor du pays.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD"
+          ]
+        },
+        {
+          "id": "geo-sector-38",
+          "title": "Tourisme et services",
+          "summary": "La mobilité internationale et l’activité de services alimentent les recettes extérieures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD"
+          ]
+        },
+        {
+          "id": "geo-sector-39",
+          "title": "Commerce",
+          "summary": "Le marché intérieur et les échanges régionaux contribuent à la croissance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD",
+            "S-L04-GEO-WEOG"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "geo-resource-40",
+          "title": "Connectivité",
+          "summary": "Les axes de transport reliant la mer Noire et l’intérieur caucasien sont un enjeu économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "geo-framework-41",
+          "title": "Mission EUMM",
+          "summary": "La mission civile européenne contribue à la stabilisation et au suivi sans équivaloir à une alliance militaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-EUMM"
+          ]
+        },
+        {
+          "id": "geo-framework-42",
+          "title": "Intégrité territoriale",
+          "summary": "La question des territoires séparatistes demeure une priorité de sécurité nationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "geo-security-43",
+          "title": "Polarisation institutionnelle",
+          "summary": "Le Conseil de l’UE juge préoccupantes les évolutions démocratiques et la restriction de l’espace civique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ]
+        },
+        {
+          "id": "geo-security-44",
+          "title": "Déplacement et cohésion",
+          "summary": "Le contentieux territorial affecte durablement les conditions de retour des personnes déplacées.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD",
+            "S-L04-GEO-EUMM"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "geo-issue-54",
+          "title": "Trajectoire européenne",
+          "summary": "Le statu quo dans la procédure d’adhésion contraste avec les aspirations européennes du pays.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : évolution de la gouvernance et du cadre électoral.",
+          "whyStrategic": "Intérêts principaux : institutions démocratiques ; rapprochement européen.",
+          "actors": [
+            "Gouvernement géorgien",
+            "institutions européennes",
+            "société civile"
+          ],
+          "interests": [
+            "Institutions démocratiques",
+            "rapprochement européen"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Conclusions du Conseil et rapport d’élargissement"
+          ],
+          "uncertainties": [
+            "Le statut de candidat ne garantit pas une adhésion."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "geo-issue-57",
+          "title": "Valorisation de la fonction de transit",
+          "summary": "La Géorgie doit convertir sa situation géographique en échanges et investissements effectifs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD",
+            "S-L04-GEO-GEOP",
+            "S-L04-GEO-GEOG"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : conditions de commerce moins favorables.",
+          "whyStrategic": "Intérêts principaux : accès aux marchés ; recettes de transport.",
+          "actors": [
+            "Entreprises logistiques",
+            "États partenaires"
+          ],
+          "interests": [
+            "Accès aux marchés",
+            "recettes de transport"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Statistiques de transport et investissements"
+          ],
+          "uncertainties": [
+            "Les volumes de transit dépendent aussi de facteurs commerciaux externes."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "geo-issue-60",
+          "title": "Stabilité de la gouvernance",
+          "summary": "L’évolution de l’espace civique influence les relations internationales et la confiance politique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : absence de réforme et tensions civiques.",
+          "whyStrategic": "Intérêts principaux : cohésion ; prévisibilité institutionnelle.",
+          "actors": [
+            "Gouvernement",
+            "opposition",
+            "UE"
+          ],
+          "interests": [
+            "Cohésion",
+            "prévisibilité institutionnelle"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Rapports institutionnels et partenariats suspendus"
+          ],
+          "uncertainties": [
+            "Le commerce peut évoluer indépendamment du processus d’adhésion."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "geo-swot-45",
+            "title": "Corridor géographique",
+            "summary": "Le pays relie plusieurs marchés européens et asiatiques à travers le Caucase.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-GEOD"
+            ]
+          },
+          {
+            "id": "geo-swot-46",
+            "title": "Croissance dynamique",
+            "summary": "La projection du FMI signale une activité réelle soutenue en 2026.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-WEOG"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "geo-swot-47",
+            "title": "Territoires hors contrôle",
+            "summary": "Le gouvernement ne maîtrise pas l’ensemble des frontières internationalement reconnues.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-GEOD",
+              "S-L04-GEO-EUMM"
+            ]
+          },
+          {
+            "id": "geo-swot-48",
+            "title": "Blocage européen",
+            "summary": "La suspension du processus d’adhésion freine le rapprochement institutionnel.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-GEUE"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "geo-swot-49",
+            "title": "Renouvellement des liens européens",
+            "summary": "Un changement de politique intérieure pourrait réactiver le dialogue sur les réformes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-GEUE"
+            ]
+          },
+          {
+            "id": "geo-swot-50",
+            "title": "Partenariats diversifiés",
+            "summary": "Les contacts avec la Turquie et les Émirats peuvent ouvrir des perspectives économiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-GEOP",
+              "S-L04-GEO-GEOG"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "geo-swot-51",
+            "title": "Tensions avec Moscou",
+            "summary": "Un incident politique ou territorial pourrait réduire la prévisibilité des échanges.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-GEOD"
+            ]
+          },
+          {
+            "id": "geo-swot-52",
+            "title": "Érosion de la confiance",
+            "summary": "Une polarisation accrue pèserait sur la légitimité des institutions.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-GEO-GEUE"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "geo-scenario-53",
+          "title": "Relance du dialogue UE",
+          "summary": "Des réformes vérifiables pourraient rouvrir progressivement la perspective d’adhésion.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Évolution de la gouvernance et du cadre électoral"
+          ],
+          "triggers": [
+            "Réévaluation favorable par les institutions européennes"
+          ],
+          "weakSignals": [
+            "Conclusions du Conseil et rapport d’élargissement"
+          ],
+          "consequences": [
+            "Reprise de la coopération institutionnelle"
+          ],
+          "limits": [
+            "Le statut de candidat ne garantit pas une adhésion."
+          ]
+        },
+        {
+          "id": "geo-scenario-56",
+          "title": "Corridors sous pression",
+          "summary": "La persistance d’incertitudes régionales pourrait limiter les nouveaux flux de transit malgré la croissance récente.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD",
+            "S-L04-GEO-GEOP",
+            "S-L04-GEO-GEOG"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Conditions de commerce moins favorables"
+          ],
+          "triggers": [
+            "Reports de projets transfrontaliers"
+          ],
+          "weakSignals": [
+            "Statistiques de transport et investissements"
+          ],
+          "consequences": [
+            "Concentration des débouchés"
+          ],
+          "limits": [
+            "Les volumes de transit dépendent aussi de facteurs commerciaux externes."
+          ]
+        },
+        {
+          "id": "geo-scenario-59",
+          "title": "Enlisement politique",
+          "summary": "Une détérioration de la confiance politique pourrait prolonger le gel européen.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Absence de réforme et tensions civiques"
+          ],
+          "triggers": [
+            "Nouvelles restrictions ou mesures diplomatiques"
+          ],
+          "weakSignals": [
+            "Rapports institutionnels et partenariats suspendus"
+          ],
+          "consequences": [
+            "Moindre intégration européenne"
+          ],
+          "limits": [
+            "Le commerce peut évoluer indépendamment du processus d’adhésion."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "geo-watch-55",
+          "title": "Veille : Trajectoire européenne",
+          "summary": "Indicateur à suivre : conclusions du Conseil et rapport d’élargissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ]
+        },
+        {
+          "id": "geo-watch-58",
+          "title": "Veille : Valorisation de la fonction de transit",
+          "summary": "Indicateur à suivre : statistiques de transport et investissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEOD",
+            "S-L04-GEO-GEOP",
+            "S-L04-GEO-GEOG"
+          ]
+        },
+        {
+          "id": "geo-watch-61",
+          "title": "Veille : Stabilité de la gouvernance",
+          "summary": "Indicateur à suivre : rapports institutionnels et partenariats suspendus.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-GEO-GEUE"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}

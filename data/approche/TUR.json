@@ -1,0 +1,1418 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "TUR",
+  "slug": "turquie",
+  "zoneSlug": "moyen-orient",
+  "name": "Turquie",
+  "officialName": "République de Turquie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L04-TUR-G20",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Composition du G20",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/press/press-releases/2025/11/19/president-costa-to-travel-to-johannesburg-south-africa-for-the-g20-summit-and-leaders-meeting-with-president-ramaphosa/pdf/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Liste officielle des membres dans la communication de novembre 2025."
+    },
+    {
+      "id": "S-L04-TUR-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Millésime 2025 ou dernier disponible selon les notes du tableau ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L04-TUR-IMF",
+      "publisher": "FMI",
+      "title": "Liste des membres et dates d’entrée",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.interpol.int/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-NATO",
+      "publisher": "OTAN",
+      "title": "Pays membres de l’OTAN",
+      "canonicalUrl": "https://www.nato.int/fr/about-us/organization/nato-member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-OECDT",
+      "publisher": "OCDE",
+      "title": "Türkiye et l’OCDE",
+      "canonicalUrl": "https://www.oecd.org/en/countries/turkiye.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCDE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-OIC",
+      "publisher": "OCI",
+      "title": "États membres",
+      "canonicalUrl": "https://www.oic-oci.org/en/members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCI",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-OTS",
+      "publisher": "Organisation des États turciques",
+      "title": "Structure et États membres",
+      "canonicalUrl": "https://turkicstates.org/en/organization-chart",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Organisation des États turciques",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-TRIPP",
+      "publisher": "Gouvernement arménien",
+      "title": "Déclaration sur les accords TRIPP, 15 décembre 2026",
+      "canonicalUrl": "https://www.primeminister.am/en/press-release/item/2026/12/15/Nikol-Pashinyan-Signing-of-the-Declaration/",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement arménien",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-TRIPPA",
+      "publisher": "Présidence azerbaïdjanaise",
+      "title": "Texte de la déclaration sur les accords TRIPP, 15 décembre 2026",
+      "canonicalUrl": "https://president.az/en/articles/view/75137/print",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence azerbaïdjanaise",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-TURD",
+      "publisher": "MEAE",
+      "title": "Présentation de la Turquie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/presentation-de-la-turquie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-TURNATO",
+      "publisher": "Ministère des Affaires étrangères de Türkiye",
+      "title": "Relations de Türkiye avec l’OTAN",
+      "canonicalUrl": "https://www.mfa.gov.tr/nato.en.mfa",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères de Türkiye",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-TURP",
+      "publisher": "Présidence de Türkiye",
+      "title": "Conseil des ministres, 21 décembre 2026",
+      "canonicalUrl": "https://www.tccb.gov.tr/en/news/542/168404/presidential-cabinet-convenes-under-the-chairmanship-of-president-erdogan",
+      "publishedAt": "2026-12-21",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence de Türkiye",
+      "methodNotes": "Extrait officiel indexé, ouverture directe non aboutie."
+    },
+    {
+      "id": "S-L04-TUR-TURW",
+      "publisher": "FMI",
+      "title": "Profil WEO Türkiye — octobre 2026",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/TUR",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Valeurs indexées ; dette et solde courant recoupés dans l’autre extrait du même profil."
+    },
+    {
+      "id": "S-L04-TUR-UN",
+      "publisher": "ONU",
+      "title": "États membres et dates d’admission",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Ouverture directe non aboutie ; liste indexée recoupée avec le PDF officiel de l’ONU."
+    },
+    {
+      "id": "S-L04-TUR-UNESCO",
+      "publisher": "UNESCO",
+      "title": "Liste des États membres au 1er janvier 2026",
+      "canonicalUrl": "https://www.unesco.org/en/node/66561?download=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-WEOTUR27",
+      "publisher": "FMI",
+      "title": "WEO octobre 2026 — croissance 2027, Türkiye",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH%40WEO/TGO?year=2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Table internationale indexée ; interface dynamique."
+    },
+    {
+      "id": "S-L04-TUR-WHO",
+      "publisher": "OMS",
+      "title": "Pays membres",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Consultation de la publication citée ; licence de réutilisation commerciale non confirmée, citation factuelle seulement."
+    },
+    {
+      "id": "S-L04-TUR-WTO",
+      "publisher": "OMC",
+      "title": "Profils des membres et observateurs",
+      "canonicalUrl": "https://tmdb.wto.org/en/profiles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Rendu dynamique ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "tur-obs-1",
+      "countryCode": "TUR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Ankara",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Capitale : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tur-obs-2",
+      "countryCode": "TUR",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Turc",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Langue(s) officielle(s) : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tur-obs-3",
+      "countryCode": "TUR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Livre turque (TRY)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Monnaie : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tur-obs-4",
+      "countryCode": "TUR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Régime politique : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tur-obs-5",
+      "countryCode": "TUR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Recep Tayyip Erdoğan (président, chef de l’exécutif)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Chef de l’État : information institutionnelle, selon la source citée ; contrôle au 2026-12-22.",
+      "sourceIds": [
+        "S-L04-TUR-TURP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tur-obs-6",
+      "countryCode": "TUR",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 780576,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Turquie",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "tur-obs-7",
+      "countryCode": "TUR",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-8",
+      "countryCode": "TUR",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-9",
+      "countryCode": "TUR",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-10",
+      "countryCode": "TUR",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-11",
+      "countryCode": "TUR",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-12",
+      "countryCode": "TUR",
+      "key": "institutions.nato",
+      "label": "Organisation du traité de l’Atlantique Nord",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-NATO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-13",
+      "countryCode": "TUR",
+      "key": "institutions.oic",
+      "label": "Organisation de la coopération islamique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-OIC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-14",
+      "countryCode": "TUR",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-15",
+      "countryCode": "TUR",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-16",
+      "countryCode": "TUR",
+      "key": "institutions.oecd",
+      "label": "Organisation de coopération et de développement économiques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-OECDT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-17",
+      "countryCode": "TUR",
+      "key": "institutions.ots",
+      "label": "Organisation des États turciques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-OTS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-18",
+      "countryCode": "TUR",
+      "key": "institutions.g20",
+      "label": "G20",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Turquie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau d’intégration ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L04-TUR-G20"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tur-obs-19",
+      "countryCode": "TUR",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.864,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Turquie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-TUR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "tur-obs-20",
+      "countryCode": "TUR",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 77.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Turquie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-TUR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "tur-obs-21",
+      "countryCode": "TUR",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 18.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Turquie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. La durée publiée est de 18,8 ans ; le calcul de l’IDH plafonne cette composante à 18 ans.",
+      "sourceIds": [
+        "S-L04-TUR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "tur-obs-22",
+      "countryCode": "TUR",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 9.4,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Turquie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-TUR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "tur-obs-23",
+      "countryCode": "TUR",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 37161,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Turquie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L04-TUR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "developpement"
+    },
+    {
+      "id": "tur-obs-24",
+      "countryCode": "TUR",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 2.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Turquie",
+      "methodology": "Projection WEO d’octobre 2026 ; variation annuelle du PIB réel.",
+      "sourceIds": [
+        "S-L04-TUR-TURW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    },
+    {
+      "id": "tur-obs-25",
+      "countryCode": "TUR",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne — prévision FMI",
+      "value": 31.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Turquie",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-TUR-TURW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation"
+    },
+    {
+      "id": "tur-obs-26",
+      "countryCode": "TUR",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — prévision FMI",
+      "value": -2.9,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Turquie",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-TUR-TURW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "tur-obs-27",
+      "countryCode": "TUR",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute",
+      "value": 22.5,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Turquie",
+      "methodology": "Projection du FMI d’octobre 2026 ; dette brute des administrations publiques le cas échéant. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-TUR-TURW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "tur-obs-28",
+      "countryCode": "TUR",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Chômage — prévision FMI",
+      "value": 8.2,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Turquie",
+      "methodology": "Projection du FMI d’octobre 2026 ; taux de chômage FMI, distinct de la série OIT automatique. Résultat annuel non définitif.",
+      "sourceIds": [
+        "S-L04-TUR-TURW"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "tur-obs-29",
+      "countryCode": "TUR",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — prévision FMI",
+      "value": 3.6,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Turquie",
+      "methodology": "Projection WEO octobre 2026.",
+      "sourceIds": [
+        "S-L04-TUR-WEOTUR27"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth"
+    }
+  ],
+  "claims": [
+    {
+      "id": "tur-claim-30",
+      "countryCode": "TUR",
+      "statement": "Depuis la réforme constitutionnelle de 2017, le président exerce la direction de l’exécutif ; aucun poste distinct de Premier ministre n’est renseigné.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-TUR-TURD",
+        "S-L04-TUR-TURP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tur-claim-31",
+      "countryCode": "TUR",
+      "statement": "L’appartenance à l’OTAN depuis 1952 ancre la Turquie dans les mécanismes de sécurité euro-atlantiques.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-TUR-TURNATO",
+        "S-L04-TUR-NATO"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tur-claim-32",
+      "countryCode": "TUR",
+      "statement": "L’inflation moyenne de 31,2 % projetée par le FMI pour 2026 illustre la persistance des contraintes monétaires.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-TUR-TURW"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tur-claim-33",
+      "countryCode": "TUR",
+      "statement": "Ankara entretient des liens économiques avec la Russie tout en participant aux échanges diplomatiques concernant l’Ukraine.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tur-claim-34",
+      "countryCode": "TUR",
+      "statement": "La Turquie a participé à la déclaration TRIPP du 15 décembre 2026, centrée sur la connectivité régionale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L04-TUR-TRIPP",
+        "S-L04-TUR-TRIPPA"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Déclaration politique ; ne prouve pas l’exécution intégrale des accords."
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "tur-rel-35",
+      "countryCode": "TUR",
+      "targetCode": "GRC",
+      "targetIso2": "GR",
+      "targetName": "Grèce",
+      "relationType": "tension",
+      "title": "Différends égéens",
+      "topics": [],
+      "summary": "Les questions de délimitation maritime et de statut des îles continuent d’alimenter les discussions bilatérales.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "tur-rel-36",
+      "countryCode": "TUR",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "cooperation",
+      "title": "Relations multiformes",
+      "topics": [],
+      "summary": "Les échanges énergétiques et le dialogue politique coexistent avec des intérêts divergents sur l’Ukraine.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-TUR-TURD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "tur-rel-37",
+      "countryCode": "TUR",
+      "targetCode": "ARM",
+      "targetIso2": "AM",
+      "targetName": "Arménie",
+      "relationType": "cooperation",
+      "title": "Normalisation et connectivité",
+      "topics": [],
+      "summary": "La déclaration de décembre 2026 offre un cadre politique supplémentaire au processus de normalisation amorcé en 2021.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L04-TUR-TURD",
+        "S-L04-TUR-TRIPP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [],
+      "challenges": [],
+      "timeline": [
+        {
+          "id": "tur-timeline-38",
+          "title": "Proclamation de la République",
+          "summary": "La République turque est instituée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ],
+          "date": "1923-10-29"
+        },
+        {
+          "id": "tur-timeline-39",
+          "title": "Entrée dans l’OTAN",
+          "summary": "La Turquie intègre l’Alliance atlantique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURNATO",
+            "S-L04-TUR-NATO"
+          ],
+          "date": "1952-02-18"
+        },
+        {
+          "id": "tur-timeline-40",
+          "title": "Réélection présidentielle",
+          "summary": "Recep Tayyip Erdoğan remporte le second tour.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ],
+          "date": "2023-05-28"
+        },
+        {
+          "id": "tur-timeline-41",
+          "title": "Déclaration TRIPP",
+          "summary": "Ankara figure parmi les participants à l’engagement sur la connectivité régionale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TRIPP",
+            "S-L04-TUR-TRIPPA"
+          ],
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "tur-sector-42",
+          "title": "Industrie manufacturière",
+          "summary": "La production industrielle et les échanges européens contribuent à l’insertion commerciale de la Turquie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ]
+        },
+        {
+          "id": "tur-sector-43",
+          "title": "Tourisme",
+          "summary": "Les services touristiques fournissent des devises mais réagissent aux chocs régionaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ]
+        },
+        {
+          "id": "tur-sector-44",
+          "title": "Commerce et logistique",
+          "summary": "Les échanges entre Europe, Caucase et Moyen-Orient donnent une valeur économique au territoire turc.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD",
+            "S-L04-TUR-TRIPP"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "tur-resource-45",
+          "title": "Énergie",
+          "summary": "Les importations et les liens énergétiques extérieurs contribuent à l’exposition de la balance des paiements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD",
+            "S-L04-TUR-TURW"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "tur-framework-46",
+          "title": "Alliance atlantique",
+          "summary": "L’OTAN demeure une composante du cadre de sécurité de l’État.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURNATO"
+          ]
+        },
+        {
+          "id": "tur-framework-47",
+          "title": "Sécurité régionale",
+          "summary": "Ankara inscrit la stabilité de la Syrie et ses relations avec les États voisins dans ses priorités de sécurité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "tur-security-48",
+          "title": "Reconstruction",
+          "summary": "Les séismes de février 2023 ont laissé des besoins importants de reconstruction et de relogement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ]
+        },
+        {
+          "id": "tur-security-49",
+          "title": "Gouvernance politique",
+          "summary": "La compétition entre majorité et opposition, notamment après les municipales de 2024, demeure structurante.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "tur-issue-59",
+          "title": "Crédibilité macroéconomique",
+          "summary": "Le rythme des prix reste une contrainte pour le crédit et les revenus réels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : inflation et anticipations en recul.",
+          "whyStrategic": "Intérêts principaux : stabilité des prix ; pouvoir d’achat.",
+          "actors": [
+            "Banque centrale",
+            "entreprises",
+            "ministère des finances"
+          ],
+          "interests": [
+            "Stabilité des prix",
+            "pouvoir d’achat"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Inflation, taux et compte courant"
+          ],
+          "uncertainties": [
+            "Les chocs énergétiques peuvent interrompre cette trajectoire."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "tur-issue-62",
+          "title": "Ouverture commerciale caucasienne",
+          "summary": "L’amélioration des liaisons avec les voisins dépend de la mise en œuvre d’engagements politiques récents.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TRIPP",
+            "S-L04-TUR-TRIPPA"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : négociations complexes entre acteurs.",
+          "whyStrategic": "Intérêts principaux : transit ; normalisation régionale.",
+          "actors": [
+            "Turquie",
+            "Arménie",
+            "Azerbaïdjan",
+            "États-Unis"
+          ],
+          "interests": [
+            "Transit",
+            "normalisation régionale"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Accords techniques et volumes de transit"
+          ],
+          "uncertainties": [
+            "La déclaration politique peut rester en vigueur malgré les reports."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "tur-issue-65",
+          "title": "Gestion des différends de voisinage",
+          "summary": "Les désaccords maritimes et la situation syrienne entretiennent des besoins de coordination diplomatique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Point de départ de la veille : dialogue régional bloqué.",
+          "whyStrategic": "Intérêts principaux : sécurité régionale ; échanges commerciaux.",
+          "actors": [
+            "Gouvernements voisins",
+            "OTAN",
+            "diplomatie turque"
+          ],
+          "interests": [
+            "Sécurité régionale",
+            "échanges commerciaux"
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués conjoints et négociations"
+          ],
+          "uncertainties": [
+            "Les canaux de médiation peuvent limiter l’escalade."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [],
+      "risks": []
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "tur-swot-50",
+            "title": "Position de carrefour",
+            "summary": "La situation géographique soutient l’accès à plusieurs espaces commerciaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-TURD",
+              "S-L04-TUR-TRIPP"
+            ]
+          },
+          {
+            "id": "tur-swot-51",
+            "title": "Ancrage multilatéral",
+            "summary": "La participation à l’OTAN et à l’OCDE offre des cadres de coopération distincts.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-NATO",
+              "S-L04-TUR-OECDT"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "tur-swot-52",
+            "title": "Inflation persistante",
+            "summary": "La hausse des prix rend l’ajustement des revenus et des coûts des entreprises difficile.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-TURW"
+            ]
+          },
+          {
+            "id": "tur-swot-53",
+            "title": "Dépendance énergétique",
+            "summary": "Le recours aux fournisseurs externes expose l’économie aux prix internationaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-TURD"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "tur-swot-54",
+            "title": "Normalisation caucasienne",
+            "summary": "Des infrastructures et accords régionaux pourraient élargir les échanges vers le Caucase.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-TRIPP"
+            ]
+          },
+          {
+            "id": "tur-swot-55",
+            "title": "Désinflation",
+            "summary": "Une modération durable des prix renforcerait la visibilité économique des ménages et investisseurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-TURW"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "tur-swot-56",
+            "title": "Crises de voisinage",
+            "summary": "Les tensions en mer Égée et les conflits périphériques peuvent peser sur la diplomatie et le commerce.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-TURD"
+            ]
+          },
+          {
+            "id": "tur-swot-57",
+            "title": "Chocs de financement",
+            "summary": "Une pression sur les besoins de financement extérieur accentuerait les contraintes monétaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L04-TUR-TURW"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "tur-scenario-58",
+          "title": "Stabilisation des prix",
+          "summary": "Une décrue soutenue de l’inflation pourrait redonner de la prévisibilité aux acteurs économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURW"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Inflation et anticipations en recul"
+          ],
+          "triggers": [
+            "Publication de séries mensuelles convergentes"
+          ],
+          "weakSignals": [
+            "Inflation, taux et compte courant"
+          ],
+          "consequences": [
+            "Meilleure visibilité des investissements"
+          ],
+          "limits": [
+            "Les chocs énergétiques peuvent interrompre cette trajectoire."
+          ]
+        },
+        {
+          "id": "tur-scenario-61",
+          "title": "Connectivité différée",
+          "summary": "Des différends techniques pourraient reporter les bénéfices économiques attendus de TRIPP.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TRIPP",
+            "S-L04-TUR-TRIPPA"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Négociations complexes entre acteurs"
+          ],
+          "triggers": [
+            "Absence de textes d’exécution ou calendrier repoussé"
+          ],
+          "weakSignals": [
+            "Accords techniques et volumes de transit"
+          ],
+          "consequences": [
+            "Retard des nouveaux échanges"
+          ],
+          "limits": [
+            "La déclaration politique peut rester en vigueur malgré les reports."
+          ]
+        },
+        {
+          "id": "tur-scenario-64",
+          "title": "Tensions périphériques",
+          "summary": "Une dégradation des rapports de voisinage pourrait mobiliser l’attention diplomatique au détriment des réformes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Dialogue régional bloqué"
+          ],
+          "triggers": [
+            "Détérioration des échanges diplomatiques"
+          ],
+          "weakSignals": [
+            "Communiqués conjoints et négociations"
+          ],
+          "consequences": [
+            "Incertitude commerciale accrue"
+          ],
+          "limits": [
+            "Les canaux de médiation peuvent limiter l’escalade."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "tur-watch-60",
+          "title": "Veille : Crédibilité macroéconomique",
+          "summary": "Indicateur à suivre : inflation, taux et compte courant.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURW"
+          ]
+        },
+        {
+          "id": "tur-watch-63",
+          "title": "Veille : Ouverture commerciale caucasienne",
+          "summary": "Indicateur à suivre : accords techniques et volumes de transit.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TRIPP",
+            "S-L04-TUR-TRIPPA"
+          ]
+        },
+        {
+          "id": "tur-watch-66",
+          "title": "Veille : Gestion des différends de voisinage",
+          "summary": "Indicateur à suivre : communiqués conjoints et négociations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L04-TUR-TURD"
+          ]
+        }
+      ],
+      "domains": []
+    }
+  }
+}
