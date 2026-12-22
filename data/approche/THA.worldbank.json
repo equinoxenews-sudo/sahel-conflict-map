@@ -1,0 +1,696 @@
+{
+  "countryCode": "THA",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=TH",
+      "apiUrl": "https://api.worldbank.org/v2/country/THA/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "tha-demography-population-2025",
+      "countryCode": "THA",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 71619863,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 70216367
+        },
+        {
+          "period": "2015",
+          "value": 70540795
+        },
+        {
+          "period": "2016",
+          "value": 70859841
+        },
+        {
+          "period": "2017",
+          "value": 71160187
+        },
+        {
+          "period": "2018",
+          "value": 71376079
+        },
+        {
+          "period": "2019",
+          "value": 71522271
+        },
+        {
+          "period": "2020",
+          "value": 71641484
+        },
+        {
+          "period": "2021",
+          "value": 71727332
+        },
+        {
+          "period": "2022",
+          "value": 71735329
+        },
+        {
+          "period": "2023",
+          "value": 71702435
+        },
+        {
+          "period": "2024",
+          "value": 71668011
+        },
+        {
+          "period": "2025",
+          "value": 71619863
+        }
+      ]
+    },
+    {
+      "id": "tha-economy-gdp_nominal_usd-2025",
+      "countryCode": "THA",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 576949980155.284,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 407339040197.651
+        },
+        {
+          "period": "2015",
+          "value": 401296238228.084
+        },
+        {
+          "period": "2016",
+          "value": 413366349747.508
+        },
+        {
+          "period": "2017",
+          "value": 456356813536.764
+        },
+        {
+          "period": "2018",
+          "value": 506754208404.485
+        },
+        {
+          "period": "2019",
+          "value": 543976691793.886
+        },
+        {
+          "period": "2020",
+          "value": 500274927778.532
+        },
+        {
+          "period": "2021",
+          "value": 506049783824.94
+        },
+        {
+          "period": "2022",
+          "value": 495691837308.033
+        },
+        {
+          "period": "2023",
+          "value": 517013369475.121
+        },
+        {
+          "period": "2024",
+          "value": 529385520941.539
+        },
+        {
+          "period": "2025",
+          "value": 576949980155.284
+        }
+      ]
+    },
+    {
+      "id": "tha-economy-gdp_per_capita_usd-2025",
+      "countryCode": "THA",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 8055.72582783751,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 5801.1978916205
+        },
+        {
+          "period": "2015",
+          "value": 5688.85335397884
+        },
+        {
+          "period": "2016",
+          "value": 5833.57715617098
+        },
+        {
+          "period": "2017",
+          "value": 6413.09182530343
+        },
+        {
+          "period": "2018",
+          "value": 7099.77650081458
+        },
+        {
+          "period": "2019",
+          "value": 7605.69657797759
+        },
+        {
+          "period": "2020",
+          "value": 6983.03412836245
+        },
+        {
+          "period": "2021",
+          "value": 7055.18760721422
+        },
+        {
+          "period": "2022",
+          "value": 6910.00995211206
+        },
+        {
+          "period": "2023",
+          "value": 7210.54130832685
+        },
+        {
+          "period": "2024",
+          "value": 7386.63615126055
+        },
+        {
+          "period": "2025",
+          "value": 8055.72582783751
+        }
+      ]
+    },
+    {
+      "id": "tha-economy-gdp_growth-2025",
+      "countryCode": "THA",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 2.44128345852519,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 0.984468863619426
+        },
+        {
+          "period": "2015",
+          "value": 3.13404724911635
+        },
+        {
+          "period": "2016",
+          "value": 3.43515771692182
+        },
+        {
+          "period": "2017",
+          "value": 4.1776810321001
+        },
+        {
+          "period": "2018",
+          "value": 4.22287028746071
+        },
+        {
+          "period": "2019",
+          "value": 2.11455779628278
+        },
+        {
+          "period": "2020",
+          "value": -6.09306312966953
+        },
+        {
+          "period": "2021",
+          "value": 1.55858232076893
+        },
+        {
+          "period": "2022",
+          "value": 2.63784213566305
+        },
+        {
+          "period": "2023",
+          "value": 2.24883437970568
+        },
+        {
+          "period": "2024",
+          "value": 2.94859986593323
+        },
+        {
+          "period": "2025",
+          "value": 2.44128345852519
+        }
+      ]
+    },
+    {
+      "id": "tha-economy-inflation_cpi-2025",
+      "countryCode": "THA",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": -0.133634356480206,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1.89455652481545
+        },
+        {
+          "period": "2015",
+          "value": -0.898143410569433
+        },
+        {
+          "period": "2016",
+          "value": 0.186235191075453
+        },
+        {
+          "period": "2017",
+          "value": 0.664415139830892
+        },
+        {
+          "period": "2018",
+          "value": 1.06683487370757
+        },
+        {
+          "period": "2019",
+          "value": 0.705524801910316
+        },
+        {
+          "period": "2020",
+          "value": -0.846087518861798
+        },
+        {
+          "period": "2021",
+          "value": 1.23104516549814
+        },
+        {
+          "period": "2022",
+          "value": 6.07589952842432
+        },
+        {
+          "period": "2023",
+          "value": 1.22908986612448
+        },
+        {
+          "period": "2024",
+          "value": 0.398333333333422
+        },
+        {
+          "period": "2025",
+          "value": -0.133634356480206
+        }
+      ]
+    },
+    {
+      "id": "tha-labour-unemployment_ilo-2025",
+      "countryCode": "THA",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 0.781,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 0.576
+        },
+        {
+          "period": "2015",
+          "value": 0.597
+        },
+        {
+          "period": "2016",
+          "value": 0.688
+        },
+        {
+          "period": "2017",
+          "value": 0.83
+        },
+        {
+          "period": "2018",
+          "value": 0.765
+        },
+        {
+          "period": "2019",
+          "value": 0.716
+        },
+        {
+          "period": "2020",
+          "value": 1.099
+        },
+        {
+          "period": "2021",
+          "value": 1.215
+        },
+        {
+          "period": "2022",
+          "value": 0.94
+        },
+        {
+          "period": "2023",
+          "value": 0.733
+        },
+        {
+          "period": "2024",
+          "value": 0.781
+        },
+        {
+          "period": "2025",
+          "value": 0.781
+        }
+      ]
+    },
+    {
+      "id": "tha-geography-surface_area-2024",
+      "countryCode": "THA",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 513115,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 513120
+        },
+        {
+          "period": "2014",
+          "value": 513120
+        },
+        {
+          "period": "2015",
+          "value": 513120
+        },
+        {
+          "period": "2016",
+          "value": 513120
+        },
+        {
+          "period": "2017",
+          "value": 513120
+        },
+        {
+          "period": "2018",
+          "value": 513120
+        },
+        {
+          "period": "2019",
+          "value": 513120
+        },
+        {
+          "period": "2020",
+          "value": 513120
+        },
+        {
+          "period": "2021",
+          "value": 513120
+        },
+        {
+          "period": "2022",
+          "value": 513115.021
+        },
+        {
+          "period": "2023",
+          "value": 513115.021
+        },
+        {
+          "period": "2024",
+          "value": 513115
+        }
+      ]
+    },
+    {
+      "id": "tha-research-rd_gdp-2023",
+      "countryCode": "THA",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.93428,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2023",
+      "geographicScope": "Thailand, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2011",
+          "value": 0.36146
+        },
+        {
+          "period": "2013",
+          "value": 0.44164
+        },
+        {
+          "period": "2014",
+          "value": 0.47988
+        },
+        {
+          "period": "2015",
+          "value": 0.61609
+        },
+        {
+          "period": "2016",
+          "value": 0.77829
+        },
+        {
+          "period": "2017",
+          "value": 1.00166
+        },
+        {
+          "period": "2018",
+          "value": 1.11374
+        },
+        {
+          "period": "2019",
+          "value": 1.14317
+        },
+        {
+          "period": "2020",
+          "value": 1.32867
+        },
+        {
+          "period": "2021",
+          "value": 1.20856
+        },
+        {
+          "period": "2022",
+          "value": 1.15891
+        },
+        {
+          "period": "2023",
+          "value": 0.93428
+        }
+      ]
+    }
+  ]
+}

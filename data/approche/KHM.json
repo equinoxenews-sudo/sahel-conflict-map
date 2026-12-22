@@ -1,0 +1,1458 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "KHM",
+  "slug": "cambodge",
+  "zoneSlug": "indopacifique",
+  "name": "Cambodge",
+  "officialName": "Royaume du Cambodge",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-KHM-ASEAN",
+      "publisher": "ASEAN",
+      "title": "About ASEAN - ASEAN Main Portal",
+      "canonicalUrl": "https://asean.org/about-asean/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ASEAN",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-KHM-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-KHM-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-KHMCF",
+      "publisher": "ASEAN",
+      "title": "[Final] Chair's Statement of the 49th ASEAN Summit, 15 November 2026",
+      "canonicalUrl": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-49th-ASEAN-Summit-15-November-2026.pdf#page=60",
+      "publishedAt": "2026-11-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ASEAN",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-KHMD",
+      "publisher": "MEAE",
+      "title": "Cambodge - Présentation du Cambodge | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cambodge/presentation-du-cambodge",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-KHM-KHMIMF",
+      "publisher": "FMI",
+      "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Cambodia",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/09/28/pr26307-cambodia-imf-executive-board-concludes-2026-article-iv-consultation",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-KHMP",
+      "publisher": "AKP",
+      "title": "China’s Top Political Advisor to Pay Official Friendly Visit to Cambodia Next Week | AKP",
+      "canonicalUrl": "https://akp.gov.kh/index.php/post/detail/390008",
+      "publishedAt": "2026-12-18",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "AKP",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-KHMSEC",
+      "publisher": "ONUDC",
+      "title": "South Asia: Trafficked to scam-an emerging threat",
+      "canonicalUrl": "https://www.unodc.org/southasia/en/frontpage/2026/September/south-asia_-trafficked-to-scam-an-emerging-threat.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONUDC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-MRC",
+      "publisher": "Commission du Mékong",
+      "title": "Topics – Mekong River Commission",
+      "canonicalUrl": "https://www.mrcmekong.org/topics/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission du Mékong",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-OIF",
+      "publisher": "OIF",
+      "title": "Liste des États et gouvernements de l’OIF, novembre 2026",
+      "canonicalUrl": "https://www.francophonie.org/sites/default/files/2026-12/Liste_Etats_gouvernements_OIF_nov2026.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "OIF",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-UN",
+      "publisher": "ONU",
+      "title": "Member States | United Nations",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-KHM-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-KHM-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KHM-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    }
+  ],
+  "observations": [
+    {
+      "id": "khm-obs-1",
+      "countryCode": "KHM",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Phnom Penh",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KHM-KHMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "khm-obs-2",
+      "countryCode": "KHM",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Khmer",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KHM-KHMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "khm-obs-3",
+      "countryCode": "KHM",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Riel (KHR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KHM-KHMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "khm-obs-4",
+      "countryCode": "KHM",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KHM-KHMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "khm-obs-5",
+      "countryCode": "KHM",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Norodom Sihamoni (roi)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KHM-KHMD",
+        "S-L05-KHM-KHMP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "khm-obs-6",
+      "countryCode": "KHM",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Hun Manet (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KHM-KHMP",
+        "S-L05-KHM-KHMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "khm-obs-7",
+      "countryCode": "KHM",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 181035,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Cambodge",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-KHM-KHMD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "khm-obs-8",
+      "countryCode": "KHM",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-9",
+      "countryCode": "KHM",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-10",
+      "countryCode": "KHM",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-11",
+      "countryCode": "KHM",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-12",
+      "countryCode": "KHM",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-13",
+      "countryCode": "KHM",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-14",
+      "countryCode": "KHM",
+      "key": "institutions.asean",
+      "label": "Association des nations de l’Asie du Sud-Est",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-ASEAN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-15",
+      "countryCode": "KHM",
+      "key": "institutions.mrc",
+      "label": "Commission du Mékong",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-MRC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-16",
+      "countryCode": "KHM",
+      "key": "institutions.oif",
+      "label": "Organisation internationale de la Francophonie",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Cambodge",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KHM-OIF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "khm-obs-17",
+      "countryCode": "KHM",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.629,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodge",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KHM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "khm-obs-18",
+      "countryCode": "KHM",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 71,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodge",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KHM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "khm-obs-19",
+      "countryCode": "KHM",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 10.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodge",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KHM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "khm-obs-20",
+      "countryCode": "KHM",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 5.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodge",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KHM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "khm-obs-21",
+      "countryCode": "KHM",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 6892,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodge",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KHM-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "khm-obs-22",
+      "countryCode": "KHM",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 5.3,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodge",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-KHM-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "khm-obs-23",
+      "countryCode": "KHM",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Cambodge",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KHM-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "khm-obs-24",
+      "countryCode": "KHM",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 4,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Cambodge",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KHM-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "khm-obs-25",
+      "countryCode": "KHM",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 5.6,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Cambodge",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KHM-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "khm-obs-26",
+      "countryCode": "KHM",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": -8.7,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Cambodge",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KHM-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "khm-obs-27",
+      "countryCode": "KHM",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": null,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Cambodge",
+      "methodology": "Aucun chiffre dans le tableau WEO octobre 2026 pour cet indicateur ; valeur non imputée.",
+      "sourceIds": [
+        "S-L05-KHM-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "khm-obs-28",
+      "countryCode": "KHM",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique — projection",
+      "value": 25.1,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Cambodge",
+      "methodology": "Dette publique totale, projection Article IV du FMI, septembre 2026.",
+      "sourceIds": [
+        "S-L05-KHM-KHMIMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non résultat définitif."
+    }
+  ],
+  "claims": [
+    {
+      "id": "khm-claim-29",
+      "countryCode": "KHM",
+      "statement": "Norodom Sihamoni est roi et Hun Manet dirige le gouvernement, conformément à la présentation institutionnelle et à l’actualité de l’agence nationale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KHM-KHMD",
+        "S-L05-KHM-KHMP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "khm-claim-30",
+      "countryCode": "KHM",
+      "statement": "Le différend frontalier avec la Thaïlande demeure un enjeu suivi dans les cadres diplomatiques régionaux.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KHM-KHMCF",
+        "S-L05-KHM-KHMD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "khm-claim-31",
+      "countryCode": "KHM",
+      "statement": "Le FMI prévoit un ralentissement de la croissance en 2026 et souligne la nécessité de réformes structurelles.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KHM-KHMIMF",
+        "S-L05-KHM-WEO"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "khm-claim-32",
+      "countryCode": "KHM",
+      "statement": "La Chine est un partenaire important en matière de commerce et d’investissements.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KHM-KHMD",
+        "S-L05-KHM-KHMP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "khm-claim-33",
+      "countryCode": "KHM",
+      "statement": "Les réseaux de fraude numérique et la traite des personnes constituent un enjeu régional de sécurité transnationale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KHM-KHMSEC"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "khm-rel-34",
+      "countryCode": "KHM",
+      "targetCode": "THA",
+      "targetIso2": "TH",
+      "targetName": "Thaïlande",
+      "relationType": "tension",
+      "title": "Différend frontalier",
+      "topics": [],
+      "summary": "Les engagements de cessez-le-feu restent soumis à leur application et au dialogue régional.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KHM-KHMCF",
+        "S-L05-KHM-KHMD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "khm-rel-35",
+      "countryCode": "KHM",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Partenariat économique",
+      "topics": [],
+      "summary": "Les relations s’appuient sur un partenariat étendu et un accord de libre-échange entré en vigueur en 2022.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KHM-KHMD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "khm-rel-36",
+      "countryCode": "KHM",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "cooperation",
+      "title": "Échanges et dialogue",
+      "topics": [],
+      "summary": "Le marché américain demeure important pour les exportations manufacturières et les relations commerciales.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KHM-KHMD",
+        "S-L05-KHM-KHMIMF"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "khm-rel-37",
+      "countryCode": "KHM",
+      "targetCode": "KOR",
+      "targetIso2": "KR",
+      "targetName": "Corée du Sud",
+      "relationType": "cooperation",
+      "title": "Coopération stratégique",
+      "topics": [],
+      "summary": "Les échanges économiques et la coopération avec Séoul contribuent à diversifier les partenaires.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KHM-KHMD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "khm-strength-38",
+          "title": "Base manufacturière",
+          "summary": "Les activités exportatrices contribuent à l'emploi industriel.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMIMF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "khm-strength-39",
+          "title": "Patrimoine touristique",
+          "summary": "Le patrimoine culturel favorise le développement de services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "khm-challenge-40",
+          "title": "Concentration des débouchés",
+          "summary": "Des changements de conditions commerciales peuvent fragiliser les secteurs exportateurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMIMF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "khm-challenge-41",
+          "title": "Dépendance aux investissements extérieurs",
+          "summary": "La qualité et la disponibilité des capitaux influencent les projets économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD",
+            "S-L05-KHM-KHMIMF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "khm-timeline-42",
+          "title": "Cessez-le-feu frontalier",
+          "summary": "Le Cambodge et la Thaïlande conviennent d’un cessez-le-feu, suivi dans le cadre régional.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD",
+            "S-L05-KHM-KHMCF"
+          ],
+          "date": "2025-12-27"
+        },
+        {
+          "id": "khm-timeline-43",
+          "title": "Sommet de l’ASEAN",
+          "summary": "Le sommet régional traite notamment de la stabilité et des relations entre États membres.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF"
+          ],
+          "date": "2026-11-15"
+        },
+        {
+          "id": "khm-timeline-44",
+          "title": "Dialogue avec Pékin",
+          "summary": "L’agence nationale annonce une visite du responsable politique chinois pour les 22 et 23 décembre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMP"
+          ],
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "khm-sector-45",
+          "title": "Textile et habillement",
+          "summary": "Les exportations manufacturières occupent une place importante dans l’emploi et les recettes extérieures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD",
+            "S-L05-KHM-KHMIMF"
+          ]
+        },
+        {
+          "id": "khm-sector-46",
+          "title": "Tourisme",
+          "summary": "Les activités liées au patrimoine et aux voyages représentent une source de recettes et d'emploi.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD"
+          ]
+        },
+        {
+          "id": "khm-sector-47",
+          "title": "Agriculture",
+          "summary": "Les activités agricoles restent essentielles à la diversification des moyens de subsistance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD",
+            "S-L05-KHM-KHMIMF"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "khm-resource-48",
+          "title": "Patrimoine et ressources agricoles",
+          "summary": "Le patrimoine culturel et la production agricole soutiennent des activités distinctes de l’industrie exportatrice.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "khm-framework-49",
+          "title": "Dialogue régional",
+          "summary": "L’appartenance à l’ASEAN fournit un cadre de concertation pour les questions frontalières.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF",
+            "S-L05-KHM-ASEAN"
+          ]
+        },
+        {
+          "id": "khm-framework-50",
+          "title": "Relations de défense",
+          "summary": "La coopération avec des partenaires régionaux s’inscrit dans une politique extérieure marquée par le lien chinois.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMD",
+            "S-L05-KHM-KHMP"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "khm-security-51",
+          "title": "Criminalité transnationale",
+          "summary": "L’ONUDC documente le recrutement coercitif et la traite liés aux fraudes numériques dans la région.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMSEC"
+          ]
+        },
+        {
+          "id": "khm-security-52",
+          "title": "Stabilité frontalière",
+          "summary": "Le maintien du cessez-le-feu et des mécanismes de dialogue est un facteur de sécurité pour les populations frontalières.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "khm-issue-64",
+          "title": "Préservation de la désescalade",
+          "summary": "Les relations frontalières nécessitent des mécanismes de dialogue durables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les relations frontalières nécessitent des mécanismes de dialogue durables.",
+          "whyStrategic": "Éviter une nouvelle dégradation politique et économique.",
+          "actors": [
+            "Gouvernements cambodgien et thaïlandais",
+            "ASEAN"
+          ],
+          "interests": [
+            "Éviter une nouvelle dégradation politique et économique."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués et accords mis en œuvre"
+          ],
+          "uncertainties": [
+            "Les déclarations ne suffisent pas à établir l’application."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "khm-issue-66",
+          "title": "Compétitivité à l’exportation",
+          "summary": "Le secteur manufacturier est exposé aux changements commerciaux internationaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMIMF",
+            "S-L05-KHM-WEO"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le secteur manufacturier est exposé aux changements commerciaux internationaux.",
+          "whyStrategic": "Maintenir les emplois et diversifier les marchés.",
+          "actors": [
+            "Entreprises",
+            "ministère du Commerce"
+          ],
+          "interests": [
+            "Maintenir les emplois et diversifier les marchés."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Exportations par produit et marché"
+          ],
+          "uncertainties": [
+            "Les projections FMI peuvent être révisées."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "khm-issue-68",
+          "title": "Traite transnationale",
+          "summary": "Les réseaux criminels exploitent les vulnérabilités des personnes dans la région.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMSEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les réseaux criminels exploitent les vulnérabilités des personnes dans la région.",
+          "whyStrategic": "Renforcer la protection des victimes et la coopération institutionnelle.",
+          "actors": [
+            "Autorités judiciaires",
+            "ONUDC"
+          ],
+          "interests": [
+            "Renforcer la protection des victimes et la coopération institutionnelle."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Enquêtes publiques, assistance aux victimes"
+          ],
+          "uncertainties": [
+            "Les cas documentés ne constituent pas une mesure exhaustive."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "khm-opportunity-70",
+          "title": "Diversification industrielle",
+          "summary": "Des réformes et investissements ciblés pourraient élargir la gamme des exportations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMIMF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "khm-opportunity-71",
+          "title": "Coordination régionale",
+          "summary": "La concertation ASEAN peut faciliter les relations de voisinage.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "khm-risk-72",
+          "title": "Tensions frontalières",
+          "summary": "Une dégradation du dialogue menacerait les échanges et les populations proches de la frontière.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "khm-risk-73",
+          "title": "Traite et escroquerie",
+          "summary": "La criminalité transnationale porte atteinte aux victimes et à la confiance économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "khm-swot-53",
+            "title": "Base manufacturière",
+            "summary": "Les activités exportatrices contribuent à l'emploi industriel.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMIMF"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "khm-swot-54",
+            "title": "Patrimoine touristique",
+            "summary": "Le patrimoine culturel favorise le développement de services.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "khm-swot-55",
+            "title": "Concentration des débouchés",
+            "summary": "Des changements de conditions commerciales peuvent fragiliser les secteurs exportateurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMIMF"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "khm-swot-56",
+            "title": "Dépendance aux investissements extérieurs",
+            "summary": "La qualité et la disponibilité des capitaux influencent les projets économiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMD",
+              "S-L05-KHM-KHMIMF"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "khm-swot-57",
+            "title": "Diversification industrielle",
+            "summary": "Des réformes et investissements ciblés pourraient élargir la gamme des exportations.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMIMF"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "khm-swot-58",
+            "title": "Coordination régionale",
+            "summary": "La concertation ASEAN peut faciliter les relations de voisinage.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMCF"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "khm-swot-59",
+            "title": "Tensions frontalières",
+            "summary": "Une dégradation du dialogue menacerait les échanges et les populations proches de la frontière.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMCF"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "khm-swot-60",
+            "title": "Traite et escroquerie",
+            "summary": "La criminalité transnationale porte atteinte aux victimes et à la confiance économique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KHM-KHMSEC"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "khm-scenario-61",
+          "title": "Diversification progressive",
+          "summary": "Les réformes de l’environnement économique pourraient élargir les débouchés industriels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMIMF"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Investissements non limités à l’habillement"
+          ],
+          "triggers": [
+            "Nouveaux projets industriels"
+          ],
+          "weakSignals": [
+            "Composition des exportations"
+          ],
+          "consequences": [
+            "Emplois plus diversifiés"
+          ],
+          "limits": [
+            "La compétitivité dépend des coûts et des marchés."
+          ]
+        },
+        {
+          "id": "khm-scenario-62",
+          "title": "Tensions frontalières persistantes",
+          "summary": "Une application incomplète du cessez-le-feu pourrait peser sur les déplacements et le commerce.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Dialogue bilatéral peu productif"
+          ],
+          "triggers": [
+            "Nouvelles restrictions de circulation documentées"
+          ],
+          "weakSignals": [
+            "Communiqués conjoints et échanges officiels"
+          ],
+          "consequences": [
+            "Perturbations économiques localisées"
+          ],
+          "limits": [
+            "Une restriction ponctuelle ne prouve pas une crise durable."
+          ]
+        },
+        {
+          "id": "khm-scenario-63",
+          "title": "Pression criminelle et réglementaire",
+          "summary": "La persistance des réseaux de fraude pourrait accroître la pression sur les autorités et les partenaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMSEC"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Coopération judiciaire insuffisante"
+          ],
+          "triggers": [
+            "Nouvelles analyses officielles sur la traite"
+          ],
+          "weakSignals": [
+            "Protection des victimes et coopération judiciaire"
+          ],
+          "consequences": [
+            "Risques pour les personnes et la réputation"
+          ],
+          "limits": [
+            "Les faits recensés sous-estiment potentiellement le phénomène."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "khm-watch-65",
+          "title": "Veille : Préservation de la désescalade",
+          "summary": "Communiqués et accords mis en œuvre",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMCF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "khm-watch-67",
+          "title": "Veille : Compétitivité à l’exportation",
+          "summary": "Exportations par produit et marché",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMIMF",
+            "S-L05-KHM-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "khm-watch-69",
+          "title": "Veille : Traite transnationale",
+          "summary": "Enquêtes publiques, assistance aux victimes",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KHM-KHMSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

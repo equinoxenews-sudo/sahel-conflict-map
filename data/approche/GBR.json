@@ -1,0 +1,1684 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "GBR",
+  "slug": "royaume-uni",
+  "zoneSlug": "europe",
+  "name": "Royaume-Uni",
+  "officialName": "Royaume-Uni de Grande-Bretagne et d’Irlande du Nord",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-GBR-COMMON",
+      "publisher": "Commonwealth",
+      "title": "Member countries | Commonwealth",
+      "canonicalUrl": "https://thecommonwealth.org/our-member-countries?googsrc=ai-uk",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commonwealth",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-G20",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "G20 summit, United States - Consilium",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-G7",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Sommet du G7, Évian, France - Consilium",
+      "canonicalUrl": "https://www.consilium.europa.eu/fr/meetings/international-summit/2026/06/15-17/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBRAUK",
+      "publisher": "Gouvernement britannique",
+      "title": "From Commitment to Capability: AUKUS progress in 2026 - GOV.UK",
+      "canonicalUrl": "https://www.gov.uk/government/news/from-commitment-to-capability-aukus-progress-in-2026",
+      "publishedAt": "2026-12-17",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement britannique",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBRCYBER",
+      "publisher": "Gouvernement britannique",
+      "title": "Security Minister issues Call to Action at a moment of “national reckoning” on cyber security, as government launches National Cyber Action Plan - GOV.UK",
+      "canonicalUrl": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement britannique",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBRD",
+      "publisher": "MEAE",
+      "title": "Royaume-Uni - Présentation du Royaume-Uni | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/royaume-uni/presentation-du-royaume-uni",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-GBR-GBRDEBT",
+      "publisher": "FMI",
+      "title": "IMF DataMapper",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/GBR",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-GBR-GBRDEF",
+      "publisher": "Gouvernement britannique",
+      "title": "UK-France Nuclear Steering Group Advances Progress Under Northwood Declaration - GOV.UK",
+      "canonicalUrl": "https://www.gov.uk/government/news/uk-france-nuclear-steering-group-advances-progress-under-northwood-declaration",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement britannique",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBRECO",
+      "publisher": "ONS",
+      "title": "GDP monthly estimate, UK - Office for National Statistics",
+      "canonicalUrl": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026?googsrc=ai-uk",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBREU",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "EU-UK summit - Consilium",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/meetings/international-summit/2025/05/19/",
+      "publishedAt": "2025-05-19",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBRP",
+      "publisher": "Maison royale britannique",
+      "title": "The King | The Royal Family",
+      "canonicalUrl": "https://www.royal.uk/the-king?trk=public_post_main-feed-card-text",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Maison royale britannique",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBRPM",
+      "publisher": "Gouvernement britannique",
+      "title": "The Rt Hon Andy Burnham MP - GOV.UK",
+      "canonicalUrl": "https://www.gov.uk/government/people/andy-burnham",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement britannique",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-GBRSEC",
+      "publisher": "Gouvernement britannique",
+      "title": "National Security Strategy 2025: Security for the British People in a Dangerous World - GOV.UK",
+      "canonicalUrl": "https://www.gov.uk/government/publications/national-security-strategy-2025-security-for-the-british-people-in-a-dangerous-world",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement britannique",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-GBR-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-NATO",
+      "publisher": "OTAN",
+      "title": "What is NATO?",
+      "canonicalUrl": "https://www.nato.int/en/what-is-nato",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-OECD",
+      "publisher": "OCDE",
+      "title": "OECD Legal Framework — List of OECD Members",
+      "canonicalUrl": "https://www.oecd.org/en/about/legal.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCDE",
+      "methodNotes": "Liste officielle des membres et dates d’adhésion, consultée."
+    },
+    {
+      "id": "S-L05-GBR-OSCE",
+      "publisher": "OSCE",
+      "title": "Countries | Organization for Security and Co-operation in Europe",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-UN",
+      "publisher": "ONU",
+      "title": "Member States | United Nations",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-GBR-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-UNSC",
+      "publisher": "ONU",
+      "title": "Current Members | Security Council",
+      "canonicalUrl": "https://main.un.org/securitycouncil/en/content/current-members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-GBR-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-GBR-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    }
+  ],
+  "observations": [
+    {
+      "id": "gbr-obs-1",
+      "countryCode": "GBR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Londres",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-GBR-GBRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "gbr-obs-2",
+      "countryCode": "GBR",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Anglais (langue principale de facto ; statuts distincts selon les territoires)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-GBR-GBRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "gbr-obs-3",
+      "countryCode": "GBR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Livre sterling (GBP)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-GBR-GBRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "gbr-obs-4",
+      "countryCode": "GBR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-GBR-GBRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "gbr-obs-5",
+      "countryCode": "GBR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Charles III (roi)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-GBR-GBRP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "gbr-obs-6",
+      "countryCode": "GBR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Andy Burnham (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-GBR-GBRPM"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "gbr-obs-7",
+      "countryCode": "GBR",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 244820,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-GBR-GBRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "gbr-obs-8",
+      "countryCode": "GBR",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-9",
+      "countryCode": "GBR",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-10",
+      "countryCode": "GBR",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-11",
+      "countryCode": "GBR",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-12",
+      "countryCode": "GBR",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-13",
+      "countryCode": "GBR",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-14",
+      "countryCode": "GBR",
+      "key": "institutions.nato",
+      "label": "Organisation du traité de l’Atlantique Nord",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-NATO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-15",
+      "countryCode": "GBR",
+      "key": "institutions.oecd",
+      "label": "Organisation de coopération et de développement économiques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-OECD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-16",
+      "countryCode": "GBR",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-17",
+      "countryCode": "GBR",
+      "key": "institutions.g7",
+      "label": "G7",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-G7"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-18",
+      "countryCode": "GBR",
+      "key": "institutions.g20",
+      "label": "G20",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-G20"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-19",
+      "countryCode": "GBR",
+      "key": "institutions.commonwealth",
+      "label": "Commonwealth",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-COMMON"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-20",
+      "countryCode": "GBR",
+      "key": "institutions.unsc",
+      "label": "Membre permanent du Conseil de sécurité des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-GBR-UNSC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "gbr-obs-21",
+      "countryCode": "GBR",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.948,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-GBR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "gbr-obs-22",
+      "countryCode": "GBR",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 81.6,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-GBR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "gbr-obs-23",
+      "countryCode": "GBR",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 17.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-GBR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "gbr-obs-24",
+      "countryCode": "GBR",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 13.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-GBR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "gbr-obs-25",
+      "countryCode": "GBR",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 52860,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-GBR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "gbr-obs-26",
+      "countryCode": "GBR",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 1.2,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-GBR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "gbr-obs-27",
+      "countryCode": "GBR",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 1.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-GBR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "gbr-obs-28",
+      "countryCode": "GBR",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 1.2,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-GBR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "gbr-obs-29",
+      "countryCode": "GBR",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 3.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-GBR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "gbr-obs-30",
+      "countryCode": "GBR",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": -3.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-GBR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "gbr-obs-31",
+      "countryCode": "GBR",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": 5.3,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Définition nationale du FMI, distincte de la série OIT automatique.",
+      "sourceIds": [
+        "S-L05-GBR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "gbr-obs-32",
+      "countryCode": "GBR",
+      "key": "economy.debt_gdp_imf_2026",
+      "label": "Dette publique — projection",
+      "value": 102,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "Dette brute des administrations publiques, projection WEO octobre 2026 ; série FMI et non dette nette nationale ONS.",
+      "sourceIds": [
+        "S-L05-GBR-GBRDEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non résultat définitif."
+    },
+    {
+      "id": "gbr-obs-33",
+      "countryCode": "GBR",
+      "key": "economy.ons_monthly_growth_2026_10",
+      "label": "Variation mensuelle du PIB réel",
+      "value": 0,
+      "unit": "%",
+      "referencePeriod": "2026-10",
+      "geographicScope": "Royaume-Uni",
+      "methodology": "ONS, estimation mensuelle, octobre 2026 sur septembre ; mesure non annuelle.",
+      "sourceIds": [
+        "S-L05-GBR-GBRECO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture",
+      "uncertainty": "Estimation révisable."
+    }
+  ],
+  "claims": [
+    {
+      "id": "gbr-claim-34",
+      "countryCode": "GBR",
+      "statement": "Andy Burnham exerce la fonction de Premier ministre depuis le 20 juillet 2026, selon le répertoire gouvernemental.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-GBR-GBRPM"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "gbr-claim-35",
+      "countryCode": "GBR",
+      "statement": "Charles III est le souverain dans le cadre de la monarchie constitutionnelle.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-GBR-GBRP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "gbr-claim-36",
+      "countryCode": "GBR",
+      "statement": "Le Royaume-Uni et l’Union européenne ont établi un cadre de rapprochement diplomatique lors du sommet de mai 2025.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-GBR-GBREU"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "gbr-claim-37",
+      "countryCode": "GBR",
+      "statement": "L’OTAN, la coopération avec la France et le partenariat AUKUS structurent différentes composantes de la politique de sécurité.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-GBR-NATO",
+        "S-L05-GBR-GBRDEF",
+        "S-L05-GBR-GBRAUK"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "gbr-claim-38",
+      "countryCode": "GBR",
+      "statement": "L’ONS estime que le PIB réel mensuel n’a pas progressé en octobre 2026 ; cette mesure ne remplace pas la croissance annuelle.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-GBR-GBRECO"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "gbr-rel-39",
+      "countryCode": "GBR",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "treaty",
+      "title": "Coordination transatlantique",
+      "topics": [],
+      "summary": "La relation de sécurité s’inscrit dans l’OTAN et le partenariat AUKUS.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-GBR-NATO",
+        "S-L05-GBR-GBRAUK"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "gbr-rel-40",
+      "countryCode": "GBR",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Coopération stratégique",
+      "topics": [],
+      "summary": "Le dialogue nucléaire bilatéral se poursuit dans le cadre de la déclaration de Northwood.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-GBR-GBRDEF"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "gbr-rel-41",
+      "countryCode": "GBR",
+      "targetCode": "AUS",
+      "targetIso2": "AU",
+      "targetName": "Australie",
+      "relationType": "cooperation",
+      "title": "Partenariat AUKUS",
+      "topics": [],
+      "summary": "Le communiqué de décembre 2026 expose les avancées du partenariat trilatéral.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-GBR-GBRAUK"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "gbr-rel-42",
+      "countryCode": "GBR",
+      "targetCode": "IRL",
+      "targetIso2": "IE",
+      "targetName": "Irlande",
+      "relationType": "cooperation",
+      "title": "Voisinage institutionnel",
+      "topics": [],
+      "summary": "La relation de voisinage et les questions nord-irlandaises s’inscrivent dans le cadre diplomatique avec l’UE.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-GBR-GBRD",
+        "S-L05-GBR-GBREU"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "gbr-strength-43",
+          "title": "Services spécialisés",
+          "summary": "La finance et les services professionnels renforcent la capacité d’exportation de services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRD"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "gbr-strength-44",
+          "title": "Réseau de partenariats",
+          "summary": "Les relations transatlantiques et européennes fournissent des cadres de coopération.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRAUK",
+            "S-L05-GBR-GBREU"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "gbr-challenge-45",
+          "title": "Contrainte budgétaire",
+          "summary": "Le niveau de dette brute limite la marge financière en cas de choc.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRDEBT"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "gbr-challenge-46",
+          "title": "Croissance modeste",
+          "summary": "L’activité mensuelle stagnante illustre la fragilité de la dynamique économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRECO"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "gbr-timeline-47",
+          "title": "Sommet UE–Royaume-Uni",
+          "summary": "Les deux parties établissent un cadre renouvelé de coopération.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBREU"
+          ],
+          "date": "2025-05-19"
+        },
+        {
+          "id": "gbr-timeline-48",
+          "title": "Changement de Premier ministre",
+          "summary": "Andy Burnham prend ses fonctions selon sa biographie officielle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRPM"
+          ],
+          "date": "2026-07-20"
+        },
+        {
+          "id": "gbr-timeline-49",
+          "title": "Bilan AUKUS",
+          "summary": "Le gouvernement britannique publie un point d’étape du partenariat trilatéral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRAUK"
+          ],
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "gbr-sector-50",
+          "title": "Services financiers",
+          "summary": "La place financière de Londres et les services spécialisés sont des composantes du modèle de services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRD"
+          ]
+        },
+        {
+          "id": "gbr-sector-51",
+          "title": "Services professionnels et numériques",
+          "summary": "Les services à forte valeur ajoutée occupent une place structurante dans l’économie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRD",
+            "S-L05-GBR-GBRECO"
+          ]
+        },
+        {
+          "id": "gbr-sector-52",
+          "title": "Industrie et énergie",
+          "summary": "La production industrielle et les activités énergétiques contribuent à l’activité hors services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRD",
+            "S-L05-GBR-GBRECO"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "gbr-resource-53",
+          "title": "Expertise financière et universitaire",
+          "summary": "Les compétences des services, de la recherche et de la formation constituent des actifs économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRD",
+            "S-L05-GBR-HDI"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "gbr-framework-54",
+          "title": "OTAN et dissuasion",
+          "summary": "Le Royaume-Uni est membre de l’Alliance et poursuit des coopérations stratégiques avec la France.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-NATO",
+            "S-L05-GBR-GBRDEF"
+          ]
+        },
+        {
+          "id": "gbr-framework-55",
+          "title": "AUKUS",
+          "summary": "Le partenariat avec l’Australie et les États-Unis couvre la coopération stratégique et technologique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRAUK"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "gbr-security-56",
+          "title": "Cybersécurité nationale",
+          "summary": "Le plan national d’action vise à renforcer la résilience numérique des organisations et services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRCYBER"
+          ]
+        },
+        {
+          "id": "gbr-security-57",
+          "title": "Sécurité et résilience institutionnelle",
+          "summary": "La stratégie nationale de 2025 traite notamment des menaces hybrides et de la protection du pays.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRSEC"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "gbr-issue-69",
+          "title": "Relations avec l’Union européenne",
+          "summary": "Le cadre de 2025 fixe des axes de rapprochement dont l’exécution reste à suivre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBREU"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le cadre de 2025 fixe des axes de rapprochement dont l’exécution reste à suivre.",
+          "whyStrategic": "Rendre les coopérations sectorielles plus prévisibles.",
+          "actors": [
+            "Gouvernement britannique",
+            "institutions européennes"
+          ],
+          "interests": [
+            "Rendre les coopérations sectorielles plus prévisibles."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Accords, procédures d’application"
+          ],
+          "uncertainties": [
+            "Les annonces ne valent pas entrée en vigueur."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "gbr-issue-71",
+          "title": "Financement public",
+          "summary": "La dette et une croissance modérée imposent des arbitrages de moyen terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRDEBT",
+            "S-L05-GBR-GBRECO",
+            "S-L05-GBR-WEO"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La dette et une croissance modérée imposent des arbitrages de moyen terme.",
+          "whyStrategic": "Préserver les investissements et l’équilibre budgétaire.",
+          "actors": [
+            "Trésor",
+            "ONS",
+            "gouvernement"
+          ],
+          "interests": [
+            "Préserver les investissements et l’équilibre budgétaire."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Dette, activité, inflation"
+          ],
+          "uncertainties": [
+            "Les ratios de dette nette ONS et brute FMI diffèrent."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "gbr-issue-73",
+          "title": "Résilience numérique",
+          "summary": "Les autorités cherchent à renforcer la protection et la continuité des organisations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRCYBER",
+            "S-L05-GBR-GBRSEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les autorités cherchent à renforcer la protection et la continuité des organisations.",
+          "whyStrategic": "Réduire les interruptions et les pertes liées aux risques numériques.",
+          "actors": [
+            "Autorités de cybersécurité",
+            "organisations concernées"
+          ],
+          "interests": [
+            "Réduire les interruptions et les pertes liées aux risques numériques."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Publication des mesures et suivi de conformité"
+          ],
+          "uncertainties": [
+            "Une hausse des notifications peut refléter une meilleure déclaration."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "gbr-opportunity-75",
+          "title": "Rapprochement européen",
+          "summary": "La mise en œuvre des engagements de 2025 pourrait faciliter certaines coopérations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBREU"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "gbr-opportunity-76",
+          "title": "Investissements technologiques",
+          "summary": "Les partenariats stratégiques favorisent la coopération industrielle et de recherche.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRAUK"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "gbr-risk-77",
+          "title": "Perturbations numériques",
+          "summary": "La continuité des organisations et infrastructures dépend de la résilience cyber.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRCYBER"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "gbr-risk-78",
+          "title": "Pressions sur les prix et les revenus",
+          "summary": "L’inflation pourrait peser sur le pouvoir d’achat et l’activité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-WEO"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "gbr-swot-58",
+            "title": "Services spécialisés",
+            "summary": "La finance et les services professionnels renforcent la capacité d’exportation de services.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-GBRD"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "gbr-swot-59",
+            "title": "Réseau de partenariats",
+            "summary": "Les relations transatlantiques et européennes fournissent des cadres de coopération.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-GBRAUK",
+              "S-L05-GBR-GBREU"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "gbr-swot-60",
+            "title": "Contrainte budgétaire",
+            "summary": "Le niveau de dette brute limite la marge financière en cas de choc.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-GBRDEBT"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "gbr-swot-61",
+            "title": "Croissance modeste",
+            "summary": "L’activité mensuelle stagnante illustre la fragilité de la dynamique économique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-GBRECO"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "gbr-swot-62",
+            "title": "Rapprochement européen",
+            "summary": "La mise en œuvre des engagements de 2025 pourrait faciliter certaines coopérations.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-GBREU"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "gbr-swot-63",
+            "title": "Investissements technologiques",
+            "summary": "Les partenariats stratégiques favorisent la coopération industrielle et de recherche.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-GBRAUK"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "gbr-swot-64",
+            "title": "Perturbations numériques",
+            "summary": "La continuité des organisations et infrastructures dépend de la résilience cyber.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-GBRCYBER"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "gbr-swot-65",
+            "title": "Pressions sur les prix et les revenus",
+            "summary": "L’inflation pourrait peser sur le pouvoir d’achat et l’activité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-GBR-WEO"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "gbr-scenario-66",
+          "title": "Coopération européenne consolidée",
+          "summary": "La mise en œuvre d’accords avec l’UE pourrait réduire certaines frictions et faciliter les projets communs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBREU"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Progrès dans les négociations sectorielles"
+          ],
+          "triggers": [
+            "Textes et décisions adoptés"
+          ],
+          "weakSignals": [
+            "Accords effectivement applicables"
+          ],
+          "consequences": [
+            "Coopération plus prévisible"
+          ],
+          "limits": [
+            "L’application dépend de procédures juridiques distinctes."
+          ]
+        },
+        {
+          "id": "gbr-scenario-67",
+          "title": "Croissance sous pression",
+          "summary": "La demande et l’inflation pourraient freiner la reprise et accroître les arbitrages budgétaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRECO",
+            "S-L05-GBR-WEO",
+            "S-L05-GBR-GBRDEBT"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Progression économique limitée"
+          ],
+          "triggers": [
+            "Révisions à la baisse de la croissance"
+          ],
+          "weakSignals": [
+            "PIB, inflation et recettes"
+          ],
+          "consequences": [
+            "Marges budgétaires réduites"
+          ],
+          "limits": [
+            "Le PIB mensuel est volatil."
+          ]
+        },
+        {
+          "id": "gbr-scenario-68",
+          "title": "Perturbations des services",
+          "summary": "Des incidents numériques persistants pourraient perturber les services essentiels et les entreprises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRCYBER",
+            "S-L05-GBR-GBRSEC"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Mise en œuvre insuffisante des mesures de résilience"
+          ],
+          "triggers": [
+            "Perturbations publiquement documentées"
+          ],
+          "weakSignals": [
+            "Rapports officiels et rétablissement des services"
+          ],
+          "consequences": [
+            "Coûts économiques et administratifs"
+          ],
+          "limits": [
+            "Les incidents recensés ne couvrent pas toutes les menaces."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "gbr-watch-70",
+          "title": "Veille : Relations avec l’Union européenne",
+          "summary": "Accords, procédures d’application",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBREU"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "gbr-watch-72",
+          "title": "Veille : Financement public",
+          "summary": "Dette, activité, inflation",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRDEBT",
+            "S-L05-GBR-GBRECO",
+            "S-L05-GBR-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "gbr-watch-74",
+          "title": "Veille : Résilience numérique",
+          "summary": "Publication des mesures et suivi de conformité",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-GBR-GBRCYBER",
+            "S-L05-GBR-GBRSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

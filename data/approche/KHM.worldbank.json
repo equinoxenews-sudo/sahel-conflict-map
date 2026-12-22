@@ -1,0 +1,652 @@
+{
+  "countryCode": "KHM",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=KH",
+      "apiUrl": "https://api.worldbank.org/v2/country/KHM/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "khm-demography-population-2025",
+      "countryCode": "KHM",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 17847982,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 15396772
+        },
+        {
+          "period": "2015",
+          "value": 15623251
+        },
+        {
+          "period": "2016",
+          "value": 15852803
+        },
+        {
+          "period": "2017",
+          "value": 16073372
+        },
+        {
+          "period": "2018",
+          "value": 16274522
+        },
+        {
+          "period": "2019",
+          "value": 16481304
+        },
+        {
+          "period": "2020",
+          "value": 16725474
+        },
+        {
+          "period": "2021",
+          "value": 16974305
+        },
+        {
+          "period": "2022",
+          "value": 17201724
+        },
+        {
+          "period": "2023",
+          "value": 17423880
+        },
+        {
+          "period": "2024",
+          "value": 17638801
+        },
+        {
+          "period": "2025",
+          "value": 17847982
+        }
+      ]
+    },
+    {
+      "id": "khm-economy-gdp_nominal_usd-2025",
+      "countryCode": "KHM",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 51267065842.9641,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 22041463967.9009
+        },
+        {
+          "period": "2015",
+          "value": 24174170369.0738
+        },
+        {
+          "period": "2016",
+          "value": 26556545153.3573
+        },
+        {
+          "period": "2017",
+          "value": 29355665909.7905
+        },
+        {
+          "period": "2018",
+          "value": 33145892168.8958
+        },
+        {
+          "period": "2019",
+          "value": 36685356407.7206
+        },
+        {
+          "period": "2020",
+          "value": 34818073901.4851
+        },
+        {
+          "period": "2021",
+          "value": 36790163687.4345
+        },
+        {
+          "period": "2022",
+          "value": 39994491731.3765
+        },
+        {
+          "period": "2023",
+          "value": 42335646895.7862
+        },
+        {
+          "period": "2024",
+          "value": 46352647037.2406
+        },
+        {
+          "period": "2025",
+          "value": 51267065842.9641
+        }
+      ]
+    },
+    {
+      "id": "khm-economy-gdp_per_capita_usd-2025",
+      "countryCode": "KHM",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 2872.42926639909,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1431.56396469993
+        },
+        {
+          "period": "2015",
+          "value": 1547.32010444393
+        },
+        {
+          "period": "2016",
+          "value": 1675.19555711109
+        },
+        {
+          "period": "2017",
+          "value": 1826.35391688754
+        },
+        {
+          "period": "2018",
+          "value": 2036.67377566578
+        },
+        {
+          "period": "2019",
+          "value": 2225.87705485686
+        },
+        {
+          "period": "2020",
+          "value": 2081.73914242939
+        },
+        {
+          "period": "2021",
+          "value": 2167.40324198455
+        },
+        {
+          "period": "2022",
+          "value": 2325.02810365848
+        },
+        {
+          "period": "2023",
+          "value": 2429.74853452768
+        },
+        {
+          "period": "2024",
+          "value": 2627.87969756224
+        },
+        {
+          "period": "2025",
+          "value": 2872.42926639909
+        }
+      ]
+    },
+    {
+      "id": "khm-economy-gdp_growth-2025",
+      "countryCode": "KHM",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 5.34932084570453,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 8.00032074618566
+        },
+        {
+          "period": "2015",
+          "value": 7.20703472529512
+        },
+        {
+          "period": "2016",
+          "value": 7.90550116130704
+        },
+        {
+          "period": "2017",
+          "value": 8.07503915535979
+        },
+        {
+          "period": "2018",
+          "value": 8.77622376224463
+        },
+        {
+          "period": "2019",
+          "value": 7.93695013588524
+        },
+        {
+          "period": "2020",
+          "value": -3.55572193406549
+        },
+        {
+          "period": "2021",
+          "value": 3.08984284148661
+        },
+        {
+          "period": "2022",
+          "value": 5.12990110773977
+        },
+        {
+          "period": "2023",
+          "value": 5.00733043811898
+        },
+        {
+          "period": "2024",
+          "value": 6.0158145735446
+        },
+        {
+          "period": "2025",
+          "value": 5.34932084570453
+        }
+      ]
+    },
+    {
+      "id": "khm-economy-inflation_cpi-2025",
+      "countryCode": "KHM",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 2.35127105896507,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3.85568861424206
+        },
+        {
+          "period": "2015",
+          "value": 1.22393195511119
+        },
+        {
+          "period": "2016",
+          "value": 3.01913975139128
+        },
+        {
+          "period": "2017",
+          "value": 2.91263557371477
+        },
+        {
+          "period": "2018",
+          "value": 2.45908515380145
+        },
+        {
+          "period": "2019",
+          "value": 1.94257500833107
+        },
+        {
+          "period": "2020",
+          "value": 2.94029514263969
+        },
+        {
+          "period": "2021",
+          "value": 2.92073477592948
+        },
+        {
+          "period": "2022",
+          "value": 5.34370264895437
+        },
+        {
+          "period": "2023",
+          "value": 2.12746796594194
+        },
+        {
+          "period": "2024",
+          "value": 0.808042016536654
+        },
+        {
+          "period": "2025",
+          "value": 2.35127105896507
+        }
+      ]
+    },
+    {
+      "id": "khm-labour-unemployment_ilo-2025",
+      "countryCode": "KHM",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 0.263,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 0.692
+        },
+        {
+          "period": "2015",
+          "value": 0.393
+        },
+        {
+          "period": "2016",
+          "value": 0.716
+        },
+        {
+          "period": "2017",
+          "value": 0.141
+        },
+        {
+          "period": "2018",
+          "value": 0.129
+        },
+        {
+          "period": "2019",
+          "value": 0.119
+        },
+        {
+          "period": "2020",
+          "value": 0.172
+        },
+        {
+          "period": "2021",
+          "value": 0.396
+        },
+        {
+          "period": "2022",
+          "value": 0.245
+        },
+        {
+          "period": "2023",
+          "value": 0.256
+        },
+        {
+          "period": "2024",
+          "value": 0.254
+        },
+        {
+          "period": "2025",
+          "value": 0.263
+        }
+      ]
+    },
+    {
+      "id": "khm-geography-surface_area-2024",
+      "countryCode": "KHM",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 181035,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 181040
+        },
+        {
+          "period": "2014",
+          "value": 181040
+        },
+        {
+          "period": "2015",
+          "value": 181040
+        },
+        {
+          "period": "2016",
+          "value": 181040
+        },
+        {
+          "period": "2017",
+          "value": 181040
+        },
+        {
+          "period": "2018",
+          "value": 181040
+        },
+        {
+          "period": "2019",
+          "value": 181040
+        },
+        {
+          "period": "2020",
+          "value": 181040
+        },
+        {
+          "period": "2021",
+          "value": 181040
+        },
+        {
+          "period": "2022",
+          "value": 181035
+        },
+        {
+          "period": "2023",
+          "value": 181035
+        },
+        {
+          "period": "2024",
+          "value": 181035
+        }
+      ]
+    },
+    {
+      "id": "khm-research-rd_gdp-2015",
+      "countryCode": "KHM",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.08828,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2015",
+      "geographicScope": "Cambodia, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2015",
+          "value": 0.08828
+        }
+      ]
+    }
+  ]
+}

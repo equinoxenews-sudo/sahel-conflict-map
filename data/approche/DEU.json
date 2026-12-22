@@ -1,0 +1,1650 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "DEU",
+  "slug": "allemagne",
+  "zoneSlug": "europe",
+  "name": "Allemagne",
+  "officialName": "République fédérale d’Allemagne",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-DEU-DEUD",
+      "publisher": "MEAE",
+      "title": "Allemagne - Présentation de l'Allemagne | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/allemagne/presentation-de-l-allemagne",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-DEU-DEUDEBT",
+      "publisher": "Commission européenne",
+      "title": "SWD_2026_1050_1_EN_Fiscal-tables_v1.docx",
+      "canonicalUrl": "https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf#page=24",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission européenne",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-DEUDEF",
+      "publisher": "Gouvernement fédéral allemand",
+      "title": "Bundeshaushalt 2026: Investitionen für die Zukunft | Bundesregierung",
+      "canonicalUrl": "https://www.bundesregierung.de/breg-de/aktuelles/bundeshaushalt-2026-2374030",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement fédéral allemand",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-DEUECO",
+      "publisher": "Destatis",
+      "title": "Gross domestic product: detailed results on economic performance in the 3rd quarter of 2026 - German Federal Statistical Office",
+      "canonicalUrl": "https://www.destatis.de/EN/Press/2026/11/PE26_409_811.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Destatis",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-DEUP",
+      "publisher": "Ministère fédéral des Affaires étrangères",
+      "title": "Germany - Federal Foreign Office",
+      "canonicalUrl": "https://www.auswaertiges-amt.de/en/aussenpolitik/laenderinformationen/deutschland-node",
+      "publishedAt": "2026-11-02",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère fédéral des Affaires étrangères",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-DEU-DEUREL",
+      "publisher": "Gouvernement fédéral allemand",
+      "title": "26e Conseil des ministres franco-allemand",
+      "canonicalUrl": "https://www.bundesregierung.de/breg-fr/mediatheque/26e-conseil-des-ministres-franco-allemand-2447866",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement fédéral allemand",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-DEUSEC",
+      "publisher": "BSI",
+      "title": "About NIS-2",
+      "canonicalUrl": "https://mip2.bsi.bund.de/en/info-nis2-registrierung/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "BSI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-EU",
+      "publisher": "Union européenne",
+      "title": "Allemagne – Pays de l’UE | Union européenne",
+      "canonicalUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/germany_fr",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Union européenne",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-DEU-G20",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "G20 summit, United States - Consilium",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-G7",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Sommet du G7, Évian, France - Consilium",
+      "canonicalUrl": "https://www.consilium.europa.eu/fr/meetings/international-summit/2026/06/15-17/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-DEU-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-NATO",
+      "publisher": "OTAN",
+      "title": "What is NATO?",
+      "canonicalUrl": "https://www.nato.int/en/what-is-nato",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-OECD",
+      "publisher": "OCDE",
+      "title": "OECD Legal Framework — List of OECD Members",
+      "canonicalUrl": "https://www.oecd.org/en/about/legal.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCDE",
+      "methodNotes": "Liste officielle des membres et dates d’adhésion, consultée."
+    },
+    {
+      "id": "S-L05-DEU-OSCE",
+      "publisher": "OSCE",
+      "title": "Countries | Organization for Security and Co-operation in Europe",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-UN",
+      "publisher": "ONU",
+      "title": "Member States | United Nations",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-DEU-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-DEU-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-DEU-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    }
+  ],
+  "observations": [
+    {
+      "id": "deu-obs-1",
+      "countryCode": "DEU",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Berlin",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-DEU-DEUD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "deu-obs-2",
+      "countryCode": "DEU",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Allemand",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-DEU-DEUD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "deu-obs-3",
+      "countryCode": "DEU",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Euro (EUR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-DEU-DEUD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "deu-obs-4",
+      "countryCode": "DEU",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République fédérale parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-DEU-DEUD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "deu-obs-5",
+      "countryCode": "DEU",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Frank-Walter Steinmeier (président fédéral)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-DEU-DEUP",
+        "S-L05-DEU-DEUD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "deu-obs-6",
+      "countryCode": "DEU",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Friedrich Merz (chancelier fédéral)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-DEU-DEUP",
+        "S-L05-DEU-DEUD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "deu-obs-7",
+      "countryCode": "DEU",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 357027,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Allemagne",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-DEU-DEUD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "deu-obs-8",
+      "countryCode": "DEU",
+      "key": "geography.area.eu",
+      "label": "Superficie (profil de l’UE)",
+      "value": 357569,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Allemagne",
+      "methodology": "Mesure géographique du profil de l’Union européenne ; ne pas moyenner avec la présentation diplomatique française.",
+      "sourceIds": [
+        "S-L05-DEU-EU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "deu-obs-9",
+      "countryCode": "DEU",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-10",
+      "countryCode": "DEU",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-11",
+      "countryCode": "DEU",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-12",
+      "countryCode": "DEU",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-13",
+      "countryCode": "DEU",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-14",
+      "countryCode": "DEU",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-15",
+      "countryCode": "DEU",
+      "key": "institutions.eu_membership",
+      "label": "Union européenne",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-EU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-16",
+      "countryCode": "DEU",
+      "key": "institutions.euro_area",
+      "label": "Zone euro",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-EU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-17",
+      "countryCode": "DEU",
+      "key": "institutions.schengen",
+      "label": "Espace Schengen",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-EU"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-18",
+      "countryCode": "DEU",
+      "key": "institutions.nato",
+      "label": "Organisation du traité de l’Atlantique Nord",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-NATO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-19",
+      "countryCode": "DEU",
+      "key": "institutions.oecd",
+      "label": "Organisation de coopération et de développement économiques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-OECD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-20",
+      "countryCode": "DEU",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-21",
+      "countryCode": "DEU",
+      "key": "institutions.g7",
+      "label": "G7",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-G7"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-22",
+      "countryCode": "DEU",
+      "key": "institutions.g20",
+      "label": "G20",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Allemagne",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-DEU-G20"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "deu-obs-23",
+      "countryCode": "DEU",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.963,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Allemagne",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-DEU-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "deu-obs-24",
+      "countryCode": "DEU",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 81.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Allemagne",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-DEU-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "deu-obs-25",
+      "countryCode": "DEU",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 17.3,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Allemagne",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-DEU-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "deu-obs-26",
+      "countryCode": "DEU",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 14.4,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Allemagne",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-DEU-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "deu-obs-27",
+      "countryCode": "DEU",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 65266,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Allemagne",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-DEU-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "deu-obs-28",
+      "countryCode": "DEU",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 0.2,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Allemagne",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-DEU-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "deu-obs-29",
+      "countryCode": "DEU",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 1.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Allemagne",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-DEU-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "deu-obs-30",
+      "countryCode": "DEU",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 1.1,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Allemagne",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-DEU-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "deu-obs-31",
+      "countryCode": "DEU",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 2.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Allemagne",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-DEU-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "deu-obs-32",
+      "countryCode": "DEU",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": 4.5,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Allemagne",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-DEU-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "deu-obs-33",
+      "countryCode": "DEU",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": 4.0,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Allemagne",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Définition nationale du FMI, distincte de la série OIT automatique.",
+      "sourceIds": [
+        "S-L05-DEU-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "deu-obs-34",
+      "countryCode": "DEU",
+      "key": "economy.debt_gdp_ec_2026",
+      "label": "Dette publique — projection",
+      "value": 64.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Allemagne",
+      "methodology": "Dette brute des administrations publiques, projection Commission européenne, automne 2026.",
+      "sourceIds": [
+        "S-L05-DEU-DEUDEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non résultat définitif."
+    }
+  ],
+  "claims": [
+    {
+      "id": "deu-claim-35",
+      "countryCode": "DEU",
+      "statement": "Friedrich Merz dirige le gouvernement fédéral ; Frank-Walter Steinmeier exerce la présidence fédérale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-DEU-DEUP",
+        "S-L05-DEU-DEUD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "deu-claim-36",
+      "countryCode": "DEU",
+      "statement": "Le budget fédéral 2026 prévoit des investissements publics et des dépenses de sécurité et de défense.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-DEU-DEUDEF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "deu-claim-37",
+      "countryCode": "DEU",
+      "statement": "L’économie allemande demeure structurée par l’industrie exportatrice et ses chaînes de valeur européennes.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-DEU-DEUD",
+        "S-L05-DEU-DEUECO"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "deu-claim-38",
+      "countryCode": "DEU",
+      "statement": "Le partenariat franco-allemand fournit un cadre de coordination politique et économique au sein de l’UE.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-DEU-DEUREL"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "deu-claim-39",
+      "countryCode": "DEU",
+      "statement": "La mise en œuvre nationale de la directive NIS 2 renforce le cadre de cybersécurité des organisations concernées.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-DEU-DEUSEC"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "deu-rel-40",
+      "countryCode": "DEU",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Coordination européenne",
+      "topics": [],
+      "summary": "Les conseils des ministres franco-allemands structurent une coopération sur des priorités européennes.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-DEU-DEUREL"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "deu-rel-41",
+      "countryCode": "DEU",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "treaty",
+      "title": "Alliance transatlantique",
+      "topics": [],
+      "summary": "Les liens sécuritaires s’inscrivent dans l’OTAN et la coopération transatlantique.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-DEU-NATO",
+        "S-L05-DEU-DEUD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "deu-rel-42",
+      "countryCode": "DEU",
+      "targetCode": "POL",
+      "targetIso2": "PL",
+      "targetName": "Pologne",
+      "relationType": "cooperation",
+      "title": "Voisinage européen",
+      "topics": [],
+      "summary": "L’intégration européenne et les intérêts de sécurité communs facilitent la coordination avec Varsovie.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-DEU-DEUD",
+        "S-L05-DEU-EU",
+        "S-L05-DEU-NATO"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "deu-rel-43",
+      "countryCode": "DEU",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Commerce et dépendances",
+      "topics": [],
+      "summary": "La relation économique reste significative pour les entreprises industrielles allemandes.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-DEU-DEUD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "deu-strength-44",
+          "title": "Tissu industriel",
+          "summary": "Les entreprises manufacturières et leurs fournisseurs disposent de capacités exportatrices.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUD"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "deu-strength-45",
+          "title": "Intégration européenne",
+          "summary": "La participation à l’UE et au marché unique structure les échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-EU"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "deu-challenge-46",
+          "title": "Dépendance à la demande mondiale",
+          "summary": "Le modèle exportateur est exposé à la conjoncture des partenaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUECO",
+            "S-L05-DEU-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "deu-challenge-47",
+          "title": "Besoins d’investissement",
+          "summary": "Les capacités d’infrastructure nécessitent des dépenses et un suivi de leur mise en œuvre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUDEF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "deu-timeline-48",
+          "title": "Entrée en fonction du chancelier",
+          "summary": "Friedrich Merz devient chancelier fédéral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUD"
+          ],
+          "date": "2025-05-06"
+        },
+        {
+          "id": "deu-timeline-49",
+          "title": "Mise en œuvre de NIS 2",
+          "summary": "Le dispositif législatif allemand de transposition entre en vigueur.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUSEC"
+          ],
+          "date": "2025-12-06"
+        },
+        {
+          "id": "deu-timeline-50",
+          "title": "Répertoire institutionnel",
+          "summary": "Le ministère fédéral des Affaires étrangères publie sa présentation récente des fonctions institutionnelles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUP"
+          ],
+          "date": "2026-11-02"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "deu-sector-51",
+          "title": "Industries manufacturières",
+          "summary": "L’automobile, la mécanique et la chimie s’inscrivent dans des chaînes de valeur exportatrices.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUD"
+          ]
+        },
+        {
+          "id": "deu-sector-52",
+          "title": "Services et technologies",
+          "summary": "Les services aux entreprises et les capacités technologiques appuient la production.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUECO",
+            "S-L05-DEU-DEUD"
+          ]
+        },
+        {
+          "id": "deu-sector-53",
+          "title": "Énergie et infrastructures",
+          "summary": "Les investissements publics soutiennent les infrastructures et les transformations du système économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUDEF"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "deu-resource-54",
+          "title": "Capital industriel et humain",
+          "summary": "Les compétences d’ingénierie, les entreprises et le niveau de formation constituent des capacités de long terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUD",
+            "S-L05-DEU-HDI"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "deu-framework-55",
+          "title": "Alliance atlantique",
+          "summary": "L’Allemagne appartient à l’OTAN et participe à la sécurité collective de l’Alliance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-NATO",
+            "S-L05-DEU-DEUD"
+          ]
+        },
+        {
+          "id": "deu-framework-56",
+          "title": "Investissements de défense",
+          "summary": "Le budget 2026 prévoit des moyens publics pour les priorités de défense et de sécurité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUDEF"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "deu-security-57",
+          "title": "Cybersécurité réglementaire",
+          "summary": "La transposition NIS 2 renforce les obligations pour des organisations essentielles ou importantes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUSEC"
+          ]
+        },
+        {
+          "id": "deu-security-58",
+          "title": "Résilience des services",
+          "summary": "Les infrastructures publiques et les chaînes de fournisseurs nécessitent une continuité face aux perturbations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUDEF",
+            "S-L05-DEU-DEUSEC"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "deu-issue-70",
+          "title": "Compétitivité industrielle",
+          "summary": "La transition du modèle exportateur dépend des investissements et de l’évolution des marchés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUECO",
+            "S-L05-DEU-DEUDEF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La transition du modèle exportateur dépend des investissements et de l’évolution des marchés.",
+          "whyStrategic": "Soutenir la productivité et les emplois industriels.",
+          "actors": [
+            "Entreprises",
+            "Länder",
+            "gouvernement fédéral"
+          ],
+          "interests": [
+            "Soutenir la productivité et les emplois industriels."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Commandes, production et investissements"
+          ],
+          "uncertainties": [
+            "Les résultats trimestriels sont révisables."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "deu-issue-72",
+          "title": "Coordination européenne de sécurité",
+          "summary": "La coopération avec les partenaires européens et atlantiques structure l’action extérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUREL",
+            "S-L05-DEU-NATO"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La coopération avec les partenaires européens et atlantiques structure l’action extérieure.",
+          "whyStrategic": "Accroître la cohérence des politiques communes.",
+          "actors": [
+            "Gouvernement fédéral",
+            "UE",
+            "OTAN"
+          ],
+          "interests": [
+            "Accroître la cohérence des politiques communes."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions adoptées et budgets exécutés"
+          ],
+          "uncertainties": [
+            "Les déclarations ne valent pas exécution."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "deu-issue-74",
+          "title": "Continuité numérique",
+          "summary": "La directive NIS 2 élargit et précise les obligations de cybersécurité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUSEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La directive NIS 2 élargit et précise les obligations de cybersécurité.",
+          "whyStrategic": "Protéger la continuité des services essentiels.",
+          "actors": [
+            "BSI",
+            "organisations concernées"
+          ],
+          "interests": [
+            "Protéger la continuité des services essentiels."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Mise en conformité et publications du BSI"
+          ],
+          "uncertainties": [
+            "Les catégories réglementaires ne couvrent pas tous les acteurs."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "deu-opportunity-76",
+          "title": "Modernisation productive",
+          "summary": "Des investissements dans les infrastructures et la technologie peuvent soutenir la productivité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUDEF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "deu-opportunity-77",
+          "title": "Coordination européenne",
+          "summary": "La coopération franco-allemande peut faciliter des initiatives communes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUREL"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "deu-risk-78",
+          "title": "Fragmentation commerciale",
+          "summary": "Des tensions sur les échanges peuvent peser sur les branches manufacturières.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUD",
+            "S-L05-DEU-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "deu-risk-79",
+          "title": "Cyberincidents",
+          "summary": "La numérisation des services et des entreprises accroît les enjeux de résilience.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "deu-swot-59",
+            "title": "Tissu industriel",
+            "summary": "Les entreprises manufacturières et leurs fournisseurs disposent de capacités exportatrices.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-DEUD"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "deu-swot-60",
+            "title": "Intégration européenne",
+            "summary": "La participation à l’UE et au marché unique structure les échanges.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-EU"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "deu-swot-61",
+            "title": "Dépendance à la demande mondiale",
+            "summary": "Le modèle exportateur est exposé à la conjoncture des partenaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-DEUECO",
+              "S-L05-DEU-WEO"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "deu-swot-62",
+            "title": "Besoins d’investissement",
+            "summary": "Les capacités d’infrastructure nécessitent des dépenses et un suivi de leur mise en œuvre.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-DEUDEF"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "deu-swot-63",
+            "title": "Modernisation productive",
+            "summary": "Des investissements dans les infrastructures et la technologie peuvent soutenir la productivité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-DEUDEF"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "deu-swot-64",
+            "title": "Coordination européenne",
+            "summary": "La coopération franco-allemande peut faciliter des initiatives communes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-DEUREL"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "deu-swot-65",
+            "title": "Fragmentation commerciale",
+            "summary": "Des tensions sur les échanges peuvent peser sur les branches manufacturières.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-DEUD",
+              "S-L05-DEU-WEO"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "deu-swot-66",
+            "title": "Cyberincidents",
+            "summary": "La numérisation des services et des entreprises accroît les enjeux de résilience.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-DEU-DEUSEC"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "deu-scenario-67",
+          "title": "Modernisation industrielle",
+          "summary": "Des investissements effectivement réalisés pourraient soutenir la croissance et la productivité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUDEF",
+            "S-L05-DEU-DEUECO"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Exécution des investissements"
+          ],
+          "triggers": [
+            "Progression de l’investissement réel"
+          ],
+          "weakSignals": [
+            "Production industrielle et formation de capital"
+          ],
+          "consequences": [
+            "Compétitivité accrue"
+          ],
+          "limits": [
+            "Les délais de réalisation peuvent être longs."
+          ]
+        },
+        {
+          "id": "deu-scenario-68",
+          "title": "Faiblesse exportatrice",
+          "summary": "La demande extérieure et des coûts élevés pourraient freiner l’industrie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUECO",
+            "S-L05-DEU-WEO"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Commandes extérieures insuffisantes"
+          ],
+          "triggers": [
+            "Révisions de production"
+          ],
+          "weakSignals": [
+            "Commandes et exportations"
+          ],
+          "consequences": [
+            "Investissement plus prudent"
+          ],
+          "limits": [
+            "Les services peuvent amortir le recul."
+          ]
+        },
+        {
+          "id": "deu-scenario-69",
+          "title": "Résilience sous pression",
+          "summary": "Des perturbations numériques ou d’infrastructure pourraient accroître les coûts de continuité des services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUSEC",
+            "S-L05-DEU-DEUDEF"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Application incomplète des obligations"
+          ],
+          "triggers": [
+            "Rapports publics sur des interruptions"
+          ],
+          "weakSignals": [
+            "Suivi réglementaire et continuité des services"
+          ],
+          "consequences": [
+            "Coûts de mise en conformité et de rétablissement"
+          ],
+          "limits": [
+            "Les notifications ne reflètent pas toutes les perturbations."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "deu-watch-71",
+          "title": "Veille : Compétitivité industrielle",
+          "summary": "Commandes, production et investissements",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUECO",
+            "S-L05-DEU-DEUDEF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "deu-watch-73",
+          "title": "Veille : Coordination européenne de sécurité",
+          "summary": "Décisions adoptées et budgets exécutés",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUREL",
+            "S-L05-DEU-NATO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "deu-watch-75",
+          "title": "Veille : Continuité numérique",
+          "summary": "Mise en conformité et publications du BSI",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-DEU-DEUSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

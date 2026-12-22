@@ -1,0 +1,1581 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MMR",
+  "slug": "myanmar",
+  "zoneSlug": "indopacifique",
+  "name": "Myanmar",
+  "officialName": "République de l’Union du Myanmar",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-MMR-ASEAN",
+      "publisher": "ASEAN",
+      "title": "About ASEAN - ASEAN Main Portal",
+      "canonicalUrl": "https://asean.org/about-asean/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ASEAN",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-MMR-BIMSTEC",
+      "publisher": "BIMSTEC",
+      "title": "Member States - Home-The Bay of Bengal Initiative for Multi-Sectoral Technical and Economic",
+      "canonicalUrl": "https://bimstec.org/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "BIMSTEC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-MMR-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-KHMCF",
+      "publisher": "ASEAN",
+      "title": "[Final] Chair's Statement of the 49th ASEAN Summit, 15 November 2026",
+      "canonicalUrl": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-49th-ASEAN-Summit-15-November-2026.pdf#page=60",
+      "publishedAt": "2026-11-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ASEAN",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-LAOP",
+      "publisher": "KPL",
+      "title": "Lao Deputy PM Meets Myanmar President to Strengthen Bilateral Ties",
+      "canonicalUrl": "https://kpl.gov.la/en/detail.aspx?id=112252",
+      "publishedAt": "2026-12-08",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "KPL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-MMRCONST",
+      "publisher": "Ministère de l’Information du Myanmar",
+      "title": "Announcement 3/2026 | Ministry Of Information",
+      "canonicalUrl": "https://www.moi.gov.mm/moi%3Aeng/announcements/20704",
+      "publishedAt": "2026-04-10",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère de l’Information du Myanmar",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-MMRD",
+      "publisher": "MEAE",
+      "title": "Birmanie - Présentation de la Birmanie | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/birmanie/presentation-de-la-birmanie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-MMR-MMRDEBT",
+      "publisher": "Banque mondiale",
+      "title": "Myanmar Economic Monitor, décembre 2026 — tableau des principaux indicateurs",
+      "canonicalUrl": "https://thedocs.worldbank.org/en/doc/fc82143cf50037870501ff7cec5cc7f3-0070062026/original/MEM-DEC-2026-Report.pdf#page=27",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-MMRHR",
+      "publisher": "HCDH",
+      "title": "Myanmar — Background paper on military elections, novembre 2025",
+      "canonicalUrl": "https://bangkok.ohchr.org/sites/default/files/documents/2025-12/OHCHRMyanmar-Background-paper-on-military-elections-Nov25.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "HCDH",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-MMRP",
+      "publisher": "Présidence du Myanmar",
+      "title": "Union Government | Myanmar President Office",
+      "canonicalUrl": "https://myanmar-president-office.gov.mm/en/uniongov",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence du Myanmar",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-MMRUN",
+      "publisher": "ONU",
+      "title": "UN and humanitarian partners appeal for US$2 billion to assist 11.1 million people in Myanmar in 2027 | United Nations in Myanmar",
+      "canonicalUrl": "https://myanmar.un.org/en/327295-un-and-humanitarian-partners-appeal-us2-billion-assist-111-million-people-myanmar-2027",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-MMRWB",
+      "publisher": "Banque mondiale",
+      "title": "Rising Costs Weigh on Myanmar’s Economy as Growth Outlook Weakens",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/12/08/rising-costs-weigh-on-myanmar-s-economy-as-growth-outlook-weakens",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-UN",
+      "publisher": "ONU",
+      "title": "Member States | United Nations",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU",
+      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+    },
+    {
+      "id": "S-L05-MMR-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-MMR-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    }
+  ],
+  "observations": [
+    {
+      "id": "mmr-obs-1",
+      "countryCode": "MMR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Nay Pyi Taw",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MMR-MMRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mmr-obs-2",
+      "countryCode": "MMR",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Birman",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MMR-MMRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mmr-obs-3",
+      "countryCode": "MMR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Kyat (MMK)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MMR-MMRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mmr-obs-4",
+      "countryCode": "MMR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Régime issu du processus institutionnel d’avril 2026, contesté ; conflit armé interne",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22. Intitulé attribué aux autorités issues du processus de 2026 ; ne vaut ni reconnaissance ni appréciation de leur contrôle effectif.",
+      "sourceIds": [
+        "S-L05-MMR-MMRCONST",
+        "S-L05-MMR-MMRHR",
+        "S-L05-MMR-MMRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mmr-obs-5",
+      "countryCode": "MMR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Min Aung Hlaing (président des autorités issues du processus institutionnel d’avril 2026, statut politique contesté)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22. Intitulé attribué aux autorités issues du processus de 2026 ; ne vaut ni reconnaissance ni appréciation de leur contrôle effectif.",
+      "sourceIds": [
+        "S-L05-MMR-MMRP",
+        "S-L05-MMR-MMRCONST",
+        "S-L05-MMR-MMRHR"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mmr-obs-6",
+      "countryCode": "MMR",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 678528,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Territoire national internationalement reconnu, distinct du contrôle effectif",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-MMR-MMRD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "mmr-obs-7",
+      "countryCode": "MMR",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-8",
+      "countryCode": "MMR",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-9",
+      "countryCode": "MMR",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-10",
+      "countryCode": "MMR",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-11",
+      "countryCode": "MMR",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-12",
+      "countryCode": "MMR",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-13",
+      "countryCode": "MMR",
+      "key": "institutions.asean",
+      "label": "Association des nations de l’Asie du Sud-Est",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-ASEAN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-14",
+      "countryCode": "MMR",
+      "key": "institutions.bimstec",
+      "label": "Initiative du golfe du Bengale (BIMSTEC)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Myanmar",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MMR-BIMSTEC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mmr-obs-15",
+      "countryCode": "MMR",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.614,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Myanmar",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-MMR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mmr-obs-16",
+      "countryCode": "MMR",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 67.3,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Myanmar",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-MMR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mmr-obs-17",
+      "countryCode": "MMR",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 11.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Myanmar",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-MMR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mmr-obs-18",
+      "countryCode": "MMR",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 6.4,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Myanmar",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-MMR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mmr-obs-19",
+      "countryCode": "MMR",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 5058,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Myanmar",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-MMR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mmr-obs-20",
+      "countryCode": "MMR",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": -2,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Myanmar",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-MMR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mmr-obs-21",
+      "countryCode": "MMR",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Myanmar",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-MMR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mmr-obs-22",
+      "countryCode": "MMR",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 2,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Myanmar",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-MMR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mmr-obs-23",
+      "countryCode": "MMR",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 20,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Myanmar",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-MMR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mmr-obs-24",
+      "countryCode": "MMR",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": -0.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Myanmar",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-MMR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mmr-obs-25",
+      "countryCode": "MMR",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": null,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Myanmar",
+      "methodology": "Aucun chiffre dans le tableau WEO octobre 2026 pour cet indicateur ; valeur non imputée.",
+      "sourceIds": [
+        "S-L05-MMR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "mmr-obs-26",
+      "countryCode": "MMR",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique — projection",
+      "value": 54.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2026/27",
+      "geographicScope": "Myanmar",
+      "methodology": "Dette publique rapportée au PIB, projection Banque mondiale, exercice 2026/27 dans le Myanmar Economic Monitor de décembre 2026.",
+      "sourceIds": [
+        "S-L05-MMR-MMRDEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non résultat définitif."
+    },
+    {
+      "id": "mmr-obs-27",
+      "countryCode": "MMR",
+      "key": "economy.wb_growth_2026_27",
+      "label": "Croissance réelle — projection Banque mondiale (exercice 2026/27)",
+      "value": 1,
+      "unit": "%",
+      "referencePeriod": "2026/27",
+      "geographicScope": "Myanmar",
+      "methodology": "Myanmar Economic Monitor décembre 2026 ; PIB à prix des facteurs, exercice budgétaire. Ne pas aligner silencieusement sur le WEO.",
+      "sourceIds": [
+        "S-L05-MMR-MMRWB",
+        "S-L05-MMR-MMRDEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Prévision, calcul et période différents du WEO."
+    },
+    {
+      "id": "mmr-obs-28",
+      "countryCode": "MMR",
+      "key": "economy.wb_inflation_2026_27",
+      "label": "Inflation — projection Banque mondiale (2026/27)",
+      "value": 23,
+      "unit": "%",
+      "referencePeriod": "2026/27",
+      "geographicScope": "Myanmar",
+      "methodology": "Myanmar Economic Monitor décembre 2026, projection pour l’exercice 2026/27.",
+      "sourceIds": [
+        "S-L05-MMR-MMRDEBT",
+        "S-L05-MMR-MMRWB"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection, période distincte ; statistiques affectées par le conflit."
+    },
+    {
+      "id": "mmr-obs-29",
+      "countryCode": "MMR",
+      "key": "humanitarian.people_in_need_2027",
+      "label": "Personnes ayant besoin d’assistance humanitaire",
+      "value": 14800000,
+      "unit": "personnes",
+      "referencePeriod": "2027",
+      "geographicScope": "Myanmar",
+      "methodology": "Estimation des besoins du plan humanitaire ONU pour 2027, non nombre de bénéficiaires effectifs.",
+      "sourceIds": [
+        "S-L05-MMR-MMRUN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "humanitaire",
+      "uncertainty": "Estimation de planification, non décompte exhaustif."
+    },
+    {
+      "id": "mmr-obs-30",
+      "countryCode": "MMR",
+      "key": "humanitarian.people_targeted_2027",
+      "label": "Personnes ciblées par le plan humanitaire",
+      "value": 11100000,
+      "unit": "personnes",
+      "referencePeriod": "2027",
+      "geographicScope": "Myanmar",
+      "methodology": "Objectif de couverture annoncé par l’ONU pour 2027, distinct des besoins totaux.",
+      "sourceIds": [
+        "S-L05-MMR-MMRUN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "humanitaire",
+      "uncertainty": "Cible prévisionnelle."
+    },
+    {
+      "id": "mmr-obs-31",
+      "countryCode": "MMR",
+      "key": "humanitarian.appeal_2027",
+      "label": "Appel de financement humanitaire",
+      "value": 2000000000,
+      "unit": "USD",
+      "referencePeriod": "2027",
+      "geographicScope": "Myanmar",
+      "methodology": "Montant demandé par l’ONU pour le plan 2027 ; non financement reçu.",
+      "sourceIds": [
+        "S-L05-MMR-MMRUN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "humanitaire"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mmr-claim-32",
+      "countryCode": "MMR",
+      "statement": "Les autorités issues du transfert institutionnel d’avril 2026 présentent Min Aung Hlaing comme président ; cela ne tranche pas la question de la légitimité politique.",
+      "claimType": "attributed_position",
+      "sourceIds": [
+        "S-L05-MMR-MMRP",
+        "S-L05-MMR-MMRCONST",
+        "S-L05-MMR-MMRHR"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Les intitulés des autorités ne préjugent pas de leur reconnaissance ni du contrôle effectif."
+      ]
+    },
+    {
+      "id": "mmr-claim-33",
+      "countryCode": "MMR",
+      "statement": "Dans son analyse préélectorale de novembre 2025, le Haut-Commissariat aux droits de l’homme a relevé les limites du processus prévu par les autorités militaires.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MMR-MMRHR"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Les intitulés des autorités ne préjugent pas de leur reconnaissance ni du contrôle effectif."
+      ]
+    },
+    {
+      "id": "mmr-claim-34",
+      "countryCode": "MMR",
+      "statement": "Le conflit interne et les difficultés d’accès entravent les services publics et l’acheminement de l’aide humanitaire.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MMR-MMRUN",
+        "S-L05-MMR-MMRWB"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mmr-claim-35",
+      "countryCode": "MMR",
+      "statement": "L’ONU estime que 14,8 millions de personnes auront besoin d’assistance humanitaire en 2027.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MMR-MMRUN"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mmr-claim-36",
+      "countryCode": "MMR",
+      "statement": "Les coûts élevés et les perturbations économiques limitent la reprise, selon la Banque mondiale en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MMR-MMRWB"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "mmr-rel-37",
+      "countryCode": "MMR",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Infrastructures et stabilité régionale",
+      "topics": [],
+      "summary": "Les relations avec Pékin incluent des échanges et projets de connectivité dans un environnement politique instable.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MMR-MMRD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mmr-rel-38",
+      "countryCode": "MMR",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "cooperation",
+      "title": "Relations diplomatiques",
+      "topics": [],
+      "summary": "Les autorités du Myanmar entretiennent des liens étroits avec Moscou.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MMR-MMRD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mmr-rel-39",
+      "countryCode": "MMR",
+      "targetCode": "LAO",
+      "targetIso2": "LA",
+      "targetName": "Laos",
+      "relationType": "cooperation",
+      "title": "Dialogue bilatéral",
+      "topics": [],
+      "summary": "Une rencontre institutionnelle en décembre 2026 est rapportée par l’agence nationale lao.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MMR-LAOP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mmr-rel-40",
+      "countryCode": "MMR",
+      "targetCode": "BGD",
+      "targetIso2": "BD",
+      "targetName": "Bangladesh",
+      "relationType": "tension",
+      "title": "Déplacement des populations",
+      "topics": [],
+      "summary": "La question du déplacement des Rohingyas demeure un enjeu humanitaire et diplomatique transfrontalier.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MMR-MMRD",
+        "S-L05-MMR-MMRUN"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "mmr-strength-41",
+          "title": "Potentiel agricole",
+          "summary": "Le secteur agricole conserve une importance pour les communautés et la sécurité alimentaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mmr-strength-42",
+          "title": "Position régionale",
+          "summary": "La situation entre Asie du Sud et du Sud-Est offre un potentiel d’échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "mmr-challenge-43",
+          "title": "Accès humanitaire contraint",
+          "summary": "Les obstacles à l’assistance limitent la couverture des besoins.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRUN"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mmr-challenge-44",
+          "title": "Conflit et fragmentation",
+          "summary": "Les conditions politiques et de sécurité dégradent la prévisibilité économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRHR",
+            "S-L05-MMR-MMRWB"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "mmr-timeline-45",
+          "title": "Rupture institutionnelle",
+          "summary": "La prise de pouvoir militaire ouvre une période de crise politique profonde.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRD",
+            "S-L05-MMR-MMRHR"
+          ],
+          "date": "2021-02-01"
+        },
+        {
+          "id": "mmr-timeline-46",
+          "title": "Transfert institutionnel annoncé",
+          "summary": "Les autorités publient un acte de transfert de compétences ; la portée politique du processus reste contestée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRCONST",
+            "S-L05-MMR-MMRHR"
+          ],
+          "date": "2026-04-10"
+        },
+        {
+          "id": "mmr-timeline-47",
+          "title": "Dialogue avec le Laos",
+          "summary": "L’agence nationale lao rapporte la rencontre du vice-Premier ministre avec Min Aung Hlaing.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-LAOP"
+          ],
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "mmr-sector-48",
+          "title": "Agriculture",
+          "summary": "Les difficultés logistiques et les coûts des intrants pèsent sur la production et les revenus ruraux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB"
+          ]
+        },
+        {
+          "id": "mmr-sector-49",
+          "title": "Industries et commerce",
+          "summary": "Les coûts de production et les interruptions des échanges limitent la reprise des entreprises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB"
+          ]
+        },
+        {
+          "id": "mmr-sector-50",
+          "title": "Énergie et extraction",
+          "summary": "Les ressources naturelles restent des enjeux économiques, dont l’exploitation est affectée par l’instabilité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRD",
+            "S-L05-MMR-MMRWB"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "mmr-resource-51",
+          "title": "Terres agricoles et ressources naturelles",
+          "summary": "Les capacités agricoles et extractives représentent un potentiel économique mais leur accessibilité varie avec la situation de sécurité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRD",
+            "S-L05-MMR-MMRWB"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "mmr-framework-52",
+          "title": "Cadre institutionnel contesté",
+          "summary": "Le transfert de compétences déclaré en avril 2026 ne permet pas de déduire un contrôle effectif uniforme du territoire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRCONST",
+            "S-L05-MMR-MMRHR",
+            "S-L05-MMR-MMRUN"
+          ]
+        },
+        {
+          "id": "mmr-framework-53",
+          "title": "Cadre régional",
+          "summary": "L’appartenance à l’ASEAN est distincte du niveau de représentation des autorités dans ses réunions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-ASEAN",
+            "S-L05-MMR-KHMCF"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "mmr-security-54",
+          "title": "Crise humanitaire",
+          "summary": "L’ONU alerte sur l’étendue des besoins et les obstacles à l’accès humanitaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRUN"
+          ]
+        },
+        {
+          "id": "mmr-security-55",
+          "title": "Désorganisation des services",
+          "summary": "La situation sécuritaire et les chocs économiques affectent les services essentiels et les moyens de subsistance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB",
+            "S-L05-MMR-MMRUN"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "mmr-issue-67",
+          "title": "Accès à l’assistance",
+          "summary": "Les besoins humanitaires demeurent importants à l’horizon 2027.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRUN"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les besoins humanitaires demeurent importants à l’horizon 2027.",
+          "whyStrategic": "Préserver l’accès impartial et la protection des civils.",
+          "actors": [
+            "ONU",
+            "organisations humanitaires",
+            "communautés"
+          ],
+          "interests": [
+            "Préserver l’accès impartial et la protection des civils."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Financement et couverture du plan"
+          ],
+          "uncertainties": [
+            "Les besoins constituent une projection et non un recensement exhaustif."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "mmr-issue-69",
+          "title": "Légitimité et contrôle effectif",
+          "summary": "Les institutions proclamées ne résolvent ni la contestation ni les divisions territoriales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRCONST",
+            "S-L05-MMR-MMRHR",
+            "S-L05-MMR-MMRUN"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les institutions proclamées ne résolvent ni la contestation ni les divisions territoriales.",
+          "whyStrategic": "Distinguer cadre déclaré, reconnaissance et réalité territoriale.",
+          "actors": [
+            "Autorités",
+            "organisations régionales et internationales",
+            "parties civiles"
+          ],
+          "interests": [
+            "Distinguer cadre déclaré, reconnaissance et réalité territoriale."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Positions diplomatiques et rapports ONU"
+          ],
+          "uncertainties": [
+            "Les déclarations officielles sont attribuées à leur émetteur."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "mmr-issue-71",
+          "title": "Reprise des moyens de subsistance",
+          "summary": "Les difficultés de production et la hausse des prix fragilisent les ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les difficultés de production et la hausse des prix fragilisent les ménages.",
+          "whyStrategic": "Maintenir l’accès aux biens essentiels.",
+          "actors": [
+            "Ménages",
+            "entreprises",
+            "organisations d’aide"
+          ],
+          "interests": [
+            "Maintenir l’accès aux biens essentiels."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Prix et activités économiques"
+          ],
+          "uncertainties": [
+            "Les exercices statistiques ne correspondent pas toujours au calendrier civil."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "mmr-opportunity-73",
+          "title": "Assistance coordonnée",
+          "summary": "L’aide et la coopération civile peuvent soutenir les besoins essentiels si l’accès est possible.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRUN"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mmr-opportunity-74",
+          "title": "Réhabilitation des activités",
+          "summary": "Le rétablissement des services et de la logistique pourrait soutenir certaines activités.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "mmr-risk-75",
+          "title": "Besoins massifs en 2027",
+          "summary": "La persistance du conflit risque de prolonger les besoins humanitaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRUN"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mmr-risk-76",
+          "title": "Inflation et pauvreté",
+          "summary": "La hausse des coûts peut réduire les capacités de subsistance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB",
+            "S-L05-MMR-WEO"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "mmr-swot-56",
+            "title": "Potentiel agricole",
+            "summary": "Le secteur agricole conserve une importance pour les communautés et la sécurité alimentaire.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRWB"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mmr-swot-57",
+            "title": "Position régionale",
+            "summary": "La situation entre Asie du Sud et du Sud-Est offre un potentiel d’échanges.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "mmr-swot-58",
+            "title": "Accès humanitaire contraint",
+            "summary": "Les obstacles à l’assistance limitent la couverture des besoins.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRUN"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mmr-swot-59",
+            "title": "Conflit et fragmentation",
+            "summary": "Les conditions politiques et de sécurité dégradent la prévisibilité économique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRHR",
+              "S-L05-MMR-MMRWB"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "mmr-swot-60",
+            "title": "Assistance coordonnée",
+            "summary": "L’aide et la coopération civile peuvent soutenir les besoins essentiels si l’accès est possible.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRUN"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mmr-swot-61",
+            "title": "Réhabilitation des activités",
+            "summary": "Le rétablissement des services et de la logistique pourrait soutenir certaines activités.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRWB"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "mmr-swot-62",
+            "title": "Besoins massifs en 2027",
+            "summary": "La persistance du conflit risque de prolonger les besoins humanitaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRUN"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mmr-swot-63",
+            "title": "Inflation et pauvreté",
+            "summary": "La hausse des coûts peut réduire les capacités de subsistance.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MMR-MMRWB",
+              "S-L05-MMR-WEO"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "mmr-scenario-64",
+          "title": "Amélioration humanitaire partielle",
+          "summary": "Un accès accru et un financement suffisant permettraient de mieux couvrir les besoins essentiels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRUN"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Amélioration des conditions d’accès"
+          ],
+          "triggers": [
+            "Hausse documentée de la couverture de l’aide"
+          ],
+          "weakSignals": [
+            "Accès et financement du plan ONU"
+          ],
+          "consequences": [
+            "Réduction de certaines privations"
+          ],
+          "limits": [
+            "Une amélioration locale ne signifie pas une normalisation nationale."
+          ]
+        },
+        {
+          "id": "mmr-scenario-65",
+          "title": "Stagnation économique",
+          "summary": "Les coûts et les contraintes logistiques pourraient prolonger la fragilité de la production.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB",
+            "S-L05-MMR-WEO"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Perturbations et coûts persistants"
+          ],
+          "triggers": [
+            "Révisions défavorables des perspectives"
+          ],
+          "weakSignals": [
+            "Prix et activité des entreprises"
+          ],
+          "consequences": [
+            "Revenus réels affaiblis"
+          ],
+          "limits": [
+            "Les statistiques restent particulièrement incertaines."
+          ]
+        },
+        {
+          "id": "mmr-scenario-66",
+          "title": "Crise politique et humanitaire durable",
+          "summary": "L’absence de solution inclusive pourrait prolonger la crise et les déplacements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRHR",
+            "S-L05-MMR-MMRUN"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Dialogue politique bloqué"
+          ],
+          "triggers": [
+            "Dégradation documentée de l’accès humanitaire"
+          ],
+          "weakSignals": [
+            "Besoins et déplacements publiés par l’ONU"
+          ],
+          "consequences": [
+            "Pression accrue sur les communautés"
+          ],
+          "limits": [
+            "L’évolution est hétérogène selon les territoires."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "mmr-watch-68",
+          "title": "Veille : Accès à l’assistance",
+          "summary": "Financement et couverture du plan",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRUN"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mmr-watch-70",
+          "title": "Veille : Légitimité et contrôle effectif",
+          "summary": "Positions diplomatiques et rapports ONU",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRCONST",
+            "S-L05-MMR-MMRHR",
+            "S-L05-MMR-MMRUN"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mmr-watch-72",
+          "title": "Veille : Reprise des moyens de subsistance",
+          "summary": "Prix et activités économiques",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MMR-MMRWB"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}
