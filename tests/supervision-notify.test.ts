@@ -104,14 +104,14 @@ test("messages d'erreur : chaque code connu a sa phrase, un code inconnu ne mont
 // --- Texte des e-mails --------------------------------------------------------------------------------------------------------
 
 test("e-mail immédiat : objet chiffré avec les critiques, alertes triées dans le texte et le HTML, rappel « pas une preuve », lien de gestion", () => {
-  const mail = immediateEmail({ supervisionName: "Test Nigeria", supervisionUrl: "https://equinoxe.news/mon-espace/supervision/abc", alerts: [queued("a-1"), queued("a-2", "importante"), queued("a-3")] });
+  const mail = immediateEmail({ supervisionName: "Test Nigeria", supervisionUrl: "https://www.equinoxe-news.com/mon-espace/supervision/abc", alerts: [queued("a-1"), queued("a-2", "importante"), queued("a-3")] });
   assert.equal(mail.subject, "[Équinoxe] 3 nouvelles alertes dont 2 critiques — Test Nigeria");
   assert.match(mail.text, /\[CRITIQUE\] Événement a-1/);
   assert.match(mail.text, /\[IMPORTANTE\] Événement a-2/);
   assert.match(mail.text, /Origine du classement : Article analysé/);
   assert.match(mail.text, /Source : example\.com — https:\/\/example\.com\/a-1/);
   assert.match(mail.text, /Une alerte n'est pas une preuve/);
-  assert.match(mail.text, /Gérer les notifications : https:\/\/equinoxe\.news\/mon-espace\/supervision\/abc/);
+  assert.match(mail.text, /Gérer les notifications : https:\/\/www\.equinoxe-news\.com\/mon-espace\/supervision\/abc/);
   assert.match(mail.html, /<!doctype html>/);
   assert.match(mail.html, /Gérer les notifications/);
   const single = immediateEmail({ supervisionName: "Veille", supervisionUrl: "https://x.test/", alerts: [queued("a-1", "importante")] });
@@ -149,11 +149,11 @@ test("digest : période dite en clair, total et plafond, objet chiffré", () => 
 });
 
 test("confirmation : le lien est dans le texte et le HTML, la durée de validité est dite, rien n'est envoyé sans clic", () => {
-  const mail = confirmationEmail({ supervisionName: "Test Nigeria", confirmUrl: "https://equinoxe.news/api/supervision-notify/confirm?token=abc.def", manageUrl: "https://x.test/", hours: 48 });
-  assert.match(mail.text, /Confirmer mon adresse : https:\/\/equinoxe\.news\/api\/supervision-notify\/confirm\?token=abc\.def/);
+  const mail = confirmationEmail({ supervisionName: "Test Nigeria", confirmUrl: "https://www.equinoxe-news.com/api/supervision-notify/confirm?token=abc.def", manageUrl: "https://x.test/", hours: 48 });
+  assert.match(mail.text, /Confirmer mon adresse : https:\/\/www\.equinoxe-news\.com\/api\/supervision-notify\/confirm\?token=abc\.def/);
   assert.match(mail.text, /valable 48 heures/);
   assert.match(mail.text, /aucune notification ne sera envoyée/);
-  assert.match(mail.html, /href="https:\/\/equinoxe\.news\/api\/supervision-notify\/confirm\?token=abc\.def"/);
+  assert.match(mail.html, /href="https:\/\/www\.equinoxe-news\.com\/api\/supervision-notify\/confirm\?token=abc\.def"/);
 });
 
 test("e-mail de test : l'exemple est clairement fictif", () => {
@@ -230,7 +230,7 @@ test("Resend : requête bien formée (clé, expéditeur, idempotence), erreurs c
   assert.equal(request.url, "https://api.resend.com/emails");
   assert.equal(request.headers.Authorization, "Bearer re_SECRET_KEY");
   assert.equal(request.headers["Idempotency-Key"], "ob-42");
-  assert.deepEqual(request.body, { from: "Équinoxe Alertes <alertes@alertes.equinoxe.news>", to: ["moi@exemple.fr"], subject: "Objet", text: "Texte", html: "<p>Texte</p>" });
+  assert.deepEqual(request.body, { from: "Équinoxe Alertes <alertes@alertes.equinoxe-news.com>", to: ["moi@exemple.fr"], subject: "Objet", text: "Texte", html: "<p>Texte</p>" });
 
   const fail = (status: number, body: unknown): FetchLike => async () => ({ ok: false, status, json: async () => body });
   const refused = await new ResendProvider("re_SECRET_KEY", DEFAULT_FROM, fail(422, { name: "validation_error", message: "Domain not verified" })).send(mail);

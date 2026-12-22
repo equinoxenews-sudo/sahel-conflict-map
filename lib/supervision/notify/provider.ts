@@ -7,7 +7,7 @@
 //  - la clé n'est jamais journalisée ni renvoyée au navigateur.
 
 export const STAGING_PROJECT_REF = "upoknwoctatqmlonitzx";
-export const DEFAULT_FROM = "Équinoxe Alertes <alertes@alertes.equinoxe.news>";
+export const DEFAULT_FROM = "Équinoxe Alertes <alertes@alertes.equinoxe-news.com>";
 const RESEND_URL = "https://api.resend.com/emails";
 const TIMEOUT_MS = 10_000;
 

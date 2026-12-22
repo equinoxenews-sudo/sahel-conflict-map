@@ -44,7 +44,7 @@ export function emptyReport(): NotifyReport {
 export function defaultDeps(now: Date = new Date()): NotifyDeps & { mode: "live" | "dry_run"; reason: string | null } {
   const env = { EMAIL_MODE: process.env.EMAIL_MODE, RESEND_API_KEY: process.env.RESEND_API_KEY, EMAIL_FROM: process.env.EMAIL_FROM, EMAIL_TEST_RECIPIENTS: process.env.EMAIL_TEST_RECIPIENTS };
   const choice = chooseProvider(env, process.env.NEXT_PUBLIC_SUPABASE_URL ?? "", fetch as unknown as FetchLike);
-  return { db: adminDb(), provider: choice.provider, mode: choice.mode, reason: choice.reason, now, siteUrl: (process.env.SITE_URL ?? "https://equinoxe.news").replace(/\/+$/, ""), secret: notifyTokenSecret() };
+  return { db: adminDb(), provider: choice.provider, mode: choice.mode, reason: choice.reason, now, siteUrl: (process.env.SITE_URL ?? "https://www.equinoxe-news.com").replace(/\/+$/, ""), secret: notifyTokenSecret() };
 }
 
 const manageUrl = (deps: NotifyDeps, supervisionId: string) => `${deps.siteUrl}/mon-espace/supervision/${supervisionId}`;
