@@ -49,6 +49,20 @@
       "language": "en",
       "originalPublisher": "Autorités nigériennes, texte juridique indexé par le HCR",
       "methodNotes": "Attribution factuelle à Autorités nigériennes, texte juridique indexé par le HCR ; vérifier la date de mise à jour et les droits de redistribution avant publication. Ne reprendre ni texte long ni média."
+    },
+    {
+      "id": "S-NER-SAHEL",
+      "publisher": "Le Sahel (ONEP)",
+      "title": "Agadez : le Premier ministre Ali Mahaman Lamine Zeine effectue une mission de 48 heures à Iférouane",
+      "canonicalUrl": "https://www.lesahel.org/agadez-le-premier-ministre-ali-mahaman-lamine-zeine-effectue-une-mission-de-48-heures-a-iferouane/",
+      "publishedAt": "2026-12-07",
+      "accessedAt": "2026-12-07",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Office national d’édition et de presse (Niger)",
+      "methodNotes": "Faits et synthèse uniquement ; contenu original non reproduit. Licence de réutilisation des œuvres non établie."
     }
   ],
   "observations": [
@@ -121,6 +135,24 @@
       ],
       "collectedAt": "2026-11-02",
       "verifiedAt": "2026-11-02",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "ner-politics-head-of-government",
+      "countryCode": "NER",
+      "key": "politics.head_of_government",
+      "label": "Premier ministre",
+      "value": "Ali Mahamane Lamine Zeine",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Niger",
+      "methodology": "Fonction et titulaire vérifiés au 7 décembre 2026, d’après la presse d’État, qui orthographie le nom « Ali Mahaman Lamine Zeine ».",
+      "sourceIds": [
+        "S-NER-SAHEL"
+      ],
+      "collectedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "status": "verified",
       "dataKind": "official_statement"
     },
