@@ -3,7 +3,9 @@ import { LAYER_FETCH_HEADERS } from "./fetchHeaders";
 // Avions militaires du monde entier (ADS-B, sans clé). Deux réseaux de récepteurs
 // bénévoles interrogés ensemble, sans doublon : si l'un refuse ou tarde (adsb.lol ne
 // répondait plus depuis les serveurs du site le 18/10/2026), l'autre suffit.
-// Seuls les appareils qui émettent leur position apparaissent : une centaine en général.
+// Seuls les appareils qui émettent leur position apparaissent : une cinquantaine en direct, plus ceux dont la dernière position date
+// de quelques secondes (champ « lastPosition » : le récepteur les a perdus un instant, ils ne sont pas en panne). Beaucoup d'appareils
+// militaires ne diffusent aucune position (mode S seul) : ils ne peuvent pas être placés sur une carte.
 
 const SOURCES = ["https://opendata.adsb.fi/api/v2/mil", "https://api.adsb.lol/v2/mil"];
 const FETCH_TIMEOUT_MS = 8000;
@@ -38,10 +40,20 @@ interface AdsbAircraft {
   ownOp?: string;
   lat?: number;
   lon?: number;
+  /** Dernière position connue, quand l'appareil n'en a pas émis à la seconde. */
+  lastPosition?: { lat?: number; lon?: number };
   alt_baro?: number | "ground";
   gs?: number;
   track?: number;
   squawk?: string;
+}
+
+/** Position en direct, à défaut la dernière connue ; null si l'appareil n'en diffuse aucune. */
+export function positionOf(a: Pick<AdsbAircraft, "lat" | "lon" | "lastPosition">): { lat: number; lon: number } | null {
+  if (typeof a.lat === "number" && typeof a.lon === "number") return { lat: a.lat, lon: a.lon };
+  const last = a.lastPosition;
+  if (last && typeof last.lat === "number" && typeof last.lon === "number") return { lat: last.lat, lon: last.lon };
+  return null;
 }
 
 async function load(url: string): Promise<AdsbAircraft[]> {
@@ -68,7 +80,8 @@ export async function fetchMilitaryAircraft(): Promise<MilitaryAircraft[]> {
   const lists = await Promise.all(SOURCES.map(load));
   const byHex = new Map<string, MilitaryAircraft>();
   for (const a of lists.flat()) {
-    if (typeof a.hex !== "string" || typeof a.lat !== "number" || typeof a.lon !== "number" || byHex.has(a.hex)) continue;
+    const position = positionOf(a);
+    if (typeof a.hex !== "string" || !position || byHex.has(a.hex)) continue;
     byHex.set(a.hex, {
       hex: a.hex,
       callsign: a.flight?.trim() || null,
@@ -76,8 +89,8 @@ export async function fetchMilitaryAircraft(): Promise<MilitaryAircraft[]> {
       description: a.desc ?? null,
       registration: a.r ?? null,
       operator: a.ownOp ?? null,
-      lat: a.lat,
-      lon: a.lon,
+      lat: position.lat,
+      lon: position.lon,
       altitude: typeof a.alt_baro === "number" ? a.alt_baro : null,
       speed: typeof a.gs === "number" ? a.gs : null,
       heading: typeof a.track === "number" ? a.track : null,

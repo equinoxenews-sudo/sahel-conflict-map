@@ -296,3 +296,172 @@
   display: block;
   font-size: 11.5px;
 }
+
+/* --- Fiche d'un avion (fenêtre ouverte au clic) et étiquettes de la carte ------------------------------------------------------ */
+/* Leaflet dessine popups et infobulles hors de ce composant : seuls des sélecteurs globaux, limités à nos classes, peuvent les habiller.
+   Fond sombre et texte clair partout : sur la carte « gris foncé », un texte noir est illisible. */
+.card {
+  width: 268px;
+  color: #f1f4f7;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+.cardHead {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.cardTitle {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.cardTitle strong {
+  font-size: 14.5px;
+  color: #f4d58a;
+}
+.cardAlert {
+  margin: 8px 0 0;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: rgba(224, 72, 72, 0.18);
+  border: 1px solid rgba(224, 72, 72, 0.6);
+  color: #ffb4b4;
+  font-weight: 600;
+}
+.cardNote {
+  margin: 8px 0 0;
+  color: #b9c3d0;
+  font-style: italic;
+}
+.facts {
+  margin: 10px 0 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
+}
+.facts dt {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #8f9baa;
+}
+.facts dd {
+  margin: 0;
+  color: #f1f4f7;
+  word-break: break-word;
+}
+.cardCoords {
+  margin: 10px 0 0;
+  font-size: 11px;
+  color: #8f9baa;
+}
+.cardActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.cardPrimary,
+.cardGhost {
+  flex: 1;
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.cardPrimary {
+  border: 1px solid #e0b44c;
+  background: #e0b44c;
+  color: #1b1d21;
+  font-weight: 600;
+}
+.cardGhost {
+  border: 1px solid #3a4a60;
+  background: transparent;
+  color: #dfe6ee;
+}
+
+:global(.leaflet-popup.trkPop .leaflet-popup-content-wrapper) {
+  background: #0f1620;
+  color: #f1f4f7;
+  border: 1px solid rgba(224, 180, 76, 0.55);
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
+}
+:global(.leaflet-popup.trkPop .leaflet-popup-content) {
+  margin: 12px;
+  min-width: 0;
+}
+:global(.leaflet-popup.trkPop .leaflet-popup-tip) {
+  background: #0f1620;
+  border: 1px solid rgba(224, 180, 76, 0.55);
+}
+:global(.leaflet-popup.trkPop a.leaflet-popup-close-button) {
+  color: #f1f4f7;
+  opacity: 0.75;
+}
+
+:global(.leaflet-tooltip.trkTip) {
+  background: rgba(10, 16, 24, 0.94);
+  color: #f1f4f7;
+  border: 1px solid rgba(224, 180, 76, 0.55);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  line-height: 1.35;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+:global(.leaflet-tooltip.trkTip strong) {
+  color: #f4d58a;
+}
+:global(.leaflet-tooltip-top.trkTip::before) {
+  border-top-color: rgba(224, 180, 76, 0.55);
+}
+/* Nom d'une zone surveillée : texte clair cerclé de noir, sans cadre, au centre de la zone. */
+:global(.leaflet-tooltip.trkZone) {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #f4d58a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: 0 0 3px #000, 0 0 3px #000, 0 1px 6px #000;
+  pointer-events: none;
+}
+:global(.leaflet-tooltip.trkZone::before) {
+  display: none;
+}
+/* Appareil suivi : étiquette permanente à côté de la flèche. */
+:global(.leaflet-tooltip.trkWatchLabel) {
+  background: rgba(10, 16, 24, 0.9);
+  color: #f4d58a;
+  border: 1px solid rgba(224, 180, 76, 0.7);
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+:global(.leaflet-tooltip.trkWatchLabel::before) {
+  display: none;
+}
+.cardTitle .country {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #dfe6ee;
+}
+.cardTitle .country img {
+  width: 18px;
+  height: auto;
+  border-radius: 2px;
+}
+.cardTitle .line {
+  color: #c4cdd8;
+}
+.card .thumb {
+  flex: none;
+}
