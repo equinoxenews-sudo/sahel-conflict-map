@@ -1,0 +1,1156 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CZE",
+  "slug": "tchequie",
+  "zoneSlug": "europe",
+  "name": "Tchéquie",
+  "officialName": "République tchèque",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-CZE-CZEEC",
+      "publisher": "Commission européenne",
+      "title": "Prévisions économiques d’automne 2026 : Tchéquie",
+      "canonicalUrl": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/czechia/economic-forecast-czechia_en?prefLang=es",
+      "publishedAt": "2026-11-17",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-CZEID",
+      "publisher": "Portail de l’Union européenne",
+      "title": "Profil pays : Tchéquie",
+      "canonicalUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/czechia_en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Portail de l’Union européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-B9",
+      "publisher": "OTAN",
+      "title": "Format de Bucarest : rôle des neuf Alliés",
+      "canonicalUrl": "https://www.nato.int/en/news-and-events/articles/news/2024/06/11/secretary-general-underlines-b9-countries-crucial-role-in-strengthening-natos-deterrence-and-defence",
+      "publishedAt": "2024-06-11",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-COUNCIL",
+      "publisher": "Conseil européen",
+      "title": "Membres du Conseil européen",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/european-council/members/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil européen",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-CZDE",
+      "publisher": "Présidence tchèque",
+      "title": "Visite du président allemand",
+      "canonicalUrl": "https://www.hrad.cz/en/for-media/press-releases/president-pavel-welcomed-german-federal-president-frank-walter-steinmeier-19719",
+      "publishedAt": "2026-12-01",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence tchèque",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-CZG",
+      "publisher": "Gouvernement tchèque",
+      "title": "Réunion conjointe tchéco-slovaque du 10 novembre",
+      "canonicalUrl": "https://vlada.gov.cz/cz/spolecne-zasedani-ceske-a-slovenske-vlady-potvrdilo-dalsi-prohlubovani-strategickeho-partnerstvi-obou-zemi-230031/",
+      "publishedAt": "2026-11-10",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement tchèque",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-CZP",
+      "publisher": "Présidence tchèque",
+      "title": "Entretien du président et du premier ministre annoncé pour le 4 décembre",
+      "canonicalUrl": "https://www.hrad.cz/cs/pro-media/tiskove-zpravy/aktualni-tiskove-zpravy/prezident-republiky-prijme-premiera-andreje-babise-19724",
+      "publishedAt": "2026-12-02",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence tchèque",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-NATO",
+      "publisher": "OTAN",
+      "title": "Élargissement et article 10",
+      "canonicalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/node/108218",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-POLG",
+      "publisher": "Gouvernement polonais",
+      "title": "Premier ministre et actualités",
+      "canonicalUrl": "https://www.gov.pl/web/primeminister",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement polonais",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-CZE-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "cze-obs-1",
+      "countryCode": "CZE",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Prague",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-CZE-CZEID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cze-obs-2",
+      "countryCode": "CZE",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Couronne tchèque (CZK)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-CZE-CZEID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cze-obs-3",
+      "countryCode": "CZE",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Tchèque",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-CZE-CZEID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cze-obs-4",
+      "countryCode": "CZE",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-CZE-CZEID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "cze-obs-5",
+      "countryCode": "CZE",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Petr Pavel",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-CZE-CZP"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cze-obs-6",
+      "countryCode": "CZE",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Andrej Babiš",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-CZE-CZP"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "cze-obs-7",
+      "countryCode": "CZE",
+      "key": "geography.area.eurostat",
+      "label": "Superficie",
+      "value": 78871,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Tchéquie",
+      "methodology": "Superficie publiée par Eurostat via le profil UE.",
+      "sourceIds": [
+        "S-L02-CZE-CZEID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "cze-obs-8",
+      "countryCode": "CZE",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Tchéquie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-CZE-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cze-obs-9",
+      "countryCode": "CZE",
+      "key": "institutions.osce",
+      "label": "État participant de l’OSCE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Tchéquie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-CZE-OSCE"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cze-obs-10",
+      "countryCode": "CZE",
+      "key": "institutions.eu_membership",
+      "label": "Membre de l’Union européenne",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2004-05-01",
+      "geographicScope": "Tchéquie",
+      "methodology": "Tchéquie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2004-05-01.",
+      "sourceIds": [
+        "S-L02-CZE-CZEID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cze-obs-11",
+      "countryCode": "CZE",
+      "key": "institutions.nato",
+      "label": "Membre de l’OTAN",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "1999-03-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Tchéquie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 1999-03-12.",
+      "sourceIds": [
+        "S-L02-CZE-NATO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cze-obs-12",
+      "countryCode": "CZE",
+      "key": "institutions.schengen",
+      "label": "Membre de l’espace Schengen",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2007-12-21",
+      "geographicScope": "Tchéquie",
+      "methodology": "Tchéquie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2007-12-21.",
+      "sourceIds": [
+        "S-L02-CZE-CZEID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "cze-obs-13",
+      "countryCode": "CZE",
+      "key": "economy.ec_growth_2026",
+      "label": "Croissance réelle du PIB — prévision CE",
+      "value": 1.8,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Tchéquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "cze-obs-14",
+      "countryCode": "CZE",
+      "key": "economy.ec_inflation_2026",
+      "label": "Inflation IPCH — prévision CE",
+      "value": 2.1,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Tchéquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "inflation",
+      "theme": "projections"
+    },
+    {
+      "id": "cze-obs-15",
+      "countryCode": "CZE",
+      "key": "economy.ec_unemployment_2026",
+      "label": "Chômage — prévision CE",
+      "value": 3.1,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Tchéquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "unemployment",
+      "theme": "projections"
+    },
+    {
+      "id": "cze-obs-16",
+      "countryCode": "CZE",
+      "key": "economy.ec_budget_balance_2026",
+      "label": "Solde public — prévision CE",
+      "value": -2.7,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Tchéquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "cze-obs-17",
+      "countryCode": "CZE",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute — prévision CE",
+      "value": 45.9,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Tchéquie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "cze-obs-18",
+      "countryCode": "CZE",
+      "key": "economy.ec_growth_2027",
+      "label": "Croissance réelle du PIB 2027 — prévision CE",
+      "value": 2.5,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Tchéquie",
+      "methodology": "Prévision annuelle du 17 novembre 2026, scénario de référence ; ne constitue pas un résultat observé.",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "cze-obs-63",
+      "countryCode": "CZE",
+      "key": "politics.european_council_representation",
+      "label": "Représentation au Conseil européen",
+      "value": "Andrej Babiš",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Tchéquie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-CZE-COUNCIL"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cze-claim-20",
+      "countryCode": "CZE",
+      "statement": "En Tchéquie, république parlementaire, Petr Pavel exerce la présidence et Andrej Babiš dirige le gouvernement en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-CZE-CZP",
+        "S-L02-CZE-CZEID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "cze-claim-19",
+      "countryCode": "CZE",
+      "statement": "Pour la Tchéquie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 1,8 % pour l’année 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Prévision, pas une mesure annuelle définitive."
+      ]
+    },
+    {
+      "id": "cze-claim-24",
+      "countryCode": "CZE",
+      "statement": "La Commission attend un redressement de l’activité tchèque en 2027 malgré le choc énergétique.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "cze-claim-25",
+      "countryCode": "CZE",
+      "statement": "Les dépenses des ménages constituent le principal moteur attendu de l’activité.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-CZE-CZEEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "cze-claim-26",
+      "countryCode": "CZE",
+      "statement": "Le 10 novembre 2026, Prague et Bratislava ont examiné leur coopération dans plusieurs secteurs.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-CZE-CZG"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "cze-rel-21",
+      "countryCode": "CZE",
+      "targetCode": "SVK",
+      "targetIso2": "SK",
+      "targetName": "Slovaquie",
+      "relationType": "cooperation",
+      "title": "Partenariat stratégique",
+      "topics": [],
+      "summary": "Le dixième conseil conjoint des deux gouvernements s’est tenu à Bratislava le 10 novembre 2026.",
+      "validFrom": "2026-11-10",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-CZE-CZG"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "cze-rel-22",
+      "countryCode": "CZE",
+      "targetCode": "POL",
+      "targetIso2": "PL",
+      "targetName": "Pologne",
+      "relationType": "cooperation",
+      "title": "Dialogue de Varsovie",
+      "topics": [],
+      "summary": "Des consultations polono-tchèques ont eu lieu le 3 décembre 2026 dans la capitale polonaise.",
+      "validFrom": "2026-12-03",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-CZE-POLG"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "cze-rel-23",
+      "countryCode": "CZE",
+      "targetCode": "DEU",
+      "targetIso2": "DE",
+      "targetName": "Allemagne",
+      "relationType": "cooperation",
+      "title": "Dialogue présidentiel",
+      "topics": [],
+      "summary": "Petr Pavel a reçu Frank-Walter Steinmeier à Prague le 1er décembre 2026.",
+      "validFrom": "2026-12-01",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-CZE-CZDE"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "cze-strength-30",
+          "title": "Demande domestique",
+          "summary": "Atout à suivre : la consommation contribue à la résilience de la conjoncture.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC",
+            "S-L02-CZE-B9",
+            "S-L02-CZE-CZG"
+          ]
+        },
+        {
+          "id": "cze-strength-38",
+          "title": "Coopération régionale",
+          "summary": "Atout à suivre : les partenariats de défense apportent un cadre de coordination.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC",
+            "S-L02-CZE-B9",
+            "S-L02-CZE-CZG"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "cze-challenge-31",
+          "title": "Sensibilité extérieure",
+          "summary": "Contrainte à surveiller : les exportations restent exposées à la demande des partenaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC",
+            "S-L02-CZE-B9",
+            "S-L02-CZE-CZG"
+          ]
+        },
+        {
+          "id": "cze-challenge-39",
+          "title": "Coûts énergétiques",
+          "summary": "Contrainte à surveiller : la hausse des intrants pèse sur les producteurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC",
+            "S-L02-CZE-B9",
+            "S-L02-CZE-CZG"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "cze-timeline-55",
+          "title": "Adhésion à l’OTAN",
+          "summary": "Tchéquie : entrée dans l’Alliance atlantique lors de l’élargissement de 1999.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-NATO"
+          ],
+          "date": "1999-03-12"
+        },
+        {
+          "id": "cze-timeline-56",
+          "title": "Adhésion à l’Union européenne",
+          "summary": "Le traité d’adhésion de Tchéquie devient effectif dans le cadre de l’élargissement de 2004.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEID"
+          ],
+          "date": "2004-05-01"
+        },
+        {
+          "id": "cze-timeline-57",
+          "title": "Intégration à Schengen",
+          "summary": "Les dispositions de libre circulation de Schengen s’appliquent à Tchéquie à compter de cette date.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEID"
+          ],
+          "date": "2007-12-21"
+        },
+        {
+          "id": "cze-timeline-58",
+          "title": "Conseil conjoint avec Bratislava",
+          "summary": "Les deux cabinets évaluent leurs engagements stratégiques et sectoriels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZG"
+          ],
+          "date": "2026-11-10"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "cze-sector-59",
+          "title": "Demande privée",
+          "summary": "Le scénario économique de novembre repose largement sur les dépenses des ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-sector-60",
+          "title": "Activité exportatrice",
+          "summary": "Les exportations nettes subissent en 2026 des conditions moins favorables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-sector-61",
+          "title": "Équipements et investissement",
+          "summary": "La reprise prévue de l’investissement participe au rebond attendu en 2027.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "cze-security-62",
+          "title": "Coopération de défense",
+          "summary": "La Tchéquie contribue aux consultations des Alliés orientaux et approfondit le dialogue de défense avec la Slovaquie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-B9",
+            "S-L02-CZE-CZG"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "cze-issue-27",
+          "title": "Demande et industrie",
+          "summary": "Limiter l’exposition des producteurs aux coûts importés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la Commission attend un redressement de l’activité tchèque en 2027 malgré le choc énergétique.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à limiter l’exposition des producteurs aux coûts importés.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Commandes industrielles et prix de gros de l’énergie"
+          ],
+          "uncertainties": [
+            "Vigueur de la demande extérieure"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "cze-issue-35",
+          "title": "Pouvoir d’achat",
+          "summary": "Maintenir la consommation sans raviver les tensions sur les prix.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : les dépenses des ménages constituent le principal moteur attendu de l’activité.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à maintenir la consommation sans raviver les tensions sur les prix.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Salaires réels et épargne des ménages"
+          ],
+          "uncertainties": [
+            "Transmission des prix énergétiques"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "cze-issue-43",
+          "title": "Partenariat slovaque",
+          "summary": "Convertir les consultations politiques en projets communs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZG"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : le 10 novembre 2026, Prague et Bratislava ont examiné leur coopération dans plusieurs secteurs.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à convertir les consultations politiques en projets communs.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Suivi des engagements interministériels"
+          ],
+          "uncertainties": [
+            "Continuité des priorités gouvernementales"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "cze-opportunity-32",
+          "title": "Perspective : Demande et industrie",
+          "summary": "Les carnets de commandes se reconstituent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-opportunity-40",
+          "title": "Perspective : Pouvoir d’achat",
+          "summary": "Les gains salariaux réels alimentent les achats.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "cze-risk-33",
+          "title": "Risque : Demande et industrie",
+          "summary": "Les coûts énergétiques retardent l’investissement industriel.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-risk-41",
+          "title": "Risque : Pouvoir d’achat",
+          "summary": "Les ménages reportent leurs dépenses durables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "cze-swot-strengths-47",
+            "title": "Demande domestique",
+            "summary": "La consommation contribue à la résilience de la conjoncture.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          },
+          {
+            "id": "cze-swot-strengths-48",
+            "title": "Coopération régionale",
+            "summary": "Les partenariats de défense apportent un cadre de coordination.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "cze-swot-weaknesses-49",
+            "title": "Sensibilité extérieure",
+            "summary": "Les exportations restent exposées à la demande des partenaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          },
+          {
+            "id": "cze-swot-weaknesses-50",
+            "title": "Coûts énergétiques",
+            "summary": "La hausse des intrants pèse sur les producteurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "cze-swot-opportunities-51",
+            "title": "Reprise de l’investissement",
+            "summary": "Le redémarrage anticipé des dépenses en capital pourrait soutenir la production.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          },
+          {
+            "id": "cze-swot-opportunities-52",
+            "title": "Coordination avec Bratislava",
+            "summary": "Le dialogue bilatéral offre un levier de coopération.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "cze-swot-threats-53",
+            "title": "Contraction des débouchés",
+            "summary": "Un ralentissement chez les partenaires pourrait affaiblir les commandes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          },
+          {
+            "id": "cze-swot-threats-54",
+            "title": "Inflation importée",
+            "summary": "Un nouveau choc énergétique pourrait peser sur le pouvoir d’achat.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-CZE-CZEEC",
+              "S-L02-CZE-B9",
+              "S-L02-CZE-CZG"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "cze-scenario-34",
+          "title": "Amélioration : Demande et industrie",
+          "summary": "Les carnets de commandes se reconstituent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Vigueur de la demande extérieure."
+          ],
+          "triggers": [
+            "Rebond de la production"
+          ],
+          "weakSignals": [
+            "Commandes industrielles et prix de gros de l’énergie"
+          ],
+          "consequences": [
+            "Effet envisagé : les carnets de commandes se reconstituent."
+          ],
+          "limits": [
+            "La reprise industrielle dépend aussi de la demande des partenaires commerciaux."
+          ]
+        },
+        {
+          "id": "cze-scenario-42",
+          "title": "Dégradation : Pouvoir d’achat",
+          "summary": "Les ménages reportent leurs dépenses durables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Transmission des prix énergétiques."
+          ],
+          "triggers": [
+            "Hausse de l’épargne de précaution"
+          ],
+          "weakSignals": [
+            "Salaires réels et épargne des ménages"
+          ],
+          "consequences": [
+            "Effet envisagé : les ménages reportent leurs dépenses durables."
+          ],
+          "limits": [
+            "La réaction de la consommation varie selon les revenus et la répercussion des coûts énergétiques."
+          ]
+        },
+        {
+          "id": "cze-scenario-46",
+          "title": "Dégradation : Partenariat slovaque",
+          "summary": "Les consultations débouchent sur peu de réalisations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZG"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Continuité des priorités gouvernementales."
+          ],
+          "triggers": [
+            "Retard des projets communs"
+          ],
+          "weakSignals": [
+            "Suivi des engagements interministériels"
+          ],
+          "consequences": [
+            "Effet envisagé : les consultations débouchent sur peu de réalisations."
+          ],
+          "limits": [
+            "Les annonces bilatérales ne préjugent pas de la mise en œuvre des projets tchéco-slovaques."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "cze-watch-28",
+          "title": "Suivi : Demande et industrie",
+          "summary": "Commandes industrielles et prix de gros de l’énergie ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-watch-36",
+          "title": "Suivi : Pouvoir d’achat",
+          "summary": "Salaires réels et épargne des ménages ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-watch-44",
+          "title": "Suivi : Partenariat slovaque",
+          "summary": "Suivi des engagements interministériels ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZG"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "cze-vulnerability-29",
+          "title": "Exposition : Demande et industrie",
+          "summary": "Vigueur de la demande extérieure : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-vulnerability-37",
+          "title": "Exposition : Pouvoir d’achat",
+          "summary": "Transmission des prix énergétiques : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZEEC"
+          ]
+        },
+        {
+          "id": "cze-vulnerability-45",
+          "title": "Exposition : Partenariat slovaque",
+          "summary": "Continuité des priorités gouvernementales : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-CZE-CZG"
+          ]
+        }
+      ]
+    }
+  }
+}

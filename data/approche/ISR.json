@@ -1,0 +1,1038 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "ISR",
+  "slug": "israel",
+  "zoneSlug": "moyen-orient",
+  "name": "Israël",
+  "officialName": "État d’Israël",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-ISR-ISRD",
+      "publisher": "France Diplomatie",
+      "title": "Présentation d’Israël",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/israelpalestine/presentation-d-israel",
+      "publishedAt": "2026-10-26",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "France Diplomatie",
+      "methodNotes": "La composition gouvernementale est antérieure au changement de décembre."
+    },
+    {
+      "id": "S-L02-ISR-ISRE",
+      "publisher": "Ministère israélien des Affaires étrangères",
+      "title": "Traité de paix Israël-Égypte",
+      "canonicalUrl": "https://www.gov.il/en/pages/israel-egypt-peace-treaty",
+      "publishedAt": "1979-03-26",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère israélien des Affaires étrangères",
+      "methodNotes": "Page sans texte lisible à l’ouverture ; traité indexé."
+    },
+    {
+      "id": "S-L02-ISR-ISRJ",
+      "publisher": "Ministère israélien des Affaires étrangères",
+      "title": "Traité de paix Israël-Jordanie",
+      "canonicalUrl": "https://www.gov.il/en/pages/israel-jordan-peace-treaty",
+      "publishedAt": "1994-10-26",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère israélien des Affaires étrangères",
+      "methodNotes": "Page sans texte lisible à l’ouverture ; traité indexé."
+    },
+    {
+      "id": "S-L02-ISR-ISRL",
+      "publisher": "Knesset",
+      "title": "Loi fondamentale sur l’État-nation",
+      "canonicalUrl": "https://main.knesset.gov.il/EN/News/PressReleases/Pages/Pr13978_pg.aspx",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Knesset",
+      "methodNotes": "Page ouverte sans texte lisible ; article 4 disponible dans le résultat indexé."
+    },
+    {
+      "id": "S-L02-ISR-ISRO",
+      "publisher": "OCDE",
+      "title": "Perspectives économiques, Israël",
+      "canonicalUrl": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/israel_73944250.html?wcmmode=disabled",
+      "publishedAt": "2026-12-04",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCDE",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-ISR-ISRP",
+      "publisher": "Présidence israélienne",
+      "title": "Installation du 38e gouvernement",
+      "canonicalUrl": "https://www.president.gov.il/en/the-38th-government-of-the-state-of-israel-assembles-at-the-presidents-residence-for-the-traditional-photo-with-president-herzog/",
+      "publishedAt": "2026-12-10",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence israélienne",
+      "methodNotes": "Page de la présidence rouverte : elle confirme la prestation de serment et l’identité du premier ministre le 10 décembre 2026."
+    },
+    {
+      "id": "S-L02-ISR-PSEEE",
+      "publisher": "Service européen pour l’action extérieure",
+      "title": "Conférence avec Mohammad Mustafa à Ramallah",
+      "canonicalUrl": "https://www.eeas.europa.eu/eeas/palestine-press-conference-high-representativevice-president-kaja-kallas-and-prime-minister-state_en",
+      "publishedAt": "2026-12-15",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Service européen pour l’action extérieure",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-ISR-PSEH",
+      "publisher": "OCHA",
+      "title": "Rapport humanitaire du 10 décembre 2026",
+      "canonicalUrl": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+      "publishedAt": "2026-12-10",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCHA",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-ISR-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    },
+    {
+      "id": "S-L02-ISR-K38",
+      "publisher": "Knesset",
+      "title": "Vote et prestation de serment du 38e gouvernement",
+      "canonicalUrl": "https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx",
+      "publishedAt": "2026-12-10",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Knesset",
+      "methodNotes": "Communiqué officiel indexé confirmant le vote et la prestation de serment de Gadi Eisenkot ; ouverture directe refusée. Corroboré par la présidence, dont la page a été ouverte."
+    }
+  ],
+  "observations": [
+    {
+      "id": "isr-obs-1",
+      "countryCode": "ISR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Jérusalem (capitale désignée par Israël ; statut international disputé)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-ISR-ISRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "isr-obs-2",
+      "countryCode": "ISR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Nouveau shekel israélien (ILS)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-ISR-ISRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "isr-obs-3",
+      "countryCode": "ISR",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Hébreu ; arabe à statut spécial",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Le statut juridique de l’arabe est distingué de celui de l’hébreu selon la loi fondamentale de 2018.",
+      "sourceIds": [
+        "S-L02-ISR-ISRL",
+        "S-L02-ISR-ISRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "isr-obs-4",
+      "countryCode": "ISR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Démocratie parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-ISR-ISRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "isr-obs-5",
+      "countryCode": "ISR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Isaac Herzog",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-ISR-ISRP"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "isr-obs-6",
+      "countryCode": "ISR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Gadi Eisenkot",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-ISR-ISRP",
+        "S-L02-ISR-K38"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "isr-obs-7",
+      "countryCode": "ISR",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 20770,
+      "unit": "km²",
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Superficie présentée par France Diplomatie, sans date de mesure précisée ; ne tranche pas les revendications territoriales.",
+      "sourceIds": [
+        "S-L02-ISR-ISRD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "isr-obs-8",
+      "countryCode": "ISR",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Israël — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-ISR-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "isr-obs-9",
+      "countryCode": "ISR",
+      "key": "institutions.oecd",
+      "label": "Membre de l’OCDE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Israël",
+      "methodology": "Israël — Membre de l’OCDE : statut documenté par OCDE ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-ISR-ISRO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "isr-obs-10",
+      "countryCode": "ISR",
+      "key": "economy.growth_oecd_2026",
+      "label": "Croissance réelle du PIB total — prévision OCDE",
+      "value": 5.9,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Israël",
+      "methodology": "Prévision OCDE du 4 décembre 2026, PIB total ; inclut la production à l’étranger.",
+      "sourceIds": [
+        "S-L02-ISR-ISRO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "isr-obs-11",
+      "countryCode": "ISR",
+      "key": "economy.growth_oecd_excl_abroad_2026",
+      "label": "Croissance hors production à l’étranger — prévision OCDE",
+      "value": 3.1,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Israël",
+      "methodology": "Périmètre distinct du PIB total : hors production à l’étranger, selon l’OCDE.",
+      "sourceIds": [
+        "S-L02-ISR-ISRO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "isr-obs-12",
+      "countryCode": "ISR",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique",
+      "value": null,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Israël",
+      "methodology": "Ratio annuel récent à vérifier.",
+      "sourceIds": [
+        "S-L02-ISR-ISRO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement"
+    }
+  ],
+  "claims": [
+    {
+      "id": "isr-claim-13",
+      "countryCode": "ISR",
+      "statement": "En Israël, Gadi Eisenkot a pris la tête du 38e gouvernement le 10 décembre 2026, tandis qu’Isaac Herzog exerce la présidence de l’État.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ISR-ISRP",
+        "S-L02-ISR-K38"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "isr-claim-18",
+      "countryCode": "ISR",
+      "statement": "La Knesset a approuvé la formation du 38e gouvernement le 10 décembre 2026, avant la prestation de serment des ministres.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ISR-ISRP",
+        "S-L02-ISR-K38"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "isr-claim-19",
+      "countryCode": "ISR",
+      "statement": "Les perspectives de l’OCDE relèvent une dynamique d’investissement dans l’intelligence artificielle en 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ISR-ISRO"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "isr-claim-20",
+      "countryCode": "ISR",
+      "statement": "Les traités de paix avec l’Égypte et la Jordanie structurent des relations bilatérales distinctes du conflit palestinien.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-ISR-ISRE",
+        "S-L02-ISR-ISRJ",
+        "S-L02-ISR-PSEEE"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "isr-rel-14",
+      "countryCode": "ISR",
+      "targetCode": "EGY",
+      "targetIso2": "EG",
+      "targetName": "Égypte",
+      "relationType": "treaty",
+      "title": "Paix israélo-égyptienne",
+      "topics": [],
+      "summary": "Le traité du 26 mars 1979 organise la normalisation entre Israël et l’Égypte.",
+      "validFrom": "1979-03-26",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-ISR-ISRE"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "isr-rel-15",
+      "countryCode": "ISR",
+      "targetCode": "JOR",
+      "targetIso2": "JO",
+      "targetName": "Jordanie",
+      "relationType": "treaty",
+      "title": "Paix israélo-jordanienne",
+      "topics": [],
+      "summary": "Le traité du 26 octobre 1994 formalise la paix avec le royaume hachémite.",
+      "validFrom": "1994-10-26",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-ISR-ISRJ"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "isr-rel-16",
+      "countryCode": "ISR",
+      "targetCode": "PSE",
+      "targetIso2": "PS",
+      "targetName": "Palestine",
+      "relationType": "tension",
+      "title": "Conflit et perspectives de règlement",
+      "topics": [],
+      "summary": "La situation humanitaire et les violences en Cisjordanie restent des enjeux majeurs du dialogue israélo-palestinien en décembre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-ISR-PSEH",
+        "S-L02-ISR-PSEEE"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "isr-rel-17",
+      "countryCode": "ISR",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "cooperation",
+      "title": "Partenariat stratégique",
+      "topics": [],
+      "summary": "Washington est identifié par la diplomatie française comme le partenaire stratégique central d’Israël.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-ISR-ISRD"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "isr-strength-24",
+          "title": "Capacité de reprise",
+          "summary": "Atout à suivre : les projections de l’OCDE indiquent un potentiel de redressement de l’activité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO",
+            "S-L02-ISR-ISRP",
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEH"
+          ]
+        },
+        {
+          "id": "isr-strength-32",
+          "title": "Cadres diplomatiques",
+          "summary": "Atout à suivre : les accords de paix avec des voisins offrent des canaux institutionnels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO",
+            "S-L02-ISR-ISRP",
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEH"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "isr-challenge-25",
+          "title": "Coûts sécuritaires",
+          "summary": "Contrainte à surveiller : la situation régionale impose des contraintes à l’économie et aux institutions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO",
+            "S-L02-ISR-ISRP",
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEH"
+          ]
+        },
+        {
+          "id": "isr-challenge-33",
+          "title": "Transition politique",
+          "summary": "Contrainte à surveiller : la nouvelle coalition doit établir une continuité décisionnelle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO",
+            "S-L02-ISR-ISRP",
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEH"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "isr-timeline-49",
+          "title": "Traité de paix avec l’Égypte",
+          "summary": "La signature du traité établit un cadre de paix entre les deux États.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRE"
+          ],
+          "date": "1979-03-26"
+        },
+        {
+          "id": "isr-timeline-50",
+          "title": "Traité avec la Jordanie",
+          "summary": "Les deux gouvernements signent leur accord de paix bilatéral.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRJ"
+          ],
+          "date": "1994-10-26"
+        },
+        {
+          "id": "isr-timeline-51",
+          "title": "Installation du 38e gouvernement",
+          "summary": "La Knesset approuve le nouveau gouvernement ; la présidence confirme l’entrée en fonctions de l’équipe dirigée par Gadi Eisenkot.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRP",
+            "S-L02-ISR-K38"
+          ],
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "isr-sector-52",
+          "title": "Intelligence artificielle",
+          "summary": "Les investissements privés dans l’IA ont alimenté l’innovation en 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ]
+        },
+        {
+          "id": "isr-sector-53",
+          "title": "Services technologiques",
+          "summary": "La dynamique des entreprises innovantes représente un moteur potentiel de la reprise.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ]
+        },
+        {
+          "id": "isr-sector-54",
+          "title": "Demande intérieure",
+          "summary": "L’OCDE relève une amélioration de la confiance des consommateurs à l’automne 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "isr-security-55",
+          "title": "Environnement sécuritaire régional",
+          "summary": "La transition politique intervient dans un environnement marqué par des tensions régionales et par l’alliance stratégique américaine.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRD",
+            "S-L02-ISR-ISRP"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "isr-issue-21",
+          "title": "Transition gouvernementale",
+          "summary": "Traduire la nouvelle direction politique en décisions durables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRP"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : le 38e gouvernement israélien est entré en fonctions le 10 décembre 2026 sous Gadi Eisenkot.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à traduire la nouvelle direction politique en décisions durables.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Votes de la Knesset et décisions ministérielles"
+          ],
+          "uncertainties": [
+            "Cohésion de la coalition"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "isr-issue-29",
+          "title": "Innovation et reprise",
+          "summary": "Consolider la productivité et limiter la dépendance au cycle technologique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : les perspectives de l’OCDE relèvent une dynamique d’investissement dans l’intelligence artificielle en 2026.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à consolider la productivité et limiter la dépendance au cycle technologique.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Financements privés et activité des entreprises technologiques"
+          ],
+          "uncertainties": [
+            "Conditions financières et situation régionale"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "isr-issue-37",
+          "title": "Diplomatie régionale",
+          "summary": "Préserver les canaux diplomatiques et réduire les tensions régionales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEEE"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : les traités de paix avec l’Égypte et la Jordanie structurent des relations bilatérales distinctes du conflit palestinien.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à préserver les canaux diplomatiques et réduire les tensions régionales.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Dialogue bilatéral et mise en œuvre des accords"
+          ],
+          "uncertainties": [
+            "Évolution de la situation humanitaire et sécuritaire"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "isr-opportunity-26",
+          "title": "Perspective : Transition gouvernementale",
+          "summary": "La coalition maintient un agenda institutionnel cohérent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRP"
+          ]
+        },
+        {
+          "id": "isr-opportunity-34",
+          "title": "Perspective : Innovation et reprise",
+          "summary": "Les capitaux technologiques soutiennent l’activité locale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "isr-risk-27",
+          "title": "Risque : Transition gouvernementale",
+          "summary": "Des désaccords internes bloquent des décisions majeures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRP"
+          ]
+        },
+        {
+          "id": "isr-risk-35",
+          "title": "Risque : Innovation et reprise",
+          "summary": "Le financement se contracte et les projets sont différés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "isr-swot-strengths-41",
+            "title": "Capacité de reprise",
+            "summary": "Les projections de l’OCDE indiquent un potentiel de redressement de l’activité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          },
+          {
+            "id": "isr-swot-strengths-42",
+            "title": "Cadres diplomatiques",
+            "summary": "Les accords de paix avec des voisins offrent des canaux institutionnels.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "isr-swot-weaknesses-43",
+            "title": "Coûts sécuritaires",
+            "summary": "La situation régionale impose des contraintes à l’économie et aux institutions.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          },
+          {
+            "id": "isr-swot-weaknesses-44",
+            "title": "Transition politique",
+            "summary": "La nouvelle coalition doit établir une continuité décisionnelle.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "isr-swot-opportunities-45",
+            "title": "Reprise des investissements",
+            "summary": "Une stabilisation du contexte pourrait soutenir la dépense privée.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          },
+          {
+            "id": "isr-swot-opportunities-46",
+            "title": "Dialogue régional",
+            "summary": "Les cadres diplomatiques existants peuvent faciliter la désescalade.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "isr-swot-threats-47",
+            "title": "Extension du conflit",
+            "summary": "Une aggravation régionale pourrait dégrader l’activité et la sécurité civile.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          },
+          {
+            "id": "isr-swot-threats-48",
+            "title": "Crise humanitaire",
+            "summary": "La persistance des difficultés d’accès peut accentuer les tensions diplomatiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-ISR-ISRO",
+              "S-L02-ISR-ISRP",
+              "S-L02-ISR-ISRE",
+              "S-L02-ISR-ISRJ",
+              "S-L02-ISR-PSEH"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "isr-scenario-28",
+          "title": "Amélioration : Transition gouvernementale",
+          "summary": "La coalition maintient un agenda institutionnel cohérent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRP"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Cohésion de la coalition."
+          ],
+          "triggers": [
+            "Adoption de textes prioritaires"
+          ],
+          "weakSignals": [
+            "Votes de la Knesset et décisions ministérielles"
+          ],
+          "consequences": [
+            "Effet envisagé : la coalition maintient un agenda institutionnel cohérent."
+          ],
+          "limits": [
+            "L’investiture de décembre ne suffit pas à établir la stabilité future de la coalition."
+          ]
+        },
+        {
+          "id": "isr-scenario-36",
+          "title": "Dégradation : Innovation et reprise",
+          "summary": "Le financement se contracte et les projets sont différés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Conditions financières et situation régionale."
+          ],
+          "triggers": [
+            "Recul des levées de fonds"
+          ],
+          "weakSignals": [
+            "Financements privés et activité des entreprises technologiques"
+          ],
+          "consequences": [
+            "Effet envisagé : le financement se contracte et les projets sont différés."
+          ],
+          "limits": [
+            "Les projections d’investissement technologique restent sensibles au financement et au contexte régional."
+          ]
+        },
+        {
+          "id": "isr-scenario-40",
+          "title": "Dégradation : Diplomatie régionale",
+          "summary": "La détérioration régionale met les relations sous pression.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEEE"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Évolution de la situation humanitaire et sécuritaire."
+          ],
+          "triggers": [
+            "Suspension de contacts officiels"
+          ],
+          "weakSignals": [
+            "Dialogue bilatéral et mise en œuvre des accords"
+          ],
+          "consequences": [
+            "Effet envisagé : la détérioration régionale met les relations sous pression."
+          ],
+          "limits": [
+            "La pression sur les relations diplomatiques ne signifie pas automatiquement une remise en cause des traités de paix."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "isr-watch-22",
+          "title": "Suivi : Transition gouvernementale",
+          "summary": "Votes de la Knesset et décisions ministérielles ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRP"
+          ]
+        },
+        {
+          "id": "isr-watch-30",
+          "title": "Suivi : Innovation et reprise",
+          "summary": "Financements privés et activité des entreprises technologiques ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ]
+        },
+        {
+          "id": "isr-watch-38",
+          "title": "Suivi : Diplomatie régionale",
+          "summary": "Dialogue bilatéral et mise en œuvre des accords ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEEE"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "isr-vulnerability-23",
+          "title": "Exposition : Transition gouvernementale",
+          "summary": "Cohésion de la coalition : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRP"
+          ]
+        },
+        {
+          "id": "isr-vulnerability-31",
+          "title": "Exposition : Innovation et reprise",
+          "summary": "Conditions financières et situation régionale : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRO"
+          ]
+        },
+        {
+          "id": "isr-vulnerability-39",
+          "title": "Exposition : Diplomatie régionale",
+          "summary": "Évolution de la situation humanitaire et sécuritaire : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-ISR-ISRE",
+            "S-L02-ISR-ISRJ",
+            "S-L02-ISR-PSEEE"
+          ]
+        }
+      ]
+    }
+  }
+}

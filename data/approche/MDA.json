@@ -1,0 +1,1032 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MDA",
+  "slug": "moldavie",
+  "zoneSlug": "europe",
+  "name": "Moldavie",
+  "officialName": "République de Moldavie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-MDA-MDACL",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Ouverture des négociations sur deux groupes de chapitres",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/13/enlargement-eu-and-moldova-start-negotiations-on-internal-market-competitiveness-and-inclusive-growth/",
+      "publishedAt": "2026-10-13",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDACON",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Moldavie : processus d’adhésion",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/policies/moldova/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDAD",
+      "publisher": "France Diplomatie",
+      "title": "Présentation de la Moldavie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/moldavie/presentation-de-la-moldavie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "France Diplomatie",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDAG",
+      "publisher": "Moldpres",
+      "title": "Consultations pour la désignation du premier ministre",
+      "canonicalUrl": "https://www.moldpres.md/eng/politics/live-president-holds-press-briefing-following-consultations-on-nominating-candidate-for-prime-minister",
+      "publishedAt": "2026-12-17",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Moldpres",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDAN",
+      "publisher": "OTAN",
+      "title": "Relations avec la République de Moldavie",
+      "canonicalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-the-republic-of-moldova",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDAO",
+      "publisher": "OSCE",
+      "title": "Moldavie et mission de l’OSCE",
+      "canonicalUrl": "https://www.osce.org/country/moldova",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDAP",
+      "publisher": "Présidence moldave",
+      "title": "Actualités de la présidence",
+      "canonicalUrl": "https://presedinte.md/eng/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence moldave",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDAS",
+      "publisher": "OTAN",
+      "title": "Discours au Forum de sécurité de Moldavie",
+      "canonicalUrl": "https://www.nato.int/en/news-and-events/events/transcripts/2026/10/09/speech-by-nato-deputy-secretary-general-radmila-shekerinska-at-the-moldova-security-forum-2026",
+      "publishedAt": "2026-10-09",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-MDAW",
+      "publisher": "Banque mondiale",
+      "title": "Vue d’ensemble : Moldavie",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/moldova",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-ROD",
+      "publisher": "France Diplomatie",
+      "title": "Présentation de la Roumanie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/roumanie/presentation-de-la-roumanie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "France Diplomatie",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-MDA-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "mda-obs-1",
+      "countryCode": "MDA",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Chișinău",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-MDA-MDAD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mda-obs-2",
+      "countryCode": "MDA",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Leu moldave (MDL)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-MDA-MDAD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mda-obs-3",
+      "countryCode": "MDA",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Roumain",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-MDA-MDAD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mda-obs-4",
+      "countryCode": "MDA",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-MDA-MDAD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mda-obs-5",
+      "countryCode": "MDA",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Maia Sandu",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-MDA-MDAP"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mda-obs-6",
+      "countryCode": "MDA",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": null,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Transition gouvernementale en cours ; sources de 2026 incohérentes, titulaire à confirmer.",
+      "sourceIds": [
+        "S-L02-MDA-MDAG"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mda-obs-7",
+      "countryCode": "MDA",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie",
+      "value": 33700,
+      "unit": "km²",
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Superficie présentée par France Diplomatie, sans date de mesure précisée ; ne tranche pas les revendications territoriales.",
+      "sourceIds": [
+        "S-L02-MDA-MDAD"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "mda-obs-8",
+      "countryCode": "MDA",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Moldavie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-MDA-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mda-obs-9",
+      "countryCode": "MDA",
+      "key": "institutions.osce",
+      "label": "État participant de l’OSCE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "1992",
+      "geographicScope": "Moldavie",
+      "methodology": "Moldavie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 1992.",
+      "sourceIds": [
+        "S-L02-MDA-MDAO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mda-obs-10",
+      "countryCode": "MDA",
+      "key": "politics.eu_candidate",
+      "label": "Statut vis-à-vis de l’Union européenne",
+      "value": "Pays candidat ; négociations d’adhésion ouvertes",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-MDA-MDACON"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mda-obs-11",
+      "countryCode": "MDA",
+      "key": "defense.constitutional_neutrality",
+      "label": "Neutralité constitutionnelle",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Moldavie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-MDA-MDAN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    },
+    {
+      "id": "mda-obs-12",
+      "countryCode": "MDA",
+      "key": "economy.growth_wb_h1_2026",
+      "label": "Croissance réelle au premier semestre",
+      "value": 0.6,
+      "unit": "%",
+      "referencePeriod": "2026-H1",
+      "geographicScope": "Moldavie",
+      "methodology": "Glissement annuel du PIB réel au premier semestre, pas une croissance annuelle.",
+      "sourceIds": [
+        "S-L02-MDA-MDAW"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "topic": "growth",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "mda-obs-13",
+      "countryCode": "MDA",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique",
+      "value": null,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Moldavie",
+      "methodology": "Ratio annuel non confirmé.",
+      "sourceIds": [
+        "S-L02-MDA-MDAW"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mda-claim-14",
+      "countryCode": "MDA",
+      "statement": "Maia Sandu préside la République de Moldavie, engagée dans des négociations d’adhésion à l’Union européenne ouvertes en juin 2024.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-MDA-MDAP",
+        "S-L02-MDA-MDACON"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Le titulaire de la primature nécessite une nouvelle vérification dans le contexte des consultations du 17 décembre 2026 ; l’observation correspondante reste pending."
+      ]
+    },
+    {
+      "id": "mda-claim-18",
+      "countryCode": "MDA",
+      "statement": "Deux groupes de chapitres supplémentaires ont été ouverts le 13 octobre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-MDA-MDACL"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mda-claim-19",
+      "countryCode": "MDA",
+      "statement": "La croissance réelle a ralenti à 0,6 % au premier semestre 2026 selon la Banque mondiale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-MDA-MDAW"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mda-claim-20",
+      "countryCode": "MDA",
+      "statement": "La coopération avec l’OTAN s’inscrit dans le respect de la neutralité constitutionnelle moldave.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-MDA-MDAN",
+        "S-L02-MDA-MDAO"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "mda-rel-15",
+      "countryCode": "MDA",
+      "targetCode": "ROU",
+      "targetIso2": "RO",
+      "targetName": "Roumanie",
+      "relationType": "cooperation",
+      "title": "Soutien au parcours européen",
+      "topics": [],
+      "summary": "Bucarest soutient le processus d’élargissement avec une attention particulière portée à Chișinău.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-MDA-ROD"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "mda-rel-16",
+      "countryCode": "MDA",
+      "targetCode": "UKR",
+      "targetIso2": "UA",
+      "targetName": "Ukraine",
+      "relationType": "cooperation",
+      "title": "Soutien politique au voisin ukrainien",
+      "topics": [],
+      "summary": "Le discours de l’OTAN du 9 octobre 2026 salue le soutien moldave à l’Ukraine.",
+      "validFrom": "2026-10-09",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-MDA-MDAS"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "mda-rel-17",
+      "countryCode": "MDA",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Diversification commerciale",
+      "topics": [],
+      "summary": "La Moldavie a demandé un appui français pour diversifier les marchés de ses produits alimentaires.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-MDA-MDAD"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "mda-strength-24",
+          "title": "Ancrage européen",
+          "summary": "Atout à suivre : le processus d’adhésion offre un cadre institutionnel de réformes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL",
+            "S-L02-MDA-MDAW",
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ]
+        },
+        {
+          "id": "mda-strength-32",
+          "title": "Partenariats extérieurs",
+          "summary": "Atout à suivre : les dispositifs de coopération internationale soutiennent le développement des capacités.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL",
+            "S-L02-MDA-MDAW",
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "mda-challenge-25",
+          "title": "Faible croissance",
+          "summary": "Contrainte à surveiller : le ralentissement mesuré au premier semestre 2026 limite les ressources.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL",
+            "S-L02-MDA-MDAW",
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ]
+        },
+        {
+          "id": "mda-challenge-33",
+          "title": "Exposition énergétique",
+          "summary": "Contrainte à surveiller : les coûts et la sécurité d’approvisionnement restent des contraintes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL",
+            "S-L02-MDA-MDAW",
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "mda-timeline-49",
+          "title": "Ouverture des négociations d’adhésion",
+          "summary": "La première conférence intergouvernementale lance les négociations avec l’Union européenne.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACON"
+          ],
+          "date": "2024-06-25"
+        },
+        {
+          "id": "mda-timeline-50",
+          "title": "Nouveaux chapitres européens",
+          "summary": "Le marché intérieur ainsi que la compétitivité et la croissance inclusive sont abordés dans de nouveaux groupes de négociation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL"
+          ],
+          "date": "2026-10-13"
+        },
+        {
+          "id": "mda-timeline-51",
+          "title": "Consultations gouvernementales",
+          "summary": "Moldpres rapporte des consultations présidentielles concernant la désignation d’un candidat au poste de premier ministre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAG"
+          ],
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "mda-sector-52",
+          "title": "Agriculture",
+          "summary": "Les débouchés commerciaux des productions alimentaires nécessitent une diversification.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAD"
+          ]
+        },
+        {
+          "id": "mda-sector-53",
+          "title": "Construction",
+          "summary": "Le ralentissement de l’investissement dans le bâtiment a contribué à la faiblesse de la croissance au premier semestre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ]
+        },
+        {
+          "id": "mda-sector-54",
+          "title": "Entreprises privées",
+          "summary": "Les dispositifs du Groupe Banque mondiale cherchent à améliorer la productivité et les chaînes de valeur.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "mda-security-55",
+          "title": "Partenariat sans adhésion",
+          "summary": "La coopération institutionnelle avec l’OTAN respecte la neutralité constitutionnelle de la Moldavie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "mda-issue-21",
+          "title": "Adhésion européenne",
+          "summary": "Convertir l’avancement des négociations en application administrative.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : deux groupes de chapitres supplémentaires ont été ouverts le 13 octobre 2026.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à convertir l’avancement des négociations en application administrative.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Ouverture et clôture provisoire des chapitres"
+          ],
+          "uncertainties": [
+            "Capacité institutionnelle et continuité politique"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "mda-issue-29",
+          "title": "Investissements et énergie",
+          "summary": "Réduire la sensibilité de l’économie aux chocs et relancer l’investissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la croissance réelle a ralenti à 0,6 % au premier semestre 2026 selon la Banque mondiale.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à réduire la sensibilité de l’économie aux chocs et relancer l’investissement.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Formation de capital et factures énergétiques"
+          ],
+          "uncertainties": [
+            "Coût du financement et de l’énergie"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "mda-issue-37",
+          "title": "Neutralité et Transnistrie",
+          "summary": "Renforcer les institutions sans confondre partenariat et adhésion.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la coopération avec l’OTAN s’inscrit dans le respect de la neutralité constitutionnelle moldave.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à renforcer les institutions sans confondre partenariat et adhésion.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Dialogue sécuritaire et initiatives de règlement transnistrien"
+          ],
+          "uncertainties": [
+            "Évolution du contexte régional"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "mda-opportunity-26",
+          "title": "Perspective : Adhésion européenne",
+          "summary": "Les réformes permettent de franchir de nouveaux jalons.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL"
+          ]
+        },
+        {
+          "id": "mda-opportunity-34",
+          "title": "Perspective : Investissements et énergie",
+          "summary": "Les investissements privés redémarrent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "mda-risk-27",
+          "title": "Risque : Adhésion européenne",
+          "summary": "Une transition gouvernementale retarde les décisions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL"
+          ]
+        },
+        {
+          "id": "mda-risk-35",
+          "title": "Risque : Investissements et énergie",
+          "summary": "Un choc de prix comprime les revenus et les investissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "mda-swot-strengths-41",
+            "title": "Ancrage européen",
+            "summary": "Le processus d’adhésion offre un cadre institutionnel de réformes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          },
+          {
+            "id": "mda-swot-strengths-42",
+            "title": "Partenariats extérieurs",
+            "summary": "Les dispositifs de coopération internationale soutiennent le développement des capacités.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "mda-swot-weaknesses-43",
+            "title": "Faible croissance",
+            "summary": "Le ralentissement mesuré au premier semestre 2026 limite les ressources.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          },
+          {
+            "id": "mda-swot-weaknesses-44",
+            "title": "Exposition énergétique",
+            "summary": "Les coûts et la sécurité d’approvisionnement restent des contraintes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "mda-swot-opportunities-45",
+            "title": "Intégration européenne",
+            "summary": "La progression des négociations pourrait renforcer la prévisibilité institutionnelle.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          },
+          {
+            "id": "mda-swot-opportunities-46",
+            "title": "Modernisation énergétique",
+            "summary": "Les investissements pourraient réduire les vulnérabilités d’approvisionnement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "mda-swot-threats-47",
+            "title": "Blocage territorial",
+            "summary": "Une dégradation du dossier transnistrien pourrait freiner la coopération.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          },
+          {
+            "id": "mda-swot-threats-48",
+            "title": "Incertitude gouvernementale",
+            "summary": "Une transition prolongée pourrait retarder les réformes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-MDA-MDACL",
+              "S-L02-MDA-MDAW",
+              "S-L02-MDA-MDAN",
+              "S-L02-MDA-MDAO"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "mda-scenario-28",
+          "title": "Amélioration : Adhésion européenne",
+          "summary": "Les réformes permettent de franchir de nouveaux jalons.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Capacité institutionnelle et continuité politique."
+          ],
+          "triggers": [
+            "Validation de critères intermédiaires"
+          ],
+          "weakSignals": [
+            "Ouverture et clôture provisoire des chapitres"
+          ],
+          "consequences": [
+            "Effet envisagé : les réformes permettent de franchir de nouveaux jalons."
+          ],
+          "limits": [
+            "L’ouverture des groupes de négociation ne fixe pas de date d’adhésion à l’Union européenne."
+          ]
+        },
+        {
+          "id": "mda-scenario-36",
+          "title": "Dégradation : Investissements et énergie",
+          "summary": "Un choc de prix comprime les revenus et les investissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Coût du financement et de l’énergie."
+          ],
+          "triggers": [
+            "Nouvelle hausse des tarifs"
+          ],
+          "weakSignals": [
+            "Formation de capital et factures énergétiques"
+          ],
+          "consequences": [
+            "Effet envisagé : un choc de prix comprime les revenus et les investissements."
+          ],
+          "limits": [
+            "La sensibilité aux prix de l’énergie varie selon les contrats et les mécanismes de soutien."
+          ]
+        },
+        {
+          "id": "mda-scenario-40",
+          "title": "Dégradation : Neutralité et Transnistrie",
+          "summary": "Les tensions régionales réduisent l’espace de dialogue.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Évolution du contexte régional."
+          ],
+          "triggers": [
+            "Interruption des discussions"
+          ],
+          "weakSignals": [
+            "Dialogue sécuritaire et initiatives de règlement transnistrien"
+          ],
+          "consequences": [
+            "Effet envisagé : les tensions régionales réduisent l’espace de dialogue."
+          ],
+          "limits": [
+            "Les informations disponibles sur les tensions en Transnistrie ne permettent pas de présumer de leur évolution."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "mda-watch-22",
+          "title": "Suivi : Adhésion européenne",
+          "summary": "Ouverture et clôture provisoire des chapitres ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL"
+          ]
+        },
+        {
+          "id": "mda-watch-30",
+          "title": "Suivi : Investissements et énergie",
+          "summary": "Formation de capital et factures énergétiques ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ]
+        },
+        {
+          "id": "mda-watch-38",
+          "title": "Suivi : Neutralité et Transnistrie",
+          "summary": "Dialogue sécuritaire et initiatives de règlement transnistrien ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "mda-vulnerability-23",
+          "title": "Exposition : Adhésion européenne",
+          "summary": "Capacité institutionnelle et continuité politique : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDACL"
+          ]
+        },
+        {
+          "id": "mda-vulnerability-31",
+          "title": "Exposition : Investissements et énergie",
+          "summary": "Coût du financement et de l’énergie : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAW"
+          ]
+        },
+        {
+          "id": "mda-vulnerability-39",
+          "title": "Exposition : Neutralité et Transnistrie",
+          "summary": "Évolution du contexte régional : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-MDA-MDAN",
+            "S-L02-MDA-MDAO"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1266 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "BGR",
+  "slug": "bulgarie",
+  "zoneSlug": "europe",
+  "name": "Bulgarie",
+  "officialName": "République de Bulgarie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-BGR-BGREC",
+      "publisher": "Commission européenne",
+      "title": "Prévisions économiques d’automne 2026 : Bulgarie",
+      "canonicalUrl": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/bulgaria/economic-forecast-bulgaria_en?prefLang=pl",
+      "publishedAt": "2026-11-17",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-BGRID",
+      "publisher": "Portail de l’Union européenne",
+      "title": "Profil pays : Bulgarie",
+      "canonicalUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/bulgaria_en?source=aph.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Portail de l’Union européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-B9",
+      "publisher": "OTAN",
+      "title": "Format de Bucarest : rôle des neuf Alliés",
+      "canonicalUrl": "https://www.nato.int/en/news-and-events/articles/news/2024/06/11/secretary-general-underlines-b9-countries-crucial-role-in-strengthening-natos-deterrence-and-defence",
+      "publishedAt": "2024-06-11",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-BGA",
+      "publisher": "Assemblée nationale bulgare",
+      "title": "Élection de Rumen Radev au poste de premier ministre",
+      "canonicalUrl": "https://www.parliament.bg/en/news/ID/6527",
+      "publishedAt": "2026-05-08",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Assemblée nationale bulgare",
+      "methodNotes": "Page ouverte sans texte lisible ; contenu indexé consulté. Texte non lisible lors de l’ouverture ; résultat indexé consulté."
+    },
+    {
+      "id": "S-L02-BGR-BGG",
+      "publisher": "Conseil des ministres bulgare",
+      "title": "Premier ministre Rumen Radev",
+      "canonicalUrl": "https://gov.bg/en/Cabinet/Prime-Minister/Rumen-Radev",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil des ministres bulgare",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-BGP",
+      "publisher": "Présidence bulgare",
+      "title": "Actualités de la présidence",
+      "canonicalUrl": "https://text.president.bg/en/news",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence bulgare",
+      "methodNotes": "Ouverture directe impossible ; contenu indexé consulté."
+    },
+    {
+      "id": "S-L02-BGR-COUNCIL",
+      "publisher": "Conseil européen",
+      "title": "Membres du Conseil européen",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/european-council/members/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil européen",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-FLANK",
+      "publisher": "OTAN",
+      "title": "Renforcement du flanc oriental",
+      "canonicalUrl": "https://nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-NATO",
+      "publisher": "OTAN",
+      "title": "Élargissement et article 10",
+      "canonicalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/node/108218",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-ROP",
+      "publisher": "Présidence bulgare",
+      "title": "Rencontre des présidents bulgare et roumain à Bucarest",
+      "canonicalUrl": "https://m.president.bg/en/news9152/svarzanostta-mezhdu-balgariya-i-rumaniya-obsadiha-v-bukuresht-prezidentite-iliyana-yotova-i-nikushor-dan.html",
+      "publishedAt": "2026-12-02",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence bulgare",
+      "methodNotes": "Ouverture directe impossible ; contenu indexé consulté."
+    },
+    {
+      "id": "S-L02-BGR-SCH",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "Levée des contrôles terrestres avec la Bulgarie et la Roumanie",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/press/press-releases/2024/12/12/schengen-council-decides-to-lift-land-border-controls-with-bulgaria-and-romania/",
+      "publishedAt": "2024-12-12",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-BGR-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "bgr-obs-1",
+      "countryCode": "BGR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Sofia",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bgr-obs-2",
+      "countryCode": "BGR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Euro (EUR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bgr-obs-3",
+      "countryCode": "BGR",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Bulgare",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bgr-obs-4",
+      "countryCode": "BGR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "bgr-obs-5",
+      "countryCode": "BGR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Iliana Iotova",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-BGR-BGP"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bgr-obs-6",
+      "countryCode": "BGR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Rumen Radev",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-BGR-BGG"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "bgr-obs-7",
+      "countryCode": "BGR",
+      "key": "geography.area.eurostat",
+      "label": "Superficie",
+      "value": 110996,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Bulgarie",
+      "methodology": "Superficie publiée par Eurostat via le profil UE.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "bgr-obs-8",
+      "countryCode": "BGR",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Bulgarie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-BGR-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bgr-obs-9",
+      "countryCode": "BGR",
+      "key": "institutions.osce",
+      "label": "État participant de l’OSCE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Bulgarie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-BGR-OSCE"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bgr-obs-10",
+      "countryCode": "BGR",
+      "key": "institutions.eu_membership",
+      "label": "Membre de l’Union européenne",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2007-01-01",
+      "geographicScope": "Bulgarie",
+      "methodology": "Bulgarie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2007-01-01.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bgr-obs-11",
+      "countryCode": "BGR",
+      "key": "institutions.nato",
+      "label": "Membre de l’OTAN",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2004-03-29",
+      "geographicScope": "Bulgarie",
+      "methodology": "Bulgarie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 2004-03-29.",
+      "sourceIds": [
+        "S-L02-BGR-NATO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bgr-obs-12",
+      "countryCode": "BGR",
+      "key": "institutions.schengen",
+      "label": "Membre de l’espace Schengen",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2024-03-31",
+      "geographicScope": "Bulgarie",
+      "methodology": "Bulgarie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2024-03-31.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bgr-obs-13",
+      "countryCode": "BGR",
+      "key": "institutions.euro_area",
+      "label": "Membre de la zone euro",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-01-01",
+      "geographicScope": "Bulgarie",
+      "methodology": "Bulgarie — Membre de la zone euro : statut documenté par Portail de l’Union européenne ; période de référence 2026-01-01.",
+      "sourceIds": [
+        "S-L02-BGR-BGRID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "bgr-obs-14",
+      "countryCode": "BGR",
+      "key": "economy.ec_growth_2026",
+      "label": "Croissance réelle du PIB — prévision CE",
+      "value": 2.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Bulgarie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "bgr-obs-15",
+      "countryCode": "BGR",
+      "key": "economy.ec_inflation_2026",
+      "label": "Inflation IPCH — prévision CE",
+      "value": 4.6,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Bulgarie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "inflation",
+      "theme": "projections"
+    },
+    {
+      "id": "bgr-obs-16",
+      "countryCode": "BGR",
+      "key": "economy.ec_unemployment_2026",
+      "label": "Chômage — prévision CE",
+      "value": 3.4,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Bulgarie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "unemployment",
+      "theme": "projections"
+    },
+    {
+      "id": "bgr-obs-17",
+      "countryCode": "BGR",
+      "key": "economy.ec_budget_balance_2026",
+      "label": "Solde public — prévision CE",
+      "value": -5.0,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Bulgarie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "bgr-obs-18",
+      "countryCode": "BGR",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute — prévision CE",
+      "value": 33.0,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Bulgarie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "bgr-obs-19",
+      "countryCode": "BGR",
+      "key": "economy.ec_growth_2027",
+      "label": "Croissance réelle du PIB 2027 — prévision CE",
+      "value": 2.1,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Bulgarie",
+      "methodology": "Prévision annuelle du 17 novembre 2026, scénario de référence ; ne constitue pas un résultat observé.",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "bgr-obs-21",
+      "countryCode": "BGR",
+      "key": "defense.nato_forward_presence",
+      "label": "Présence avancée alliée",
+      "value": "Groupement multinational de l’OTAN sur le territoire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-BGR-FLANK"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    },
+    {
+      "id": "bgr-obs-67",
+      "countryCode": "BGR",
+      "key": "politics.european_council_representation",
+      "label": "Représentation au Conseil européen",
+      "value": "Rumen Radev",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Bulgarie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-BGR-COUNCIL"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "bgr-claim-22",
+      "countryCode": "BGR",
+      "statement": "La Bulgarie, république parlementaire, a pour présidente Iliana Iotova et pour premier ministre Rumen Radev en décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BGR-BGP",
+        "S-L02-BGR-BGG",
+        "S-L02-BGR-BGRID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bgr-claim-20",
+      "countryCode": "BGR",
+      "statement": "Pour la Bulgarie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 2,7 % pour l’année 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Prévision, pas une mesure annuelle définitive."
+      ]
+    },
+    {
+      "id": "bgr-claim-26",
+      "countryCode": "BGR",
+      "statement": "La Bulgarie utilise l’euro depuis le 1er janvier 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BGR-BGRID",
+        "S-L02-BGR-BGREC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bgr-claim-27",
+      "countryCode": "BGR",
+      "statement": "La Commission situe en 2026 le pic des dépenses liées au mécanisme de relance.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BGR-BGREC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "bgr-claim-28",
+      "countryCode": "BGR",
+      "statement": "Les contrôles terrestres intérieurs avec la Roumanie ont été levés au 1er janvier 2025.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-BGR-SCH",
+        "S-L02-BGR-ROP"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "bgr-rel-23",
+      "countryCode": "BGR",
+      "targetCode": "ROU",
+      "targetIso2": "RO",
+      "targetName": "Roumanie",
+      "relationType": "cooperation",
+      "title": "Frontière intérieure Schengen",
+      "topics": [],
+      "summary": "Sofia et Bucarest bénéficient depuis le début de 2025 de la suppression des contrôles terrestres intérieurs sur les personnes.",
+      "validFrom": "2025-01-01",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-BGR-SCH"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "bgr-rel-24",
+      "countryCode": "BGR",
+      "targetCode": "GRC",
+      "targetIso2": "GR",
+      "targetName": "Grèce",
+      "relationType": "cooperation",
+      "title": "Corridor gazier vertical",
+      "topics": [],
+      "summary": "La présidence bulgare a rappelé en décembre 2026 le rôle du corridor reliant notamment les marchés grec et bulgare.",
+      "validFrom": "2026-12-02",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-BGR-ROP"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "bgr-rel-25",
+      "countryCode": "BGR",
+      "targetCode": "POL",
+      "targetIso2": "PL",
+      "targetName": "Pologne",
+      "relationType": "cooperation",
+      "title": "Format de Bucarest",
+      "topics": [],
+      "summary": "La coopération sécuritaire bulgaro-polonaise s’inscrit notamment dans le cadre consultatif des neuf Alliés orientaux.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-BGR-B9"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "bgr-strength-32",
+          "title": "Intégration monétaire",
+          "summary": "Atout à suivre : l’adoption de l’euro supprime le risque de change avec la zone euro.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC",
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-FLANK",
+            "S-L02-BGR-SCH"
+          ]
+        },
+        {
+          "id": "bgr-strength-40",
+          "title": "Accès européen",
+          "summary": "Atout à suivre : l’intégration à Schengen facilite les échanges transfrontaliers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC",
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-FLANK",
+            "S-L02-BGR-SCH"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "bgr-challenge-33",
+          "title": "Inflation des services",
+          "summary": "Contrainte à surveiller : les coûts de main-d’œuvre et d’énergie entretiennent les tensions tarifaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC",
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-FLANK",
+            "S-L02-BGR-SCH"
+          ]
+        },
+        {
+          "id": "bgr-challenge-41",
+          "title": "Dépendance au cycle de relance",
+          "summary": "Contrainte à surveiller : le pic des dépenses européennes expose l’investissement à un reflux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC",
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-FLANK",
+            "S-L02-BGR-SCH"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "bgr-timeline-57",
+          "title": "Adhésion à l’OTAN",
+          "summary": "Bulgarie : entrée dans l’Alliance atlantique lors de l’élargissement de 2004.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-NATO"
+          ],
+          "date": "2004-03-29"
+        },
+        {
+          "id": "bgr-timeline-58",
+          "title": "Adhésion à l’Union européenne",
+          "summary": "Le traité d’adhésion de Bulgarie devient effectif dans le cadre de l’élargissement de 2007.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID"
+          ],
+          "date": "2007-01-01"
+        },
+        {
+          "id": "bgr-timeline-59",
+          "title": "Intégration à Schengen",
+          "summary": "Suppression des contrôles intérieurs aériens et maritimes ; étape terrestre en 2025.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID"
+          ],
+          "date": "2024-03-31"
+        },
+        {
+          "id": "bgr-timeline-60",
+          "title": "Intégration terrestre à Schengen",
+          "summary": "Les contrôles sur les personnes aux frontières terrestres intérieures sont supprimés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-SCH"
+          ],
+          "date": "2025-01-01"
+        },
+        {
+          "id": "bgr-timeline-61",
+          "title": "Entrée dans la zone euro",
+          "summary": "Bulgarie adopte la monnaie unique européenne.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID"
+          ],
+          "date": "2026-01-01"
+        },
+        {
+          "id": "bgr-timeline-62",
+          "title": "Élection du premier ministre",
+          "summary": "L’Assemblée nationale élit Rumen Radev à la tête du gouvernement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGA"
+          ],
+          "date": "2026-05-08"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "bgr-sector-63",
+          "title": "Services",
+          "summary": "La hausse des coûts du travail et de l’énergie alimente les tensions sur les prix des services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-sector-64",
+          "title": "Investissement",
+          "summary": "Le mécanisme européen de relance contribue fortement au cycle de dépenses de 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-sector-65",
+          "title": "Commerce intérieur",
+          "summary": "Les revenus et la demande privée soutiennent la dynamique économique de 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "bgr-security-66",
+          "title": "Dissuasion en Europe du Sud-Est",
+          "summary": "Le groupement multinational présent en Bulgarie contribue au dispositif de défense collective.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-FLANK"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "bgr-issue-29",
+          "title": "Transition monétaire",
+          "summary": "Consolider la confiance dans la nouvelle monnaie et la transmission financière.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-BGREC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la Bulgarie utilise l’euro depuis le 1er janvier 2026.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à consolider la confiance dans la nouvelle monnaie et la transmission financière.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Évolution des prix et du crédit après conversion"
+          ],
+          "uncertainties": [
+            "Réaction des ménages à la hausse du coût de la vie"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "bgr-issue-37",
+          "title": "Cycle d’investissement",
+          "summary": "Assurer la continuité des projets au-delà du cycle de financement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la Commission situe en 2026 le pic des dépenses liées au mécanisme de relance.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à assurer la continuité des projets au-delà du cycle de financement.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décaissements et lancement de projets de remplacement"
+          ],
+          "uncertainties": [
+            "Capacité d’exécution locale"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "bgr-issue-45",
+          "title": "Connectivité danubienne",
+          "summary": "Tirer parti des gains de fluidité pour le commerce régional.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-SCH",
+            "S-L02-BGR-ROP"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : les contrôles terrestres intérieurs avec la Roumanie ont été levés au 1er janvier 2025.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à tirer parti des gains de fluidité pour le commerce régional.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Temps de transit et décisions de coopération transfrontalière"
+          ],
+          "uncertainties": [
+            "Congestion et capacité des infrastructures"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "bgr-opportunity-34",
+          "title": "Perspective : Transition monétaire",
+          "summary": "La conversion facilite les transactions européennes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-opportunity-42",
+          "title": "Perspective : Cycle d’investissement",
+          "summary": "De nouveaux investissements compensent la fin du cycle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "bgr-risk-35",
+          "title": "Risque : Transition monétaire",
+          "summary": "Les perceptions d’inflation fragilisent la confiance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-risk-43",
+          "title": "Risque : Cycle d’investissement",
+          "summary": "La fin des financements ralentit les chantiers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "bgr-swot-strengths-49",
+            "title": "Intégration monétaire",
+            "summary": "L’adoption de l’euro supprime le risque de change avec la zone euro.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          },
+          {
+            "id": "bgr-swot-strengths-50",
+            "title": "Accès européen",
+            "summary": "L’intégration à Schengen facilite les échanges transfrontaliers.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "bgr-swot-weaknesses-51",
+            "title": "Inflation des services",
+            "summary": "Les coûts de main-d’œuvre et d’énergie entretiennent les tensions tarifaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          },
+          {
+            "id": "bgr-swot-weaknesses-52",
+            "title": "Dépendance au cycle de relance",
+            "summary": "Le pic des dépenses européennes expose l’investissement à un reflux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "bgr-swot-opportunities-53",
+            "title": "Investissement productif",
+            "summary": "La transition monétaire peut faciliter les décisions des investisseurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          },
+          {
+            "id": "bgr-swot-opportunities-54",
+            "title": "Infrastructures régionales",
+            "summary": "L’intégration européenne offre un cadre pour améliorer les connexions.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "bgr-swot-threats-55",
+            "title": "Reflux des financements",
+            "summary": "La fin du cycle de relance pourrait ralentir la formation de capital.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          },
+          {
+            "id": "bgr-swot-threats-56",
+            "title": "Choc des prix",
+            "summary": "Une nouvelle hausse des coûts pourrait éroder les gains de pouvoir d’achat.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-BGR-BGREC",
+              "S-L02-BGR-BGRID",
+              "S-L02-BGR-FLANK",
+              "S-L02-BGR-SCH"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "bgr-scenario-36",
+          "title": "Amélioration : Transition monétaire",
+          "summary": "La conversion facilite les transactions européennes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-BGREC"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Réaction des ménages à la hausse du coût de la vie."
+          ],
+          "triggers": [
+            "Stabilisation des anticipations de prix"
+          ],
+          "weakSignals": [
+            "Évolution des prix et du crédit après conversion"
+          ],
+          "consequences": [
+            "Effet envisagé : la conversion facilite les transactions européennes."
+          ],
+          "limits": [
+            "Les bénéfices de l’adoption de l’euro varient selon les coûts de conversion et les pratiques des entreprises."
+          ]
+        },
+        {
+          "id": "bgr-scenario-44",
+          "title": "Dégradation : Cycle d’investissement",
+          "summary": "La fin des financements ralentit les chantiers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Capacité d’exécution locale."
+          ],
+          "triggers": [
+            "Annulations ou reports de travaux"
+          ],
+          "weakSignals": [
+            "Décaissements et lancement de projets de remplacement"
+          ],
+          "consequences": [
+            "Effet envisagé : la fin des financements ralentit les chantiers."
+          ],
+          "limits": [
+            "Les crédits engagés au titre de la relance ne se confondent pas avec les ouvrages achevés."
+          ]
+        },
+        {
+          "id": "bgr-scenario-48",
+          "title": "Dégradation : Connectivité danubienne",
+          "summary": "Les infrastructures deviennent le principal goulot d’étranglement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-SCH",
+            "S-L02-BGR-ROP"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Congestion et capacité des infrastructures."
+          ],
+          "triggers": [
+            "Files et délais récurrents"
+          ],
+          "weakSignals": [
+            "Temps de transit et décisions de coopération transfrontalière"
+          ],
+          "consequences": [
+            "Effet envisagé : les infrastructures deviennent le principal goulot d’étranglement."
+          ],
+          "limits": [
+            "Le débit des liaisons danubiennes dépend aussi des travaux et des décisions du côté roumain."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "bgr-watch-30",
+          "title": "Suivi : Transition monétaire",
+          "summary": "Évolution des prix et du crédit après conversion ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-watch-38",
+          "title": "Suivi : Cycle d’investissement",
+          "summary": "Décaissements et lancement de projets de remplacement ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-watch-46",
+          "title": "Suivi : Connectivité danubienne",
+          "summary": "Temps de transit et décisions de coopération transfrontalière ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-SCH",
+            "S-L02-BGR-ROP"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "bgr-vulnerability-31",
+          "title": "Exposition : Transition monétaire",
+          "summary": "Réaction des ménages à la hausse du coût de la vie : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGRID",
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-vulnerability-39",
+          "title": "Exposition : Cycle d’investissement",
+          "summary": "Capacité d’exécution locale : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-BGREC"
+          ]
+        },
+        {
+          "id": "bgr-vulnerability-47",
+          "title": "Exposition : Connectivité danubienne",
+          "summary": "Congestion et capacité des infrastructures : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-BGR-SCH",
+            "S-L02-BGR-ROP"
+          ]
+        }
+      ]
+    }
+  }
+}

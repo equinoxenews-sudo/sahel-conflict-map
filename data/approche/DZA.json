@@ -1,0 +1,1060 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "DZA",
+  "slug": "algerie",
+  "zoneSlug": "afrique",
+  "name": "Algérie",
+  "officialName": "République algérienne démocratique et populaire",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L01-DZA-D",
+      "publisher": "Ministère de l’Europe et des Affaires étrangères",
+      "title": "Algérie : présentation",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/presentation-de-l-algerie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Ministère de l’Europe et des Affaires étrangères",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-DZA-G",
+      "publisher": "Algérie Presse Service",
+      "title": "Réunion gouvernementale du 9 décembre 2026 : hydrogène et industrie",
+      "canonicalUrl": "https://www.aps.dz/fr/algerie/actualite-nationale/mxg32qly-examen-de-la-strategie-nationale-de-l-hydrogene-et-le-plan-d-action-relatif-a-la-production-d-huiles-de-moteur",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Algérie Presse Service",
+      "methodNotes": "Lien d’origine indisponible au contrôle automatisé ; remplacé par une page institutionnelle vérifiée sur le même sujet. Aucun contenu tiers reproduit."
+    },
+    {
+      "id": "S-L01-DZA-W",
+      "publisher": "Banque mondiale",
+      "title": "Recettes des hydrocarbures et résilience budgétaire",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/11/19/algeria-using-hydrocarbon-revenues-and-fiscal-resilience",
+      "publishedAt": "2026-11-19",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-DZA-T",
+      "publisher": "Banque mondiale",
+      "title": "Algérie : aperçu économique",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/algeria",
+      "publishedAt": null,
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-DZA-R",
+      "publisher": "Opérations de paix des Nations unies",
+      "title": "Déclaration sur la MINURSO au 30 octobre 2026",
+      "canonicalUrl": "https://peacekeeping.un.org/en/speeches-and-statements/statement-attributable-to-the-spokesperson-for-the-40",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-16",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Opérations de paix des Nations unies",
+      "methodNotes": "Source institutionnelle consultée pour des faits paraphrasés, sans reproduction intégrale ni médias ; droits sur textes et images non présumés."
+    },
+    {
+      "id": "S-L01-DZA-U",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-DZA-A",
+      "publisher": "Union africaine",
+      "title": "États membres historiques",
+      "canonicalUrl": "https://au.int/en/member_states/countryprofiles2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Union africaine",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-DZA-I",
+      "publisher": "Fonds monétaire international",
+      "title": "Consultation Article IV 2026 de l’Algérie",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/09/21/pr26290-algeria-imf-concludes-2026-aiv-consultation",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Fonds monétaire international",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-DZA-B",
+      "publisher": "Algérie Presse Service",
+      "title": "Coopération énergétique algéro-tunisienne, 15 décembre 2026",
+      "canonicalUrl": "https://www.aps.dz/fr/economie/industrieenergie-et-mines/mxoz8kmy-les-perspectives-de-cooperation-dans-le-domaine-de-l-energie-au-centre-d-une-seance-de-travail-bilaterale-a-tunis",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Algérie Presse Service",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-DZA-V",
+      "publisher": "Algérie Presse Service",
+      "title": "Coopération en protection civile algéro-tunisienne, décembre 2026",
+      "canonicalUrl": "https://www.aps.dz/fr/algerie/actualite-nationale/mxg1tpj2-la-commission-technique-mixte-de-cooperation-dans-le-domaine-de-la-protection-civile-tient-sa-reunion-periodique-a-tunis",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Algérie Presse Service",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    },
+    {
+      "id": "S-L01-DZA-Q",
+      "publisher": "Algérie Presse Service",
+      "title": "Réunion du gouvernement du 9 décembre 2026",
+      "canonicalUrl": "https://www.aps.dz/fr/algerie/actualite-nationale/mxg32qly-examen-de-la-strategie-nationale-de-l-hydrogene-et-le-plan-d-action-relatif-a-la-production-d-huiles-de-moteur",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Algérie Presse Service",
+      "methodNotes": "Source officielle ou institutionnelle utilisée pour attribuer des faits paraphrasés ; aucune image ni texte long reproduit. Date et périmètre à préserver."
+    }
+  ],
+  "observations": [
+    {
+      "id": "dza-obs-1",
+      "countryCode": "DZA",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Alger",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Algérie",
+      "methodology": "Chef-lieu constitutionnel / administratif selon la présentation diplomatique du pays.",
+      "sourceIds": [
+        "S-L01-DZA-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "dza-obs-2",
+      "countryCode": "DZA",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Dinar algérien (DZD)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Algérie",
+      "methodology": "Nom de l’unité monétaire ; aucun taux de change supposé.",
+      "sourceIds": [
+        "S-L01-DZA-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "dza-obs-3",
+      "countryCode": "DZA",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Arabe et tamazight (langues officielles)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Algérie",
+      "methodology": "Statut linguistique et usages institutionnels : distinction entre officiel et courant lorsque nécessaire.",
+      "sourceIds": [
+        "S-L01-DZA-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "dza-obs-4",
+      "countryCode": "DZA",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Algérie",
+      "methodology": "Description institutionnelle au 16 décembre 2026 ; ne vaut pas appréciation de légitimité.",
+      "sourceIds": [
+        "S-L01-DZA-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "dza-obs-5",
+      "countryCode": "DZA",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Abdelmadjid Tebboune",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Algérie",
+      "methodology": "Titulaire et intitulé institutionnel vérifiés ; pour un conseil présidentiel, la présidence du conseil ne vaut pas nécessairement exécutif unifié.",
+      "sourceIds": [
+        "S-L01-DZA-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "dza-obs-6",
+      "countryCode": "DZA",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Sifi Ghrieb",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Algérie",
+      "methodology": "Sifi Ghrieb confirmé par le communiqué de réunion du gouvernement du 9 décembre 2026 repris par APS.",
+      "sourceIds": [
+        "S-L01-DZA-G"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "dza-obs-7",
+      "countryCode": "DZA",
+      "key": "economy.hydrocarbon_revenues_2025_wb",
+      "label": "Recettes publiques d’hydrocarbures en 2025",
+      "value": 9.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2025",
+      "geographicScope": "Algérie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-DZA-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "dza-obs-8",
+      "countryCode": "DZA",
+      "key": "economy.current_account_deficit_2025_wb",
+      "label": "Déficit du compte courant en 2025",
+      "value": 8.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2025",
+      "geographicScope": "Algérie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-DZA-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "dza-obs-9",
+      "countryCode": "DZA",
+      "key": "economy.fiscal_deficit_2025_wb",
+      "label": "Déficit budgétaire en 2025",
+      "value": 10.4,
+      "unit": "% du PIB",
+      "referencePeriod": "2025",
+      "geographicScope": "Algérie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-DZA-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "dza-obs-10",
+      "countryCode": "DZA",
+      "key": "politics.mali_diplomatic_relations_2026",
+      "label": "Relations diplomatiques avec le Mali",
+      "value": "Retour des ambassadeurs à Alger et Bamako en juillet 2026",
+      "unit": null,
+      "referencePeriod": "2026-07",
+      "geographicScope": "Algérie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale. Date reprise de la source ; revalider si mise à jour éditoriale.",
+      "sourceIds": [
+        "S-L01-DZA-D"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "dza-obs-11",
+      "countryCode": "DZA",
+      "key": "economy.nonhydrocarbon_expansion_2025",
+      "label": "Expansion des secteurs hors hydrocarbures selon la Banque mondiale en 2025",
+      "value": 4.2,
+      "unit": "%",
+      "referencePeriod": "2025 (rapport automne 2026)",
+      "geographicScope": "Algérie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-DZA-W"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    },
+    {
+      "id": "dza-obs-12",
+      "countryCode": "DZA",
+      "key": "economy.hydrocarbon_dependence_2026",
+      "label": "Dépendance sectorielle",
+      "value": "Hydrocarbures dominants dans les exportations et les recettes publiques",
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Algérie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-DZA-T"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "ressources"
+    },
+    {
+      "id": "dza-obs-13",
+      "countryCode": "DZA",
+      "key": "politics.western_sahara_un_impasse_2026",
+      "label": "Dossier du Sahara occidental",
+      "value": "Échec des projets de résolution visant à reconduire la mission onusienne le 30 octobre 2026",
+      "unit": null,
+      "referencePeriod": "2026-10-30",
+      "geographicScope": "Algérie",
+      "methodology": "Mesure / constat publié par la source avec sa période et son périmètre, sans remplacement de la série Banque mondiale.",
+      "sourceIds": [
+        "S-L01-DZA-R"
+      ],
+      "collectedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "dza-obs-v11-onu",
+      "countryCode": "DZA",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Algérie",
+      "methodology": "Appartenance à l’Organisation des Nations unies ; l’indicateur ne mesure pas l’activité diplomatique.",
+      "sourceIds": [
+        "S-L01-DZA-U"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "dza-obs-v11-ua",
+      "countryCode": "DZA",
+      "key": "institutions.au_membership",
+      "label": "Membre de l’Union africaine",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026",
+      "geographicScope": "Algérie",
+      "methodology": "Adhésion vérifiée sur le répertoire officiel de l’Union africaine ; pour le Maroc, réadmission en 2017.",
+      "sourceIds": [
+        "S-L01-DZA-A"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "dza-obs-v11-gouv_h2",
+      "countryCode": "DZA",
+      "key": "policy.hydrogen_strategy_dec2026",
+      "label": "Actualisation de la stratégie hydrogène",
+      "value": "Sujet de la réunion gouvernementale du 9 décembre 2026",
+      "unit": null,
+      "referencePeriod": "2026-12-09",
+      "geographicScope": "Algérie",
+      "methodology": "Réunion du gouvernement, sans préjuger de l’adoption définitive de nouvelles mesures.",
+      "sourceIds": [
+        "S-L01-DZA-Q"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "energie"
+    }
+  ],
+  "claims": [
+    {
+      "id": "dza-claim-1",
+      "countryCode": "DZA",
+      "statement": "Les recettes publiques issues des hydrocarbures représentaient 9,8 % du PIB en 2025 selon la Banque mondiale, soulignant l'exposition budgétaire de l'Algérie au secteur énergétique.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-DZA-W"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "dza-claim-2",
+      "countryCode": "DZA",
+      "statement": "La Banque mondiale chiffrait le déficit du compte courant à 8,8 % du PIB en 2025 ; ce chiffre porte sur le solde extérieur, non sur le budget de l'État.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-DZA-W"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "dza-claim-3",
+      "countryCode": "DZA",
+      "statement": "Le Premier ministre Sifi Ghrieb a dirigé le 9 décembre 2026 une réunion gouvernementale consacrée notamment à la filière hydrogène.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-DZA-Q"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "dza-claim-4",
+      "countryCode": "DZA",
+      "statement": "Le FMI souligne en 2026 le besoin de renforcer les marges budgétaires et de diversifier l'économie algérienne au-delà des hydrocarbures.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-DZA-I"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "dza-claim-5",
+      "countryCode": "DZA",
+      "statement": "Une réunion algéro-tunisienne du 15 décembre 2026 a examiné l'interconnexion électrique et un projet commun de centrale de 1 400 MW.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L01-DZA-B"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "dza-rel-1",
+      "countryCode": "DZA",
+      "targetCode": "MAR",
+      "targetIso2": "MA",
+      "targetName": "Maroc",
+      "relationType": "tension",
+      "title": "Désaccord sur le Sahara occidental",
+      "topics": [],
+      "summary": "Les positions sur l’avenir du Sahara occidental restent opposées.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-DZA-R"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "dza-rel-2",
+      "countryCode": "DZA",
+      "targetCode": "MLI",
+      "targetIso2": "ML",
+      "targetName": "Mali",
+      "relationType": "cooperation",
+      "title": "Rétablissement des relations diplomatiques",
+      "topics": [],
+      "summary": "Les deux États ont rétabli leurs ambassadeurs en juillet 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-DZA-D"
+      ],
+      "lastReviewedAt": "2026-12-16",
+      "status": "verified"
+    },
+    {
+      "id": "dza-rel-v11-3",
+      "countryCode": "DZA",
+      "targetCode": "TUN",
+      "targetIso2": "TN",
+      "targetName": "Tunisie",
+      "relationType": "cooperation",
+      "title": "Énergie et interconnexions électriques algéro-tunisiennes",
+      "topics": [],
+      "summary": "La réunion bilatérale du 15 décembre 2026 a examiné une centrale de 1 400 MW et le renforcement des interconnexions électriques.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L01-DZA-B"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "dza-strength-1",
+          "title": "Production gazière et pétrolière",
+          "summary": "Les hydrocarbures procurent recettes publiques et exportations stratégiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-strength-2",
+          "title": "Marché intérieur étendu",
+          "summary": "La demande domestique et les investissements soutiennent l’activité hors hydrocarbures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-T"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "dza-challenge-1",
+          "title": "Recettes volatiles",
+          "summary": "Les budgets restent sensibles aux prix et volumes des hydrocarbures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-challenge-2",
+          "title": "Diversification inachevée",
+          "summary": "L’entrepreneuriat privé et les exportations hors énergie progressent avec des contraintes structurelles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "dza-timeline-1",
+          "title": "Rapport économique automne 2026",
+          "summary": "La Banque mondiale publie son diagnostic sur la résilience aux cycles d’hydrocarbures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ],
+          "date": "2026-11-19"
+        },
+        {
+          "id": "dza-timeline-2",
+          "title": "Réunion du gouvernement",
+          "summary": "Sifi Ghrieb préside une réunion officiellement annoncée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-G"
+          ],
+          "date": "2026-12-09"
+        },
+        {
+          "id": "dza-timeline-v11-3",
+          "title": "Adhésion à l’Organisation de l’unité africaine",
+          "summary": "L'Algérie rejoint l'OUA, organisation précédant l'Union africaine, lors de sa création en 1963.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-A"
+          ],
+          "date": "1963-05-25"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "dza-sector-1",
+          "title": "Hydrocarbures",
+          "summary": "Le pétrole et le gaz restent décisifs pour les recettes d’exportation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-sector-2",
+          "title": "Construction et investissement",
+          "summary": "La demande et l’investissement soutiennent les secteurs non énergétiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-T"
+          ]
+        },
+        {
+          "id": "dza-sector-3",
+          "title": "Commerce hors énergie",
+          "summary": "La diversification des biens exportés demeure un objectif de politique économique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "dza-resource-1",
+          "title": "Entrepreneuriat hors hydrocarbures",
+          "summary": "Un environnement plus favorable aux entreprises pourrait accroître la base exportatrice.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "dza-issue-1",
+          "title": "Résilience budgétaire",
+          "summary": "Le déficit budgétaire 2025 s’est établi à 10,4 % du PIB selon la Banque mondiale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le déficit budgétaire 2025 s’est établi à 10,4 % du PIB selon la Banque mondiale. L’évolution des revenus énergétiques conditionne la soutenabilité des dépenses.",
+          "whyStrategic": "L’évolution des revenus énergétiques conditionne la soutenabilité des dépenses.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Solde fiscal et revenus d’hydrocarbures"
+          ],
+          "uncertainties": [
+            "La trajectoire des cours pétroliers et le rythme des réformes fiscales conditionnent la marge de financement du budget."
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "dza-issue-2",
+          "title": "Diversification du tissu privé",
+          "summary": "Les activités hors hydrocarbures soutiennent l’activité mais les exportations restent concentrées.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les activités hors hydrocarbures soutiennent l’activité mais les exportations restent concentrées. La création d’emplois et la résilience aux cycles pétroliers en dépendent.",
+          "whyStrategic": "La création d’emplois et la résilience aux cycles pétroliers en dépendent.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Exportations non pétrolières"
+          ],
+          "uncertainties": [
+            "La reprise des échanges diplomatiques dans la région sahélienne reste sensible aux incidents frontaliers et à la sécurité aérienne."
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "dza-issue-3",
+          "title": "Diplomatie sahélienne",
+          "summary": "Les ambassadeurs ont été rétablis avec le Mali en juillet 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-D"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les ambassadeurs ont été rétablis avec le Mali en juillet 2026. La coordination régionale affecte les enjeux frontaliers et de mobilité.",
+          "whyStrategic": "La coordination régionale affecte les enjeux frontaliers et de mobilité.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Échanges officiels Alger–Bamako"
+          ],
+          "uncertainties": [
+            "L'augmentation de la production non pétrolière doit être vérifiée par des indicateurs de productivité et d'exportation réels."
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "dza-opportunity-1",
+          "title": "Entrepreneuriat hors hydrocarbures",
+          "summary": "L’élargissement du tissu productif hors hydrocarbures dépend notamment de la capacité des PME à investir, exporter et créer des emplois.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-opportunity-2",
+          "title": "Recomposition des échanges régionaux",
+          "summary": "La normalisation avec Bamako en juillet 2026 offre un cadre à la reprise de contacts.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-D"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "dza-risk-1",
+          "title": "Choc énergétique",
+          "summary": "Une baisse durable des recettes pétro-gazières réduirait l’espace budgétaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-risk-2",
+          "title": "Tensions sahariennes",
+          "summary": "Les divergences sur le Sahara occidental continuent d’affecter le voisinage maghrébin.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-R"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "dza-swot-strengths-1",
+            "title": "Production gazière et pétrolière",
+            "summary": "Les recettes issues du pétrole et du gaz restent un levier de financement public et un poste central du commerce extérieur.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-W"
+            ]
+          },
+          {
+            "id": "dza-swot-strengths-2",
+            "title": "Marché intérieur étendu",
+            "summary": "Le marché intérieur offre des débouchés pour les entreprises non énergétiques lorsque les investissements peuvent se traduire en production.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-T"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "dza-swot-weaknesses-1",
+            "title": "Recettes volatiles",
+            "summary": "La concentration des recettes autour des hydrocarbures rend les prévisions budgétaires tributaires du marché énergétique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-W"
+            ]
+          },
+          {
+            "id": "dza-swot-weaknesses-2",
+            "title": "Diversification inachevée",
+            "summary": "La diversification exportatrice suppose une amélioration durable de l’environnement concurrentiel et productif.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-W"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "dza-swot-opportunities-1",
+            "title": "Entrepreneuriat hors hydrocarbures",
+            "summary": "Des règles et financements plus favorables aux entreprises pourraient élargir les activités exportatrices hors pétrole et gaz.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-W"
+            ]
+          },
+          {
+            "id": "dza-swot-opportunities-2",
+            "title": "Recomposition des échanges régionaux",
+            "summary": "Les discussions de normalisation engagées avec le Mali en juillet 2026 peuvent faciliter une reprise progressive de certains échanges.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-D"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "dza-swot-threats-1",
+            "title": "Choc énergétique",
+            "summary": "Une contraction prolongée des revenus énergétiques limiterait les financements disponibles pour les priorités publiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-W"
+            ]
+          },
+          {
+            "id": "dza-swot-threats-2",
+            "title": "Tensions sahariennes",
+            "summary": "Les différends sur le Sahara occidental pèsent sur les possibilités de coopération politique au Maghreb.",
+            "tags": [],
+            "sourceIds": [
+              "S-L01-DZA-R"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "dza-scenario-1",
+          "title": "Élargissement non énergétique",
+          "summary": "Les réformes élargissent les exportations non pétrolières.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Meilleur accès au financement productif"
+          ],
+          "triggers": [
+            "Hausse régulière des exportations non énergétiques"
+          ],
+          "weakSignals": [
+            "Hausse régulière des exportations non énergétiques"
+          ],
+          "consequences": [
+            "Les réformes élargissent les exportations non pétrolières."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "dza-scenario-2",
+          "title": "Contraction des recettes",
+          "summary": "La baisse des cours ou des volumes élargit la pression sur les finances publiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Sensibilité persistante du budget aux hydrocarbures"
+          ],
+          "triggers": [
+            "Recettes en recul sur plusieurs trimestres"
+          ],
+          "weakSignals": [
+            "Recettes en recul sur plusieurs trimestres"
+          ],
+          "consequences": [
+            "La baisse des cours ou des volumes élargit la pression sur les finances publiques."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        },
+        {
+          "id": "dza-scenario-3",
+          "title": "Cristallisation diplomatique",
+          "summary": "Le blocage saharien limite la coopération régionale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-R"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Absence de processus politique accepté"
+          ],
+          "triggers": [
+            "Prolongation de l’impasse au Conseil de sécurité"
+          ],
+          "weakSignals": [
+            "Prolongation de l’impasse au Conseil de sécurité"
+          ],
+          "consequences": [
+            "Le blocage saharien limite la coopération régionale."
+          ],
+          "limits": [
+            "Scénario conditionnel non probabilisé ; aucun horizon de réalisation garanti."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "dza-watch-1",
+          "title": "Prix des hydrocarbures",
+          "summary": "Suivre exportations, revenus et déficits mensuels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-watch-2",
+          "title": "Dialogue régional",
+          "summary": "Surveiller les démarches diplomatiques avec les États du Sahel et le Maroc.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-D"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "dza-vulnerability-1",
+          "title": "Recettes volatiles",
+          "summary": "Le budget doit être analysé avec des hypothèses alternatives de prix et de volumes de pétrole et de gaz.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-vulnerability-2",
+          "title": "Choc énergétique",
+          "summary": "Une chute des exportations d’hydrocarbures pourrait imposer des arbitrages plus stricts sur la dépense publique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-W"
+          ]
+        },
+        {
+          "id": "dza-vulnerability-3",
+          "title": "Tensions sahariennes",
+          "summary": "Les initiatives régionales de dialogue restent conditionnées par des désaccords politiques non résolus.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-R"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "dza-security-v11-3",
+          "title": "Coopération transfrontalière avec la Tunisie",
+          "summary": "Une commission conjointe de protection civile s'est réunie à Tunis en décembre 2026 ; cela relève de la sécurité civile et non d'un effectif militaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L01-DZA-V"
+          ]
+        }
+      ]
+    }
+  }
+}

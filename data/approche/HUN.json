@@ -1,0 +1,1161 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "HUN",
+  "slug": "hongrie",
+  "zoneSlug": "europe",
+  "name": "Hongrie",
+  "officialName": "Hongrie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-17",
+  "sources": [
+    {
+      "id": "S-L02-HUN-HUNEC",
+      "publisher": "Commission européenne",
+      "title": "Prévisions économiques d’automne 2026 : Hongrie",
+      "canonicalUrl": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/hungary/economic-forecast-hungary_en",
+      "publishedAt": "2026-11-17",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-HUNID",
+      "publisher": "Portail de l’Union européenne",
+      "title": "Profil pays : Hongrie",
+      "canonicalUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/hungary_en",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Portail de l’Union européenne",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-B9",
+      "publisher": "OTAN",
+      "title": "Format de Bucarest : rôle des neuf Alliés",
+      "canonicalUrl": "https://www.nato.int/en/news-and-events/articles/news/2024/06/11/secretary-general-underlines-b9-countries-crucial-role-in-strengthening-natos-deterrence-and-defence",
+      "publishedAt": "2024-06-11",
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-COUNCIL",
+      "publisher": "Conseil européen",
+      "title": "Membres du Conseil européen",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/european-council/members/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Conseil européen",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-FLANK",
+      "publisher": "OTAN",
+      "title": "Renforcement du flanc oriental",
+      "canonicalUrl": "https://nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-HUG",
+      "publisher": "Gouvernement hongrois",
+      "title": "Composition du gouvernement",
+      "canonicalUrl": "https://kormany.hu/en/government",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement hongrois",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-HUP",
+      "publisher": "Présidence hongroise",
+      "title": "Communiqués de la présidence",
+      "canonicalUrl": "https://www.sandorpalota.hu/en/taxonomy/term/31",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence hongroise",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-NATO",
+      "publisher": "OTAN",
+      "title": "Élargissement et article 10",
+      "canonicalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OTAN",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-OSCE",
+      "publisher": "OSCE",
+      "title": "États participants",
+      "canonicalUrl": "https://www.osce.org/node/108218",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": null
+    },
+    {
+      "id": "S-L02-HUN-UN",
+      "publisher": "Nations unies",
+      "title": "États membres",
+      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-17",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Nations unies",
+      "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    }
+  ],
+  "observations": [
+    {
+      "id": "hun-obs-1",
+      "countryCode": "HUN",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Budapest",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-HUN-HUNID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "hun-obs-2",
+      "countryCode": "HUN",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Forint (HUF)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-HUN-HUNID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "hun-obs-3",
+      "countryCode": "HUN",
+      "key": "identity.language",
+      "label": "Langue(s) officielle(s)",
+      "value": "Hongrois",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Présentation institutionnelle de l’identité du pays.",
+      "sourceIds": [
+        "S-L02-HUN-HUNID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "hun-obs-4",
+      "countryCode": "HUN",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-HUN-HUNID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "hun-obs-5",
+      "countryCode": "HUN",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "András Baka",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Fonction de chef de l’État, distincte de celle de chef du gouvernement.",
+      "sourceIds": [
+        "S-L02-HUN-HUP"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "hun-obs-6",
+      "countryCode": "HUN",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Péter Magyar",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Titulaire de la fonction exécutive selon la source la plus récente retenue.",
+      "sourceIds": [
+        "S-L02-HUN-HUG"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "hun-obs-7",
+      "countryCode": "HUN",
+      "key": "geography.area.eurostat",
+      "label": "Superficie",
+      "value": 93012,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Hongrie",
+      "methodology": "Superficie publiée par Eurostat via le profil UE.",
+      "sourceIds": [
+        "S-L02-HUN-HUNID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "hun-obs-8",
+      "countryCode": "HUN",
+      "key": "institutions.un_membership",
+      "label": "Membre des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Hongrie — Membre des Nations unies : statut documenté par Nations unies ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-HUN-UN"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "hun-obs-9",
+      "countryCode": "HUN",
+      "key": "institutions.osce",
+      "label": "État participant de l’OSCE",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Hongrie — État participant de l’OSCE : statut documenté par OSCE ; période de référence 2026-12.",
+      "sourceIds": [
+        "S-L02-HUN-OSCE"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "hun-obs-10",
+      "countryCode": "HUN",
+      "key": "institutions.eu_membership",
+      "label": "Membre de l’Union européenne",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2004-05-01",
+      "geographicScope": "Hongrie",
+      "methodology": "Hongrie — Membre de l’Union européenne : statut documenté par Portail de l’Union européenne ; période de référence 2004-05-01.",
+      "sourceIds": [
+        "S-L02-HUN-HUNID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "hun-obs-11",
+      "countryCode": "HUN",
+      "key": "institutions.nato",
+      "label": "Membre de l’OTAN",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "1999-03-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Hongrie — Membre de l’OTAN : statut documenté par OTAN ; période de référence 1999-03-12.",
+      "sourceIds": [
+        "S-L02-HUN-NATO"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "hun-obs-12",
+      "countryCode": "HUN",
+      "key": "institutions.schengen",
+      "label": "Membre de l’espace Schengen",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2007-12-21",
+      "geographicScope": "Hongrie",
+      "methodology": "Hongrie — Membre de l’espace Schengen : statut documenté par Portail de l’Union européenne ; période de référence 2007-12-21.",
+      "sourceIds": [
+        "S-L02-HUN-HUNID"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "hun-obs-13",
+      "countryCode": "HUN",
+      "key": "economy.ec_growth_2026",
+      "label": "Croissance réelle du PIB — prévision CE",
+      "value": 1.8,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Hongrie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "hun-obs-14",
+      "countryCode": "HUN",
+      "key": "economy.ec_inflation_2026",
+      "label": "Inflation IPCH — prévision CE",
+      "value": 2.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Hongrie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "inflation",
+      "theme": "projections"
+    },
+    {
+      "id": "hun-obs-15",
+      "countryCode": "HUN",
+      "key": "economy.ec_unemployment_2026",
+      "label": "Chômage — prévision CE",
+      "value": 4.6,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Hongrie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "unemployment",
+      "theme": "projections"
+    },
+    {
+      "id": "hun-obs-16",
+      "countryCode": "HUN",
+      "key": "economy.ec_budget_balance_2026",
+      "label": "Solde public — prévision CE",
+      "value": -7.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Hongrie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "hun-obs-17",
+      "countryCode": "HUN",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique brute — prévision CE",
+      "value": 77.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Hongrie",
+      "methodology": "Prévision annuelle de la Commission européenne du 17 novembre 2026 ; non définitive.",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections"
+    },
+    {
+      "id": "hun-obs-18",
+      "countryCode": "HUN",
+      "key": "economy.ec_growth_2027",
+      "label": "Croissance réelle du PIB 2027 — prévision CE",
+      "value": 2.8,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Hongrie",
+      "methodology": "Prévision annuelle du 17 novembre 2026, scénario de référence ; ne constitue pas un résultat observé.",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "topic": "growth",
+      "theme": "projections"
+    },
+    {
+      "id": "hun-obs-20",
+      "countryCode": "HUN",
+      "key": "defense.nato_forward_presence",
+      "label": "Présence avancée alliée",
+      "value": "Groupement multinational de l’OTAN sur le territoire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-HUN-FLANK"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "defense"
+    },
+    {
+      "id": "hun-obs-64",
+      "countryCode": "HUN",
+      "key": "politics.european_council_representation",
+      "label": "Représentation au Conseil européen",
+      "value": "Péter Magyar",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Hongrie",
+      "methodology": "Valeur institutionnelle ; périmètre national sauf précision.",
+      "sourceIds": [
+        "S-L02-HUN-COUNCIL"
+      ],
+      "collectedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    }
+  ],
+  "claims": [
+    {
+      "id": "hun-claim-21",
+      "countryCode": "HUN",
+      "statement": "En décembre 2026, la Hongrie est une république parlementaire présidée par András Baka, dont le gouvernement est dirigé par Péter Magyar.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-HUN-HUP",
+        "S-L02-HUN-HUG",
+        "S-L02-HUN-HUNID"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "hun-claim-19",
+      "countryCode": "HUN",
+      "statement": "Pour la Hongrie, la Commission européenne a publié le 17 novembre 2026 une prévision de variation du PIB réel de 1,8 % pour l’année 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Prévision, pas une mesure annuelle définitive."
+      ]
+    },
+    {
+      "id": "hun-claim-25",
+      "countryCode": "HUN",
+      "statement": "De nouvelles capacités automobiles doivent soutenir les exportations hongroises selon la Commission.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "hun-claim-26",
+      "countryCode": "HUN",
+      "statement": "La Commission associe la reprise attendue de l’investissement au rétablissement de l’accès aux financements européens.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "hun-claim-27",
+      "countryCode": "HUN",
+      "statement": "Le déficit prévu pour 2026 est élevé en regard des projections suivantes.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L02-HUN-HUNEC"
+      ],
+      "validAsOf": "2026-12-17",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "hun-rel-22",
+      "countryCode": "HUN",
+      "targetCode": "SVK",
+      "targetIso2": "SK",
+      "targetName": "Slovaquie",
+      "relationType": "cooperation",
+      "title": "Coopération au sein de l’Alliance",
+      "topics": [],
+      "summary": "Budapest et Bratislava contribuent au dispositif régional de dissuasion et de défense de l’OTAN.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-HUN-FLANK"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "hun-rel-23",
+      "countryCode": "HUN",
+      "targetCode": "POL",
+      "targetIso2": "PL",
+      "targetName": "Pologne",
+      "relationType": "cooperation",
+      "title": "Concertation régionale",
+      "topics": [],
+      "summary": "La réunion du format de Bucarest de juin 2024 documente leur participation à un même cadre de consultation sécuritaire.",
+      "validFrom": "2024-06-11",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-HUN-B9"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    },
+    {
+      "id": "hun-rel-24",
+      "countryCode": "HUN",
+      "targetCode": "CZE",
+      "targetIso2": "CZ",
+      "targetName": "Tchéquie",
+      "relationType": "treaty",
+      "title": "Engagements alliés communs",
+      "topics": [],
+      "summary": "Les deux États ont rejoint le traité de l’Atlantique Nord lors du même élargissement, le 12 mars 1999.",
+      "validFrom": "1999-03-12",
+      "validTo": null,
+      "sourceIds": [
+        "S-L02-HUN-NATO"
+      ],
+      "lastReviewedAt": "2026-12-17",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "hun-strength-31",
+          "title": "Capacités automobiles",
+          "summary": "Atout à suivre : la base productive bénéficie de nouvelles capacités industrielles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC",
+            "S-L02-HUN-HUG",
+            "S-L02-HUN-FLANK"
+          ]
+        },
+        {
+          "id": "hun-strength-39",
+          "title": "Intégration européenne",
+          "summary": "Atout à suivre : l’appartenance au marché européen fournit des débouchés industriels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC",
+            "S-L02-HUN-HUG",
+            "S-L02-HUN-FLANK"
+          ]
+        }
+      ],
+      "challenges": [
+        {
+          "id": "hun-challenge-32",
+          "title": "Sensibilité exportatrice",
+          "summary": "Contrainte à surveiller : la production dépend de la demande internationale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC",
+            "S-L02-HUN-HUG",
+            "S-L02-HUN-FLANK"
+          ]
+        },
+        {
+          "id": "hun-challenge-40",
+          "title": "Agriculture exposée",
+          "summary": "Contrainte à surveiller : la sécheresse a montré la vulnérabilité de la production agricole.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC",
+            "S-L02-HUN-HUG",
+            "S-L02-HUN-FLANK"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hun-timeline-56",
+          "title": "Adhésion à l’OTAN",
+          "summary": "Hongrie : entrée dans l’Alliance atlantique lors de l’élargissement de 1999.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-NATO"
+          ],
+          "date": "1999-03-12"
+        },
+        {
+          "id": "hun-timeline-57",
+          "title": "Adhésion à l’Union européenne",
+          "summary": "Le traité d’adhésion de Hongrie devient effectif dans le cadre de l’élargissement de 2004.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNID"
+          ],
+          "date": "2004-05-01"
+        },
+        {
+          "id": "hun-timeline-58",
+          "title": "Intégration à Schengen",
+          "summary": "Les dispositions de libre circulation de Schengen s’appliquent à Hongrie à compter de cette date.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNID"
+          ],
+          "date": "2007-12-21"
+        },
+        {
+          "id": "hun-timeline-59",
+          "title": "Entrée en fonctions d’András Baka",
+          "summary": "La présidence hongroise indique cette date de prise de fonctions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUP"
+          ],
+          "date": "2026-08-19"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "hun-sector-60",
+          "title": "Automobile",
+          "summary": "L’augmentation des capacités d’assemblage doit soutenir la production exportatrice.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-sector-61",
+          "title": "Électronique",
+          "summary": "La sensibilité de la filière à la demande extérieure figure parmi les risques retenus par la Commission.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-sector-62",
+          "title": "Agriculture",
+          "summary": "La sécheresse estivale a pesé sur la production agricole au troisième trimestre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "defense": {
+      "internalSecurity": [
+        {
+          "id": "hun-security-63",
+          "title": "Défense régionale",
+          "summary": "Le territoire hongrois participe au dispositif multinational de défense du flanc oriental.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-FLANK"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "hun-issue-28",
+          "title": "Reprise industrielle",
+          "summary": "Accroître la valeur ajoutée locale des investissements étrangers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : de nouvelles capacités automobiles doivent soutenir les exportations hongroises selon la Commission.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à accroître la valeur ajoutée locale des investissements étrangers.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Production automobile et investissements manufacturiers"
+          ],
+          "uncertainties": [
+            "Demande internationale et compétitivité des coûts"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "hun-issue-36",
+          "title": "Réformes et fonds européens",
+          "summary": "Ancrer les réformes dans des décisions effectivement appliquées.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : la Commission associe la reprise attendue de l’investissement au rétablissement de l’accès aux financements européens.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à ancrer les réformes dans des décisions effectivement appliquées.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décaissements et mesures d’application"
+          ],
+          "uncertainties": [
+            "Rythme des réformes institutionnelles"
+          ],
+          "updatedAt": "2026-12-17"
+        },
+        {
+          "id": "hun-issue-44",
+          "title": "Trajectoire budgétaire",
+          "summary": "Maintenir une marge de manœuvre face aux chocs extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Contexte de cet enjeu : le déficit prévu pour 2026 est élevé en regard des projections suivantes.",
+          "whyStrategic": "L’arbitrage porte sur la capacité à maintenir une marge de manœuvre face aux chocs extérieurs.",
+          "actors": [],
+          "interests": [],
+          "recentDevelopments": [],
+          "indicators": [
+            "Solde budgétaire et coût des emprunts"
+          ],
+          "uncertainties": [
+            "Effet des mesures d’assainissement sur la demande"
+          ],
+          "updatedAt": "2026-12-17"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "hun-opportunity-33",
+          "title": "Perspective : Reprise industrielle",
+          "summary": "La montée en production stimule les fournisseurs locaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-opportunity-41",
+          "title": "Perspective : Réformes et fonds européens",
+          "summary": "Les décaissements accompagnent un regain de confiance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "id": "hun-risk-34",
+          "title": "Risque : Reprise industrielle",
+          "summary": "Un ralentissement des débouchés réduit les volumes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-risk-42",
+          "title": "Risque : Réformes et fonds européens",
+          "summary": "La mise en œuvre ralentit et les capitaux hésitent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "hun-swot-strengths-48",
+            "title": "Capacités automobiles",
+            "summary": "La base productive bénéficie de nouvelles capacités industrielles.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          },
+          {
+            "id": "hun-swot-strengths-49",
+            "title": "Intégration européenne",
+            "summary": "L’appartenance au marché européen fournit des débouchés industriels.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "hun-swot-weaknesses-50",
+            "title": "Sensibilité exportatrice",
+            "summary": "La production dépend de la demande internationale.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          },
+          {
+            "id": "hun-swot-weaknesses-51",
+            "title": "Agriculture exposée",
+            "summary": "La sécheresse a montré la vulnérabilité de la production agricole.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "hun-swot-opportunities-52",
+            "title": "Fonds européens",
+            "summary": "Le rétablissement effectif des financements pourrait stimuler l’investissement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          },
+          {
+            "id": "hun-swot-opportunities-53",
+            "title": "Montée en gamme",
+            "summary": "Les nouvelles capacités industrielles pourraient développer les fournisseurs locaux.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "id": "hun-swot-threats-54",
+            "title": "Choc de demande",
+            "summary": "Un recul des ventes automobiles pourrait retarder la reprise.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          },
+          {
+            "id": "hun-swot-threats-55",
+            "title": "Aléas climatiques",
+            "summary": "Une nouvelle sécheresse pourrait compromettre la production agricole.",
+            "tags": [],
+            "sourceIds": [
+              "S-L02-HUN-HUNEC",
+              "S-L02-HUN-HUG",
+              "S-L02-HUN-FLANK"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "hun-scenario-35",
+          "title": "Amélioration : Reprise industrielle",
+          "summary": "La montée en production stimule les fournisseurs locaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ],
+          "kind": "reinforcement",
+          "assumptions": [
+            "Hypothèse à vérifier : Demande internationale et compétitivité des coûts."
+          ],
+          "triggers": [
+            "Hausse des commandes d’équipement"
+          ],
+          "weakSignals": [
+            "Production automobile et investissements manufacturiers"
+          ],
+          "consequences": [
+            "Effet envisagé : la montée en production stimule les fournisseurs locaux."
+          ],
+          "limits": [
+            "Les capacités annoncées dans l’automobile ne correspondent pas nécessairement aux volumes produits."
+          ]
+        },
+        {
+          "id": "hun-scenario-43",
+          "title": "Dégradation : Réformes et fonds européens",
+          "summary": "La mise en œuvre ralentit et les capitaux hésitent.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ],
+          "kind": "pressure",
+          "assumptions": [
+            "Hypothèse à vérifier : Rythme des réformes institutionnelles."
+          ],
+          "triggers": [
+            "Retards d’exécution"
+          ],
+          "weakSignals": [
+            "Décaissements et mesures d’application"
+          ],
+          "consequences": [
+            "Effet envisagé : la mise en œuvre ralentit et les capitaux hésitent."
+          ],
+          "limits": [
+            "Le déblocage de fonds dépend des décisions européennes et de l’exécution des engagements hongrois."
+          ]
+        },
+        {
+          "id": "hun-scenario-47",
+          "title": "Dégradation : Trajectoire budgétaire",
+          "summary": "Les déficits persistent et renchérissent le crédit.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ],
+          "kind": "fragility",
+          "assumptions": [
+            "Hypothèse à vérifier : Effet des mesures d’assainissement sur la demande."
+          ],
+          "triggers": [
+            "Tension sur les rendements souverains"
+          ],
+          "weakSignals": [
+            "Solde budgétaire et coût des emprunts"
+          ],
+          "consequences": [
+            "Effet envisagé : les déficits persistent et renchérissent le crédit."
+          ],
+          "limits": [
+            "Les projections de déficit restent sensibles aux recettes et aux décisions de dépenses."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "hun-watch-29",
+          "title": "Suivi : Reprise industrielle",
+          "summary": "Production automobile et investissements manufacturiers ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-watch-37",
+          "title": "Suivi : Réformes et fonds européens",
+          "summary": "Décaissements et mesures d’application ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-watch-45",
+          "title": "Suivi : Trajectoire budgétaire",
+          "summary": "Solde budgétaire et coût des emprunts ; examiner les décisions publiées et leurs effets mesurables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        }
+      ],
+      "domains": [
+        {
+          "id": "hun-vulnerability-30",
+          "title": "Exposition : Reprise industrielle",
+          "summary": "Demande internationale et compétitivité des coûts : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-vulnerability-38",
+          "title": "Exposition : Réformes et fonds européens",
+          "summary": "Rythme des réformes institutionnelles : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        },
+        {
+          "id": "hun-vulnerability-46",
+          "title": "Exposition : Trajectoire budgétaire",
+          "summary": "Effet des mesures d’assainissement sur la demande : un changement durable de ce facteur pourrait modifier les équilibres étudiés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L02-HUN-HUNEC"
+          ]
+        }
+      ]
+    }
+  }
+}
