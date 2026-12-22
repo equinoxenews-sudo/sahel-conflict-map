@@ -88,6 +88,8 @@ import LBR from "@/data/approche/LBR.json";
 import LBR_WORLDBANK from "@/data/approche/LBR.worldbank.json";
 import LBY from "@/data/approche/LBY.json";
 import LBY_WORLDBANK from "@/data/approche/LBY.worldbank.json";
+import LKA from "@/data/approche/LKA.json";
+import LKA_WORLDBANK from "@/data/approche/LKA.worldbank.json";
 import LSO from "@/data/approche/LSO.json";
 import LSO_WORLDBANK from "@/data/approche/LSO.worldbank.json";
 import MAR from "@/data/approche/MAR.json";
@@ -95,6 +97,8 @@ import MAR_WORLDBANK from "@/data/approche/MAR.worldbank.json";
 import MDA from "@/data/approche/MDA.json";
 import MDG from "@/data/approche/MDG.json";
 import MDG_WORLDBANK from "@/data/approche/MDG.worldbank.json";
+import MDV from "@/data/approche/MDV.json";
+import MDV_WORLDBANK from "@/data/approche/MDV.worldbank.json";
 import MLI from "@/data/approche/MLI.json";
 import MLI_WORLDBANK from "@/data/approche/MLI.worldbank.json";
 import MMR from "@/data/approche/MMR.json";
@@ -211,10 +215,12 @@ export const COUNTRY_FILES: Record<string, { curated: unknown; worldbank?: unkno
   LAO: { curated: LAO, worldbank: LAO_WORLDBANK },
   LBR: { curated: LBR, worldbank: LBR_WORLDBANK },
   LBY: { curated: LBY, worldbank: LBY_WORLDBANK },
+  LKA: { curated: LKA, worldbank: LKA_WORLDBANK },
   LSO: { curated: LSO, worldbank: LSO_WORLDBANK },
   MAR: { curated: MAR, worldbank: MAR_WORLDBANK },
   MDA: { curated: MDA },
   MDG: { curated: MDG, worldbank: MDG_WORLDBANK },
+  MDV: { curated: MDV, worldbank: MDV_WORLDBANK },
   MLI: { curated: MLI, worldbank: MLI_WORLDBANK },
   MMR: { curated: MMR, worldbank: MMR_WORLDBANK },
   MNG: { curated: MNG, worldbank: MNG_WORLDBANK },

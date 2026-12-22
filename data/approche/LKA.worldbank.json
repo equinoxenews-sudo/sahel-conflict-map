@@ -1,0 +1,692 @@
+{
+  "countryCode": "LKA",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-GB.XPD.RSDV.GD.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Dépenses de recherche-développement (% du PIB)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=LK",
+      "apiUrl": "https://api.worldbank.org/v2/country/LKA/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=18",
+      "datasetId": "GB.XPD.RSDV.GD.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO) publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "lka-demography-population-2025",
+      "countryCode": "LKA",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 21756000,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 20778000
+        },
+        {
+          "period": "2015",
+          "value": 20970000
+        },
+        {
+          "period": "2016",
+          "value": 21209000
+        },
+        {
+          "period": "2017",
+          "value": 21453000
+        },
+        {
+          "period": "2018",
+          "value": 21670000
+        },
+        {
+          "period": "2019",
+          "value": 21803000
+        },
+        {
+          "period": "2020",
+          "value": 21919000
+        },
+        {
+          "period": "2021",
+          "value": 22156000
+        },
+        {
+          "period": "2022",
+          "value": 22181000
+        },
+        {
+          "period": "2023",
+          "value": 22037000
+        },
+        {
+          "period": "2024",
+          "value": 21916000
+        },
+        {
+          "period": "2025",
+          "value": 21756000
+        }
+      ]
+    },
+    {
+      "id": "lka-economy-gdp_nominal_usd-2025",
+      "countryCode": "LKA",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 108825231840.617,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 82531125461.843
+        },
+        {
+          "period": "2015",
+          "value": 85090300895.6546
+        },
+        {
+          "period": "2016",
+          "value": 88000210878.1236
+        },
+        {
+          "period": "2017",
+          "value": 94369350439.4732
+        },
+        {
+          "period": "2018",
+          "value": 94450015982.806
+        },
+        {
+          "period": "2019",
+          "value": 88998706177.9986
+        },
+        {
+          "period": "2020",
+          "value": 84335574372.2997
+        },
+        {
+          "period": "2021",
+          "value": 88556699052.2008
+        },
+        {
+          "period": "2022",
+          "value": 74143020303.5922
+        },
+        {
+          "period": "2023",
+          "value": 84080307355.6633
+        },
+        {
+          "period": "2024",
+          "value": 99616111265.6074
+        },
+        {
+          "period": "2025",
+          "value": 108825231840.617
+        }
+      ]
+    },
+    {
+      "id": "lka-economy-gdp_per_capita_usd-2025",
+      "countryCode": "LKA",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 5002.07905132456,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3972.04377042271
+        },
+        {
+          "period": "2015",
+          "value": 4057.71582716521
+        },
+        {
+          "period": "2016",
+          "value": 4149.19189391879
+        },
+        {
+          "period": "2017",
+          "value": 4398.88828786059
+        },
+        {
+          "period": "2018",
+          "value": 4358.56095905888
+        },
+        {
+          "period": "2019",
+          "value": 4081.94772178134
+        },
+        {
+          "period": "2020",
+          "value": 3847.60136741182
+        },
+        {
+          "period": "2021",
+          "value": 3996.96240531688
+        },
+        {
+          "period": "2022",
+          "value": 3342.63650437727
+        },
+        {
+          "period": "2023",
+          "value": 3815.41531767769
+        },
+        {
+          "period": "2024",
+          "value": 4545.360068699
+        },
+        {
+          "period": "2025",
+          "value": 5002.07905132456
+        }
+      ]
+    },
+    {
+      "id": "lka-economy-gdp_growth-2025",
+      "countryCode": "LKA",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 4.95343391159982,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 6.37797889684965
+        },
+        {
+          "period": "2015",
+          "value": 4.20595547501601
+        },
+        {
+          "period": "2016",
+          "value": 5.05362488993089
+        },
+        {
+          "period": "2017",
+          "value": 6.46068127080994
+        },
+        {
+          "period": "2018",
+          "value": 2.31008425504933
+        },
+        {
+          "period": "2019",
+          "value": -0.220483886824823
+        },
+        {
+          "period": "2020",
+          "value": -4.62451503712715
+        },
+        {
+          "period": "2021",
+          "value": 4.2074764950026
+        },
+        {
+          "period": "2022",
+          "value": -7.34919311137971
+        },
+        {
+          "period": "2023",
+          "value": -2.02892966875291
+        },
+        {
+          "period": "2024",
+          "value": 4.9924161433166
+        },
+        {
+          "period": "2025",
+          "value": 4.95343391159982
+        }
+      ]
+    },
+    {
+      "id": "lka-economy-inflation_cpi-2025",
+      "countryCode": "LKA",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": -4.76386036960982,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 3.17900228236059
+        },
+        {
+          "period": "2015",
+          "value": 3.76836783062096
+        },
+        {
+          "period": "2016",
+          "value": 3.95888846593069
+        },
+        {
+          "period": "2017",
+          "value": 7.70413767850601
+        },
+        {
+          "period": "2018",
+          "value": 2.135037737132
+        },
+        {
+          "period": "2019",
+          "value": 3.52839358231811
+        },
+        {
+          "period": "2020",
+          "value": 6.15394508391737
+        },
+        {
+          "period": "2021",
+          "value": 7.01478071238194
+        },
+        {
+          "period": "2022",
+          "value": 49.7211021114327
+        },
+        {
+          "period": "2023",
+          "value": 16.5411742279831
+        },
+        {
+          "period": "2024",
+          "value": -0.42936004906973
+        },
+        {
+          "period": "2025",
+          "value": -4.76386036960982
+        }
+      ]
+    },
+    {
+      "id": "lka-labour-unemployment_ilo-2025",
+      "countryCode": "LKA",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 4.005,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 4.157
+        },
+        {
+          "period": "2015",
+          "value": 4.519
+        },
+        {
+          "period": "2016",
+          "value": 4.242
+        },
+        {
+          "period": "2017",
+          "value": 4.046
+        },
+        {
+          "period": "2018",
+          "value": 4.318
+        },
+        {
+          "period": "2019",
+          "value": 4.67
+        },
+        {
+          "period": "2020",
+          "value": 5.364
+        },
+        {
+          "period": "2021",
+          "value": 4.981
+        },
+        {
+          "period": "2022",
+          "value": 4.528
+        },
+        {
+          "period": "2023",
+          "value": 4.528
+        },
+        {
+          "period": "2024",
+          "value": 4.239
+        },
+        {
+          "period": "2025",
+          "value": 4.005
+        }
+      ]
+    },
+    {
+      "id": "lka-geography-surface_area-2024",
+      "countryCode": "LKA",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 65610,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 65610
+        },
+        {
+          "period": "2014",
+          "value": 65610
+        },
+        {
+          "period": "2015",
+          "value": 65610
+        },
+        {
+          "period": "2016",
+          "value": 65610
+        },
+        {
+          "period": "2017",
+          "value": 65610
+        },
+        {
+          "period": "2018",
+          "value": 65610
+        },
+        {
+          "period": "2019",
+          "value": 65610
+        },
+        {
+          "period": "2020",
+          "value": 65610
+        },
+        {
+          "period": "2021",
+          "value": 65610
+        },
+        {
+          "period": "2022",
+          "value": 65610
+        },
+        {
+          "period": "2023",
+          "value": 65610
+        },
+        {
+          "period": "2024",
+          "value": 65610
+        }
+      ]
+    },
+    {
+      "id": "lka-research-rd_gdp-2024",
+      "countryCode": "LKA",
+      "key": "research.rd_gdp",
+      "topic": "rd",
+      "value": 0.10189,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Sri Lanka, périmètre Banque mondiale",
+      "methodology": "Dépenses intérieures de recherche-développement, en pourcentage du PIB.",
+      "sourceIds": [
+        "S01-WB-GB.XPD.RSDV.GD.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2008",
+          "value": 0.11444
+        },
+        {
+          "period": "2010",
+          "value": 0.13241
+        },
+        {
+          "period": "2013",
+          "value": 0.0973
+        },
+        {
+          "period": "2014",
+          "value": 0.09605
+        },
+        {
+          "period": "2015",
+          "value": 0.10291
+        },
+        {
+          "period": "2016",
+          "value": 0.12034
+        },
+        {
+          "period": "2017",
+          "value": 0.11818
+        },
+        {
+          "period": "2018",
+          "value": 0.11949
+        },
+        {
+          "period": "2020",
+          "value": 0.11616
+        },
+        {
+          "period": "2022",
+          "value": 0.10506
+        },
+        {
+          "period": "2024",
+          "value": 0.10189
+        }
+      ]
+    }
+  ]
+}

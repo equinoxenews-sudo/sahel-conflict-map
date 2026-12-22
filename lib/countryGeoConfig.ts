@@ -189,6 +189,8 @@ export const COUNTRY_GEO_CONFIG: Record<string, CountryGeoConfig> = {
   philippines: { mainIso3: "PHL", neighbors: { CHN: "Chine", IDN: "Indonésie", MYS: "Malaisie" }, cities: [] },
   brunei: { mainIso3: "BRN", neighbors: { IDN: "Indonésie", MYS: "Malaisie" }, cities: [] },
   "timor-oriental": { mainIso3: "TLS", neighbors: { IDN: "Indonésie" }, cities: [] },
+  "sri-lanka": { mainIso3: "LKA", neighbors: { IND: "Inde", MDV: "Maldives" }, cities: [] },
+  maldives: { mainIso3: "MDV", neighbors: { IND: "Inde", LKA: "Sri Lanka" }, cities: [] },
 
   // --- Amérique du Sud (generated batch, same discipline as above) ---
   argentine: { mainIso3: "ARG", neighbors: { BOL: "Bolivie", BRA: "Brésil", CHL: "Chili", FLK: "Îles Malouines", PRY: "Paraguay", URY: "Uruguay" }, cities: [] },

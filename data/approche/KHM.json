@@ -10,17 +10,17 @@
   "sources": [
     {
       "id": "S-L05-KHM-ASEAN",
-      "publisher": "ASEAN",
-      "title": "About ASEAN - ASEAN Main Portal",
-      "canonicalUrl": "https://asean.org/about-asean/",
+      "publisher": "Secrétariat de l’ASEAN",
+      "title": "The ASEAN Charter, 33rd reprint, November 2026",
+      "canonicalUrl": "https://asean.org/wp-content/uploads/2026/11/33rd-Reprint-The-ASEAN-Charter-28092026-ready-to-print.pdf#page=4",
       "publishedAt": null,
       "accessedAt": "2026-12-22",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "ASEAN",
-      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+      "originalPublisher": "Secrétariat de l’ASEAN",
+      "methodNotes": "PDF officiel ouvert et lu : liste des onze membres, p. ii ; protocole de Cebu en annexe. Appartenance distincte de représentation politique."
     },
     {
       "id": "S-L05-KHM-HDI",
@@ -164,17 +164,17 @@
     },
     {
       "id": "S-L05-KHM-UN",
-      "publisher": "ONU",
-      "title": "Member States | United Nations",
-      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
-      "publishedAt": null,
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
       "accessedAt": "2026-12-22",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "ONU",
-      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
     },
     {
       "id": "S-L05-KHM-UNESCO",

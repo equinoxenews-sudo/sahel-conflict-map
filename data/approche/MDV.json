@@ -1,0 +1,1556 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MDV",
+  "slug": "maldives",
+  "zoneSlug": "indopacifique",
+  "name": "Maldives",
+  "officialName": "République des Maldives",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-MDV-COMMON",
+      "publisher": "Commonwealth",
+      "title": "Member countries | Commonwealth",
+      "canonicalUrl": "https://thecommonwealth.org/our-member-countries?googsrc=ai-uk",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commonwealth",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-MDV-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-IORA",
+      "publisher": "IORA",
+      "title": "IORA AT A GLANCE",
+      "canonicalUrl": "https://www.iora.int/sites/default/files/2024-03/iora-at-a-glance.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "IORA",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-MDVAMT",
+      "publisher": "Maldives Monetary Authority",
+      "title": "Dette publique et garantie par l’État central — encours nominal",
+      "canonicalUrl": "https://database.mma.gov.mv/viya/series/4514",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Maldives Monetary Authority",
+      "methodNotes": "Base de données nationale, millésime T3 2026 ; source Ministère des Finances."
+    },
+    {
+      "id": "S-L05-MDV-MDVCL",
+      "publisher": "Banque mondiale",
+      "title": "Key Highlights: Maldives Country Climate and Development Report",
+      "canonicalUrl": "https://www.worldbank.org/en/country/maldives/publication/key-highlights-maldives-country-climate-and-development-report",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-MDVD",
+      "publisher": "MEAE",
+      "title": "Maldives - Présentation des Maldives | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maldives/presentation-des-maldives",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-MDV-MDVDEBT",
+      "publisher": "Maldives Monetary Authority",
+      "title": "Total outstanding debt in percent of GDP | MMA Statistics Database",
+      "canonicalUrl": "https://database.mma.gov.mv/viya/series/4522",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Maldives Monetary Authority",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-MDVDEF",
+      "publisher": "Présidence des Maldives",
+      "title": "Eighth National Security Advisors Meeting of Colombo Security Conclave concludes in Maldives - The President's Office",
+      "canonicalUrl": "https://presidency.gov.mv/Press/Article/37768",
+      "publishedAt": "2026-11-25",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence des Maldives",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-MDVP",
+      "publisher": "Présidence des Maldives",
+      "title": "President to undertake State Visit to Bangladesh - The President's Office",
+      "canonicalUrl": "https://presidency.gov.mv/Press/Article/37896",
+      "publishedAt": "2026-12-13",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence des Maldives",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-MDVREL",
+      "publisher": "Présidence des Maldives",
+      "title": "Thilamalé Bridge stands as a symbol of strong ties with India: President - The President's Office",
+      "canonicalUrl": "https://presidency.gov.mv/Press/Article/37257",
+      "publishedAt": "2026-08-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence des Maldives",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-MDVSEC",
+      "publisher": "Présidence des Maldives",
+      "title": "President announces State of National Disaster in response to Cyclone Kaani - The President's Office",
+      "canonicalUrl": "https://presidency.gov.mv/Press/Article/37854",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Présidence des Maldives",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-MDVWB",
+      "publisher": "Banque mondiale",
+      "title": "Macro Poverty Outlook, October 2026 — Maldives",
+      "canonicalUrl": "https://documents1.worldbank.org/curated/en/099550010062637743/pdf/IDU-c22d65df-2b83-4ed6-bf26-08f33fe9eeee.pdf#page=11",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "PDF Banque mondiale ouvert et lu ; tourisme, dépenses, dette et réserves, projections et situation constatée distinguées."
+    },
+    {
+      "id": "S-L05-MDV-OIC",
+      "publisher": "OCI",
+      "title": "Member States — OIC",
+      "canonicalUrl": "https://www.oic-oci.org/en/members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-SAARC",
+      "publisher": "SAARC",
+      "title": "SAARC LIMITED MULTILATERAL AGREEMENT",
+      "canonicalUrl": "https://www.saarc-sec.org/index.php/resources/agreements-conventions/30-agreement-on-avoidance-of-double-taxation-and-mutual-administrative-assistance-in-tax-matters/file#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "SAARC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-UN",
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
+    },
+    {
+      "id": "S-L05-MDV-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-MDV-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MDV-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    }
+  ],
+  "observations": [
+    {
+      "id": "mdv-obs-1",
+      "countryCode": "MDV",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Malé",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MDV-MDVD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mdv-obs-2",
+      "countryCode": "MDV",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Divehi",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MDV-MDVD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mdv-obs-3",
+      "countryCode": "MDV",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Rufiyaa (MVR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MDV-MDVD",
+        "S-L05-MDV-MDVAMT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mdv-obs-4",
+      "countryCode": "MDV",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MDV-MDVD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mdv-obs-5",
+      "countryCode": "MDV",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Mohamed Muizzu (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MDV-MDVP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mdv-obs-6",
+      "countryCode": "MDV",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 298,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Maldives",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-MDV-MDVD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "mdv-obs-7",
+      "countryCode": "MDV",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-8",
+      "countryCode": "MDV",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-9",
+      "countryCode": "MDV",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-10",
+      "countryCode": "MDV",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-11",
+      "countryCode": "MDV",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-12",
+      "countryCode": "MDV",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-13",
+      "countryCode": "MDV",
+      "key": "institutions.commonwealth",
+      "label": "Commonwealth",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-COMMON"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-14",
+      "countryCode": "MDV",
+      "key": "institutions.saarc",
+      "label": "Association sud-asiatique pour la coopération régionale",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-SAARC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-15",
+      "countryCode": "MDV",
+      "key": "institutions.oic",
+      "label": "Organisation de la coopération islamique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-OIC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-16",
+      "countryCode": "MDV",
+      "key": "institutions.iora",
+      "label": "Association des États riverains de l’océan Indien",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Maldives",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MDV-IORA"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mdv-obs-17",
+      "countryCode": "MDV",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.78,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Maldives",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MDV-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mdv-obs-18",
+      "countryCode": "MDV",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 81.5,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Maldives",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MDV-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mdv-obs-19",
+      "countryCode": "MDV",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 12.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Maldives",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MDV-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mdv-obs-20",
+      "countryCode": "MDV",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 7.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Maldives",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MDV-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mdv-obs-21",
+      "countryCode": "MDV",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 21844,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Maldives",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MDV-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mdv-obs-22",
+      "countryCode": "MDV",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 6.3,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Maldives",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-MDV-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mdv-obs-23",
+      "countryCode": "MDV",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 1,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Maldives",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MDV-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mdv-obs-24",
+      "countryCode": "MDV",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 3.8,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Maldives",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MDV-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mdv-obs-25",
+      "countryCode": "MDV",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 4,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Maldives",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MDV-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mdv-obs-26",
+      "countryCode": "MDV",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": -18.6,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Maldives",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MDV-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mdv-obs-27",
+      "countryCode": "MDV",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": null,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Maldives",
+      "methodology": "Aucun chiffre dans le tableau WEO octobre 2026 pour cet indicateur ; valeur non imputée.",
+      "sourceIds": [
+        "S-L05-MDV-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "mdv-obs-28",
+      "countryCode": "MDV",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique — mesure nationale",
+      "value": 127.8,
+      "unit": "% du PIB",
+      "referencePeriod": "T3 2026",
+      "geographicScope": "Maldives",
+      "methodology": "Dette publique et garantie par le gouvernement central, en % du PIB annuel projeté au 28 octobre 2026 ; encours du troisième trimestre, non fin d’année.",
+      "sourceIds": [
+        "S-L05-MDV-MDVDEBT",
+        "S-L05-MDV-MDVAMT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture",
+      "topic": "debt",
+      "uncertainty": "Périmètre et période nationaux ; comparaison internationale prudente."
+    },
+    {
+      "id": "mdv-obs-29",
+      "countryCode": "MDV",
+      "key": "economy.public_debt_nominal_mvr",
+      "label": "Encours de dette publique et garantie par le gouvernement central",
+      "value": 156690000000,
+      "unit": "MVR",
+      "referencePeriod": "2026-Q3",
+      "geographicScope": "Maldives",
+      "methodology": "Encours nominal en monnaie nationale, troisième trimestre 2026 ; ne pas comparer sans conversion et périmètre.",
+      "sourceIds": [
+        "S-L05-MDV-MDVAMT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mdv-claim-30",
+      "countryCode": "MDV",
+      "statement": "Mohamed Muizzu exerce la présidence de la République ; la présidence a annoncé en décembre 2026 une visite d’État au Bangladesh.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MDV-MDVP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Annonce diplomatique, non confirmation de la signature de nouveaux accords."
+      ]
+    },
+    {
+      "id": "mdv-claim-31",
+      "countryCode": "MDV",
+      "statement": "Le tourisme international représente une source majeure de devises et de revenus publics.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MDV-MDVD",
+        "S-L05-MDV-MDVWB"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdv-claim-32",
+      "countryCode": "MDV",
+      "statement": "La dette et les besoins de financement extérieur limitent la marge de manœuvre budgétaire.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MDV-MDVDEBT",
+        "S-L05-MDV-MDVWB"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdv-claim-33",
+      "countryCode": "MDV",
+      "statement": "L’archipel participe au Colombo Security Conclave pour la coopération sécuritaire dans l’océan Indien.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MDV-MDVDEF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mdv-claim-34",
+      "countryCode": "MDV",
+      "statement": "L’exposition à la submersion et aux perturbations climatiques impose des investissements durables dans les infrastructures.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MDV-MDVCL"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "mdv-rel-35",
+      "countryCode": "MDV",
+      "targetCode": "IND",
+      "targetIso2": "IN",
+      "targetName": "Inde",
+      "relationType": "cooperation",
+      "title": "Connectivité et sécurité",
+      "topics": [],
+      "summary": "Le pont Thilamalé illustre la coopération indienne dans les infrastructures de l’archipel.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MDV-MDVREL"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mdv-rel-36",
+      "countryCode": "MDV",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Investissements et financement",
+      "topics": [],
+      "summary": "Les relations avec Pékin comprennent des projets d'infrastructures et un dialogue économique.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MDV-MDVD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mdv-rel-37",
+      "countryCode": "MDV",
+      "targetCode": "LKA",
+      "targetIso2": "LK",
+      "targetName": "Sri Lanka",
+      "relationType": "cooperation",
+      "title": "Sécurité maritime régionale",
+      "topics": [],
+      "summary": "Les deux États participent au Colombo Security Conclave.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MDV-MDVDEF"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mdv-rel-38",
+      "countryCode": "MDV",
+      "targetCode": "BGD",
+      "targetIso2": "BD",
+      "targetName": "Bangladesh",
+      "relationType": "cooperation",
+      "title": "Dialogue bilatéral",
+      "topics": [],
+      "summary": "La présidence a annoncé une visite d’État en décembre 2026 ; l'annonce ne préjuge pas des résultats.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MDV-MDVP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "mdv-strength-39",
+          "title": "Attractivité touristique",
+          "summary": "Une offre touristique reconnue soutient les recettes internationales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVD",
+            "S-L05-MDV-MDVWB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mdv-strength-40",
+          "title": "Position océanique",
+          "summary": "La situation maritime facilite la coopération avec les États de l’océan Indien.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "mdv-challenge-41",
+          "title": "Dette élevée",
+          "summary": "L’encours public et garanti pèse sur le financement de nouveaux projets.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEBT"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mdv-challenge-42",
+          "title": "Vulnérabilité physique",
+          "summary": "La faible altitude de nombreuses îles accroît leur exposition aux aléas côtiers.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVCL"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "mdv-timeline-43",
+          "title": "Infrastructure avec l’Inde",
+          "summary": "La présidence souligne la portée bilatérale du projet de pont Thilamalé.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVREL"
+          ],
+          "date": "2026-08-30"
+        },
+        {
+          "id": "mdv-timeline-44",
+          "title": "Coopération en océan Indien",
+          "summary": "Les conseillers à la sécurité nationale du Colombo Security Conclave achèvent leur réunion aux Maldives.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEF"
+          ],
+          "date": "2026-11-25"
+        },
+        {
+          "id": "mdv-timeline-45",
+          "title": "Visite d’État annoncée",
+          "summary": "La présidence annonce le déplacement au Bangladesh.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVP"
+          ],
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "mdv-sector-46",
+          "title": "Tourisme",
+          "summary": "Les recettes touristiques conditionnent les entrées de devises et une partie des recettes fiscales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVWB",
+            "S-L05-MDV-MDVD"
+          ]
+        },
+        {
+          "id": "mdv-sector-47",
+          "title": "Pêche",
+          "summary": "La pêche contribue aux revenus locaux et à l’activité hors tourisme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVD"
+          ]
+        },
+        {
+          "id": "mdv-sector-48",
+          "title": "Services et infrastructures",
+          "summary": "La desserte des îles nécessite des investissements et des services de transport adaptés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVCL",
+            "S-L05-MDV-MDVREL"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "mdv-resource-49",
+          "title": "Écosystèmes marins",
+          "summary": "Les récifs et paysages côtiers constituent des actifs économiques et naturels exposés au changement climatique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVCL"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "mdv-framework-50",
+          "title": "Coopération maritime",
+          "summary": "Le Colombo Security Conclave structure le dialogue de sécurité entre plusieurs États riverains.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEF"
+          ]
+        },
+        {
+          "id": "mdv-framework-51",
+          "title": "Partenariats bilatéraux",
+          "summary": "Le maintien de relations avec les puissances asiatiques soutient la diversification des coopérations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVD",
+            "S-L05-MDV-MDVREL"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "mdv-security-52",
+          "title": "Protection civile",
+          "summary": "La gestion des aléas cycloniques et des inondations constitue un enjeu de sûreté pour les îles habitées.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVSEC",
+            "S-L05-MDV-MDVCL"
+          ]
+        },
+        {
+          "id": "mdv-security-53",
+          "title": "Continuité des services",
+          "summary": "La dispersion géographique renchérit le rétablissement des infrastructures et des services essentiels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVCL"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "mdv-issue-65",
+          "title": "Soutenabilité des finances",
+          "summary": "Le service de la dette et les besoins d’importation pèsent sur les réserves en devises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEBT",
+            "S-L05-MDV-MDVWB"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le service de la dette et les besoins d’importation pèsent sur les réserves en devises.",
+          "whyStrategic": "Préserver le financement des services et des échéances.",
+          "actors": [
+            "Ministère des Finances",
+            "banque centrale",
+            "créanciers"
+          ],
+          "interests": [
+            "Préserver le financement des services et des échéances."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Échéances et réserves officielles"
+          ],
+          "uncertainties": [
+            "Le ratio trimestriel n’est pas une dette de fin d’année."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "mdv-issue-67",
+          "title": "Résilience des atolls",
+          "summary": "Les chocs climatiques menacent les écosystèmes et les services essentiels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVCL",
+            "S-L05-MDV-MDVSEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les chocs climatiques menacent les écosystèmes et les services essentiels.",
+          "whyStrategic": "Limiter les dommages durables aux habitats et infrastructures.",
+          "actors": [
+            "Autorités insulaires",
+            "protection civile"
+          ],
+          "interests": [
+            "Limiter les dommages durables aux habitats et infrastructures."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Projets d’adaptation et évaluations des dommages"
+          ],
+          "uncertainties": [
+            "La vulnérabilité diffère selon les atolls."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "mdv-issue-69",
+          "title": "Équilibre des partenariats",
+          "summary": "Les relations avec les puissances voisines se traduisent par des investissements et une coopération maritime.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVD",
+            "S-L05-MDV-MDVDEF",
+            "S-L05-MDV-MDVREL"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les relations avec les puissances voisines se traduisent par des investissements et une coopération maritime.",
+          "whyStrategic": "Conserver une marge de choix dans les partenariats extérieurs.",
+          "actors": [
+            "Présidence",
+            "partenaires riverains"
+          ],
+          "interests": [
+            "Conserver une marge de choix dans les partenariats extérieurs."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Accords effectivement conclus et financement"
+          ],
+          "uncertainties": [
+            "Les annonces ne valent pas exécution."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "mdv-opportunity-71",
+          "title": "Adaptation climatique",
+          "summary": "Des projets de protection et d’énergie durable pourraient réduire les coûts futurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVCL"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mdv-opportunity-72",
+          "title": "Diversification des services",
+          "summary": "L’amélioration de la connectivité peut élargir les activités économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVREL"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "mdv-risk-73",
+          "title": "Choc touristique",
+          "summary": "Une baisse des arrivées peut amplifier les tensions sur les devises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVWB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mdv-risk-74",
+          "title": "Risque de refinancement",
+          "summary": "L’alourdissement des besoins extérieurs pourrait contraindre les investissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEBT",
+            "S-L05-MDV-MDVWB"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "mdv-swot-54",
+            "title": "Attractivité touristique",
+            "summary": "Une offre touristique reconnue soutient les recettes internationales.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVD",
+              "S-L05-MDV-MDVWB"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mdv-swot-55",
+            "title": "Position océanique",
+            "summary": "La situation maritime facilite la coopération avec les États de l’océan Indien.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVDEF"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "mdv-swot-56",
+            "title": "Dette élevée",
+            "summary": "L’encours public et garanti pèse sur le financement de nouveaux projets.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVDEBT"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mdv-swot-57",
+            "title": "Vulnérabilité physique",
+            "summary": "La faible altitude de nombreuses îles accroît leur exposition aux aléas côtiers.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVCL"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "mdv-swot-58",
+            "title": "Adaptation climatique",
+            "summary": "Des projets de protection et d’énergie durable pourraient réduire les coûts futurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVCL"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mdv-swot-59",
+            "title": "Diversification des services",
+            "summary": "L’amélioration de la connectivité peut élargir les activités économiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVREL"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "mdv-swot-60",
+            "title": "Choc touristique",
+            "summary": "Une baisse des arrivées peut amplifier les tensions sur les devises.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVWB"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mdv-swot-61",
+            "title": "Risque de refinancement",
+            "summary": "L’alourdissement des besoins extérieurs pourrait contraindre les investissements.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MDV-MDVDEBT",
+              "S-L05-MDV-MDVWB"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "mdv-scenario-62",
+          "title": "Redressement des recettes",
+          "summary": "Une fréquentation touristique robuste et une maîtrise des dépenses amélioreraient les réserves.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVWB",
+            "S-L05-MDV-MDVDEBT"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Reprises de recettes en devises"
+          ],
+          "triggers": [
+            "Réduction des besoins de financement"
+          ],
+          "weakSignals": [
+            "Recettes touristiques et échéances publiques"
+          ],
+          "consequences": [
+            "Capacité d’investissement accrue"
+          ],
+          "limits": [
+            "Les coûts importés restent déterminants."
+          ]
+        },
+        {
+          "id": "mdv-scenario-63",
+          "title": "Contrainte financière",
+          "summary": "Des échéances importantes et un coût du financement élevé pourraient retarder de nouveaux projets.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEBT",
+            "S-L05-MDV-WEO"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Financement extérieur moins favorable"
+          ],
+          "triggers": [
+            "Reports d’investissements documentés"
+          ],
+          "weakSignals": [
+            "Réserves et échéanciers"
+          ],
+          "consequences": [
+            "Arbitrages budgétaires"
+          ],
+          "limits": [
+            "L’accès à des financements bilatéraux peut modifier la trajectoire."
+          ]
+        },
+        {
+          "id": "mdv-scenario-64",
+          "title": "Chocs climatiques répétés",
+          "summary": "Des dommages aux infrastructures pourraient cumuler pertes économiques et besoins de reconstruction.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVSEC",
+            "S-L05-MDV-MDVCL"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Épisodes climatiques dommageables"
+          ],
+          "triggers": [
+            "Déclarations de catastrophe et évaluations de dommages"
+          ],
+          "weakSignals": [
+            "État des services essentiels"
+          ],
+          "consequences": [
+            "Coûts de reconstruction et de relogement"
+          ],
+          "limits": [
+            "L’impact dépend des îles touchées et de la capacité de réponse."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "mdv-watch-66",
+          "title": "Veille : Soutenabilité des finances",
+          "summary": "Échéances et réserves officielles",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVDEBT",
+            "S-L05-MDV-MDVWB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mdv-watch-68",
+          "title": "Veille : Résilience des atolls",
+          "summary": "Projets d’adaptation et évaluations des dommages",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVCL",
+            "S-L05-MDV-MDVSEC"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mdv-watch-70",
+          "title": "Veille : Équilibre des partenariats",
+          "summary": "Accords effectivement conclus et financement",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MDV-MDVD",
+            "S-L05-MDV-MDVDEF",
+            "S-L05-MDV-MDVREL"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

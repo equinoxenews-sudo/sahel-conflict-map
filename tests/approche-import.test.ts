@@ -309,3 +309,35 @@ test("Bahreïn et le Kazakhstan ont de quoi s'afficher : fiche de l'ancien modè
     assert.equal(read(code).publication, "draft", `${code} reste en brouillon`);
   }
 });
+
+test("Sri Lanka et Maldives ont de quoi s'afficher : fiche de l'ancien modèle, configuration de carte, liste de la zone Indo-Pacifique et contour dans le fond de carte du site", () => {
+  const world = JSON.parse(fs.readFileSync("public/data/world-countries.geo.json", "utf8")) as { features: { id: string; geometry: { type: string; coordinates: unknown[] } }[] };
+  const maldives = world.features.find((feature) => feature.id === "MDV");
+  assert.equal(maldives?.geometry.type, "MultiPolygon", "contour des Maldives (Natural Earth 10 m, domaine public)");
+  assert.ok((maldives?.geometry.coordinates.length ?? 0) > 100, "les atolls des Maldives, pas seulement Malé");
+  assert.ok(world.features.find((feature) => feature.id === "LKA"), "contour du Sri Lanka");
+  const zones = fs.readFileSync("lib/zoneCountries.ts", "utf8");
+  assert.ok(zones.includes('"slug":"sri-lanka","name":"Sri Lanka","iso3":"LKA"'), "Sri Lanka listé dans la zone Indo-Pacifique");
+  assert.ok(zones.includes('"slug":"maldives","name":"Maldives","iso3":"MDV"'), "Maldives listées dans la zone Indo-Pacifique");
+  const geo = fs.readFileSync("lib/countryGeoConfig.ts", "utf8");
+  assert.ok(geo.includes('"sri-lanka": { mainIso3: "LKA"'), "configuration de carte du Sri Lanka");
+  assert.ok(geo.includes('maldives: { mainIso3: "MDV"'), "configuration de carte des Maldives");
+  for (const code of ["LKA", "MDV"]) {
+    assert.ok(COUNTRY_FILES[code], `${code} enregistré`);
+    assert.equal(read(code).publication, "draft", `${code} reste en brouillon`);
+  }
+});
+
+test("lot 05 V1.1 : la tuile « Dette publique » lit une seule observation economy.public_debt_gdp par pays ; les autres mesures s'ouvrent dans « Autres sources »", () => {
+  for (const code of ["KOR", "MNG", "LAO", "MMR", "THA", "DEU", "GBR", "KHM", "LKA", "MDV"]) {
+    const data = loadApprocheCountry(code);
+    assert.ok(data, `${code} : fiche valide`);
+    const anchors = data.observations.filter((item) => item.key === "economy.public_debt_gdp");
+    assert.equal(anchors.length, 1, `${code} : une seule observation de dette pour la tuile`);
+    for (const other of data.observations.filter((item) => item.key !== "economy.public_debt_gdp" && item.topic === anchors[0].topic && typeof item.value === "number" && item.unit === anchors[0].unit)) {
+      assert.ok(isOtherSourceOf(anchors[0], other), `${code} : ${other.key} s'ouvre dans le volet « Autres sources » de la tuile`);
+    }
+  }
+  // Allemagne et Royaume-Uni : les anciennes clés qui laissaient la tuile vide (V1) ont disparu.
+  assert.ok(!read("GBR").observations.some((item) => item.key === "economy.debt_gdp_imf_2026"));
+});

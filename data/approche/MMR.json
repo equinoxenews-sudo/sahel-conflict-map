@@ -10,17 +10,17 @@
   "sources": [
     {
       "id": "S-L05-MMR-ASEAN",
-      "publisher": "ASEAN",
-      "title": "About ASEAN - ASEAN Main Portal",
-      "canonicalUrl": "https://asean.org/about-asean/",
+      "publisher": "Secrétariat de l’ASEAN",
+      "title": "The ASEAN Charter, 33rd reprint, November 2026",
+      "canonicalUrl": "https://asean.org/wp-content/uploads/2026/11/33rd-Reprint-The-ASEAN-Charter-28092026-ready-to-print.pdf#page=4",
       "publishedAt": null,
       "accessedAt": "2026-12-22",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "ASEAN",
-      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+      "originalPublisher": "Secrétariat de l’ASEAN",
+      "methodNotes": "PDF officiel ouvert et lu : liste des onze membres, p. ii ; protocole de Cebu en annexe. Appartenance distincte de représentation politique."
     },
     {
       "id": "S-L05-MMR-BIMSTEC",
@@ -206,17 +206,17 @@
     },
     {
       "id": "S-L05-MMR-UN",
-      "publisher": "ONU",
-      "title": "Member States | United Nations",
-      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
-      "publishedAt": null,
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
       "accessedAt": "2026-12-22",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "ONU",
-      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
     },
     {
       "id": "S-L05-MMR-UNESCO",
@@ -273,6 +273,34 @@
       "language": "en",
       "originalPublisher": "OMC",
       "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MMR-WEO26DEBT",
+      "publisher": "Global Debt Tracker",
+      "title": "Government debt — East Asia & Pacific (IMF WEO October 2026)",
+      "canonicalUrl": "https://globaldebttracker.com/regions/east-asia-pacific/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais statistique explicitement attribué au FMI WEO octobre 2026, série dette brute des administrations publiques. Page ouverte, valeur 2026 lue ; données récupérées par le relais le 7 décembre, publication du 15 décembre. Pas un site du FMI."
+    },
+    {
+      "id": "S-L05-MMR-WEO26DEBT2",
+      "publisher": "State Integrity",
+      "title": "Myanmar public finances: debt, deficit, tax and spending",
+      "canonicalUrl": "https://stateintegrity.org.uk/world/myanmar/public-finances",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais du WEO octobre 2026, page ouverte et valeur recoupée ; source originale FMI. Les deux relais ne constituent pas deux estimations indépendantes."
     }
   ],
   "observations": [
@@ -772,14 +800,15 @@
       "id": "mmr-obs-26",
       "countryCode": "MMR",
       "key": "economy.public_debt_gdp",
-      "label": "Dette publique — projection",
-      "value": 54.2,
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 53.3,
       "unit": "% du PIB",
-      "referencePeriod": "2026/27",
+      "referencePeriod": "2026",
       "geographicScope": "Myanmar",
-      "methodology": "Dette publique rapportée au PIB, projection Banque mondiale, exercice 2026/27 dans le Myanmar Economic Monitor de décembre 2026.",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Deux relais ouverts et concordants, non deux estimations distinctes ; le contenu numérique de la source primaire n’a pas pu être lu directement dans cet environnement. API officielle à contrôler : https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/MMR.",
       "sourceIds": [
-        "S-L05-MMR-MMRDEBT"
+        "S-L05-MMR-WEO26DEBT",
+        "S-L05-MMR-WEO26DEBT2"
       ],
       "collectedAt": "2026-12-22",
       "verifiedAt": "2026-12-22",
@@ -787,7 +816,7 @@
       "dataKind": "official_statement",
       "theme": "projections",
       "topic": "debt",
-      "uncertainty": "Projection, non résultat définitif."
+      "uncertainty": "Projection, non constat de fin d’exercice ; contrôle de la valeur sur le fichier/API original FMI restant à faire par Claude. Banque mondiale décembre 2026, exercice budgétaire 2026/27 et périmètre distinct, présentée séparément."
     },
     {
       "id": "mmr-obs-27",
@@ -891,6 +920,27 @@
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "humanitaire"
+    },
+    {
+      "id": "mmr-v11-debt-alt",
+      "countryCode": "MMR",
+      "key": "economy.debt_gdp_world_bank_2026_27",
+      "label": "Dette publique — Banque mondiale (décembre 2026, exercice 2026/27)",
+      "value": 54.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2026/27",
+      "geographicScope": "Myanmar",
+      "methodology": "Dette publique rapportée au PIB, projection Banque mondiale, exercice 2026/27 dans le Myanmar Economic Monitor de décembre 2026.",
+      "sourceIds": [
+        "S-L05-MMR-MMRDEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non résultat définitif."
     }
   ],
   "claims": [

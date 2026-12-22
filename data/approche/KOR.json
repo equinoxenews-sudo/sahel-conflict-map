@@ -79,20 +79,6 @@
       "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
     },
     {
-      "id": "S-L05-KOR-KORCH",
-      "publisher": "Ministère des Affaires étrangères de Corée",
-      "title": "Outcome of 11th ROK-China Vice Foreign Ministers’ Strategic Dialogue (December 18) View|Press Releases | Ministry of Foreign Affairs, Republic of Korea",
-      "canonicalUrl": "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=323129",
-      "publishedAt": null,
-      "accessedAt": "2026-12-22",
-      "license": null,
-      "licenseUrl": null,
-      "reuse": "citation_only",
-      "language": "en",
-      "originalPublisher": "Ministère des Affaires étrangères de Corée",
-      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
-    },
-    {
       "id": "S-L05-KOR-KORD",
       "publisher": "MEAE",
       "title": "Corée du Sud - Présentation de la Corée du Sud | France Diplomatie",
@@ -192,17 +178,17 @@
     },
     {
       "id": "S-L05-KOR-UN",
-      "publisher": "ONU",
-      "title": "Member States | United Nations",
-      "canonicalUrl": "https://www.un.org/en/about-us/member-states",
-      "publishedAt": null,
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
       "accessedAt": "2026-12-22",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "ONU",
-      "methodNotes": "Extrait indexé consulté ; accès direct ou rendu complet non abouti. À recontrôler."
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
     },
     {
       "id": "S-L05-KOR-UNESCO",
@@ -259,6 +245,34 @@
       "language": "en",
       "originalPublisher": "OMC",
       "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-WEO26DEBT",
+      "publisher": "Global Debt Tracker",
+      "title": "Government debt — East Asia & Pacific (IMF WEO October 2026)",
+      "canonicalUrl": "https://globaldebttracker.com/regions/east-asia-pacific/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais statistique explicitement attribué au FMI WEO octobre 2026, série dette brute des administrations publiques. Page ouverte, valeur 2026 lue ; données récupérées par le relais le 7 décembre, publication du 15 décembre. Pas un site du FMI."
+    },
+    {
+      "id": "S-L05-KOR-WEO26DEBT2",
+      "publisher": "World Economy",
+      "title": "Global Economy Data — General government gross debt",
+      "canonicalUrl": "https://worldeconomy.ch/data/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais du WEO octobre 2026, page ouverte et valeur recoupée ; source originale FMI. Les deux relais ne constituent pas deux estimations indépendantes."
     }
   ],
   "observations": [
@@ -793,7 +807,29 @@
       "id": "kor-obs-28",
       "countryCode": "KOR",
       "key": "economy.public_debt_gdp",
-      "label": "Dette publique — projection",
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 47.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Deux relais ouverts et concordants, non deux estimations distinctes ; le contenu numérique de la source primaire n’a pas pu être lu directement dans cet environnement. API officielle à contrôler : https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/KOR.",
+      "sourceIds": [
+        "S-L05-KOR-WEO26DEBT",
+        "S-L05-KOR-WEO26DEBT2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non constat de fin d’exercice ; contrôle de la valeur sur le fichier/API original FMI restant à faire par Claude. Korea.net rapporte 46,1 % au titre du Fiscal Monitor d’octobre 2026 ; écart non expliqué, observation séparée."
+    },
+    {
+      "id": "kor-v11-debt-alt",
+      "countryCode": "KOR",
+      "key": "economy.debt_gdp_fiscal_monitor_2026",
+      "label": "Dette brute — Fiscal Monitor rapporté par Korea.net (octobre 2026)",
       "value": 46.1,
       "unit": "% du PIB",
       "referencePeriod": "2026",
@@ -808,7 +844,7 @@
       "dataKind": "official_statement",
       "theme": "projections",
       "topic": "debt",
-      "uncertainty": "Projection, non résultat définitif."
+      "uncertainty": "Écart de 1,2 point avec la série WEO octobre 2026 ; origine de l’écart non établie, ne pas moyenner."
     }
   ],
   "claims": [
@@ -951,7 +987,6 @@
       "validFrom": null,
       "validTo": null,
       "sourceIds": [
-        "S-L05-KOR-KORCH",
         "S-L05-KOR-KORD"
       ],
       "lastReviewedAt": "2026-12-22",
@@ -1273,8 +1308,7 @@
           "summary": "Des restrictions sur les produits stratégiques peuvent perturber les débouchés.",
           "tags": [],
           "sourceIds": [
-            "S-L05-KOR-WEO",
-            "S-L05-KOR-KORCH"
+            "S-L05-KOR-WEO"
           ],
           "date": "2026-12-22"
         },
@@ -1369,8 +1403,7 @@
             "summary": "Des restrictions sur les produits stratégiques peuvent perturber les débouchés.",
             "tags": [],
             "sourceIds": [
-              "S-L05-KOR-WEO",
-              "S-L05-KOR-KORCH"
+              "S-L05-KOR-WEO"
             ],
             "date": "2026-12-22"
           },
@@ -1421,8 +1454,7 @@
           "summary": "Un ralentissement des débouchés ou de nouvelles restrictions réduisent la dynamique manufacturière.",
           "tags": [],
           "sourceIds": [
-            "S-L05-KOR-WEO",
-            "S-L05-KOR-KORCH"
+            "S-L05-KOR-WEO"
           ],
           "date": "2026-12-22",
           "kind": "pressure",
