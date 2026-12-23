@@ -1,0 +1,610 @@
+{
+  "countryCode": "LAO",
+  "fetchedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S01-WB-SP.POP.TOTL",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Population totale",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=LA",
+      "apiUrl": "https://api.worldbank.org/v2/country/LAO/indicator/SP.POP.TOTL?format=json&per_page=18",
+      "datasetId": "SP.POP.TOTL",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…",
+      "methodNotes": "Organisme d'origine déclaré : World Population Prospects, United Nations (UN) publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs) publisher: National Statistical Offices; Eurostat: Demographic Sta…. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LA",
+      "apiUrl": "https://api.worldbank.org/v2/country/LAO/indicator/NY.GDP.MKTP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.PCAP.CD",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — PIB par habitant (dollars américains courants)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=LA",
+      "apiUrl": "https://api.worldbank.org/v2/country/LAO/indicator/NY.GDP.PCAP.CD?format=json&per_page=18",
+      "datasetId": "NY.GDP.PCAP.CD",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-NY.GDP.MKTP.KD.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Croissance annuelle du PIB réel",
+      "canonicalUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LA",
+      "apiUrl": "https://api.worldbank.org/v2/country/LAO/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=18",
+      "datasetId": "NY.GDP.MKTP.KD.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-FP.CPI.TOTL.ZG",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Inflation, indice des prix à la consommation (variation annuelle)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LA",
+      "apiUrl": "https://api.worldbank.org/v2/country/LAO/indicator/FP.CPI.TOTL.ZG?format=json&per_page=18",
+      "datasetId": "FP.CPI.TOTL.ZG",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : International Financial Statistics database, International Monetary Fund (IMF) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-SL.UEM.TOTL.ZS",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Chômage, total (% de la population active, estimation modélisée de l'OIT)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LA",
+      "apiUrl": "https://api.worldbank.org/v2/country/LAO/indicator/SL.UEM.TOTL.ZS?format=json&per_page=18",
+      "datasetId": "SL.UEM.TOTL.ZS",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO) publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    },
+    {
+      "id": "S01-WB-AG.SRF.TOTL.K2",
+      "publisher": "Banque mondiale",
+      "title": "World Development Indicators — Superficie (km²)",
+      "canonicalUrl": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=LA",
+      "apiUrl": "https://api.worldbank.org/v2/country/LAO/indicator/AG.SRF.TOTL.K2?format=json&per_page=18",
+      "datasetId": "AG.SRF.TOTL.K2",
+      "datasetVersion": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": "CC BY 4.0 (Banque mondiale, données ouvertes)",
+      "reuse": "allowed",
+      "originalPublisher": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators",
+      "methodNotes": "Organisme d'origine déclaré : FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) World Development Indicators. Série révisable ; vérifier l'origine de la donnée avant toute réutilisation commerciale.",
+      "language": "fr"
+    }
+  ],
+  "observations": [
+    {
+      "id": "lao-demography-population-2025",
+      "countryCode": "LAO",
+      "key": "demography.population",
+      "topic": "population",
+      "value": 7873046,
+      "unit": "habitants",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Lao PDR, périmètre Banque mondiale",
+      "methodology": "Estimation de la population totale au milieu de l'année (définition de fait : tous les résidents, quelle que soit leur nationalité).",
+      "sourceIds": [
+        "S01-WB-SP.POP.TOTL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 6703172
+        },
+        {
+          "period": "2015",
+          "value": 6801645
+        },
+        {
+          "period": "2016",
+          "value": 6908802
+        },
+        {
+          "period": "2017",
+          "value": 7018147
+        },
+        {
+          "period": "2018",
+          "value": 7128045
+        },
+        {
+          "period": "2019",
+          "value": 7237636
+        },
+        {
+          "period": "2020",
+          "value": 7346533
+        },
+        {
+          "period": "2021",
+          "value": 7453194
+        },
+        {
+          "period": "2022",
+          "value": 7559007
+        },
+        {
+          "period": "2023",
+          "value": 7664993
+        },
+        {
+          "period": "2024",
+          "value": 7769819
+        },
+        {
+          "period": "2025",
+          "value": 7873046
+        }
+      ]
+    },
+    {
+      "id": "lao-economy-gdp_nominal_usd-2025",
+      "countryCode": "LAO",
+      "key": "economy.gdp_nominal_usd",
+      "topic": "gdp",
+      "value": 18302970218.2848,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Lao PDR, périmètre Banque mondiale",
+      "methodology": "Produit intérieur brut aux prix courants converti en dollars américains au taux de change officiel moyen de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 13279245886.3854
+        },
+        {
+          "period": "2015",
+          "value": 14426380125.6488
+        },
+        {
+          "period": "2016",
+          "value": 15912501722.6143
+        },
+        {
+          "period": "2017",
+          "value": 17071155481.4994
+        },
+        {
+          "period": "2018",
+          "value": 18141641089.7963
+        },
+        {
+          "period": "2019",
+          "value": 18740561512.5555
+        },
+        {
+          "period": "2020",
+          "value": 18981805250.2424
+        },
+        {
+          "period": "2021",
+          "value": 18827148530.9347
+        },
+        {
+          "period": "2022",
+          "value": 15468785203.7532
+        },
+        {
+          "period": "2023",
+          "value": 15843155731.2552
+        },
+        {
+          "period": "2024",
+          "value": 16502933121.3379
+        },
+        {
+          "period": "2025",
+          "value": 18302970218.2848
+        }
+      ]
+    },
+    {
+      "id": "lao-economy-gdp_per_capita_usd-2025",
+      "countryCode": "LAO",
+      "key": "economy.gdp_per_capita_usd",
+      "topic": "gdp_per_capita",
+      "value": 2324.76353094911,
+      "unit": "USD",
+      "currency": "USD",
+      "referencePeriod": "2025",
+      "geographicScope": "Lao PDR, périmètre Banque mondiale",
+      "methodology": "PIB nominal en dollars courants divisé par la population au milieu de l'année.",
+      "sourceIds": [
+        "S01-WB-NY.GDP.PCAP.CD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1981.03910900473
+        },
+        {
+          "period": "2015",
+          "value": 2121.01339097363
+        },
+        {
+          "period": "2016",
+          "value": 2303.22156035363
+        },
+        {
+          "period": "2017",
+          "value": 2432.43059478511
+        },
+        {
+          "period": "2018",
+          "value": 2545.1075420815
+        },
+        {
+          "period": "2019",
+          "value": 2589.32081035237
+        },
+        {
+          "period": "2020",
+          "value": 2583.77730696131
+        },
+        {
+          "period": "2021",
+          "value": 2526.05105018529
+        },
+        {
+          "period": "2022",
+          "value": 2046.40440255621
+        },
+        {
+          "period": "2023",
+          "value": 2066.94979776957
+        },
+        {
+          "period": "2024",
+          "value": 2123.97909415109
+        },
+        {
+          "period": "2025",
+          "value": 2324.76353094911
+        }
+      ]
+    },
+    {
+      "id": "lao-economy-gdp_growth-2025",
+      "countryCode": "LAO",
+      "key": "economy.gdp_growth",
+      "topic": "growth",
+      "value": 4.82892256504223,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Lao PDR, périmètre Banque mondiale",
+      "methodology": "Variation annuelle du PIB aux prix constants (volumes).",
+      "sourceIds": [
+        "S01-WB-NY.GDP.MKTP.KD.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 7.61196343979319
+        },
+        {
+          "period": "2015",
+          "value": 7.27006584373785
+        },
+        {
+          "period": "2016",
+          "value": 7.02283625501138
+        },
+        {
+          "period": "2017",
+          "value": 6.8925308726989
+        },
+        {
+          "period": "2018",
+          "value": 6.24796000755872
+        },
+        {
+          "period": "2019",
+          "value": 5.4577350924848
+        },
+        {
+          "period": "2020",
+          "value": 0.503031829018681
+        },
+        {
+          "period": "2021",
+          "value": 2.52835100486102
+        },
+        {
+          "period": "2022",
+          "value": 2.70742652643155
+        },
+        {
+          "period": "2023",
+          "value": 3.74568140158232
+        },
+        {
+          "period": "2024",
+          "value": 4.13019264438475
+        },
+        {
+          "period": "2025",
+          "value": 4.82892256504223
+        }
+      ]
+    },
+    {
+      "id": "lao-economy-inflation_cpi-2025",
+      "countryCode": "LAO",
+      "key": "economy.inflation_cpi",
+      "topic": "inflation",
+      "value": 7.74226936553694,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Lao PDR, périmètre Banque mondiale",
+      "methodology": "Variation annuelle de l'indice des prix à la consommation (IPC) national.",
+      "sourceIds": [
+        "S01-WB-FP.CPI.TOTL.ZG"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 4.12924306873771
+        },
+        {
+          "period": "2015",
+          "value": 1.27735427102992
+        },
+        {
+          "period": "2016",
+          "value": 1.59691227583204
+        },
+        {
+          "period": "2017",
+          "value": 0.825478607568025
+        },
+        {
+          "period": "2018",
+          "value": 2.04039266890201
+        },
+        {
+          "period": "2019",
+          "value": 3.32255881256925
+        },
+        {
+          "period": "2020",
+          "value": 5.10407262959919
+        },
+        {
+          "period": "2021",
+          "value": 3.75562036658877
+        },
+        {
+          "period": "2022",
+          "value": 22.9562225132055
+        },
+        {
+          "period": "2023",
+          "value": 31.2301341732645
+        },
+        {
+          "period": "2024",
+          "value": 23.1305695942588
+        },
+        {
+          "period": "2025",
+          "value": 7.74226936553694
+        }
+      ]
+    },
+    {
+      "id": "lao-labour-unemployment_ilo-2025",
+      "countryCode": "LAO",
+      "key": "labour.unemployment_ilo",
+      "topic": "unemployment",
+      "value": 1.187,
+      "unit": "%",
+      "currency": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Lao PDR, périmètre Banque mondiale",
+      "methodology": "Estimation modélisée de l'OIT : à distinguer du taux de chômage au sens du BIT publié par l'INSEE.",
+      "sourceIds": [
+        "S01-WB-SL.UEM.TOTL.ZS"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2014",
+          "value": 1.733
+        },
+        {
+          "period": "2015",
+          "value": 2.006
+        },
+        {
+          "period": "2016",
+          "value": 2.634
+        },
+        {
+          "period": "2017",
+          "value": 3.268
+        },
+        {
+          "period": "2018",
+          "value": 2.897
+        },
+        {
+          "period": "2019",
+          "value": 2.531
+        },
+        {
+          "period": "2020",
+          "value": 2.349
+        },
+        {
+          "period": "2021",
+          "value": 2.08
+        },
+        {
+          "period": "2022",
+          "value": 1.209
+        },
+        {
+          "period": "2023",
+          "value": 1.186
+        },
+        {
+          "period": "2024",
+          "value": 1.174
+        },
+        {
+          "period": "2025",
+          "value": 1.187
+        }
+      ]
+    },
+    {
+      "id": "lao-geography-surface_area-2024",
+      "countryCode": "LAO",
+      "key": "geography.surface_area",
+      "topic": "area",
+      "value": 236800,
+      "unit": "km²",
+      "currency": null,
+      "referencePeriod": "2024",
+      "geographicScope": "Lao PDR, périmètre Banque mondiale",
+      "methodology": "Superficie totale du pays, eaux intérieures comprises, selon la définition de la Banque mondiale.",
+      "sourceIds": [
+        "S01-WB-AG.SRF.TOTL.K2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "calculationFormula": null,
+      "history": [
+        {
+          "period": "2013",
+          "value": 236800
+        },
+        {
+          "period": "2014",
+          "value": 236800
+        },
+        {
+          "period": "2015",
+          "value": 236800
+        },
+        {
+          "period": "2016",
+          "value": 236800
+        },
+        {
+          "period": "2017",
+          "value": 236800
+        },
+        {
+          "period": "2018",
+          "value": 236800
+        },
+        {
+          "period": "2019",
+          "value": 236800
+        },
+        {
+          "period": "2020",
+          "value": 236800
+        },
+        {
+          "period": "2021",
+          "value": 236800
+        },
+        {
+          "period": "2022",
+          "value": 236800
+        },
+        {
+          "period": "2023",
+          "value": 236800
+        },
+        {
+          "period": "2024",
+          "value": 236800
+        }
+      ]
+    }
+  ]
+}

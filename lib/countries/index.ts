@@ -83,6 +83,7 @@ import { MACEDOINE_DU_NORD } from "./macedoine-du-nord";
 import { MADAGASCAR } from "./madagascar";
 import { MALAISIE } from "./malaisie";
 import { MALAWI } from "./malawi";
+import { MALDIVES } from "./maldives";
 import { MALI } from "./mali";
 import { MALTE } from "./malte";
 import { MAROC } from "./maroc";
@@ -123,6 +124,7 @@ import { SLOVENIE } from "./slovenie";
 import { SOMALIE } from "./somalie";
 import { SOUDAN } from "./soudan";
 import { SOUDAN_DU_SUD } from "./soudan-du-sud";
+import { SRI_LANKA } from "./sri-lanka";
 import { SUEDE } from "./suede";
 import { SUISSE } from "./suisse";
 import { SURINAME } from "./suriname";
@@ -181,6 +183,8 @@ const COUNTRY_PROFILES: Record<string, CountryProfile> = {
   philippines: PHILIPPINES,
   brunei: BRUNEI,
   "timor-oriental": TIMOR_ORIENTAL,
+  "sri-lanka": SRI_LANKA,
+  maldives: MALDIVES,
   argentine: ARGENTINE,
   bolivie: BOLIVIE,
   bresil: BRESIL,

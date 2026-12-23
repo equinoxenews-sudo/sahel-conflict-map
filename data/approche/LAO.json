@@ -1,0 +1,1579 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LAO",
+  "slug": "laos",
+  "zoneSlug": "indopacifique",
+  "name": "Laos",
+  "officialName": "République démocratique populaire lao",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-LAO-ASEAN",
+      "publisher": "Secrétariat de l’ASEAN",
+      "title": "The ASEAN Charter, 33rd reprint, November 2026",
+      "canonicalUrl": "https://asean.org/wp-content/uploads/2026/11/33rd-Reprint-The-ASEAN-Charter-28092026-ready-to-print.pdf#page=4",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Secrétariat de l’ASEAN",
+      "methodNotes": "PDF officiel ouvert et lu : liste des onze membres, p. ii ; protocole de Cebu en annexe. Appartenance distincte de représentation politique."
+    },
+    {
+      "id": "S-L05-LAO-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-LAO-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-LAOD",
+      "publisher": "MEAE",
+      "title": "Laos - Présentation du Laos | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/laos/presentation-du-laos",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-LAO-LAODEBT",
+      "publisher": "FMI",
+      "title": "IMF Executive Board Concludes 2025 Article IV Consultation with Lao People’s Democratic Republic",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/02/20/pr-26059-lao-pdr-imf-concludes-2025-aiv-consultation-with-lao-peoples-democratic-republic",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-LAOP",
+      "publisher": "KPL",
+      "title": "Lao Deputy PM Meets Myanmar President to Strengthen Bilateral Ties",
+      "canonicalUrl": "https://kpl.gov.la/en/detail.aspx?id=112252",
+      "publishedAt": "2026-12-08",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "KPL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-LAOPM",
+      "publisher": "KPL",
+      "title": "Laos Elects Sonexay Siphandone as NA President, Saleumxay Kommasith as Prime Minister",
+      "canonicalUrl": "https://kpl.gov.la/detail.aspx?id=107870",
+      "publishedAt": "2026-10-05",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "KPL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-LAOREL",
+      "publisher": "KPL",
+      "title": "PM Meets Vietnamese Party General Secretary and President in Hanoi",
+      "canonicalUrl": "https://kpl.gov.la/fr/detail.aspx?id=112040",
+      "publishedAt": "2026-11-27",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "KPL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-LAOSEC",
+      "publisher": "PNUD",
+      "title": "Technical Assessment of Submunitions in Lao PDR | United Nations Development Programme",
+      "canonicalUrl": "https://www.undp.org/laopdr/publications/technical-assessment-submunitions-lao-pdr",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-LAOWB",
+      "publisher": "Banque mondiale",
+      "title": "Macro Poverty Outlook, October 2026 — Lao PDR",
+      "canonicalUrl": "https://documents1.worldbank.org/curated/en/099633510062660084/pdf/IDU-e1981281-cc99-4f84-b343-ed2f8292b62d.pdf#page=18",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "PDF Banque mondiale ouvert et lu ; croissance 2026 projetée à 4,1 %, service de la dette et dépenses publiques."
+    },
+    {
+      "id": "S-L05-LAO-MRC",
+      "publisher": "Commission du Mékong",
+      "title": "Topics – Mekong River Commission",
+      "canonicalUrl": "https://www.mrcmekong.org/topics/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission du Mékong",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-OIF",
+      "publisher": "OIF",
+      "title": "Liste des États et gouvernements de l’OIF, novembre 2026",
+      "canonicalUrl": "https://www.francophonie.org/sites/default/files/2026-12/Liste_Etats_gouvernements_OIF_nov2026.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "OIF",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-UN",
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
+    },
+    {
+      "id": "S-L05-LAO-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-LAO-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LAO-WEO26DEBT",
+      "publisher": "Global Debt Tracker",
+      "title": "Government debt — East Asia & Pacific (IMF WEO October 2026)",
+      "canonicalUrl": "https://globaldebttracker.com/regions/east-asia-pacific/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais statistique explicitement attribué au FMI WEO octobre 2026, série dette brute des administrations publiques. Page ouverte, valeur 2026 lue ; données récupérées par le relais le 7 décembre, publication du 15 décembre. Pas un site du FMI."
+    },
+    {
+      "id": "S-L05-LAO-WEO26DEBT2",
+      "publisher": "Narwhal API",
+      "title": "Laos government debt",
+      "canonicalUrl": "https://narwhalapi.com/economics/laos/government-debt",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais du WEO octobre 2026, page ouverte et valeur recoupée ; source originale FMI. Les deux relais ne constituent pas deux estimations indépendantes."
+    }
+  ],
+  "observations": [
+    {
+      "id": "lao-obs-1",
+      "countryCode": "LAO",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Vientiane",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LAO-LAOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lao-obs-2",
+      "countryCode": "LAO",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Lao",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LAO-LAOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lao-obs-3",
+      "countryCode": "LAO",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Kip (LAK)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LAO-LAOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lao-obs-4",
+      "countryCode": "LAO",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République socialiste à parti unique",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LAO-LAOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lao-obs-5",
+      "countryCode": "LAO",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Thongloun Sisoulith (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LAO-LAOD",
+        "S-L05-LAO-LAOP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lao-obs-6",
+      "countryCode": "LAO",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Saleumxay Kommasith (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LAO-LAOPM",
+        "S-L05-LAO-LAOREL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lao-obs-7",
+      "countryCode": "LAO",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 236800,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-LAO-LAOD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "lao-obs-8",
+      "countryCode": "LAO",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-9",
+      "countryCode": "LAO",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-10",
+      "countryCode": "LAO",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-11",
+      "countryCode": "LAO",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-12",
+      "countryCode": "LAO",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-13",
+      "countryCode": "LAO",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-14",
+      "countryCode": "LAO",
+      "key": "institutions.asean",
+      "label": "Association des nations de l’Asie du Sud-Est",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-ASEAN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-15",
+      "countryCode": "LAO",
+      "key": "institutions.mrc",
+      "label": "Commission du Mékong",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-MRC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-16",
+      "countryCode": "LAO",
+      "key": "institutions.oif",
+      "label": "Organisation internationale de la Francophonie",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Laos",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LAO-OIF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lao-obs-17",
+      "countryCode": "LAO",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.616,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Laos",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-LAO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lao-obs-18",
+      "countryCode": "LAO",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 69.5,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Laos",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-LAO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lao-obs-19",
+      "countryCode": "LAO",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Laos",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-LAO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lao-obs-20",
+      "countryCode": "LAO",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 6.4,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Laos",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-LAO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lao-obs-21",
+      "countryCode": "LAO",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 7995,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Laos",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-LAO-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lao-obs-22",
+      "countryCode": "LAO",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 4.8,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Laos",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-LAO-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lao-obs-23",
+      "countryCode": "LAO",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 4.5,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-LAO-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lao-obs-24",
+      "countryCode": "LAO",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 4.5,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Laos",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-LAO-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lao-obs-25",
+      "countryCode": "LAO",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 9.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-LAO-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lao-obs-26",
+      "countryCode": "LAO",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": 5.1,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-LAO-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lao-obs-27",
+      "countryCode": "LAO",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": null,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "Aucun chiffre dans le tableau WEO octobre 2026 pour cet indicateur ; valeur non imputée.",
+      "sourceIds": [
+        "S-L05-LAO-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": null,
+      "status": "pending",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment"
+    },
+    {
+      "id": "lao-obs-28",
+      "countryCode": "LAO",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 79.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Deux relais ouverts et concordants, non deux estimations distinctes ; le contenu numérique de la source primaire n’a pas pu être lu directement dans cet environnement. API officielle à contrôler : https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/LAO.",
+      "sourceIds": [
+        "S-L05-LAO-WEO26DEBT",
+        "S-L05-LAO-WEO26DEBT2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non constat de fin d’exercice ; contrôle de la valeur sur le fichier/API original FMI restant à faire par Claude. Projection Article IV février 2026 et périmètre PPG présentés séparément."
+    },
+    {
+      "id": "lao-obs-29",
+      "countryCode": "LAO",
+      "key": "economy.wb_growth_2026",
+      "label": "Croissance réelle — projection Banque mondiale",
+      "value": 4.1,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "Macro Poverty Outlook, octobre 2026 ; estimation distincte de la projection WEO à 4,5 %.",
+      "sourceIds": [
+        "S-L05-LAO-LAOWB"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection révisable, tableau et texte du PDF Banque mondiale ouverts et lus."
+    },
+    {
+      "id": "lao-v11-debt-alt",
+      "countryCode": "LAO",
+      "key": "economy.debt_gdp_article_iv_feb_2026",
+      "label": "Dette publique et garantie — Article IV FMI (février 2026)",
+      "value": 75.7,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Laos",
+      "methodology": "Dette publique et garantie par l’État, projection FMI, Article IV publié en février 2026 ; millésime antérieur aux perspectives d’octobre.",
+      "sourceIds": [
+        "S-L05-LAO-LAODEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non résultat définitif."
+    }
+  ],
+  "claims": [
+    {
+      "id": "lao-claim-30",
+      "countryCode": "LAO",
+      "statement": "Le Parlement a élu Saleumxay Kommasith à la primature le 5 octobre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LAO-LAOPM"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lao-claim-31",
+      "countryCode": "LAO",
+      "statement": "Thongloun Sisoulith exerce la présidence dans le cadre institutionnel du parti unique.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LAO-LAOD",
+        "S-L05-LAO-LAOP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lao-claim-32",
+      "countryCode": "LAO",
+      "statement": "Le niveau de dette et les paiements d’intérêts limitent les ressources disponibles pour les dépenses publiques.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LAO-LAODEBT",
+        "S-L05-LAO-LAOWB"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lao-claim-33",
+      "countryCode": "LAO",
+      "statement": "La connectivité ferroviaire et les échanges d’électricité structurent une partie de l’insertion économique régionale.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LAO-LAOD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lao-claim-34",
+      "countryCode": "LAO",
+      "statement": "Les restes explosifs des conflits historiques continuent d’entraver l’accès sûr à certaines terres.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LAO-LAOSEC"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "lao-rel-35",
+      "countryCode": "LAO",
+      "targetCode": "VNM",
+      "targetIso2": "VN",
+      "targetName": "Vietnam",
+      "relationType": "cooperation",
+      "title": "Relations historiques",
+      "topics": [],
+      "summary": "Les relations étroites s’appuient sur le traité de 1977 et des rencontres de haut niveau, dont celle de novembre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LAO-LAOD",
+        "S-L05-LAO-LAOREL"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "lao-rel-36",
+      "countryCode": "LAO",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Infrastructures et échanges",
+      "topics": [],
+      "summary": "Les investissements et la liaison ferroviaire contribuent à l’intégration commerciale, avec des enjeux de financement.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LAO-LAOD",
+        "S-L05-LAO-LAODEBT"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "lao-rel-37",
+      "countryCode": "LAO",
+      "targetCode": "THA",
+      "targetIso2": "TH",
+      "targetName": "Thaïlande",
+      "relationType": "cooperation",
+      "title": "Marché voisin",
+      "topics": [],
+      "summary": "Les échanges et les exportations d’électricité sont des axes importants de la relation.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LAO-LAOD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "lao-rel-38",
+      "countryCode": "LAO",
+      "targetCode": "MMR",
+      "targetIso2": "MM",
+      "targetName": "Myanmar",
+      "relationType": "cooperation",
+      "title": "Contact diplomatique",
+      "topics": [],
+      "summary": "Un vice-Premier ministre lao a rencontré le président des autorités du Myanmar en décembre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LAO-LAOP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "lao-strength-39",
+          "title": "Potentiel hydroélectrique",
+          "summary": "Les capacités hydrauliques procurent des recettes d’exportation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lao-strength-40",
+          "title": "Connectivité continentale",
+          "summary": "Les infrastructures de transport peuvent réduire les coûts de l’enclavement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "lao-challenge-41",
+          "title": "Dette et intérêts",
+          "summary": "Le service des obligations financières contraint les budgets.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAODEBT",
+            "S-L05-LAO-LAOWB",
+            "S-L05-LAO-WEO26DEBT",
+            "S-L05-LAO-WEO26DEBT2"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lao-challenge-42",
+          "title": "Risques fonciers durables",
+          "summary": "Les terres contaminées par les restes de guerre réduisent les usages sûrs du sol.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "lao-timeline-43",
+          "title": "Nouvelle primature",
+          "summary": "L’Assemblée élit Saleumxay Kommasith Premier ministre.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOPM"
+          ],
+          "date": "2026-10-05"
+        },
+        {
+          "id": "lao-timeline-44",
+          "title": "Dialogue avec Hanoï",
+          "summary": "Le Premier ministre rencontre les dirigeants vietnamiens.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOREL"
+          ],
+          "date": "2026-11-27"
+        },
+        {
+          "id": "lao-timeline-45",
+          "title": "Contact avec le Myanmar",
+          "summary": "L’agence nationale rend compte de la rencontre du vice-Premier ministre avec les autorités du Myanmar.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOP"
+          ],
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "lao-sector-46",
+          "title": "Hydroélectricité",
+          "summary": "Les ventes d’électricité aux voisins contribuent aux recettes extérieures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD"
+          ]
+        },
+        {
+          "id": "lao-sector-47",
+          "title": "Transport et logistique",
+          "summary": "Les liaisons ferroviaires transfrontalières développent les possibilités de transit.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD"
+          ]
+        },
+        {
+          "id": "lao-sector-48",
+          "title": "Agriculture",
+          "summary": "La production agricole demeure un moyen de subsistance important, soumis à des contraintes foncières et climatiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD",
+            "S-L05-LAO-LAOSEC"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "lao-resource-49",
+          "title": "Ressources hydriques",
+          "summary": "Le bassin du Mékong soutient l’hydroélectricité et les moyens de subsistance ; sa gestion nécessite une coopération régionale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD",
+            "S-L05-LAO-MRC"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "lao-framework-50",
+          "title": "Cadre ASEAN",
+          "summary": "Le pays participe au dialogue régional de sécurité sans que l’appartenance implique une défense collective.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-ASEAN",
+            "S-L05-LAO-LAOD"
+          ]
+        },
+        {
+          "id": "lao-framework-51",
+          "title": "Coopérations de voisinage",
+          "summary": "Les relations institutionnelles avec le Vietnam et la Chine structurent une part de la politique extérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD",
+            "S-L05-LAO-LAOREL"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "lao-security-52",
+          "title": "Risques hérités des conflits",
+          "summary": "La présence de munitions non explosées demeure une contrainte pour la sécurité civile et les terres agricoles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOSEC"
+          ]
+        },
+        {
+          "id": "lao-security-53",
+          "title": "Fragilité économique",
+          "summary": "La dette et la hausse des prix réduisent la marge d’action des ménages et des autorités.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAODEBT",
+            "S-L05-LAO-WEO",
+            "S-L05-LAO-WEO26DEBT",
+            "S-L05-LAO-WEO26DEBT2"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "lao-issue-65",
+          "title": "Soutien budgétaire durable",
+          "summary": "La dette et les intérêts réduisent les dépenses possibles hors service de la dette.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAODEBT",
+            "S-L05-LAO-LAOWB",
+            "S-L05-LAO-WEO26DEBT",
+            "S-L05-LAO-WEO26DEBT2"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La dette et les intérêts réduisent les dépenses possibles hors service de la dette.",
+          "whyStrategic": "Préserver les investissements utiles et les services publics.",
+          "actors": [
+            "Ministère des Finances",
+            "créanciers"
+          ],
+          "interests": [
+            "Préserver les investissements utiles et les services publics."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Charges d’intérêts et échéanciers"
+          ],
+          "uncertainties": [
+            "Les périmètres et dates des estimations divergent."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "lao-issue-67",
+          "title": "Gestion du Mékong",
+          "summary": "L’usage énergétique de l’eau doit composer avec les besoins des riverains.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-MRC",
+            "S-L05-LAO-LAOD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "L’usage énergétique de l’eau doit composer avec les besoins des riverains.",
+          "whyStrategic": "Concilier production et résilience du bassin.",
+          "actors": [
+            "Commission du Mékong",
+            "autorités nationales"
+          ],
+          "interests": [
+            "Concilier production et résilience du bassin."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Débits, consultations et projets"
+          ],
+          "uncertainties": [
+            "Les données hydrologiques nécessitent une interprétation locale."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "lao-issue-69",
+          "title": "Sécurité des terres",
+          "summary": "Les restes explosifs limitent certains usages du territoire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOSEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les restes explosifs limitent certains usages du territoire.",
+          "whyStrategic": "Restaurer un accès sûr aux terres et aux infrastructures.",
+          "actors": [
+            "Autorités de déminage",
+            "PNUD"
+          ],
+          "interests": [
+            "Restaurer un accès sûr aux terres et aux infrastructures."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Surfaces évaluées et assainies"
+          ],
+          "uncertainties": [
+            "Les surfaces recensées ne couvrent pas toute la contamination."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "lao-opportunity-71",
+          "title": "Commerce régional",
+          "summary": "Les corridors logistiques pourraient faciliter la diversification des échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lao-opportunity-72",
+          "title": "Coopération de bassin",
+          "summary": "Les mécanismes du Mékong peuvent accompagner la gestion des usages de l’eau.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-MRC",
+            "S-L05-LAO-LAOD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "lao-risk-73",
+          "title": "Inflation prolongée",
+          "summary": "La hausse des prix peut fragiliser les ménages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-WEO",
+            "S-L05-LAO-LAOWB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lao-risk-74",
+          "title": "Aléas hydrologiques",
+          "summary": "Des variations de débit peuvent affecter l’électricité et les usages agricoles.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-MRC",
+            "S-L05-LAO-LAOD"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "lao-swot-54",
+            "title": "Potentiel hydroélectrique",
+            "summary": "Les capacités hydrauliques procurent des recettes d’exportation.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-LAOD"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lao-swot-55",
+            "title": "Connectivité continentale",
+            "summary": "Les infrastructures de transport peuvent réduire les coûts de l’enclavement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-LAOD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "lao-swot-56",
+            "title": "Dette et intérêts",
+            "summary": "Le service des obligations financières contraint les budgets.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-LAODEBT",
+              "S-L05-LAO-LAOWB",
+              "S-L05-LAO-WEO26DEBT",
+              "S-L05-LAO-WEO26DEBT2"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lao-swot-57",
+            "title": "Risques fonciers durables",
+            "summary": "Les terres contaminées par les restes de guerre réduisent les usages sûrs du sol.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-LAOSEC"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "lao-swot-58",
+            "title": "Commerce régional",
+            "summary": "Les corridors logistiques pourraient faciliter la diversification des échanges.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-LAOD"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lao-swot-59",
+            "title": "Coopération de bassin",
+            "summary": "Les mécanismes du Mékong peuvent accompagner la gestion des usages de l’eau.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-MRC",
+              "S-L05-LAO-LAOD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "lao-swot-60",
+            "title": "Inflation prolongée",
+            "summary": "La hausse des prix peut fragiliser les ménages.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-WEO",
+              "S-L05-LAO-LAOWB"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lao-swot-61",
+            "title": "Aléas hydrologiques",
+            "summary": "Des variations de débit peuvent affecter l’électricité et les usages agricoles.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LAO-MRC",
+              "S-L05-LAO-LAOD"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "lao-scenario-62",
+          "title": "Intégration économique progressive",
+          "summary": "Le développement du transit et des échanges pourrait renforcer la base de recettes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOD",
+            "S-L05-LAO-LAOWB"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Flux régionaux en hausse"
+          ],
+          "triggers": [
+            "Investissements complémentaires confirmés"
+          ],
+          "weakSignals": [
+            "Volumes de transit et exportations"
+          ],
+          "consequences": [
+            "Recettes extérieures diversifiées"
+          ],
+          "limits": [
+            "Le rendement des infrastructures dépend de leur financement."
+          ]
+        },
+        {
+          "id": "lao-scenario-63",
+          "title": "Pression du service de la dette",
+          "summary": "Les paiements d’intérêts pourraient ralentir les investissements et dépenses sociales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAODEBT",
+            "S-L05-LAO-LAOWB",
+            "S-L05-LAO-WEO26DEBT",
+            "S-L05-LAO-WEO26DEBT2"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Conditions de financement défavorables"
+          ],
+          "triggers": [
+            "Révisions des projections de dette"
+          ],
+          "weakSignals": [
+            "Charges d’intérêts et recettes"
+          ],
+          "consequences": [
+            "Marge budgétaire réduite"
+          ],
+          "limits": [
+            "Les restructurations peuvent modifier les échéances."
+          ]
+        },
+        {
+          "id": "lao-scenario-64",
+          "title": "Risque hydrologique et territorial",
+          "summary": "Des conditions défavorables pourraient peser sur l’électricité et la production agricole.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-MRC",
+            "S-L05-LAO-LAOSEC",
+            "S-L05-LAO-LAOD"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Perturbations hydrologiques et foncières"
+          ],
+          "triggers": [
+            "Alertes régionales ou locales"
+          ],
+          "weakSignals": [
+            "Production d’électricité et accès aux terres"
+          ],
+          "consequences": [
+            "Pertes de revenus"
+          ],
+          "limits": [
+            "L’exposition varie entre bassins et territoires."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "lao-watch-66",
+          "title": "Veille : Soutien budgétaire durable",
+          "summary": "Charges d’intérêts et échéanciers",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAODEBT",
+            "S-L05-LAO-LAOWB",
+            "S-L05-LAO-WEO26DEBT",
+            "S-L05-LAO-WEO26DEBT2"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lao-watch-68",
+          "title": "Veille : Gestion du Mékong",
+          "summary": "Débits, consultations et projets",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-MRC",
+            "S-L05-LAO-LAOD"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lao-watch-70",
+          "title": "Veille : Sécurité des terres",
+          "summary": "Surfaces évaluées et assainies",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LAO-LAOSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

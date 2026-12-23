@@ -1,0 +1,1543 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "KOR",
+  "slug": "coree-du-sud",
+  "zoneSlug": "indopacifique",
+  "name": "Corée du Sud",
+  "officialName": "République de Corée",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-KOR-APEC",
+      "publisher": "APEC",
+      "title": "Our members | APEC",
+      "canonicalUrl": "https://www.apec.org/who-we-are/our-members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "APEC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-G20",
+      "publisher": "Conseil de l’Union européenne",
+      "title": "G20 summit, United States - Consilium",
+      "canonicalUrl": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "Conseil de l’Union européenne",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-KOR-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-KORD",
+      "publisher": "MEAE",
+      "title": "Corée du Sud - Présentation de la Corée du Sud | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/coree-du-sud/presentation-de-la-coree-du-sud",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-KOR-KORDEBT",
+      "publisher": "Korea.net",
+      "title": "IMF slashes gov't debt-to-GDP ratio forecast to 46.1% this year : Business | News Focus : Korea.net : The official website of the Republic of Korea",
+      "canonicalUrl": "https://www.korea.net/NewsFocus/Business/view?articleId=301084&koreanId=301052",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Korea.net",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-KORDEF",
+      "publisher": "Ministère des Affaires étrangères de Corée",
+      "title": "Outcome of ROK–U.S.–Japan Foreign Ministers’ Meeting (July 7) View|Press Releases | Ministry of Foreign Affairs, Republic of Korea",
+      "canonicalUrl": "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=323340",
+      "publishedAt": "2026-07-07",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères de Corée",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-KORIND",
+      "publisher": "Ministère du Commerce, de l’Industrie et des Ressources de Corée",
+      "title": "Korea’s Exports Soar 100.2% to Record High in November < Press Releases < PRESS CENTER < Ministry of Trade, Industry and Resources",
+      "canonicalUrl": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère du Commerce, de l’Industrie et des Ressources de Corée",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-KORP",
+      "publisher": "Korea.net",
+      "title": "Presidents Lee, Trump discuss security, economic ties in Florida : Policies | News Focus : Korea.net : The official website of the Republic of Korea",
+      "canonicalUrl": "https://www.korea.net/NewsFocus/policies/view?articleId=305002",
+      "publishedAt": "2026-12-18",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Korea.net",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-KORPM",
+      "publisher": "Secrétariat du Premier ministre de Corée",
+      "title": "News / Photos 게시판읽기(The 18th Policy Coordination Meeting) | 국무조정실 국무총리비서실(영문)",
+      "canonicalUrl": "https://www.opm.go.kr/en/prime/news.do?articleNo=164320&mode=view",
+      "publishedAt": "2026-11-26",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Secrétariat du Premier ministre de Corée",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-OECD",
+      "publisher": "OCDE",
+      "title": "OECD Legal Framework — List of OECD Members",
+      "canonicalUrl": "https://www.oecd.org/en/about/legal.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OCDE",
+      "methodNotes": "Liste officielle des membres et dates d’adhésion, consultée."
+    },
+    {
+      "id": "S-L05-KOR-UN",
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
+    },
+    {
+      "id": "S-L05-KOR-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-KOR-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-KOR-WEO26DEBT",
+      "publisher": "Global Debt Tracker",
+      "title": "Government debt — East Asia & Pacific (IMF WEO October 2026)",
+      "canonicalUrl": "https://globaldebttracker.com/regions/east-asia-pacific/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais statistique explicitement attribué au FMI WEO octobre 2026, série dette brute des administrations publiques. Page ouverte, valeur 2026 lue ; données récupérées par le relais le 7 décembre, publication du 15 décembre. Pas un site du FMI."
+    },
+    {
+      "id": "S-L05-KOR-WEO26DEBT2",
+      "publisher": "World Economy",
+      "title": "Global Economy Data — General government gross debt",
+      "canonicalUrl": "https://worldeconomy.ch/data/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais du WEO octobre 2026, page ouverte et valeur recoupée ; source originale FMI. Les deux relais ne constituent pas deux estimations indépendantes."
+    }
+  ],
+  "observations": [
+    {
+      "id": "kor-obs-1",
+      "countryCode": "KOR",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Séoul",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KOR-KORD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kor-obs-2",
+      "countryCode": "KOR",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Coréen",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KOR-KORD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kor-obs-3",
+      "countryCode": "KOR",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Won sud-coréen (KRW)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KOR-KORD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "kor-obs-4",
+      "countryCode": "KOR",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République présidentielle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KOR-KORD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kor-obs-5",
+      "countryCode": "KOR",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Lee Jae-myung (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KOR-KORP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kor-obs-6",
+      "countryCode": "KOR",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Han Seong-sook (Première ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-KOR-KORPM"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "kor-obs-7",
+      "countryCode": "KOR",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 99618,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-KOR-KORD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "kor-obs-8",
+      "countryCode": "KOR",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-9",
+      "countryCode": "KOR",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-10",
+      "countryCode": "KOR",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-11",
+      "countryCode": "KOR",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-12",
+      "countryCode": "KOR",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-13",
+      "countryCode": "KOR",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-14",
+      "countryCode": "KOR",
+      "key": "institutions.oecd",
+      "label": "Organisation de coopération et de développement économiques",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-OECD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-15",
+      "countryCode": "KOR",
+      "key": "institutions.apec",
+      "label": "Coopération économique pour l’Asie-Pacifique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-APEC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-16",
+      "countryCode": "KOR",
+      "key": "institutions.g20",
+      "label": "G20",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-KOR-G20"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "kor-obs-17",
+      "countryCode": "KOR",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.948,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Sud",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KOR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "kor-obs-18",
+      "countryCode": "KOR",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 84.5,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Sud",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KOR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "kor-obs-19",
+      "countryCode": "KOR",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 16.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Sud",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KOR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "kor-obs-20",
+      "countryCode": "KOR",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 12.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Sud",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KOR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "kor-obs-21",
+      "countryCode": "KOR",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 55779,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Sud",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-KOR-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "kor-obs-22",
+      "countryCode": "KOR",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 1.1,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Corée du Sud",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-KOR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "kor-obs-23",
+      "countryCode": "KOR",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 3.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KOR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "kor-obs-24",
+      "countryCode": "KOR",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 2.8,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Corée du Sud",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KOR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "kor-obs-25",
+      "countryCode": "KOR",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 2.7,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KOR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "kor-obs-26",
+      "countryCode": "KOR",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": 18.8,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-KOR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "kor-obs-27",
+      "countryCode": "KOR",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": 2.8,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Définition nationale du FMI, distincte de la série OIT automatique.",
+      "sourceIds": [
+        "S-L05-KOR-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "kor-obs-28",
+      "countryCode": "KOR",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 47.3,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Deux relais ouverts et concordants, non deux estimations distinctes ; le contenu numérique de la source primaire n’a pas pu être lu directement dans cet environnement. API officielle à contrôler : https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/KOR.",
+      "sourceIds": [
+        "S-L05-KOR-WEO26DEBT",
+        "S-L05-KOR-WEO26DEBT2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non constat de fin d’exercice ; contrôle de la valeur sur le fichier/API original FMI restant à faire par Claude. Korea.net rapporte 46,1 % au titre du Fiscal Monitor d’octobre 2026 ; écart non expliqué, observation séparée."
+    },
+    {
+      "id": "kor-v11-debt-alt",
+      "countryCode": "KOR",
+      "key": "economy.debt_gdp_fiscal_monitor_2026",
+      "label": "Dette brute — Fiscal Monitor rapporté par Korea.net (octobre 2026)",
+      "value": 46.1,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Corée du Sud",
+      "methodology": "Dette brute des administrations publiques, projection Fiscal Monitor octobre 2026 relayée par le portail officiel coréen.",
+      "sourceIds": [
+        "S-L05-KOR-KORDEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Écart de 1,2 point avec la série WEO octobre 2026 ; origine de l’écart non établie, ne pas moyenner."
+    }
+  ],
+  "claims": [
+    {
+      "id": "kor-claim-29",
+      "countryCode": "KOR",
+      "statement": "Lee Jae-myung a pris ses fonctions en juin 2025 ; il représente Séoul lors du sommet bilatéral du 18 décembre 2026 aux États-Unis.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KOR-KORD",
+        "S-L05-KOR-KORP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kor-claim-30",
+      "countryCode": "KOR",
+      "statement": "La direction gouvernementale est exercée par Han Seong-sook, identifiée comme Première ministre dans les comptes rendus du secrétariat de novembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KOR-KORPM"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kor-claim-31",
+      "countryCode": "KOR",
+      "statement": "Les semi-conducteurs sont au cœur des exportations manufacturières et de la reprise anticipée par le FMI en octobre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KOR-WEO",
+        "S-L05-KOR-KORIND"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kor-claim-32",
+      "countryCode": "KOR",
+      "statement": "L’alliance américaine conclue en 1953 constitue un pilier de la politique de sécurité ; Séoul recherche aussi le dialogue avec Pyongyang.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KOR-KORD",
+        "S-L05-KOR-KORP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "kor-claim-33",
+      "countryCode": "KOR",
+      "statement": "La coopération trilatérale avec Washington et Tokyo recouvre la sécurité de la péninsule et les dépendances économiques.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-KOR-KORDEF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "kor-rel-34",
+      "countryCode": "KOR",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "treaty",
+      "title": "Alliance et dialogue stratégique",
+      "topics": [],
+      "summary": "Séoul et Washington coopèrent dans le cadre de l’alliance de 1953 et ont abordé la stabilité de la péninsule lors du sommet du 18 décembre 2026.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KOR-KORD",
+        "S-L05-KOR-KORP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "kor-rel-35",
+      "countryCode": "KOR",
+      "targetCode": "PRK",
+      "targetIso2": "KP",
+      "targetName": "Corée du Nord",
+      "relationType": "tension",
+      "title": "Péninsule divisée",
+      "topics": [],
+      "summary": "Séoul entend préserver la dissuasion tout en recherchant des possibilités de reprise du dialogue intercoréen.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KOR-KORD",
+        "S-L05-KOR-KORP"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "kor-rel-36",
+      "countryCode": "KOR",
+      "targetCode": "JPN",
+      "targetIso2": "JP",
+      "targetName": "Japon",
+      "relationType": "cooperation",
+      "title": "Coordination trilatérale",
+      "topics": [],
+      "summary": "Les ministres des trois pays ont confirmé en juillet 2026 leur volonté d'approfondir des coopérations de sécurité et économiques.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KOR-KORDEF"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "kor-rel-37",
+      "countryCode": "KOR",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Commerce et dialogue stratégique",
+      "topics": [],
+      "summary": "Les échanges commerciaux et le dialogue entre diplomaties demeurent importants malgré les divergences régionales.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-KOR-KORD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "kor-strength-38",
+          "title": "Capacité électronique",
+          "summary": "L’industrie des composants apporte une source de valeur ajoutée et de recettes extérieures.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORIND"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "kor-strength-39",
+          "title": "Partenariats structurés",
+          "summary": "Les liens avec les démocraties industrielles facilitent la concertation économique et sécuritaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORDEF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "kor-challenge-40",
+          "title": "Exposition aux cycles technologiques",
+          "summary": "Un recul de la demande de composants pèserait sur les revenus extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-WEO",
+            "S-L05-KOR-KORIND"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "kor-challenge-41",
+          "title": "Tensions démographiques",
+          "summary": "Le vieillissement et la faible natalité fragilisent certains équilibres de long terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "kor-timeline-42",
+          "title": "Entrée en fonction de Lee Jae-myung",
+          "summary": "Le nouveau président prend ses fonctions après l’élection présidentielle anticipée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORD"
+          ],
+          "date": "2025-06-04"
+        },
+        {
+          "id": "kor-timeline-43",
+          "title": "Dialogue Corée–États-Unis–Japon",
+          "summary": "Réunion ministérielle trilatérale en marge du sommet de l’OTAN.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORDEF"
+          ],
+          "date": "2026-07-07"
+        },
+        {
+          "id": "kor-timeline-44",
+          "title": "Coordination gouvernementale",
+          "summary": "Le secrétariat publie un compte rendu présidé par Han Seong-sook.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORPM"
+          ],
+          "date": "2026-11-26"
+        },
+        {
+          "id": "kor-timeline-45",
+          "title": "Sommet bilatéral avec Washington",
+          "summary": "Les présidents traitent notamment des relations économiques et de la sécurité péninsulaire.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORP"
+          ],
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "kor-sector-46",
+          "title": "Semi-conducteurs",
+          "summary": "Les composants électroniques tirent la demande extérieure et la production à haute valeur ajoutée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORIND",
+            "S-L05-KOR-WEO"
+          ]
+        },
+        {
+          "id": "kor-sector-47",
+          "title": "Automobile et construction navale",
+          "summary": "Les grands groupes industriels occupent une place structurante dans le modèle exportateur.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORD"
+          ]
+        },
+        {
+          "id": "kor-sector-48",
+          "title": "Services et technologies",
+          "summary": "Les compétences numériques et l’innovation facilitent la montée en gamme des services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORD"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "kor-resource-49",
+          "title": "Capital humain",
+          "summary": "Le niveau d’éducation et les capacités technologiques sont des actifs de long terme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-HDI",
+            "S-L05-KOR-KORD"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "kor-framework-50",
+          "title": "Alliance bilatérale",
+          "summary": "La coopération sécuritaire avec les États-Unis reste centrale dans l’architecture de défense.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORD",
+            "S-L05-KOR-KORP"
+          ]
+        },
+        {
+          "id": "kor-framework-51",
+          "title": "Dialogue trilatéral",
+          "summary": "La réunion ministérielle de juillet 2026 confirme une coopération avec Tokyo et Washington, sans constituer une adhésion coréenne à l’OTAN.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORDEF"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "kor-security-52",
+          "title": "Confiance institutionnelle",
+          "summary": "La période de crise politique de 2024–2025 rend particulièrement importante la continuité des institutions démocratiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORD"
+          ]
+        },
+        {
+          "id": "kor-security-53",
+          "title": "Sûreté économique",
+          "summary": "Les dépendances de l'industrie exportatrice exposent le pays aux restrictions commerciales et aux chocs de demande.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-WEO",
+            "S-L05-KOR-KORIND"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "kor-issue-65",
+          "title": "Autonomie économique",
+          "summary": "La concentration des exportations sur des industries sensibles rend la diversification des marchés déterminante.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-WEO",
+            "S-L05-KOR-KORIND"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La concentration des exportations sur des industries sensibles rend la diversification des marchés déterminante.",
+          "whyStrategic": "Sécuriser les recettes extérieures sans affaiblir la compétitivité.",
+          "actors": [
+            "Entreprises",
+            "ministère du Commerce"
+          ],
+          "interests": [
+            "Sécuriser les recettes extérieures sans affaiblir la compétitivité."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Commandes de composants et nouveaux accords"
+          ],
+          "uncertainties": [
+            "La demande des autres branches peut amortir un choc."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "kor-issue-67",
+          "title": "Stabilité de la péninsule",
+          "summary": "L’équilibre entre alliance et dialogue demeure une question centrale de politique extérieure.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORP",
+            "S-L05-KOR-KORDEF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "L’équilibre entre alliance et dialogue demeure une question centrale de politique extérieure.",
+          "whyStrategic": "Préserver les canaux diplomatiques et réduire les risques de confrontation.",
+          "actors": [
+            "Séoul",
+            "Pyongyang",
+            "Washington"
+          ],
+          "interests": [
+            "Préserver les canaux diplomatiques et réduire les risques de confrontation."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Communiqués et accords de coopération"
+          ],
+          "uncertainties": [
+            "Une déclaration ne garantit pas son exécution."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "kor-issue-69",
+          "title": "Continuité des institutions",
+          "summary": "Les changements de gouvernement doivent être suivis à partir des actes officiels plutôt que d'anciennes fiches.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORPM",
+            "S-L05-KOR-KORD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les changements de gouvernement doivent être suivis à partir des actes officiels plutôt que d'anciennes fiches.",
+          "whyStrategic": "Maintenir la capacité administrative et la prévisibilité des décisions.",
+          "actors": [
+            "Présidence",
+            "secrétariat du Premier ministre",
+            "Assemblée"
+          ],
+          "interests": [
+            "Maintenir la capacité administrative et la prévisibilité des décisions."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Nominations et décisions parlementaires"
+          ],
+          "uncertainties": [
+            "Les titulaires peuvent évoluer rapidement."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "kor-opportunity-71",
+          "title": "Investissement technologique",
+          "summary": "Des débouchés durables dans les composants avancés peuvent soutenir la productivité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORIND",
+            "S-L05-KOR-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "kor-opportunity-72",
+          "title": "Dialogue régional",
+          "summary": "La coordination diplomatique peut ouvrir des espaces de coopération ponctuels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORP",
+            "S-L05-KOR-KORDEF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "kor-risk-73",
+          "title": "Fragmentation commerciale",
+          "summary": "Des restrictions sur les produits stratégiques peuvent perturber les débouchés.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "kor-risk-74",
+          "title": "Crise péninsulaire",
+          "summary": "Une nouvelle montée des tensions avec Pyongyang réduirait la marge de dialogue.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORP",
+            "S-L05-KOR-KORD"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "kor-swot-54",
+            "title": "Capacité électronique",
+            "summary": "L’industrie des composants apporte une source de valeur ajoutée et de recettes extérieures.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-KORIND"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "kor-swot-55",
+            "title": "Partenariats structurés",
+            "summary": "Les liens avec les démocraties industrielles facilitent la concertation économique et sécuritaire.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-KORDEF"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "kor-swot-56",
+            "title": "Exposition aux cycles technologiques",
+            "summary": "Un recul de la demande de composants pèserait sur les revenus extérieurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-WEO",
+              "S-L05-KOR-KORIND"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "kor-swot-57",
+            "title": "Tensions démographiques",
+            "summary": "Le vieillissement et la faible natalité fragilisent certains équilibres de long terme.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-KORD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "kor-swot-58",
+            "title": "Investissement technologique",
+            "summary": "Des débouchés durables dans les composants avancés peuvent soutenir la productivité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-KORIND",
+              "S-L05-KOR-WEO"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "kor-swot-59",
+            "title": "Dialogue régional",
+            "summary": "La coordination diplomatique peut ouvrir des espaces de coopération ponctuels.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-KORP",
+              "S-L05-KOR-KORDEF"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "kor-swot-60",
+            "title": "Fragmentation commerciale",
+            "summary": "Des restrictions sur les produits stratégiques peuvent perturber les débouchés.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-WEO"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "kor-swot-61",
+            "title": "Crise péninsulaire",
+            "summary": "Une nouvelle montée des tensions avec Pyongyang réduirait la marge de dialogue.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-KOR-KORP",
+              "S-L05-KOR-KORD"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "kor-scenario-62",
+          "title": "Consolidation technologique",
+          "summary": "La demande de composants reste soutenue et la coopération avec les partenaires facilite l’innovation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-WEO",
+            "S-L05-KOR-KORIND"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Commandes extérieures soutenues"
+          ],
+          "triggers": [
+            "Investissements industriels confirmés"
+          ],
+          "weakSignals": [
+            "Exportations de composants et production"
+          ],
+          "consequences": [
+            "Renforcement des recettes extérieures"
+          ],
+          "limits": [
+            "La croissance sectorielle ne garantit pas une diffusion à tous les ménages."
+          ]
+        },
+        {
+          "id": "kor-scenario-63",
+          "title": "Pression commerciale",
+          "summary": "Un ralentissement des débouchés ou de nouvelles restrictions réduisent la dynamique manufacturière.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-WEO"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Demande extérieure en retrait"
+          ],
+          "triggers": [
+            "Révision des prévisions d’exportation"
+          ],
+          "weakSignals": [
+            "Commandes et mesures douanières"
+          ],
+          "consequences": [
+            "Investissement industriel plus prudent"
+          ],
+          "limits": [
+            "Les effets dépendent des débouchés alternatifs."
+          ]
+        },
+        {
+          "id": "kor-scenario-64",
+          "title": "Tensions péninsulaires durables",
+          "summary": "La dégradation du dialogue péninsulaire pourrait perturber les relations régionales.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORP",
+            "S-L05-KOR-KORDEF"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Absence de progrès dans le dialogue"
+          ],
+          "triggers": [
+            "Suspension d’échanges diplomatiques"
+          ],
+          "weakSignals": [
+            "Communiqués conjoints et initiatives de désescalade"
+          ],
+          "consequences": [
+            "Hausse de l’incertitude politique"
+          ],
+          "limits": [
+            "Un épisode de tension ne prouve pas une escalade durable."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "kor-watch-66",
+          "title": "Veille : Autonomie économique",
+          "summary": "Commandes de composants et nouveaux accords",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-WEO",
+            "S-L05-KOR-KORIND"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "kor-watch-68",
+          "title": "Veille : Stabilité de la péninsule",
+          "summary": "Communiqués et accords de coopération",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORP",
+            "S-L05-KOR-KORDEF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "kor-watch-70",
+          "title": "Veille : Continuité des institutions",
+          "summary": "Nominations et décisions parlementaires",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-KOR-KORPM",
+            "S-L05-KOR-KORD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

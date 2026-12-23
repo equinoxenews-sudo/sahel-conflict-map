@@ -1,0 +1,1563 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LKA",
+  "slug": "sri-lanka",
+  "zoneSlug": "indopacifique",
+  "name": "Sri Lanka",
+  "officialName": "République démocratique socialiste de Sri Lanka",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-LKA-BIMSTEC",
+      "publisher": "BIMSTEC",
+      "title": "Member States - Home-The Bay of Bengal Initiative for Multi-Sectoral Technical and Economic",
+      "canonicalUrl": "https://bimstec.org/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "BIMSTEC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-COMMON",
+      "publisher": "Commonwealth",
+      "title": "Member countries | Commonwealth",
+      "canonicalUrl": "https://thecommonwealth.org/our-member-countries?googsrc=ai-uk",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commonwealth",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-LKA-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-IORA",
+      "publisher": "IORA",
+      "title": "IORA AT A GLANCE",
+      "canonicalUrl": "https://www.iora.int/sites/default/files/2024-03/iora-at-a-glance.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "IORA",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-LKACUR",
+      "publisher": "Banque centrale de Sri Lanka",
+      "title": "Central Bank Act n°16 de 2023, unité monétaire",
+      "canonicalUrl": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/acts/en/central_bank_of_sri_lanka_act_2023_e.pdf#page=35",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque centrale de Sri Lanka",
+      "methodNotes": "Texte officiel."
+    },
+    {
+      "id": "S-L05-LKA-LKAD",
+      "publisher": "MEAE",
+      "title": "Sri Lanka - Présentation du Sri Lanka | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/sri-lanka/presentation-du-sri-lanka",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-LKA-LKADB",
+      "publisher": "FMI",
+      "title": "IMF Staff Country Reports Volume 2026 Issue 298: Sri Lanka: 2026 Article IV Consultation and Seventh Review Under the Extended Fund Facility, Requests for Waivers of Nonobservance of Performance Crite",
+      "canonicalUrl": "https://www.elibrary.imf.org/view/journals/002/2026/298/002.2026.issue-298-en.xml",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Index du rapport FMI, accès direct non rendu ; conservé uniquement pour identifier l’original, preuve documentaire par reproduction PDF complète LKADEBT2 (172 pages effectivement ouvertes et chiffre recoupé)."
+    },
+    {
+      "id": "S-L05-LKA-LKADEBT2",
+      "publisher": "Lanka Business Online (hébergeur du PDF du FMI)",
+      "title": "IMF Country Report No. 26/298 — Sri Lanka, Seventh Review under the EFF",
+      "canonicalUrl": "https://www.lankabusinessonline.com/wp-content/uploads/2026/12/1lkaea2026002.pdf#page=47",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Copie intégrale du rapport FMI, 172 pages ouvertes ; tableau 2026, 97,6 %, contrôlé aux pages PDF 6, 47 et 79. L’original eLibrary ne s’affiche pas ; comparaison avec le fichier FMI à refaire avant publication."
+    },
+    {
+      "id": "S-L05-LKA-LKADEF",
+      "publisher": "Ministère des Affaires étrangères de l’Inde",
+      "title": "Unclassified Bilateral Brief.docx",
+      "canonicalUrl": "https://www.mea.gov.in/Portal/ForeignRelation/India-Sri_Lanka-2025.pdf#page=5",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères de l’Inde",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-LKAIMF",
+      "publisher": "FMI",
+      "title": "IMF Reaches Staff-Level Agreement on the Seventh Review under the Extended Fund Facility with Sri Lanka",
+      "canonicalUrl": "https://www.imf.org/en/news/articles/2026/10/04/pr26318-sri-lanka-imf-reaches-sla-on-7th-review-under-the-eff",
+      "publishedAt": "2026-10-04",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-LKAIND",
+      "publisher": "Ministère des Finances du Sri Lanka",
+      "title": "Weekly Economic Report — Workers’ Remittances and Tourist Arrivals",
+      "canonicalUrl": "https://www.treasury.gov.lk/si/api/file/5428c358-f25e-4761-aeee-f6b8869d2081#page=10",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque centrale du Sri Lanka",
+      "methodNotes": "PDF du ministère ouvert et lu ; séries provisoires de la Banque centrale, transferts et recettes touristiques 2026."
+    },
+    {
+      "id": "S-L05-LKA-LKAP",
+      "publisher": "Parlement de Sri Lanka",
+      "title": "# DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA",
+      "canonicalUrl": "https://www.parliament.lk/uploads/businessdocs/english/24844_english_2026-11-21.pdf#page=61",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Parlement de Sri Lanka",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-SAARC",
+      "publisher": "SAARC",
+      "title": "SAARC LIMITED MULTILATERAL AGREEMENT",
+      "canonicalUrl": "https://www.saarc-sec.org/index.php/resources/agreements-conventions/30-agreement-on-avoidance-of-double-taxation-and-mutual-administrative-assistance-in-tax-matters/file#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "SAARC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-UN",
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
+    },
+    {
+      "id": "S-L05-LKA-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-LKA-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-LKA-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    }
+  ],
+  "observations": [
+    {
+      "id": "lka-obs-1",
+      "countryCode": "LKA",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Sri Jayewardenepura Kotte (administrative)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lka-obs-2",
+      "countryCode": "LKA",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Cinghalais et tamoul ; anglais langue de liaison",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lka-obs-3",
+      "countryCode": "LKA",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Roupie sri-lankaise (LKR)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LKA-LKAD",
+        "S-L05-LKA-LKACUR"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "lka-obs-4",
+      "countryCode": "LKA",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République à régime présidentiel",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lka-obs-5",
+      "countryCode": "LKA",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Anura Kumara Dissanayake (président)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LKA-LKAP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lka-obs-6",
+      "countryCode": "LKA",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Harini Amarasuriya (Première ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-LKA-LKAP"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "lka-obs-7",
+      "countryCode": "LKA",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 65607,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "lka-obs-8",
+      "countryCode": "LKA",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-9",
+      "countryCode": "LKA",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-10",
+      "countryCode": "LKA",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-11",
+      "countryCode": "LKA",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-12",
+      "countryCode": "LKA",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-13",
+      "countryCode": "LKA",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-14",
+      "countryCode": "LKA",
+      "key": "institutions.commonwealth",
+      "label": "Commonwealth",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-COMMON"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-15",
+      "countryCode": "LKA",
+      "key": "institutions.saarc",
+      "label": "Association sud-asiatique pour la coopération régionale",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-SAARC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-16",
+      "countryCode": "LKA",
+      "key": "institutions.bimstec",
+      "label": "Initiative du golfe du Bengale (BIMSTEC)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-BIMSTEC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-17",
+      "countryCode": "LKA",
+      "key": "institutions.iora",
+      "label": "Association des États riverains de l’océan Indien",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-LKA-IORA"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "lka-obs-18",
+      "countryCode": "LKA",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.779,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-LKA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lka-obs-19",
+      "countryCode": "LKA",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 77.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-LKA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lka-obs-20",
+      "countryCode": "LKA",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 12.7,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-LKA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lka-obs-21",
+      "countryCode": "LKA",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 10.9,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-LKA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lka-obs-22",
+      "countryCode": "LKA",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 13908,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu. Les notes nationales du tableau s’appliquent, notamment aux estimations de revenu et de scolarité.",
+      "sourceIds": [
+        "S-L05-LKA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "lka-obs-23",
+      "countryCode": "LKA",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 5,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Sri Lanka",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-LKA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lka-obs-24",
+      "countryCode": "LKA",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 4,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Sri Lanka",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-LKA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lka-obs-25",
+      "countryCode": "LKA",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 3.7,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Sri Lanka",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-LKA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lka-obs-26",
+      "countryCode": "LKA",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 5.3,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Sri Lanka",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-LKA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lka-obs-27",
+      "countryCode": "LKA",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": -0.5,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Sri Lanka",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-LKA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lka-obs-28",
+      "countryCode": "LKA",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": 3.9,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Sri Lanka",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Définition nationale du FMI, distincte de la série OIT automatique. Vérifier les conventions calendaires nationales ; les exercices fiscaux peuvent différer.",
+      "sourceIds": [
+        "S-L05-LKA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "lka-obs-29",
+      "countryCode": "LKA",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette publique — projection",
+      "value": 97.6,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Sri Lanka",
+      "methodology": "Dette publique (périmètre du programme FMI, incluant la dette de l’État, les garanties et certains passifs extérieurs de la banque centrale) ; 7e revue publiée en décembre 2026, PDF de reproduction consulté.",
+      "sourceIds": [
+        "S-L05-LKA-LKADEBT2",
+        "S-L05-LKA-LKADB"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non résultat définitif."
+    }
+  ],
+  "claims": [
+    {
+      "id": "lka-claim-30",
+      "countryCode": "LKA",
+      "statement": "Anura Kumara Dissanayake est président et Harini Amarasuriya Première ministre selon le répertoire récent du Parlement.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LKA-LKAP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lka-claim-31",
+      "countryCode": "LKA",
+      "statement": "Après le défaut extérieur d’avril 2022, Sri Lanka poursuit un programme de réformes et de restructuration avec le FMI.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LKA-LKAD",
+        "S-L05-LKA-LKAIMF"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lka-claim-32",
+      "countryCode": "LKA",
+      "statement": "La septième revue du FMI décrit un redressement des finances et de l’activité, mais une dette encore élevée.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LKA-LKADB",
+        "S-L05-LKA-LKADEBT2"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lka-claim-33",
+      "countryCode": "LKA",
+      "statement": "La politique extérieure cherche à maintenir des relations avec l’Inde et la Chine tout en diversifiant ses partenaires.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "lka-claim-34",
+      "countryCode": "LKA",
+      "statement": "Le tourisme et les transferts de la diaspora contribuent à la reconstitution de recettes en devises.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-LKA-LKAD",
+        "S-L05-LKA-LKAIND"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "lka-rel-35",
+      "countryCode": "LKA",
+      "targetCode": "IND",
+      "targetIso2": "IN",
+      "targetName": "Inde",
+      "relationType": "cooperation",
+      "title": "Voisinage et soutien financier",
+      "topics": [],
+      "summary": "New Delhi participe au traitement de la dette et entretient une coopération de défense avec Colombo.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LKA-LKAD",
+        "S-L05-LKA-LKADEF"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "lka-rel-36",
+      "countryCode": "LKA",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Créances et investissements",
+      "topics": [],
+      "summary": "Le traitement des créances chinoises figure parmi les composantes centrales de la restructuration extérieure.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "lka-rel-37",
+      "countryCode": "LKA",
+      "targetCode": "JPN",
+      "targetIso2": "JP",
+      "targetName": "Japon",
+      "relationType": "cooperation",
+      "title": "Coordination des créanciers",
+      "topics": [],
+      "summary": "Le Japon a coprésidé le comité de créanciers publics avec la France et l’Inde ; un accord bilatéral a suivi en mars 2025.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "lka-rel-38",
+      "countryCode": "LKA",
+      "targetCode": "FRA",
+      "targetIso2": "FR",
+      "targetName": "France",
+      "relationType": "cooperation",
+      "title": "Accord de dette",
+      "topics": [],
+      "summary": "La France a conclu en juin 2025 un accord bilatéral déclinant le traitement de la dette.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-LKA-LKAD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "lka-strength-39",
+          "title": "Reprise de l’activité",
+          "summary": "L’économie a renoué avec une croissance positive après la crise de 2022–2023.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lka-strength-40",
+          "title": "Recettes de services",
+          "summary": "Le tourisme et les transferts procurent des ressources externes.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKAIND"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "lka-challenge-41",
+          "title": "Surendettement",
+          "summary": "Les paiements d’intérêts limitent l’espace pour d’autres dépenses publiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKADB",
+            "S-L05-LKA-LKADEBT2"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lka-challenge-42",
+          "title": "Sensibilité aux importations",
+          "summary": "La disponibilité de devises conditionne les achats de biens essentiels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "lka-timeline-43",
+          "title": "Investiture présidentielle",
+          "summary": "Anura Kumara Dissanayake prend ses fonctions.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD"
+          ],
+          "date": "2024-09-23"
+        },
+        {
+          "id": "lka-timeline-44",
+          "title": "Accord au niveau des services du FMI",
+          "summary": "Le FMI annonce un accord technique sur la septième revue du programme.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAIMF"
+          ],
+          "date": "2026-10-04"
+        },
+        {
+          "id": "lka-timeline-45",
+          "title": "Septième revue",
+          "summary": "Le rapport de décembre présente une nouvelle trajectoire macroéconomique et de dette.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKADB",
+            "S-L05-LKA-LKADEBT2"
+          ],
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "lka-sector-46",
+          "title": "Tourisme",
+          "summary": "Les arrivées de visiteurs contribuent aux recettes en devises.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKAIND"
+          ]
+        },
+        {
+          "id": "lka-sector-47",
+          "title": "Industries et commerce extérieur",
+          "summary": "La reprise de la production et des échanges dépend de la disponibilité de devises et de financements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKAIMF"
+          ]
+        },
+        {
+          "id": "lka-sector-48",
+          "title": "Transferts de migrants",
+          "summary": "Les fonds envoyés par les travailleurs sri-lankais à l’étranger soutiennent les comptes extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKAIND"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "lka-resource-49",
+          "title": "Position maritime",
+          "summary": "La situation dans l’océan Indien favorise échanges et services maritimes, tout en accroissant les enjeux de partenariats.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKADEF"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "lka-framework-50",
+          "title": "Coopération avec l’Inde",
+          "summary": "Les relations de défense et de sécurité bilatérales comprennent des échanges institutionnels et de la coopération maritime.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKADEF"
+          ]
+        },
+        {
+          "id": "lka-framework-51",
+          "title": "Cadre régional",
+          "summary": "L’appartenance au BIMSTEC permet un dialogue multisectoriel autour du golfe du Bengale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-BIMSTEC",
+            "S-L05-LKA-LKAD"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "lka-security-52",
+          "title": "Cohésion socio-économique",
+          "summary": "Les réformes consécutives au défaut de 2022 nécessitent de préserver l’accès aux services essentiels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAIMF",
+            "S-L05-LKA-LKADB",
+            "S-L05-LKA-LKADEBT2"
+          ]
+        },
+        {
+          "id": "lka-security-53",
+          "title": "Résilience des infrastructures",
+          "summary": "La hausse des coûts d’énergie et les événements climatiques compliquent le maintien de la reprise.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAIMF",
+            "S-L05-LKA-LKADEBT2"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "lka-issue-65",
+          "title": "Soutenabilité des finances",
+          "summary": "Le traitement des dettes doit désormais se traduire par des résultats budgétaires durables.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKADEBT2",
+            "S-L05-LKA-LKADB"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le traitement des dettes doit désormais se traduire par des résultats budgétaires durables.",
+          "whyStrategic": "Préserver les services publics tout en limitant les besoins de financement.",
+          "actors": [
+            "Trésor",
+            "FMI",
+            "créanciers"
+          ],
+          "interests": [
+            "Préserver les services publics tout en limitant les besoins de financement."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Échéances et recettes fiscales"
+          ],
+          "uncertainties": [
+            "Le ratio publié dépend du périmètre et du PIB."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "lka-issue-67",
+          "title": "Approvisionnements en devises",
+          "summary": "Les entrées de recettes touristiques et de transferts doivent financer les importations et restaurer les réserves.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAIND",
+            "S-L05-LKA-LKAIMF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les entrées de recettes touristiques et de transferts doivent financer les importations et restaurer les réserves.",
+          "whyStrategic": "Réduire la probabilité de nouvelles pénuries.",
+          "actors": [
+            "Banque centrale",
+            "entreprises",
+            "ménages"
+          ],
+          "interests": [
+            "Réduire la probabilité de nouvelles pénuries."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Réserves brutes et compte courant"
+          ],
+          "uncertainties": [
+            "Les flux informels sont imparfaitement mesurés."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "lka-issue-69",
+          "title": "Équilibre géopolitique",
+          "summary": "La participation des grands voisins à la dette et à la coopération régionale oblige à gérer plusieurs partenariats.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKADEF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La participation des grands voisins à la dette et à la coopération régionale oblige à gérer plusieurs partenariats.",
+          "whyStrategic": "Préserver l’autonomie diplomatique et la continuité des échanges.",
+          "actors": [
+            "Colombo",
+            "New Delhi",
+            "Pékin",
+            "créanciers"
+          ],
+          "interests": [
+            "Préserver l’autonomie diplomatique et la continuité des échanges."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Accords bilatéraux et investissements"
+          ],
+          "uncertainties": [
+            "Les annonces de coopération ne préjugent pas leur application."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "lka-opportunity-71",
+          "title": "Réformes institutionnelles",
+          "summary": "Le cadre de financement peut favoriser une gouvernance économique plus prévisible.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKADB",
+            "S-L05-LKA-LKADEBT2"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lka-opportunity-72",
+          "title": "Coopération régionale",
+          "summary": "La pluralité des interlocuteurs ouvre des voies de coopération et de financement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKADEF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "lka-risk-73",
+          "title": "Choc extérieur",
+          "summary": "Une hausse durable du coût des importations pourrait fragiliser les comptes extérieurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-WEO",
+            "S-L05-LKA-LKAIMF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lka-risk-74",
+          "title": "Ralentissement des réformes",
+          "summary": "Le non-respect des engagements de financement risque de retarder les décaissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAIMF",
+            "S-L05-LKA-LKADB",
+            "S-L05-LKA-LKADEBT2"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "lka-swot-54",
+            "title": "Reprise de l’activité",
+            "summary": "L’économie a renoué avec une croissance positive après la crise de 2022–2023.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-LKAD",
+              "S-L05-LKA-WEO"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lka-swot-55",
+            "title": "Recettes de services",
+            "summary": "Le tourisme et les transferts procurent des ressources externes.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-LKAD",
+              "S-L05-LKA-LKAIND"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "lka-swot-56",
+            "title": "Surendettement",
+            "summary": "Les paiements d’intérêts limitent l’espace pour d’autres dépenses publiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-LKADB",
+              "S-L05-LKA-LKADEBT2"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lka-swot-57",
+            "title": "Sensibilité aux importations",
+            "summary": "La disponibilité de devises conditionne les achats de biens essentiels.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-LKAD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "lka-swot-58",
+            "title": "Réformes institutionnelles",
+            "summary": "Le cadre de financement peut favoriser une gouvernance économique plus prévisible.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-LKADB",
+              "S-L05-LKA-LKADEBT2"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lka-swot-59",
+            "title": "Coopération régionale",
+            "summary": "La pluralité des interlocuteurs ouvre des voies de coopération et de financement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-LKAD",
+              "S-L05-LKA-LKADEF"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "lka-swot-60",
+            "title": "Choc extérieur",
+            "summary": "Une hausse durable du coût des importations pourrait fragiliser les comptes extérieurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-WEO",
+              "S-L05-LKA-LKAIMF"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "lka-swot-61",
+            "title": "Ralentissement des réformes",
+            "summary": "Le non-respect des engagements de financement risque de retarder les décaissements.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-LKA-LKAIMF",
+              "S-L05-LKA-LKADB",
+              "S-L05-LKA-LKADEBT2"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "lka-scenario-62",
+          "title": "Redressement soutenu",
+          "summary": "La poursuite des réformes et l'apport de devises pourraient soutenir la croissance et la désinflation.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKADB",
+            "S-L05-LKA-LKAIND",
+            "S-L05-LKA-LKADEBT2"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Recettes fiscales et touristiques robustes"
+          ],
+          "triggers": [
+            "Revues de programme favorables"
+          ],
+          "weakSignals": [
+            "Réserves et recettes extérieures"
+          ],
+          "consequences": [
+            "Marge financière progressivement accrue"
+          ],
+          "limits": [
+            "Les projections restent sensibles aux cours et au climat."
+          ]
+        },
+        {
+          "id": "lka-scenario-63",
+          "title": "Contrainte de financement",
+          "summary": "Une hausse du coût des importations et du refinancement pourrait limiter les investissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-WEO",
+            "S-L05-LKA-LKADEBT2"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Solde extérieur sous pression"
+          ],
+          "triggers": [
+            "Révision défavorable des résultats budgétaires"
+          ],
+          "weakSignals": [
+            "Dette, réserves et service des intérêts"
+          ],
+          "consequences": [
+            "Arbitrages de dépenses plus difficiles"
+          ],
+          "limits": [
+            "La restructuration modifie l’échéancier réel."
+          ]
+        },
+        {
+          "id": "lka-scenario-64",
+          "title": "Fragilité sociale",
+          "summary": "Une reprise mal répartie pourrait susciter une contestation des mesures d'ajustement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKADB",
+            "S-L05-LKA-LKADEBT2"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Revenus réels insuffisants"
+          ],
+          "triggers": [
+            "Mobilisations liées au coût de la vie"
+          ],
+          "weakSignals": [
+            "Prix et mesures de protection sociale"
+          ],
+          "consequences": [
+            "Ralentissement de certaines réformes"
+          ],
+          "limits": [
+            "Les opinions publiques ne se résument pas aux données économiques."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "lka-watch-66",
+          "title": "Veille : Soutenabilité des finances",
+          "summary": "Échéances et recettes fiscales",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKADEBT2",
+            "S-L05-LKA-LKADB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lka-watch-68",
+          "title": "Veille : Approvisionnements en devises",
+          "summary": "Réserves brutes et compte courant",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAIND",
+            "S-L05-LKA-LKAIMF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "lka-watch-70",
+          "title": "Veille : Équilibre géopolitique",
+          "summary": "Accords bilatéraux et investissements",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-LKA-LKAD",
+            "S-L05-LKA-LKADEF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

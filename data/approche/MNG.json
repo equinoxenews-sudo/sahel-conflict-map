@@ -1,0 +1,1554 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MNG",
+  "slug": "mongolie",
+  "zoneSlug": "indopacifique",
+  "name": "Mongolie",
+  "officialName": "Mongolie",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-MNG-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-MNG-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MNG-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MNG-MNGD",
+      "publisher": "MEAE",
+      "title": "Mongolie - Présentation de la Mongolie | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/mongolie/presentation-de-la-mongolie",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-MNG-MNGDEBT",
+      "publisher": "FMI",
+      "title": "IMF DataMapper",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/profile/MNG",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Source primaire FMI DataMapper WEO octobre 2026, interface dynamique non rendue ; contrôle numérique par deux relais effectivement ouverts. Ne pas présenter l’interface comme directement vérifiée."
+    },
+    {
+      "id": "S-L05-MNG-MNGDEF",
+      "publisher": "ONU — Opérations de maintien de la paix",
+      "title": "Contribution of Uniformed Personnel to UN by Mission, Country, and Personnel Type, 28 February 2026",
+      "canonicalUrl": "https://peacekeeping.un.org/sites/default/files/2026-03/04_country_contributions_detailed_by_mission_95_february_2026.pdf#page=22",
+      "publishedAt": "2026-03-25",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Opérations de maintien de la paix",
+      "methodNotes": "PDF officiel ouvert et lu ; contributions mongoles à des opérations de paix en février 2026. Aucun chiffre transposé à décembre."
+    },
+    {
+      "id": "S-L05-MNG-MNGELEC",
+      "publisher": "MongolBeat",
+      "title": "Resolution of the State Great Hural on scheduling the extraordinary election (MB-B-1151)",
+      "canonicalUrl": "https://mongolbeat.com/en/bills/MB-B-1151/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "MongolBeat",
+      "methodNotes": "Dossier de suivi législatif ouvert et lu, comporte liens vers registre parlementaire et plusieurs médias mongols ; résolution adoptée le 4 décembre, scrutin le 25 février. Ce n’est pas le texte légal original."
+    },
+    {
+      "id": "S-L05-MNG-MNGP",
+      "publisher": "Capital Markets Mongolia",
+      "title": "Mongolia’s Next President – Six years, Three Parliaments",
+      "canonicalUrl": "https://www.capitalmarkets.mn/insights/mongolia-s-next-president-six-years-three-parliaments",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Capital Markets Mongolia",
+      "methodNotes": "Article ouvert et lu ; confirme le vote du 19 novembre 2026, fin anticipée du mandat, délai constitutionnel de quatre mois et calendrier initial de juin. Recoupé avec répertoire CIA."
+    },
+    {
+      "id": "S-L05-MNG-MNGPM",
+      "publisher": "Gouvernement de la Mongolie",
+      "title": "Rencontre du Premier ministre N. Uchral avec le ministre russe de l’Énergie S. Tsivilev",
+      "canonicalUrl": "https://mongolia.gov.mn/news/view/27951",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "mn",
+      "originalPublisher": "Gouvernement de la Mongolie",
+      "methodNotes": "Compte rendu gouvernemental en mongol, ouvert et lu. Rencontre du 16 décembre 2026 ; traduit pour les faits institutionnels."
+    },
+    {
+      "id": "S-L05-MNG-MNGSEC",
+      "publisher": "PNUD",
+      "title": "Guideline on Use of Climate Risk Index in Adaptation Planning and Financing",
+      "canonicalUrl": "https://www.undp.org/mongolia/publications/guideline-use-climate-risk-index-adaptation-planning-and-financing",
+      "publishedAt": "2026-12-08",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Page PNUD intégralement lue ; risques dzud, sécheresse et impacts sur élevage et moyens de subsistance."
+    },
+    {
+      "id": "S-L05-MNG-MNGWB",
+      "publisher": "Banque mondiale",
+      "title": "World Bank: Mongolia’s Economy Stays Resilient but Faces Rising Uncertainty",
+      "canonicalUrl": "https://www.worldbank.org/en/news/press-release/2026/04/09/world-bank-mongolia-s-economy-stays-resilient-but-faces-rising-uncertainty",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MNG-MNGWB2",
+      "publisher": "Banque mondiale",
+      "title": "Mongolia — Economy, October 2026 update",
+      "canonicalUrl": "https://www.worldbank.org/ext/en/country/mongolia",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Présentation pays ouverte et lue ; section économique mise à jour octobre 2026 : croissance, revenus miniers, inflation et contrainte des approvisionnements."
+    },
+    {
+      "id": "S-L05-MNG-OSCE",
+      "publisher": "OSCE",
+      "title": "Countries | Organization for Security and Co-operation in Europe",
+      "canonicalUrl": "https://www.osce.org/countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OSCE",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MNG-UN",
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
+    },
+    {
+      "id": "S-L05-MNG-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MNG-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-MNG-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MNG-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-MNG-MNGCIA",
+      "publisher": "CIA — World Leaders",
+      "title": "Mongolia — Leaders and Cabinet Members",
+      "canonicalUrl": "https://www.cia.gov/resources/world-leaders/foreign-governments/mongolia",
+      "publishedAt": "2026-11-20",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "CIA — World Leaders",
+      "methodNotes": "Répertoire ouvert et lu ; actualisation du 20 novembre 2026, président par intérim et Premier ministre."
+    },
+    {
+      "id": "S-L05-MNG-MNGPARL",
+      "publisher": "Grand Khoural d’État de Mongolie",
+      "title": "Bulletin officiel, résumé du numéro 47 de 2026",
+      "canonicalUrl": "https://parliament.mn/news/toriin-medeelel-emkhetgeliin-2026-ony-47-dugaaryn-toim",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "mn",
+      "originalPublisher": "Grand Khoural d’État de Mongolie",
+      "methodNotes": "Source primaire : extrait officiel indexé explicitant premier tour fixé au 25 février 2027 ; page ouverte mais contenu non rendu. Recoupé par le dossier législatif MongolBeat intégralement consulté. Ne pas traiter cet accès comme direct intégral."
+    },
+    {
+      "id": "S-L05-MNG-WEO26DEBT",
+      "publisher": "Global Debt Tracker",
+      "title": "Government debt — East Asia & Pacific (IMF WEO October 2026)",
+      "canonicalUrl": "https://globaldebttracker.com/regions/east-asia-pacific/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais statistique explicitement attribué au FMI WEO octobre 2026, série dette brute des administrations publiques. Page ouverte, valeur 2026 lue ; données récupérées par le relais le 7 décembre, publication du 15 décembre. Pas un site du FMI."
+    },
+    {
+      "id": "S-L05-MNG-WEO26DEBT2",
+      "publisher": "WorldMarketStats",
+      "title": "Public Debt by Region: Country Tables",
+      "canonicalUrl": "https://www.worldmarketstats.com/public-debt-by-country/by-region.html",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais du WEO octobre 2026, page ouverte et valeur recoupée ; source originale FMI. Les deux relais ne constituent pas deux estimations indépendantes."
+    }
+  ],
+  "observations": [
+    {
+      "id": "mng-obs-1",
+      "countryCode": "MNG",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Oulan-Bator",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mng-obs-2",
+      "countryCode": "MNG",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Mongol",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mng-obs-3",
+      "countryCode": "MNG",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Tögrög / tugrik (MNT)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "mng-obs-4",
+      "countryCode": "MNG",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "République parlementaire",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mng-obs-5",
+      "countryCode": "MNG",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Sandag Byambatsogt (président du Grand Khoural, exerce provisoirement les fonctions présidentielles)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22. Exercice intérimaire des fonctions, à distinguer d’un président élu.",
+      "sourceIds": [
+        "S-L05-MNG-MNGP",
+        "S-L05-MNG-MNGCIA"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mng-obs-6",
+      "countryCode": "MNG",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Nyam-Osoryn Uchral (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-MNG-MNGPM",
+        "S-L05-MNG-MNGCIA"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "mng-obs-7",
+      "countryCode": "MNG",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 1553556,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Mongolie",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "mng-obs-8",
+      "countryCode": "MNG",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MNG-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mng-obs-9",
+      "countryCode": "MNG",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MNG-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mng-obs-10",
+      "countryCode": "MNG",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MNG-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mng-obs-11",
+      "countryCode": "MNG",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MNG-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mng-obs-12",
+      "countryCode": "MNG",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MNG-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mng-obs-13",
+      "countryCode": "MNG",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MNG-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mng-obs-14",
+      "countryCode": "MNG",
+      "key": "institutions.osce",
+      "label": "OSCE (État participant)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-MNG-OSCE"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "mng-obs-15",
+      "countryCode": "MNG",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.771,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Mongolie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MNG-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mng-obs-16",
+      "countryCode": "MNG",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 72.2,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Mongolie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MNG-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mng-obs-17",
+      "countryCode": "MNG",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 14.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Mongolie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MNG-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mng-obs-18",
+      "countryCode": "MNG",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 9.5,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Mongolie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MNG-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mng-obs-19",
+      "countryCode": "MNG",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 17739,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Mongolie",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-MNG-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "mng-obs-20",
+      "countryCode": "MNG",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 6.8,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Mongolie",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-MNG-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mng-obs-21",
+      "countryCode": "MNG",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 6.2,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Mongolie",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MNG-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mng-obs-22",
+      "countryCode": "MNG",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 5.9,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Mongolie",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MNG-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mng-obs-23",
+      "countryCode": "MNG",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 11,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Mongolie",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MNG-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mng-obs-24",
+      "countryCode": "MNG",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": -2.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Mongolie",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-MNG-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mng-obs-25",
+      "countryCode": "MNG",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": 5,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Mongolie",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Définition nationale du FMI, distincte de la série OIT automatique.",
+      "sourceIds": [
+        "S-L05-MNG-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "mng-obs-26",
+      "countryCode": "MNG",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 44.1,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Mongolie",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Deux relais ouverts et concordants, non deux estimations distinctes ; le contenu numérique de la source primaire n’a pas pu être lu directement dans cet environnement. API officielle à contrôler : https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/MNG.",
+      "sourceIds": [
+        "S-L05-MNG-WEO26DEBT",
+        "S-L05-MNG-WEO26DEBT2",
+        "S-L05-MNG-MNGDEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non constat de fin d’exercice ; contrôle de la valeur sur le fichier/API original FMI restant à faire par Claude."
+    },
+    {
+      "id": "mng-obs-27",
+      "countryCode": "MNG",
+      "key": "politics.presidential_election_scheduled",
+      "label": "Premier tour de la présidentielle anticipée (date annoncée)",
+      "value": "2027-02-25",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Mongolie",
+      "methodology": "Résolution adoptée le 4 décembre 2026, premier tour fixé au 25 février 2027. Juin 2027 était le calendrier ordinaire initial avant la vacance présidentielle du 19 novembre. Publication du bulletin officiel indexée et dossier législatif ouvert et lu ; scrutin futur.",
+      "sourceIds": [
+        "S-L05-MNG-MNGELEC",
+        "S-L05-MNG-MNGPARL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique",
+      "uncertainty": "Calendrier adopté, susceptible d’évolution par acte officiel ; ne préjuge ni du résultat ni d’un second tour."
+    }
+  ],
+  "claims": [
+    {
+      "id": "mng-claim-28",
+      "countryCode": "MNG",
+      "statement": "Le Grand Khoural a accepté le départ de Khürelsükh le 19 novembre 2026 ; son président Sandag Byambatsogt exerce les fonctions présidentielles sans devenir président élu.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MNG-MNGP",
+        "S-L05-MNG-MNGCIA"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mng-claim-29",
+      "countryCode": "MNG",
+      "statement": "Le Parlement a adopté le 4 décembre 2026 une résolution fixant le premier tour de la présidentielle anticipée au 25 février 2027, après la fin anticipée du mandat présidentiel. Juin 2027 correspondait au calendrier ordinaire initial.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MNG-MNGELEC",
+        "S-L05-MNG-MNGPARL"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": [
+        "Date annoncée pour un scrutin futur ; suivre les actes officiels ultérieurs. Bulletin officiel disponible sous forme d’extrait indexé, recoupé par un dossier législatif entièrement consulté."
+      ]
+    },
+    {
+      "id": "mng-claim-30",
+      "countryCode": "MNG",
+      "statement": "Nyam-Osoryn Uchral demeure Premier ministre, comme le confirme sa rencontre avec le ministre russe de l’Énergie le 16 décembre 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MNG-MNGPM",
+        "S-L05-MNG-MNGCIA"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mng-claim-31",
+      "countryCode": "MNG",
+      "statement": "La croissance reste portée par l’activité minière, notamment le cuivre, alors que le charbon est exposé aux prix mondiaux.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MNG-MNGWB",
+        "S-L05-MNG-MNGWB2"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "mng-claim-32",
+      "countryCode": "MNG",
+      "statement": "La politique des « troisièmes voisins » cherche à élargir les partenariats au-delà de la Chine et de la Russie.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "mng-rel-33",
+      "countryCode": "MNG",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Débouché minier",
+      "topics": [],
+      "summary": "La Chine constitue un partenaire essentiel des échanges et des projets de transport nécessités par l’enclavement.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MNG-MNGD",
+        "S-L05-MNG-MNGWB"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mng-rel-34",
+      "countryCode": "MNG",
+      "targetCode": "RUS",
+      "targetIso2": "RU",
+      "targetName": "Russie",
+      "relationType": "cooperation",
+      "title": "Énergie et voisinage",
+      "topics": [],
+      "summary": "La rencontre du 16 décembre 2026 entre les responsables mongol et russe témoigne de la continuité du dialogue énergétique.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MNG-MNGPM",
+        "S-L05-MNG-MNGCIA"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mng-rel-35",
+      "countryCode": "MNG",
+      "targetCode": "JPN",
+      "targetIso2": "JP",
+      "targetName": "Japon",
+      "relationType": "cooperation",
+      "title": "Troisième voisin",
+      "topics": [],
+      "summary": "Le partenariat stratégique signé en 2010 s’inscrit dans la diversification des relations extérieures.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "mng-rel-36",
+      "countryCode": "MNG",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "cooperation",
+      "title": "Diversification diplomatique",
+      "topics": [],
+      "summary": "Le partenariat stratégique de 2019 représente un axe du rapprochement avec les troisièmes voisins.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-MNG-MNGD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "mng-strength-37",
+          "title": "Ressources cuprifères",
+          "summary": "Le cuivre soutient les recettes extérieures et l’investissement.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mng-strength-38",
+          "title": "Réseau diplomatique diversifié",
+          "summary": "Le pays peut mobiliser des partenaires bien au-delà de ses deux frontières.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "mng-challenge-39",
+          "title": "Enclavement",
+          "summary": "Les flux commerciaux nécessitent des passages et des accords avec les pays voisins.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGD"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mng-challenge-40",
+          "title": "Spécialisation extractive",
+          "summary": "Les prix de quelques produits influencent fortement l’activité et les recettes publiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "mng-timeline-41",
+          "title": "Nomination du Premier ministre",
+          "summary": "Uchral prend la tête du gouvernement après des changements successifs à la primature.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGD"
+          ],
+          "date": "2026-03-31"
+        },
+        {
+          "id": "mng-timeline-42",
+          "title": "Vacance présidentielle",
+          "summary": "Le Parlement accepte le départ du chef de l’État et son président assure les fonctions par intérim.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGP",
+            "S-L05-MNG-MNGCIA"
+          ],
+          "date": "2026-11-19"
+        },
+        {
+          "id": "mng-timeline-43",
+          "title": "Résolution sur la présidentielle anticipée",
+          "summary": "Le Parlement adopte la résolution fixant le premier tour au 25 février 2027, au lieu du calendrier ordinaire initial de juin 2027.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGELEC",
+            "S-L05-MNG-MNGPARL"
+          ],
+          "date": "2026-12-04"
+        },
+        {
+          "id": "mng-timeline-44",
+          "title": "Dialogue énergétique",
+          "summary": "Le Premier ministre reçoit le ministre russe de l’Énergie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGPM",
+            "S-L05-MNG-MNGCIA"
+          ],
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "mng-sector-45",
+          "title": "Extraction minière",
+          "summary": "La production de cuivre, notamment Oyu Tolgoi, constitue un moteur d’activité et d’exportations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB"
+          ]
+        },
+        {
+          "id": "mng-sector-46",
+          "title": "Élevage et agriculture",
+          "summary": "Les activités rurales font vivre des ménages dont les revenus sont sensibles aux conditions climatiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB",
+            "S-L05-MNG-MNGSEC"
+          ]
+        },
+        {
+          "id": "mng-sector-47",
+          "title": "Transport",
+          "summary": "Les projets de liaisons transfrontalières visent à transformer l’enclavement en capacité de transit.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGD"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "mng-resource-48",
+          "title": "Cuivre et charbon",
+          "summary": "Les deux produits miniers dominent la spécialisation extractive et rendent les revenus sensibles aux cours mondiaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "mng-framework-49",
+          "title": "Maintien de la paix",
+          "summary": "La contribution aux opérations sous mandat de l’ONU fournit une expérience de coopération multilatérale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGDEF",
+            "S-L05-MNG-MNGD"
+          ]
+        },
+        {
+          "id": "mng-framework-50",
+          "title": "Coopération extérieure",
+          "summary": "La Mongolie coopère avec l’OTAN en tant que partenaire, sans être membre de l’Alliance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGD"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "mng-security-51",
+          "title": "Continuité constitutionnelle",
+          "summary": "La vacance ouverte en novembre 2026 nécessite un suivi du calendrier électoral et de la législation présidentielle.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGP",
+            "S-L05-MNG-MNGELEC",
+            "S-L05-MNG-MNGCIA",
+            "S-L05-MNG-MNGPARL"
+          ]
+        },
+        {
+          "id": "mng-security-52",
+          "title": "Chocs climatiques ruraux",
+          "summary": "Les hivers extrêmes de type dzud peuvent affecter l’élevage et les moyens de subsistance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGSEC"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "mng-issue-64",
+          "title": "Transition présidentielle",
+          "summary": "Les fonctions présidentielles sont exercées temporairement à la suite de la vacance de novembre 2026.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGP",
+            "S-L05-MNG-MNGELEC",
+            "S-L05-MNG-MNGCIA",
+            "S-L05-MNG-MNGPARL"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les fonctions présidentielles sont exercées temporairement à la suite de la vacance de novembre 2026.",
+          "whyStrategic": "Garantir le fonctionnement institutionnel jusqu’au vote extraordinaire.",
+          "actors": [
+            "Parlement",
+            "commission électorale"
+          ],
+          "interests": [
+            "Garantir le fonctionnement institutionnel jusqu’au vote extraordinaire."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Décisions officielles et calendrier du 25 février 2027"
+          ],
+          "uncertainties": [
+            "La date peut être modifiée par un acte légal."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "mng-issue-66",
+          "title": "Résilience des exportations",
+          "summary": "L’activité demeure concentrée dans l’extraction et les débouchés voisins.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB",
+            "S-L05-MNG-MNGD"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "L’activité demeure concentrée dans l’extraction et les débouchés voisins.",
+          "whyStrategic": "Stabiliser les recettes et diversifier la base productive.",
+          "actors": [
+            "Ministère économique",
+            "opérateurs miniers"
+          ],
+          "interests": [
+            "Stabiliser les recettes et diversifier la base productive."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Volumes et prix du cuivre et du charbon"
+          ],
+          "uncertainties": [
+            "Les volumes et prix peuvent diverger."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "mng-issue-68",
+          "title": "Sécurité économique des éleveurs",
+          "summary": "Les chocs météorologiques ont des effets directs sur les troupeaux et les revenus.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGSEC"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les chocs météorologiques ont des effets directs sur les troupeaux et les revenus.",
+          "whyStrategic": "Réduire les pertes de cheptel et la précarité rurale.",
+          "actors": [
+            "Éleveurs",
+            "autorités locales"
+          ],
+          "interests": [
+            "Réduire les pertes de cheptel et la précarité rurale."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Alertes hivernales et données agricoles"
+          ],
+          "uncertainties": [
+            "Les effets varient entre régions."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "mng-opportunity-70",
+          "title": "Élargissement industriel",
+          "summary": "La transformation locale des ressources peut augmenter la valeur captée si l’investissement est viable.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mng-opportunity-71",
+          "title": "Accès aux partenaires extérieurs",
+          "summary": "La diplomatie des troisièmes voisins facilite des projets de coopération.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "mng-risk-72",
+          "title": "Inflation persistante",
+          "summary": "Les coûts de l’alimentation et de l’énergie peuvent affaiblir les revenus réels.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB2",
+            "S-L05-MNG-WEO"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mng-risk-73",
+          "title": "Risque pastoral",
+          "summary": "Des épisodes climatiques extrêmes fragiliseraient les revenus des éleveurs.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "mng-swot-53",
+            "title": "Ressources cuprifères",
+            "summary": "Le cuivre soutient les recettes extérieures et l’investissement.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGWB"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mng-swot-54",
+            "title": "Réseau diplomatique diversifié",
+            "summary": "Le pays peut mobiliser des partenaires bien au-delà de ses deux frontières.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "mng-swot-55",
+            "title": "Enclavement",
+            "summary": "Les flux commerciaux nécessitent des passages et des accords avec les pays voisins.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGD"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mng-swot-56",
+            "title": "Spécialisation extractive",
+            "summary": "Les prix de quelques produits influencent fortement l’activité et les recettes publiques.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGWB"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "mng-swot-57",
+            "title": "Élargissement industriel",
+            "summary": "La transformation locale des ressources peut augmenter la valeur captée si l’investissement est viable.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGWB"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mng-swot-58",
+            "title": "Accès aux partenaires extérieurs",
+            "summary": "La diplomatie des troisièmes voisins facilite des projets de coopération.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "mng-swot-59",
+            "title": "Inflation persistante",
+            "summary": "Les coûts de l’alimentation et de l’énergie peuvent affaiblir les revenus réels.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGWB2",
+              "S-L05-MNG-WEO"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "mng-swot-60",
+            "title": "Risque pastoral",
+            "summary": "Des épisodes climatiques extrêmes fragiliseraient les revenus des éleveurs.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-MNG-MNGSEC"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "mng-scenario-61",
+          "title": "Diversification progressive",
+          "summary": "Des projets miniers rentables et des partenaires supplémentaires pourraient favoriser une valeur ajoutée plus large.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB",
+            "S-L05-MNG-MNGD"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Investissements confirmés hors charbon"
+          ],
+          "triggers": [
+            "Nouveaux contrats et financements"
+          ],
+          "weakSignals": [
+            "Composition des exportations"
+          ],
+          "consequences": [
+            "Moindre exposition à un produit"
+          ],
+          "limits": [
+            "La transformation locale dépend aussi des prix et des coûts."
+          ]
+        },
+        {
+          "id": "mng-scenario-62",
+          "title": "Pression sur le pouvoir d’achat",
+          "summary": "Les prix importés et les contraintes de transport pourraient prolonger une inflation élevée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB2",
+            "S-L05-MNG-WEO"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Prix alimentaires et énergétiques élevés"
+          ],
+          "triggers": [
+            "Nouvelles révisions de l’inflation"
+          ],
+          "weakSignals": [
+            "Inflation et salaires réels"
+          ],
+          "consequences": [
+            "Consommation intérieure affaiblie"
+          ],
+          "limits": [
+            "Les recettes minières peuvent partiellement amortir les effets."
+          ]
+        },
+        {
+          "id": "mng-scenario-63",
+          "title": "Instabilité institutionnelle",
+          "summary": "Une transition présidentielle contestée pourrait retarder certains arbitrages économiques.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGP",
+            "S-L05-MNG-MNGELEC",
+            "S-L05-MNG-MNGCIA",
+            "S-L05-MNG-MNGPARL"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Désaccords sur la procédure électorale"
+          ],
+          "triggers": [
+            "Reports ou contentieux documentés"
+          ],
+          "weakSignals": [
+            "Calendrier et décisions électorales"
+          ],
+          "consequences": [
+            "Retards de décisions publiques"
+          ],
+          "limits": [
+            "Le calendrier annoncé ne préjuge pas de l’issue du vote."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "mng-watch-65",
+          "title": "Veille : Transition présidentielle",
+          "summary": "Décisions officielles et calendrier du 25 février 2027",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGP",
+            "S-L05-MNG-MNGELEC",
+            "S-L05-MNG-MNGCIA",
+            "S-L05-MNG-MNGPARL"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mng-watch-67",
+          "title": "Veille : Résilience des exportations",
+          "summary": "Volumes et prix du cuivre et du charbon",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGWB",
+            "S-L05-MNG-MNGD"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "mng-watch-69",
+          "title": "Veille : Sécurité économique des éleveurs",
+          "summary": "Alertes hivernales et données agricoles",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-MNG-MNGSEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}

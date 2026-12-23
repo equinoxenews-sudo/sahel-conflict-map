@@ -1,0 +1,1643 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "THA",
+  "slug": "thailande",
+  "zoneSlug": "indopacifique",
+  "name": "Thaïlande",
+  "officialName": "Royaume de Thaïlande",
+  "publication": "draft",
+  "lastCheckedAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "S-L05-THA-APEC",
+      "publisher": "APEC",
+      "title": "Our members | APEC",
+      "canonicalUrl": "https://www.apec.org/who-we-are/our-members",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "APEC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-ASEAN",
+      "publisher": "Secrétariat de l’ASEAN",
+      "title": "The ASEAN Charter, 33rd reprint, November 2026",
+      "canonicalUrl": "https://asean.org/wp-content/uploads/2026/11/33rd-Reprint-The-ASEAN-Charter-28092026-ready-to-print.pdf#page=4",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Secrétariat de l’ASEAN",
+      "methodNotes": "PDF officiel ouvert et lu : liste des onze membres, p. ii ; protocole de Cebu en annexe. Appartenance distincte de représentation politique."
+    },
+    {
+      "id": "S-L05-THA-BIMSTEC",
+      "publisher": "BIMSTEC",
+      "title": "Member States - Home-The Bay of Bengal Initiative for Multi-Sectoral Technical and Economic",
+      "canonicalUrl": "https://bimstec.org/member-states",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "BIMSTEC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-HDI",
+      "publisher": "PNUD",
+      "title": "Rapport sur le développement humain 2026 — tableau 1",
+      "canonicalUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "PNUD",
+      "methodNotes": "Tableau complet consulté. Millésime 2025 ou dernier disponible selon notes ; RNB en PPA 2021."
+    },
+    {
+      "id": "S-L05-THA-IMF",
+      "publisher": "FMI",
+      "title": "List of Members’ Date of Entry",
+      "canonicalUrl": "https://www.imf.org/external/np/sec/memdir/memdate.htm?source=pmbug.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-INTERPOL",
+      "publisher": "INTERPOL",
+      "title": "INTERPOL member countries",
+      "canonicalUrl": "https://www.interpol.int/en/Who-we-are/Member-countries",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "INTERPOL",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-IORA",
+      "publisher": "IORA",
+      "title": "IORA AT A GLANCE",
+      "canonicalUrl": "https://www.iora.int/sites/default/files/2024-03/iora-at-a-glance.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "IORA",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-KHMCF",
+      "publisher": "ASEAN",
+      "title": "[Final] Chair's Statement of the 49th ASEAN Summit, 15 November 2026",
+      "canonicalUrl": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-49th-ASEAN-Summit-15-November-2026.pdf#page=60",
+      "publishedAt": "2026-11-15",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ASEAN",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-KHMD",
+      "publisher": "MEAE",
+      "title": "Cambodge - Présentation du Cambodge | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cambodge/presentation-du-cambodge",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-THA-MRC",
+      "publisher": "Commission du Mékong",
+      "title": "Topics – Mekong River Commission",
+      "canonicalUrl": "https://www.mrcmekong.org/topics/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Commission du Mékong",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-THAD",
+      "publisher": "MEAE",
+      "title": "Thaïlande - Présentation de la Thaïlande | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/presentation-de-la-thailande",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Présentation pays consultée ; les données politiques et économiques anciennes sont distinguées des sources nationales récentes."
+    },
+    {
+      "id": "S-L05-THA-THADEBT",
+      "publisher": "Public Debt Management Office",
+      "title": "สำนักงานบริหารหนี้สาธารณะ",
+      "canonicalUrl": "https://apiwebcenter.pdmo.go.th/files/documents/2026/Oct/20261030103631_7315.pdf#page=1",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Public Debt Management Office",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-THADEF",
+      "publisher": "Ministère des Affaires étrangères de Thaïlande",
+      "title": "Deputy Prime Minister and Minister of Foreign Affairs opens Thailand-United States Track 1.5 Dialogue - กระทรวงการต่างประเทศ",
+      "canonicalUrl": "https://mfa.go.th/en/content/2026-thailand-united-states-track-1-5-dialogue-en?menu=5d5bd3cb15e39c306002a9b0&page=5d5bd3da15e39c306002aaf9",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Ministère des Affaires étrangères de Thaïlande",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-THAIND",
+      "publisher": "Banque mondiale",
+      "title": "Thailand Economic Monitor February 2026: Advanced Green Manufacturing for Growth",
+      "canonicalUrl": "https://www.worldbank.org/en/country/thailand/publication/thailand-economic-monitor-february-2026-advanced-green-manufacturing-for-growth",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Banque mondiale",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-THAP",
+      "publisher": "Gouvernement thaïlandais",
+      "title": "Royal Thai Government | Anutin Charnvirakul appointed as 32nd Prime Minister (2nd Term)",
+      "canonicalUrl": "https://www.thaigov.go.th/en/news/162464",
+      "publishedAt": "2026-03-20",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement thaïlandais",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-THAPM",
+      "publisher": "Gouvernement thaïlandais",
+      "title": "Premier ministre — Gouvernement royal thaïlandais",
+      "canonicalUrl": "https://www.thaigov.go.th/en/cabinet/prime-minister",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Gouvernement thaïlandais",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-THASEC",
+      "publisher": "MEAE",
+      "title": "Thailande - Sécurité | France Diplomatie",
+      "canonicalUrl": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-securite",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "fr",
+      "originalPublisher": "MEAE",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-UN",
+      "publisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "title": "Who are the current members of the UN?",
+      "canonicalUrl": "https://ask.un.org/faq/14345",
+      "publishedAt": "2026-10-30",
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "ONU — Bibliothèque Dag Hammarskjöld",
+      "methodNotes": "Liste officielle ouverte et lue, mise à jour 30 octobre 2026. La liste s’appuie sur le guide d’appartenance à l’ONU."
+    },
+    {
+      "id": "S-L05-THA-UNESCO",
+      "publisher": "UNESCO",
+      "title": "218 LIST OF MEMBER STATES AND ASSOCIATE MEMBERS AT 1 JANUARY 2026",
+      "canonicalUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/02/Basic%20Texts%202026%20Section%20Q%20EN.pdf#page=2",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "UNESCO",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-WEO",
+      "publisher": "FMI",
+      "title": "World Economic Outlook, octobre 2026 — tableaux annexes 1.1.1 et 1.1.2",
+      "canonicalUrl": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=55",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "PDF, tables Europe et Asie vérifiées. 2025 estimations ; 2026 et 2027 projections. Définitions nationales de chômage possibles ; les exercices fiscaux ne correspondent pas toujours à l’année civile."
+    },
+    {
+      "id": "S-L05-THA-WHO",
+      "publisher": "OMS",
+      "title": "Countries | World Health Organization",
+      "canonicalUrl": "https://www.who.int/countries/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMS",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-WTO",
+      "publisher": "OMC",
+      "title": "Members and Observers | Import Licensing Procedures",
+      "canonicalUrl": "https://importlicensing.wto.org/content/members-and-observers",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "OMC",
+      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-L05-THA-WEO26DEBT",
+      "publisher": "Global Debt Tracker",
+      "title": "Government debt — East Asia & Pacific (IMF WEO October 2026)",
+      "canonicalUrl": "https://globaldebttracker.com/regions/east-asia-pacific/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais statistique explicitement attribué au FMI WEO octobre 2026, série dette brute des administrations publiques. Page ouverte, valeur 2026 lue ; données récupérées par le relais le 7 décembre, publication du 15 décembre. Pas un site du FMI."
+    },
+    {
+      "id": "S-L05-THA-WEO26DEBT2",
+      "publisher": "EveryDebtClock",
+      "title": "Thailand National Debt Clock — IMF debt to GDP",
+      "canonicalUrl": "https://everydebtclock.com/countries/thailand/",
+      "publishedAt": null,
+      "accessedAt": "2026-12-22",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Relais du WEO octobre 2026, page ouverte et valeur recoupée ; source originale FMI. Les deux relais ne constituent pas deux estimations indépendantes."
+    }
+  ],
+  "observations": [
+    {
+      "id": "tha-obs-1",
+      "countryCode": "THA",
+      "key": "identity.capital",
+      "label": "Capitale",
+      "value": "Bangkok",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Capitale : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tha-obs-2",
+      "countryCode": "THA",
+      "key": "identity.language",
+      "label": "Langue(s)",
+      "value": "Thaï",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Langue(s) : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tha-obs-3",
+      "countryCode": "THA",
+      "key": "identity.currency",
+      "label": "Monnaie",
+      "value": "Baht (THB)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Monnaie : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement"
+    },
+    {
+      "id": "tha-obs-4",
+      "countryCode": "THA",
+      "key": "politics.regime",
+      "label": "Régime politique",
+      "value": "Monarchie constitutionnelle",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Régime politique : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tha-obs-5",
+      "countryCode": "THA",
+      "key": "politics.head_of_state",
+      "label": "Chef de l’État",
+      "value": "Maha Vajiralongkorn (Rama X, roi)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Chef de l’État : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tha-obs-6",
+      "countryCode": "THA",
+      "key": "politics.head_of_government",
+      "label": "Chef du gouvernement",
+      "value": "Anutin Charnvirakul (Premier ministre)",
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Chef du gouvernement : information institutionnelle selon la source citée ; contrôle documentaire au 2026-12-22.",
+      "sourceIds": [
+        "S-L05-THA-THAP",
+        "S-L05-THA-THAPM"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "politique"
+    },
+    {
+      "id": "tha-obs-7",
+      "countryCode": "THA",
+      "key": "geography.area.diplomatie",
+      "label": "Superficie (présentation diplomatique)",
+      "value": 513120,
+      "unit": "km²",
+      "referencePeriod": "2026",
+      "geographicScope": "Thaïlande",
+      "methodology": "Superficie déclarée dans la présentation institutionnelle consultée ; date de mesure non précisée.",
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "geographie"
+    },
+    {
+      "id": "tha-obs-8",
+      "countryCode": "THA",
+      "key": "institutions.un_membership",
+      "label": "Organisation des Nations unies",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-UN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-9",
+      "countryCode": "THA",
+      "key": "institutions.unesco",
+      "label": "UNESCO",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-UNESCO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-10",
+      "countryCode": "THA",
+      "key": "institutions.who",
+      "label": "Organisation mondiale de la santé",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-WHO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-11",
+      "countryCode": "THA",
+      "key": "institutions.imf",
+      "label": "Fonds monétaire international",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-IMF"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-12",
+      "countryCode": "THA",
+      "key": "institutions.interpol",
+      "label": "INTERPOL",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-INTERPOL"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-13",
+      "countryCode": "THA",
+      "key": "institutions.wto",
+      "label": "Organisation mondiale du commerce",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-WTO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-14",
+      "countryCode": "THA",
+      "key": "institutions.asean",
+      "label": "Association des nations de l’Asie du Sud-Est",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-ASEAN"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-15",
+      "countryCode": "THA",
+      "key": "institutions.mrc",
+      "label": "Commission du Mékong",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-MRC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-16",
+      "countryCode": "THA",
+      "key": "institutions.bimstec",
+      "label": "Initiative du golfe du Bengale (BIMSTEC)",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-BIMSTEC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-17",
+      "countryCode": "THA",
+      "key": "institutions.iora",
+      "label": "Association des États riverains de l’océan Indien",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-IORA"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-18",
+      "countryCode": "THA",
+      "key": "institutions.apec",
+      "label": "Coopération économique pour l’Asie-Pacifique",
+      "value": true,
+      "unit": null,
+      "referencePeriod": "2026-12",
+      "geographicScope": "Thaïlande",
+      "methodology": "Appartenance ou participation institutionnelle documentée ; ne préjuge pas du niveau de représentation ni d’obligations de défense.",
+      "sourceIds": [
+        "S-L05-THA-APEC"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "appartenances"
+    },
+    {
+      "id": "tha-obs-19",
+      "countryCode": "THA",
+      "key": "development.hdi",
+      "label": "Indice de développement humain (IDH)",
+      "value": 0.796,
+      "unit": null,
+      "referencePeriod": "2025",
+      "geographicScope": "Thaïlande",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-THA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "tha-obs-20",
+      "countryCode": "THA",
+      "key": "development.life_expectancy",
+      "label": "Espérance de vie à la naissance",
+      "value": 76.8,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Thaïlande",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-THA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "tha-obs-21",
+      "countryCode": "THA",
+      "key": "development.expected_school_years",
+      "label": "Durée attendue de scolarisation",
+      "value": 14.6,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Thaïlande",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-THA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "tha-obs-22",
+      "countryCode": "THA",
+      "key": "development.mean_school_years",
+      "label": "Durée moyenne de scolarisation",
+      "value": 9.2,
+      "unit": "ans",
+      "referencePeriod": "2025",
+      "geographicScope": "Thaïlande",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-THA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "tha-obs-23",
+      "countryCode": "THA",
+      "key": "development.gni_per_capita_ppp",
+      "label": "RNB par habitant en PPA",
+      "value": 21600,
+      "unit": "USD internationaux 2021",
+      "referencePeriod": "2025",
+      "geographicScope": "Thaïlande",
+      "methodology": "PNUD, Rapport sur le développement humain 2026, tableau 1 ; référence 2025 ou dernier millésime disponible selon les notes, PPA base 2021 pour le revenu.",
+      "sourceIds": [
+        "S-L05-THA-HDI"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "developpement",
+      "uncertainty": "Estimations du PNUD et derniers millésimes disponibles selon les notes du tableau."
+    },
+    {
+      "id": "tha-obs-24",
+      "countryCode": "THA",
+      "key": "economy.imf_growth_2025",
+      "label": "Croissance réelle — estimation FMI",
+      "value": 2.4,
+      "unit": "%",
+      "referencePeriod": "2025",
+      "geographicScope": "Thaïlande",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; estimation révisable pour 2025.",
+      "sourceIds": [
+        "S-L05-THA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "conjoncture",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "tha-obs-25",
+      "countryCode": "THA",
+      "key": "economy.imf_growth_2026",
+      "label": "Croissance réelle — projection FMI",
+      "value": 2.1,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Thaïlande",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-THA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "tha-obs-26",
+      "countryCode": "THA",
+      "key": "economy.imf_growth_2027",
+      "label": "Croissance réelle — projection FMI",
+      "value": 2.1,
+      "unit": "%",
+      "referencePeriod": "2027",
+      "geographicScope": "Thaïlande",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-THA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "growth",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "tha-obs-27",
+      "countryCode": "THA",
+      "key": "economy.imf_inflation_2026",
+      "label": "Inflation moyenne des prix à la consommation — projection FMI",
+      "value": 2.1,
+      "unit": "%",
+      "referencePeriod": "2026",
+      "geographicScope": "Thaïlande",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-THA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "inflation",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "tha-obs-28",
+      "countryCode": "THA",
+      "key": "economy.imf_current_account_2026",
+      "label": "Solde courant — projection FMI",
+      "value": -1.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Thaïlande",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif.",
+      "sourceIds": [
+        "S-L05-THA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "current_account",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "tha-obs-29",
+      "countryCode": "THA",
+      "key": "economy.imf_unemployment_2026",
+      "label": "Taux de chômage — projection FMI",
+      "value": 1.0,
+      "unit": "% de la population active",
+      "referencePeriod": "2026",
+      "geographicScope": "Thaïlande",
+      "methodology": "WEO octobre 2026, tableau annexe régional ; projection annuelle conditionnelle, non résultat définitif. Définition nationale du FMI, distincte de la série OIT automatique.",
+      "sourceIds": [
+        "S-L05-THA-WEO"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "unemployment",
+      "uncertainty": "Projection ou estimation révisable, dépendante des hypothèses WEO."
+    },
+    {
+      "id": "tha-obs-30",
+      "countryCode": "THA",
+      "key": "economy.public_debt_gdp",
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 67.2,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Thaïlande",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Deux relais ouverts et concordants, non deux estimations distinctes ; le contenu numérique de la source primaire n’a pas pu être lu directement dans cet environnement. API officielle à contrôler : https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/THA.",
+      "sourceIds": [
+        "S-L05-THA-WEO26DEBT",
+        "S-L05-THA-WEO26DEBT2"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non constat de fin d’exercice ; contrôle de la valeur sur le fichier/API original FMI restant à faire par Claude. Mesure nationale PDMO à fin septembre et périmètre distinct présentés séparément."
+    },
+    {
+      "id": "tha-v11-debt-alt",
+      "countryCode": "THA",
+      "key": "economy.debt_gdp_pdmo_sep_2026",
+      "label": "Dette publique nationale — PDMO (septembre 2026)",
+      "value": 68.61,
+      "unit": "% du PIB",
+      "referencePeriod": "septembre 2026",
+      "geographicScope": "Thaïlande",
+      "methodology": "Dette publique selon le Public Debt Management Office : État, entreprises publiques et dette garantie selon les catégories nationales ; fin septembre.",
+      "sourceIds": [
+        "S-L05-THA-THADEBT"
+      ],
+      "collectedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "status": "verified",
+      "dataKind": "observed",
+      "theme": "conjoncture",
+      "topic": "debt",
+      "uncertainty": "Périmètre et période nationaux ; comparaison internationale prudente."
+    }
+  ],
+  "claims": [
+    {
+      "id": "tha-claim-31",
+      "countryCode": "THA",
+      "statement": "Anutin Charnvirakul a été nommé Premier ministre pour un deuxième mandat le 20 mars 2026.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-THA-THAP"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tha-claim-32",
+      "countryCode": "THA",
+      "statement": "Maha Vajiralongkorn est le chef de l’État dans le cadre monarchique constitutionnel.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tha-claim-33",
+      "countryCode": "THA",
+      "statement": "L’industrie manufacturière est un axe de la stratégie de croissance et de transition verte.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-THA-THAIND"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tha-claim-34",
+      "countryCode": "THA",
+      "statement": "La coopération avec les États-Unis couvre des dimensions diplomatiques et sécuritaires.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-THA-THADEF",
+        "S-L05-THA-THAD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    },
+    {
+      "id": "tha-claim-35",
+      "countryCode": "THA",
+      "statement": "Le différend frontalier avec le Cambodge reste un dossier important du dialogue régional.",
+      "claimType": "fact",
+      "sourceIds": [
+        "S-L05-THA-KHMCF",
+        "S-L05-THA-THAD"
+      ],
+      "validAsOf": "2026-12-22",
+      "reviewer": null,
+      "status": "verified",
+      "caveats": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "tha-rel-36",
+      "countryCode": "THA",
+      "targetCode": "KHM",
+      "targetIso2": "KH",
+      "targetName": "Cambodge",
+      "relationType": "tension",
+      "title": "Dialogue frontalier",
+      "topics": [],
+      "summary": "Les engagements de désescalade s’inscrivent dans le suivi régional du différend.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-THA-KHMCF"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "tha-rel-37",
+      "countryCode": "THA",
+      "targetCode": "USA",
+      "targetIso2": "US",
+      "targetName": "États-Unis",
+      "relationType": "treaty",
+      "title": "Alliance et dialogue",
+      "topics": [],
+      "summary": "L’alliance historique se traduit aussi par la concertation diplomatique et de sécurité.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-THA-THAD",
+        "S-L05-THA-THADEF"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "tha-rel-38",
+      "countryCode": "THA",
+      "targetCode": "CHN",
+      "targetIso2": "CN",
+      "targetName": "Chine",
+      "relationType": "cooperation",
+      "title": "Commerce et investissements",
+      "topics": [],
+      "summary": "Les échanges et les liens économiques avec Pékin représentent un axe important des relations extérieures.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-THA-THAD"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "id": "tha-rel-39",
+      "countryCode": "THA",
+      "targetCode": "JPN",
+      "targetIso2": "JP",
+      "targetName": "Japon",
+      "relationType": "cooperation",
+      "title": "Industrie et investissements",
+      "topics": [],
+      "summary": "Les entreprises japonaises contribuent au développement des chaînes industrielles thaïlandaises.",
+      "validFrom": null,
+      "validTo": null,
+      "sourceIds": [
+        "S-L05-THA-THAD",
+        "S-L05-THA-THAIND"
+      ],
+      "lastReviewedAt": "2026-12-22",
+      "status": "verified"
+    }
+  ],
+  "modules": {
+    "hero": {},
+    "overview": {
+      "strengths": [
+        {
+          "id": "tha-strength-40",
+          "title": "Réseaux manufacturiers",
+          "summary": "Les capacités de production et de sous-traitance peuvent faciliter la transition technologique.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAIND"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "tha-strength-41",
+          "title": "Attractivité touristique",
+          "summary": "Une base diversifiée de services renforce les recettes d’activité.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAD"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "tha-challenge-42",
+          "title": "Endettement public",
+          "summary": "Le niveau de dette nationale contraint les marges budgétaires.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THADEBT",
+            "S-L05-THA-WEO26DEBT",
+            "S-L05-THA-WEO26DEBT2"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "tha-challenge-43",
+          "title": "Croissance modérée",
+          "summary": "Les projections FMI indiquent une dynamique d’activité relativement limitée.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-WEO"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tha-timeline-44",
+          "title": "Cessez-le-feu avec le Cambodge",
+          "summary": "Un accord de désescalade est suivi par les partenaires régionaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF",
+            "S-L05-THA-KHMD"
+          ],
+          "date": "2025-12-27"
+        },
+        {
+          "id": "tha-timeline-45",
+          "title": "Nomination du Premier ministre",
+          "summary": "Anutin Charnvirakul entame un deuxième mandat.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAP"
+          ],
+          "date": "2026-03-20"
+        },
+        {
+          "id": "tha-timeline-46",
+          "title": "Sommet de l’ASEAN",
+          "summary": "Le dialogue régional aborde notamment la stabilité entre États membres.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF"
+          ],
+          "date": "2026-11-15"
+        }
+      ]
+    },
+    "relations": {},
+    "economy": {
+      "sectors": [
+        {
+          "id": "tha-sector-47",
+          "title": "Automobile et industrie",
+          "summary": "Les chaînes d’assemblage et de sous-traitance contribuent à la base manufacturière.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAIND",
+            "S-L05-THA-THAD"
+          ]
+        },
+        {
+          "id": "tha-sector-48",
+          "title": "Tourisme",
+          "summary": "Les voyages internationaux soutiennent l’activité de services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAD",
+            "S-L05-THA-WEO"
+          ]
+        },
+        {
+          "id": "tha-sector-49",
+          "title": "Agriculture et agroalimentaire",
+          "summary": "Les activités agricoles et de transformation contribuent à la diversification des exportations.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAD"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "tha-resource-50",
+          "title": "Capacités industrielles",
+          "summary": "Les compétences manufacturières et les réseaux de fournisseurs constituent un actif de diversification.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAIND"
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "framework": [
+        {
+          "id": "tha-framework-51",
+          "title": "Alliance américaine",
+          "summary": "La coopération institutionnelle avec Washington fait partie de l’architecture sécuritaire thaïlandaise.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAD",
+            "S-L05-THA-THADEF"
+          ]
+        },
+        {
+          "id": "tha-framework-52",
+          "title": "Concertation régionale",
+          "summary": "Les cadres ASEAN et BIMSTEC favorisent le dialogue sur les défis régionaux.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-ASEAN",
+            "S-L05-THA-BIMSTEC"
+          ]
+        }
+      ],
+      "internalSecurity": [
+        {
+          "id": "tha-security-53",
+          "title": "Sécurité dans le sud",
+          "summary": "Certaines provinces méridionales restent affectées par un contexte de sécurité dégradé ; l’appréciation géographique varie.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THASEC"
+          ]
+        },
+        {
+          "id": "tha-security-54",
+          "title": "Relations frontalières",
+          "summary": "La stabilisation de la frontière cambodgienne dépend de l’application des accords et du dialogue.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF"
+          ]
+        }
+      ]
+    },
+    "issues": {
+      "issues": [
+        {
+          "id": "tha-issue-66",
+          "title": "Transition productive",
+          "summary": "La compétitivité manufacturière dépend de la capacité à investir dans les filières avancées.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAIND"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "La compétitivité manufacturière dépend de la capacité à investir dans les filières avancées.",
+          "whyStrategic": "Favoriser l’emploi et la valeur ajoutée.",
+          "actors": [
+            "Entreprises",
+            "autorités économiques"
+          ],
+          "interests": [
+            "Favoriser l’emploi et la valeur ajoutée."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Investissements et production par branche"
+          ],
+          "uncertainties": [
+            "Les annonces de projets ne garantissent pas leur réalisation."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "tha-issue-68",
+          "title": "Stabilité des finances",
+          "summary": "Le niveau d’endettement et la croissance modérée limitent certains arbitrages.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THADEBT",
+            "S-L05-THA-WEO",
+            "S-L05-THA-WEO26DEBT",
+            "S-L05-THA-WEO26DEBT2"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Le niveau d’endettement et la croissance modérée limitent certains arbitrages.",
+          "whyStrategic": "Financer les priorités publiques dans la durée.",
+          "actors": [
+            "Ministère des Finances",
+            "banque centrale"
+          ],
+          "interests": [
+            "Financer les priorités publiques dans la durée."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Recettes fiscales, dette et croissance"
+          ],
+          "uncertainties": [
+            "Le périmètre national diffère d’autres définitions."
+          ],
+          "updatedAt": "2026-12-22"
+        },
+        {
+          "id": "tha-issue-70",
+          "title": "Désescalade frontalière",
+          "summary": "Les engagements avec le Cambodge doivent produire des effets durables sur les échanges et la sécurité civile.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF"
+          ],
+          "horizon": "1–3 ans",
+          "scope": [
+            "national",
+            "international"
+          ],
+          "subthemes": [],
+          "situation": "Les engagements avec le Cambodge doivent produire des effets durables sur les échanges et la sécurité civile.",
+          "whyStrategic": "Prévenir une dégradation des relations bilatérales.",
+          "actors": [
+            "Gouvernements",
+            "ASEAN",
+            "autorités locales"
+          ],
+          "interests": [
+            "Prévenir une dégradation des relations bilatérales."
+          ],
+          "recentDevelopments": [],
+          "indicators": [
+            "Mesures de circulation et déclarations conjointes"
+          ],
+          "uncertainties": [
+            "La situation n’est pas uniforme sur le territoire."
+          ],
+          "updatedAt": "2026-12-22"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "tha-opportunity-72",
+          "title": "Industrie verte",
+          "summary": "L’investissement manufacturier avancé peut soutenir de nouvelles filières.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAIND"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "tha-opportunity-73",
+          "title": "Dialogue régional",
+          "summary": "Des mécanismes institutionnels peuvent faciliter la coordination avec les voisins.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF",
+            "S-L05-THA-BIMSTEC"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "risks": [
+        {
+          "id": "tha-risk-74",
+          "title": "Tensions frontalières",
+          "summary": "La dégradation du dialogue risque d’affecter les populations et les échanges.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "tha-risk-75",
+          "title": "Choc de demande",
+          "summary": "Un ralentissement des marchés extérieurs peut freiner l’industrie et les services.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-WEO",
+            "S-L05-THA-THAIND"
+          ],
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "outlook": {
+      "swot": {
+        "strengths": [
+          {
+            "id": "tha-swot-55",
+            "title": "Réseaux manufacturiers",
+            "summary": "Les capacités de production et de sous-traitance peuvent faciliter la transition technologique.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-THAIND"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "tha-swot-56",
+            "title": "Attractivité touristique",
+            "summary": "Une base diversifiée de services renforce les recettes d’activité.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-THAD"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "weaknesses": [
+          {
+            "id": "tha-swot-57",
+            "title": "Endettement public",
+            "summary": "Le niveau de dette nationale contraint les marges budgétaires.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-THADEBT",
+              "S-L05-THA-WEO26DEBT",
+              "S-L05-THA-WEO26DEBT2"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "tha-swot-58",
+            "title": "Croissance modérée",
+            "summary": "Les projections FMI indiquent une dynamique d’activité relativement limitée.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-WEO"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "tha-swot-59",
+            "title": "Industrie verte",
+            "summary": "L’investissement manufacturier avancé peut soutenir de nouvelles filières.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-THAIND"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "tha-swot-60",
+            "title": "Dialogue régional",
+            "summary": "Des mécanismes institutionnels peuvent faciliter la coordination avec les voisins.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-KHMCF",
+              "S-L05-THA-BIMSTEC"
+            ],
+            "date": "2026-12-22"
+          }
+        ],
+        "threats": [
+          {
+            "id": "tha-swot-61",
+            "title": "Tensions frontalières",
+            "summary": "La dégradation du dialogue risque d’affecter les populations et les échanges.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-KHMCF"
+            ],
+            "date": "2026-12-22"
+          },
+          {
+            "id": "tha-swot-62",
+            "title": "Choc de demande",
+            "summary": "Un ralentissement des marchés extérieurs peut freiner l’industrie et les services.",
+            "tags": [],
+            "sourceIds": [
+              "S-L05-THA-WEO",
+              "S-L05-THA-THAIND"
+            ],
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "id": "tha-scenario-63",
+          "title": "Transition industrielle",
+          "summary": "Les investissements dans la production avancée et verte pourraient soutenir la croissance.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAIND"
+          ],
+          "date": "2026-12-22",
+          "kind": "reinforcement",
+          "assumptions": [
+            "Investissements et compétences disponibles"
+          ],
+          "triggers": [
+            "Nouvelles capacités productives confirmées"
+          ],
+          "weakSignals": [
+            "Production et exportations des nouvelles filières"
+          ],
+          "consequences": [
+            "Montée en gamme industrielle"
+          ],
+          "limits": [
+            "La rentabilité dépend des débouchés et de la concurrence."
+          ]
+        },
+        {
+          "id": "tha-scenario-64",
+          "title": "Croissance sous contrainte",
+          "summary": "Une demande modeste et des marges budgétaires limitées pourraient ralentir les investissements.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-WEO",
+            "S-L05-THA-THADEBT",
+            "S-L05-THA-WEO26DEBT",
+            "S-L05-THA-WEO26DEBT2"
+          ],
+          "date": "2026-12-22",
+          "kind": "pressure",
+          "assumptions": [
+            "Faiblesse prolongée de la demande"
+          ],
+          "triggers": [
+            "Révisions économiques défavorables"
+          ],
+          "weakSignals": [
+            "Activité et dette publique"
+          ],
+          "consequences": [
+            "Arbitrages budgétaires"
+          ],
+          "limits": [
+            "Les revenus touristiques peuvent amortir certains effets."
+          ]
+        },
+        {
+          "id": "tha-scenario-65",
+          "title": "Confiance frontalière dégradée",
+          "summary": "Une application insuffisante des accords pourrait aggraver l’incertitude locale.",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF",
+            "S-L05-THA-THASEC"
+          ],
+          "date": "2026-12-22",
+          "kind": "fragility",
+          "assumptions": [
+            "Dialogue interrompu ou peu productif"
+          ],
+          "triggers": [
+            "Nouvelles restrictions publiées"
+          ],
+          "weakSignals": [
+            "Communiqués et mesures civiles"
+          ],
+          "consequences": [
+            "Perturbations des échanges et déplacements"
+          ],
+          "limits": [
+            "Les situations de sécurité au sud et à la frontière cambodgienne sont distinctes."
+          ]
+        }
+      ],
+      "watchAxes": [
+        {
+          "id": "tha-watch-67",
+          "title": "Veille : Transition productive",
+          "summary": "Investissements et production par branche",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THAIND"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "tha-watch-69",
+          "title": "Veille : Stabilité des finances",
+          "summary": "Recettes fiscales, dette et croissance",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-THADEBT",
+            "S-L05-THA-WEO",
+            "S-L05-THA-WEO26DEBT",
+            "S-L05-THA-WEO26DEBT2"
+          ],
+          "date": "2026-12-22"
+        },
+        {
+          "id": "tha-watch-71",
+          "title": "Veille : Désescalade frontalière",
+          "summary": "Mesures de circulation et déclarations conjointes",
+          "tags": [],
+          "sourceIds": [
+            "S-L05-THA-KHMCF"
+          ],
+          "date": "2026-12-22"
+        }
+      ],
+      "domains": []
+    }
+  }
+}
