@@ -164,6 +164,8 @@ test("fiches publiées : l'intitulé du chef du gouvernement n'est jamais suppos
     const documented = data.observations.find((item) => item.key === "politics.head_of_government");
     const { governmentLabel } = leaderRows(find("politics.head_of_state"), find("politics.head_of_government"), documented?.status === "pending");
     if (!documented) assert.equal(governmentLabel, null, data.countryCode);
+    // Valeur en attente (Libye, Moldavie) : la ligne garde l'intitulé générique et affiche « À vérifier ».
+    else if (documented.status === "pending") assert.equal(governmentLabel, "Chef du gouvernement", data.countryCode);
     else assert.equal(governmentLabel, documented.label || "Chef du gouvernement", data.countryCode);
   }
 });

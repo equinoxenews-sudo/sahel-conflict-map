@@ -79,13 +79,13 @@ test("panneau d'un pays Approche : identité sourcée, chiffres clés, indice et
 });
 
 test("panneau d'un pays sans fiche Approche : identité de l'ancienne fiche, chiffres réels, pas de relations inventées", () => {
-  const poland = buildCountryPanel("POL");
-  assert.equal(poland.approche, false);
-  assert.ok(poland.identity.some((fact) => fact.label === "Capitale"));
-  assert.ok(poland.figures.some((figure) => figure.label === "Dépenses militaires"));
-  assert.deepEqual(poland.relations, []);
-  assert.deepEqual(poland.memberships, []);
-  assert.ok(!poland.identity.some((fact) => /démonstration/i.test(fact.value)), "aucun texte de démonstration affiché comme un fait");
+  const italy = buildCountryPanel("ITA");
+  assert.equal(italy.approche, false);
+  assert.ok(italy.identity.some((fact) => fact.label === "Capitale"));
+  assert.ok(italy.figures.some((figure) => figure.label === "Dépenses militaires"));
+  assert.deepEqual(italy.relations, []);
+  assert.deepEqual(italy.memberships, []);
+  assert.ok(!italy.identity.some((fact) => /démonstration/i.test(fact.value)), "aucun texte de démonstration affiché comme un fait");
 });
 
 test("un pays inconnu donne un panneau vide, sans erreur", () => {

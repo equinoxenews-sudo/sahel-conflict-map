@@ -47,3 +47,12 @@ Décision à prendre : forme « nom de l'organisation » ou forme « Membre de �
 
 - `public/data/borders/MDV.json` (contours précis de la Supervision) ne contient que l'île de Malé. Sert à la Supervision, pas aux fiches Approche.
 - Fiches « ancien modèle » (`lib/countries/*.ts`) de Bahreïn, Kazakhstan, Sri Lanka et Maldives : contenu de démonstration, à remplacer par le contenu de la fiche Approche ou à retirer le jour où l'ancien modèle disparaît.
+
+## 6. Publication du 23/12/2026
+
+Les 50 fiches en brouillon (lots 01, 02, 04, 05 et Afrique australe) sont publiées sur ordre de Nicolas : seul le champ `publication` change, 88 fiches servies. Les défauts ci-dessus restent à corriger. En priorité :
+
+- **Moldavie** : `politics.head_of_government` est en attente (« À vérifier »). La presse donne Vasile Tofan, investi en juillet 2026 : à sourcer sur gov.md.
+- **Sri Lanka et Maldives** : lien SAARC mort (404).
+- **Sri Lanka** : dette du programme FMI (97,6 %) au lieu du WEO (95,2 %).
+- **Laos** : écart calculé entre deux notions de dette différentes.

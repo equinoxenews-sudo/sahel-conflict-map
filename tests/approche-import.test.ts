@@ -267,7 +267,7 @@ test("le lot Afrique centrale (dix pays) est enregistré, publié (validation de
     const report = analyzeCountry(read(code), `${code}.json`, ctx());
     assert.deepEqual(Object.values(report.errors).flat(), [], `${code} : ${JSON.stringify(report.errors)}`);
   }
-  assert.equal(listApprocheCountries().length, 38, "les trente-huit fiches validées sont servies");
+  assert.equal(listApprocheCountries().length, 88, "les quatre-vingt-huit fiches validées sont servies");
 });
 
 const BATCH_EA = ["DJI", "ERI", "ETH", "KEN", "RWA", "SDN", "SOM", "SSD", "TZA", "UGA"];
@@ -306,7 +306,7 @@ test("Bahreïn et le Kazakhstan ont de quoi s'afficher : fiche de l'ancien modè
   assert.ok(geo.includes('kazakhstan: { mainIso3: "KAZ"'), "configuration de carte du Kazakhstan");
   for (const code of ["BHR", "KAZ"]) {
     assert.ok(COUNTRY_FILES[code], `${code} enregistré`);
-    assert.equal(read(code).publication, "draft", `${code} reste en brouillon`);
+    assert.equal(read(code).publication, "published", `${code} est publié (ordre de Nicolas, 23/12/2026)`);
   }
 });
 
@@ -324,7 +324,7 @@ test("Sri Lanka et Maldives ont de quoi s'afficher : fiche de l'ancien modèle, 
   assert.ok(geo.includes('maldives: { mainIso3: "MDV"'), "configuration de carte des Maldives");
   for (const code of ["LKA", "MDV"]) {
     assert.ok(COUNTRY_FILES[code], `${code} enregistré`);
-    assert.equal(read(code).publication, "draft", `${code} reste en brouillon`);
+    assert.equal(read(code).publication, "published", `${code} est publié (ordre de Nicolas, 23/12/2026)`);
   }
 });
 
