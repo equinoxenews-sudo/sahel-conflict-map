@@ -3,8 +3,12 @@
 import "leaflet/dist/leaflet.css";
 import L from "leaflet";
 import { useEffect, useState } from "react";
-import { Circle, MapContainer, Marker, Rectangle, TileLayer, Tooltip, useMap, useMapEvents } from "react-leaflet";
+import { Circle, MapContainer, Marker, Popup, Rectangle, TileLayer, Tooltip, useMap, useMapEvents } from "react-leaflet";
 import { distanceKm, type TrackingZone, type ZoneShape } from "@/lib/tracking/geo";
+import AircraftCard from "./AircraftCard";
+import type { MapAircraft, MapAircraftKind } from "./types";
+
+export type { MapAircraft, MapAircraftInfo, MapAircraftKind } from "./types";
 
 // Carte du Tracking (Leaflet). Aucune position n'est inventée : seuls les appareils qui émettent sont dessinés. Fond Esri
 // « gris foncé » (repose les yeux) + calque des noms de lieux ; usage non commercial tant qu'aucun compte Esri n'est ouvert,
@@ -12,18 +16,6 @@ import { distanceKm, type TrackingZone, type ZoneShape } from "@/lib/tracking/ge
 const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}";
 const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
 const CREDIT = "Fond de carte © Esri et ses fournisseurs";
-
-export type MapAircraftKind = "watch" | "flow" | "result";
-
-export interface MapAircraft {
-  hex: string;
-  label: string;
-  detail: string;
-  lat: number;
-  lon: number;
-  heading: number | null;
-  kind: MapAircraftKind;
-}
 
 export type DrawMode = "circle" | "rect" | null;
 
@@ -33,7 +25,9 @@ export interface TrackingMapProps {
   draw: DrawMode;
   focus: { lat: number; lon: number; nonce: number } | null;
   onDraw: (shape: ZoneShape) => void;
-  onSelect: (hex: string) => void;
+  /** Suivre ou ne plus suivre un appareil depuis sa fiche (watched = état actuel). */
+  onToggleWatch: (hex: string, watched: boolean) => void;
+  onCenter: (lat: number, lon: number) => void;
 }
 
 const COLORS: Record<MapAircraftKind, string> = { watch: "#e0b44c", flow: "#6aa8e8", result: "#58d68d" };
@@ -106,7 +100,7 @@ function Drawer({ mode, onDraw }: { mode: DrawMode; onDraw: TrackingMapProps["on
   return <Rectangle bounds={[start, cursor]} pathOptions={style} />;
 }
 
-export default function TrackingMap({ aircraft, zones, draw, focus, onDraw, onSelect }: TrackingMapProps) {
+export default function TrackingMap({ aircraft, zones, draw, focus, onDraw, onToggleWatch, onCenter }: TrackingMapProps) {
   return (
     <MapContainer center={[25, 15]} zoom={3} minZoom={2} maxZoom={18} worldCopyJump style={{ height: "100%", width: "100%", background: "#1b1d21", cursor: draw ? "crosshair" : undefined }}>
       <TileLayer url={TILES} attribution={CREDIT} maxNativeZoom={16} />
@@ -118,21 +112,31 @@ export default function TrackingMap({ aircraft, zones, draw, focus, onDraw, onSe
       {zones.map((zone) =>
         zone.shape.kind === "rect" ? (
           <Rectangle key={zone.id} bounds={[[zone.shape.south, zone.shape.west], [zone.shape.north, zone.shape.east]]} pathOptions={{ color: "#e0b44c", weight: 2, fillOpacity: 0.08 }}>
-            <Tooltip sticky>{zone.name}</Tooltip>
+            <Tooltip permanent direction="center" className="trkZone">{zone.name}</Tooltip>
           </Rectangle>
         ) : (
           <Circle key={zone.id} center={zone.shape.center} radius={zone.shape.radiusKm * 1000} pathOptions={{ color: "#e0b44c", weight: 2, fillOpacity: 0.08 }}>
-            <Tooltip sticky>{zone.name}</Tooltip>
+            <Tooltip permanent direction="center" className="trkZone">{zone.name}</Tooltip>
           </Circle>
         ),
       )}
       {aircraft.map((a) => (
-        <Marker key={`${a.kind}:${a.hex}`} position={[a.lat, a.lon]} icon={planeIcon(a.kind, a.heading)} zIndexOffset={a.kind === "flow" ? 0 : 500} eventHandlers={{ click: () => !draw && onSelect(a.hex) }}>
-          <Tooltip direction="top">
-            <strong>{a.label}</strong>
-            <br />
-            {a.detail}
-          </Tooltip>
+        <Marker key={`${a.kind}:${a.hex}`} position={[a.lat, a.lon]} icon={planeIcon(a.kind, a.heading)} zIndexOffset={a.kind === "flow" ? 0 : 500} interactive={!draw}>
+          {/* Appareil suivi : son nom reste affiché à côté de la flèche ; les autres au survol. Un clic ouvre la fiche. */}
+          {a.kind === "watch" ? (
+            <Tooltip permanent direction="right" offset={[12, 0]} className="trkWatchLabel">
+              {a.label}
+            </Tooltip>
+          ) : (
+            <Tooltip direction="top" className="trkTip">
+              <strong>{a.label}</strong>
+              <br />
+              {a.detail}
+            </Tooltip>
+          )}
+          <Popup className="trkPop" minWidth={268} maxWidth={300} autoPanPadding={[24, 24]}>
+            <AircraftCard aircraft={a} onToggleWatch={onToggleWatch} onCenter={onCenter} />
+          </Popup>
         </Marker>
       ))}
     </MapContainer>

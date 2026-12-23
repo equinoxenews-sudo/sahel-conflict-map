@@ -177,10 +177,21 @@ export default function TrackingWorkspace() {
   const mapAircraft = useMemo<MapAircraft[]>(() => {
     const watched: MapAircraft[] = (data?.watches ?? [])
       .filter((w) => w.lat !== null && w.lon !== null)
-      .map((w) => ({ hex: w.key, label: w.label, detail: w.state === "unseen" ? "Dernière position connue (n'émet plus)" : [w.typeCode, w.alt !== null ? `${w.alt.toLocaleString("fr-FR")} ft` : null].filter(Boolean).join(" · "), lat: w.lat as number, lon: w.lon as number, heading: w.heading, kind: "watch" }));
+      .map((w) => ({
+        hex: w.key,
+        label: w.label,
+        detail: w.state === "unseen" ? "Dernière position connue (n'émet plus)" : [w.typeCode, w.alt !== null ? `${w.alt.toLocaleString("fr-FR")} ft` : null].filter(Boolean).join(" · "),
+        lat: w.lat as number,
+        lon: w.lon as number,
+        heading: w.heading,
+        kind: "watch",
+        watched: true,
+        info: { registration: w.registration, callsign: w.callsign, type: w.typeCode, description: null, operator: null, altitude: w.alt, speed: w.speed, heading: w.heading, squawk: w.squawk, lastSeenAt: w.lastSeenAt, unseen: w.state === "unseen" },
+      }));
     if (tab === "mon") return watched;
-    const found = results.map<MapAircraft>((a) => ({ hex: a.hex, label: a.registration || a.callsign || a.hex.toUpperCase(), detail: detailOf(a), lat: a.lat, lon: a.lon, heading: a.heading, kind: "result" }));
-    const military = filteredFlow.filter((a) => !watchedKeys.has(a.hex)).map<MapAircraft>((a) => ({ hex: a.hex, label: a.callsign || a.registration || a.hex.toUpperCase(), detail: detailOf(a), lat: a.lat, lon: a.lon, heading: a.heading, kind: "flow" }));
+    const infoOf = (a: TrackedAircraft): MapAircraft["info"] => ({ registration: a.registration, callsign: a.callsign, type: a.type, description: a.description, operator: a.operator, altitude: a.altitude, speed: a.speed, heading: a.heading, squawk: a.squawk, lastSeenAt: null, unseen: false });
+    const found = results.map<MapAircraft>((a) => ({ hex: a.hex, label: a.registration || a.callsign || a.hex.toUpperCase(), detail: detailOf(a), lat: a.lat, lon: a.lon, heading: a.heading, kind: "result", watched: watchedKeys.has(a.hex), info: infoOf(a) }));
+    const military = filteredFlow.filter((a) => !watchedKeys.has(a.hex)).map<MapAircraft>((a) => ({ hex: a.hex, label: a.callsign || a.registration || a.hex.toUpperCase(), detail: detailOf(a), lat: a.lat, lon: a.lon, heading: a.heading, kind: "flow", watched: false, info: infoOf(a) }));
     return [...military, ...found, ...watched];
   }, [tab, data, filteredFlow, results, watchedKeys]);
 
@@ -299,6 +310,7 @@ export default function TrackingWorkspace() {
 
               <section>
                 <h2>Avions militaires en vol ({filtering ? `${filteredFlow.length} sur ${flow.length}` : flow.length})</h2>
+                <p className={styles.hint}>Seuls les appareils qui diffusent leur position apparaissent : beaucoup d&apos;avions militaires n&apos;en émettent aucune et ne peuvent pas être placés sur une carte.</p>
                 <div className={styles.filters}>
                   <select value={typeFilter} onChange={(event) => { setTypeFilter(event.target.value); setShown(PAGE_SIZE); }} aria-label="Filtrer par type d'avion">
                     <option value={ALL}>Tous les types</option>
@@ -425,10 +437,12 @@ export default function TrackingWorkspace() {
               setPending(shape);
               setNotice("Donne un nom à la zone, puis enregistre-la.");
             }}
-            onSelect={(hex) => {
-              const a = flow.find((f) => f.hex === hex) ?? results.find((r) => r.hex === hex);
-              if (a && !watchedKeys.has(hex)) setNotice(`${a.callsign || a.registration || hex.toUpperCase()} : clique sur « Suivre » dans la liste pour le mettre en watchlist.`);
+            onToggleWatch={(hex, isWatched) => {
+              const watch = (data?.watches ?? []).find((w) => w.key === hex);
+              if (isWatched && watch) void unfollow(watch);
+              else if (!isWatched) void follow(hex);
             }}
+            onCenter={flyTo}
           />
         </div>
       </div>
