@@ -36,6 +36,7 @@ export interface OtherMeasure {
   sourceUrl: string;
   /** Écart relatif avec la valeur de la tuile, en %, seulement si valeur, unité, période et périmètre sont identiques ; sinon null. */
   gapPercent: string | null;
+  gapUnit: "%" | "point(s)";
 }
 
 export interface MetricView {
@@ -91,7 +92,7 @@ function sourceView(source: SourceRecord): SourceView {
 }
 
 /**
- * Écart relatif entre deux mesures du même sujet, en %, SEULEMENT si elles sont comparables : deux nombres, même unité et même
+ * Écart entre deux mesures du même sujet (relatif, en % ; en POINTS quand la mesure est elle-même un pourcentage), SEULEMENT si elles sont comparables : deux nombres, même unité et même
  * devise, même période de référence, même périmètre. Sinon null : on ne calcule jamais un écart entre des définitions, des dates
  * ou des unités différentes, et on ne désigne jamais la « bonne » valeur.
  */
@@ -99,8 +100,13 @@ export function comparableGap(base: Observation, other: Observation): string | n
   if (typeof base.value !== "number" || typeof other.value !== "number" || base.value === 0) return null;
   if (base.unit !== other.unit || (base.currency ?? null) !== (other.currency ?? null)) return null;
   if (base.referencePeriod !== other.referencePeriod || normalizeScope(base.geographicScope) !== normalizeScope(other.geographicScope)) return null;
-  const gap = ((other.value - base.value) / Math.abs(base.value)) * 100;
+  const gap = gapUnit(base) === "point(s)" ? other.value - base.value : ((other.value - base.value) / Math.abs(base.value)) * 100;
   return new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2, signDisplay: "exceptZero" }).format(gap);
+}
+
+/** Entre deux pourcentages, un écart se dit en points : 75,7 % contre 79,8 % font 4,1 points, pas « 5 % ». */
+export function gapUnit(base: Observation): "%" | "point(s)" {
+  return base.unit?.trim().startsWith("%") ? "point(s)" : "%";
 }
 
 function measureView(other: Observation, anchor: Observation, sources: Map<string, SourceRecord>): OtherMeasure {
@@ -118,6 +124,7 @@ function measureView(other: Observation, anchor: Observation, sources: Map<strin
     sourceTitle: source?.title ?? "",
     sourceUrl: source?.canonicalUrl ?? "",
     gapPercent: comparableGap(anchor, other),
+    gapUnit: gapUnit(anchor),
   };
 }
 

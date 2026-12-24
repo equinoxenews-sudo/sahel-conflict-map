@@ -16,7 +16,7 @@ function MeasureList({ measures }: { measures: OtherMeasure[] }) {
           </span>
           <span>
             {other.kind}
-            {other.gapPercent ? ` · écart de ${other.gapPercent} % avec la valeur ci-dessus (même période, même périmètre, même unité)` : ""}
+            {other.gapPercent ? ` · écart de ${other.gapPercent} ${other.gapUnit} avec la valeur ci-dessus (même période, même périmètre, même unité)` : ""}
           </span>
           <span>Méthode : {other.methodology}</span>
           {other.uncertainty ? <span>Incertitude : {other.uncertainty}</span> : null}

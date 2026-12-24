@@ -317,32 +317,18 @@
       "methodNotes": "Biographie gouvernementale ouverte et lue ; fonctions depuis le 6 mai 2025."
     },
     {
-      "id": "S-L05-DEU-WEO26DEBT",
-      "publisher": "Global Debt Tracker",
-      "title": "Government debt — Europe & Central Asia (IMF WEO October 2026)",
-      "canonicalUrl": "https://globaldebttracker.com/regions/europe-central-asia/",
+      "id": "S-DEU-FMI-WEO-DETTE",
+      "publisher": "FMI",
+      "title": "Perspectives de l’économie mondiale (WEO), octobre 2026 — dette brute des administrations publiques",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/DEU",
       "publishedAt": null,
-      "accessedAt": "2026-12-22",
+      "accessedAt": "2026-12-24",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
       "originalPublisher": "FMI",
-      "methodNotes": "Relais statistique explicitement attribué au FMI WEO octobre 2026, série dette brute des administrations publiques. Page ouverte, valeur 2026 lue ; données récupérées par le relais le 7 décembre, publication du 15 décembre. Pas un site du FMI."
-    },
-    {
-      "id": "S-L05-DEU-WEO26DEBT2",
-      "publisher": "World Economy",
-      "title": "Global Economy Data — General government gross debt",
-      "canonicalUrl": "https://worldeconomy.ch/data/",
-      "publishedAt": null,
-      "accessedAt": "2026-12-22",
-      "license": null,
-      "licenseUrl": null,
-      "reuse": "citation_only",
-      "language": "en",
-      "originalPublisher": "FMI",
-      "methodNotes": "Relais du WEO octobre 2026, page ouverte et valeur recoupée ; source originale FMI. Les deux relais ne constituent pas deux estimations indépendantes."
+      "methodNotes": "Série GGXWDG_NGDP (dette brute des administrations publiques, % du PIB), édition d’octobre 2026, valeur lue dans l’API DataMapper du FMI le 24 décembre 2026."
     }
   ],
   "observations": [
@@ -974,7 +960,7 @@
       "countryCode": "DEU",
       "key": "economy.imf_unemployment_2026",
       "label": "Taux de chômage — projection FMI",
-      "value": 4.0,
+      "value": 4,
       "unit": "% de la population active",
       "referencePeriod": "2026",
       "geographicScope": "Allemagne",
@@ -999,18 +985,17 @@
       "unit": "% du PIB",
       "referencePeriod": "2026",
       "geographicScope": "Allemagne",
-      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Deux relais ouverts et concordants, non deux estimations distinctes ; le contenu numérique de la source primaire n’a pas pu être lu directement dans cet environnement. API officielle à contrôler : https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/DEU.",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Valeur contrôlée le 24 décembre 2026 dans l’API DataMapper du FMI.",
       "sourceIds": [
-        "S-L05-DEU-WEO26DEBT",
-        "S-L05-DEU-WEO26DEBT2"
+        "S-DEU-FMI-WEO-DETTE"
       ],
       "collectedAt": "2026-12-22",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-24",
       "status": "verified",
       "dataKind": "official_statement",
       "theme": "projections",
       "topic": "debt",
-      "uncertainty": "Projection, non constat de fin d’exercice ; contrôle de la valeur sur le fichier/API original FMI restant à faire par Claude. Projection Commission européenne automne 2026 présentée séparément ; aucune substitution silencieuse."
+      "uncertainty": "Projection, non constat de fin d’exercice."
     },
     {
       "id": "deu-v11-debt-alt",

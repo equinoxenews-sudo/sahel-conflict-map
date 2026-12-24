@@ -1,3 +1,4 @@
+import { commonLabel } from "./labels";
 import { COUNTRY_FILES } from "./registry.generated";
 import { CountryDataSchema, type CountryData } from "./schema";
 import { isVisible, publishProblems } from "./sourceRegistry";
@@ -46,7 +47,7 @@ export function loadApprocheCountry(iso3: string | undefined): CountryData | nul
     console.error(`Approche ${iso3} : publication refusée`, problems.slice(0, 5));
     return null;
   }
-  return parsed.data;
+  return { ...parsed.data, observations: parsed.data.observations.map((observation) => ({ ...observation, label: commonLabel(observation.key, observation.label) })) };
 }
 
 /** La fiche servie au public : un brouillon hors Preview garde son ancienne fiche, rien du nouveau modèle n'est servi. */

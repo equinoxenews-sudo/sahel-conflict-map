@@ -206,17 +206,17 @@
     },
     {
       "id": "S-L05-LKA-SAARC",
-      "publisher": "SAARC",
-      "title": "SAARC LIMITED MULTILATERAL AGREEMENT",
-      "canonicalUrl": "https://www.saarc-sec.org/index.php/resources/agreements-conventions/30-agreement-on-avoidance-of-double-taxation-and-mutual-administrative-assistance-in-tax-matters/file#page=1",
+      "publisher": "Ministère indien des Affaires étrangères",
+      "title": "India–SAARC (juin 2026)",
+      "canonicalUrl": "https://www.mea.gov.in/Portal/ForeignRelation/India-SAARC-June-2026.pdf",
       "publishedAt": null,
-      "accessedAt": "2026-12-22",
+      "accessedAt": "2026-12-24",
       "license": null,
       "licenseUrl": null,
       "reuse": "citation_only",
       "language": "en",
-      "originalPublisher": "SAARC",
-      "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+      "originalPublisher": "Ministry of External Affairs, Government of India",
+      "methodNotes": "Note officielle listant les huit États membres de la SAARC, dont le Sri Lanka et les Maldives. Remplace un document du site de la SAARC devenu introuvable."
     },
     {
       "id": "S-L05-LKA-UN",
@@ -287,6 +287,20 @@
       "language": "en",
       "originalPublisher": "OMC",
       "methodNotes": "Publication consultée ; réutilisation commerciale non confirmée (citation factuelle uniquement)."
+    },
+    {
+      "id": "S-LKA-FMI-WEO-DETTE",
+      "publisher": "FMI",
+      "title": "Perspectives de l’économie mondiale (WEO), octobre 2026 — dette brute des administrations publiques",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/LKA",
+      "publishedAt": null,
+      "accessedAt": "2026-12-24",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Série GGXWDG_NGDP (dette brute des administrations publiques, % du PIB), édition d’octobre 2026, valeur lue dans l’API DataMapper du FMI le 24 décembre 2026."
     }
   ],
   "observations": [
@@ -841,11 +855,32 @@
       "id": "lka-obs-29",
       "countryCode": "LKA",
       "key": "economy.public_debt_gdp",
-      "label": "Dette publique — projection",
-      "value": 97.6,
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 95.2,
       "unit": "% du PIB",
       "referencePeriod": "2026",
       "geographicScope": "Sri Lanka",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Valeur contrôlée le 24 décembre 2026 dans l’API DataMapper du FMI.",
+      "sourceIds": [
+        "S-LKA-FMI-WEO-DETTE"
+      ],
+      "collectedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "theme": "projections",
+      "topic": "debt",
+      "uncertainty": "Projection, non constat de fin d’exercice."
+    },
+    {
+      "id": "lka-debt-programme-fmi",
+      "countryCode": "LKA",
+      "key": "economy.debt_gdp_imf_programme_2026",
+      "label": "Dette publique — programme FMI, 7e revue (décembre 2026)",
+      "value": 97.6,
+      "unit": "% du PIB",
+      "referencePeriod": "2026",
+      "geographicScope": "Sri Lanka, périmètre du programme FMI (garanties et passifs extérieurs de la banque centrale inclus)",
       "methodology": "Dette publique (périmètre du programme FMI, incluant la dette de l’État, les garanties et certains passifs extérieurs de la banque centrale) ; 7e revue publiée en décembre 2026, PDF de reproduction consulté.",
       "sourceIds": [
         "S-L05-LKA-LKADEBT2",

@@ -51,20 +51,6 @@
       "methodNotes": null
     },
     {
-      "id": "S-L02-MDA-MDAG",
-      "publisher": "Moldpres",
-      "title": "Consultations pour la désignation du premier ministre",
-      "canonicalUrl": "https://www.moldpres.md/eng/politics/live-president-holds-press-briefing-following-consultations-on-nominating-candidate-for-prime-minister",
-      "publishedAt": "2026-12-17",
-      "accessedAt": "2026-12-17",
-      "license": null,
-      "licenseUrl": null,
-      "reuse": "citation_only",
-      "language": "en",
-      "originalPublisher": "Moldpres",
-      "methodNotes": null
-    },
-    {
       "id": "S-L02-MDA-MDAN",
       "publisher": "OTAN",
       "title": "Relations avec la République de Moldavie",
@@ -161,6 +147,62 @@
       "language": "en",
       "originalPublisher": "Nations unies",
       "methodNotes": "Ouverture directe impossible ; liste indexée consultée."
+    },
+    {
+      "id": "S-MDA-GOUV-INVESTITURE",
+      "publisher": "Moldpres",
+      "title": "Le gouvernement de Vasile Tofan obtient la confiance du Parlement",
+      "canonicalUrl": "https://www.moldpres.md/eng/politics/moldovan-government-led-by-vasile-tofan-wins-parliament-s-confidence-vote",
+      "publishedAt": "2026-07-21",
+      "accessedAt": "2026-12-24",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Moldpres",
+      "methodNotes": null
+    },
+    {
+      "id": "S-MDA-GOUV-SERMENT",
+      "publisher": "Radio Moldova",
+      "title": "Prise de fonctions du Premier ministre Tofan",
+      "canonicalUrl": "https://radiomoldova.md/p/81433/moldovan-pm-tofan-takes-office-as-socialist-leader-abstains",
+      "publishedAt": "2026-07-22",
+      "accessedAt": "2026-12-24",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Radio Moldova",
+      "methodNotes": null
+    },
+    {
+      "id": "S-MDA-GOUV-DECEMBRE",
+      "publisher": "Moldpres",
+      "title": "Consignes du Premier ministre aux institutions pour les fêtes de fin d’année",
+      "canonicalUrl": "https://www.moldpres.md/eng/official/premierul-vasile-tofan-a-solicitat-institutiilor-statului-sa-ia-toate-masurile-necesare-pentru-buna-functionare-a-serviciilor-publice-si-protectia-cetatenilor-in-perioada-sarbatorilor-de-iarna-eng",
+      "publishedAt": "2026-12-21",
+      "accessedAt": "2026-12-24",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "Moldpres",
+      "methodNotes": "Confirme que Vasile Tofan est en fonction le 21 décembre 2026."
+    },
+    {
+      "id": "S-MDA-FMI-WEO-DETTE",
+      "publisher": "FMI",
+      "title": "Perspectives de l’économie mondiale (WEO), octobre 2026 — dette brute des administrations publiques",
+      "canonicalUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/MDA",
+      "publishedAt": null,
+      "accessedAt": "2026-12-24",
+      "license": null,
+      "licenseUrl": null,
+      "reuse": "citation_only",
+      "language": "en",
+      "originalPublisher": "FMI",
+      "methodNotes": "Série GGXWDG_NGDP (dette brute des administrations publiques, % du PIB), édition d’octobre 2026, valeur lue dans l’API DataMapper du FMI le 24 décembre 2026."
     }
   ],
   "observations": [
@@ -260,17 +302,19 @@
       "countryCode": "MDA",
       "key": "politics.head_of_government",
       "label": "Chef du gouvernement",
-      "value": null,
+      "value": "Vasile Tofan",
       "unit": null,
       "referencePeriod": "2026-12",
       "geographicScope": "Moldavie",
-      "methodology": "Transition gouvernementale en cours ; sources de 2026 incohérentes, titulaire à confirmer.",
+      "methodology": "Premier ministre investi par le Parlement le 21 juillet 2026, serment le 22 juillet ; toujours en fonction le 21 décembre 2026.",
       "sourceIds": [
-        "S-L02-MDA-MDAG"
+        "S-MDA-GOUV-INVESTITURE",
+        "S-MDA-GOUV-SERMENT",
+        "S-MDA-GOUV-DECEMBRE"
       ],
-      "collectedAt": "2026-12-17",
-      "verifiedAt": null,
-      "status": "pending",
+      "collectedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "status": "verified",
       "dataKind": "official_statement"
     },
     {
@@ -392,19 +436,20 @@
       "id": "mda-obs-13",
       "countryCode": "MDA",
       "key": "economy.public_debt_gdp",
-      "label": "Dette publique",
-      "value": null,
+      "label": "Dette brute des administrations publiques — projection WEO octobre 2026",
+      "value": 41.8,
       "unit": "% du PIB",
       "referencePeriod": "2026",
       "geographicScope": "Moldavie",
-      "methodology": "Ratio annuel non confirmé.",
+      "methodology": "Série FMI WEO octobre 2026 GGXWDG_NGDP, dette brute des administrations publiques, projection 2026. Valeur contrôlée le 24 décembre 2026 dans l’API DataMapper du FMI.",
       "sourceIds": [
-        "S-L02-MDA-MDAW"
+        "S-MDA-FMI-WEO-DETTE"
       ],
-      "collectedAt": "2026-12-17",
-      "verifiedAt": null,
-      "status": "pending",
-      "dataKind": "official_statement"
+      "collectedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "status": "verified",
+      "dataKind": "official_statement",
+      "uncertainty": "Projection, non constat de fin d’exercice."
     }
   ],
   "claims": [
@@ -588,6 +633,17 @@
           "date": "2024-06-25"
         },
         {
+          "id": "mda-timeline-51",
+          "title": "Nouveau gouvernement",
+          "summary": "Le gouvernement de Vasile Tofan obtient la confiance du Parlement le 21 juillet et prête serment le lendemain.",
+          "tags": [],
+          "sourceIds": [
+            "S-MDA-GOUV-INVESTITURE",
+            "S-MDA-GOUV-SERMENT"
+          ],
+          "date": "2026-07-21"
+        },
+        {
           "id": "mda-timeline-50",
           "title": "Nouveaux chapitres européens",
           "summary": "Le marché intérieur ainsi que la compétitivité et la croissance inclusive sont abordés dans de nouveaux groupes de négociation.",
@@ -596,16 +652,6 @@
             "S-L02-MDA-MDACL"
           ],
           "date": "2026-10-13"
-        },
-        {
-          "id": "mda-timeline-51",
-          "title": "Consultations gouvernementales",
-          "summary": "Moldpres rapporte des consultations présidentielles concernant la désignation d’un candidat au poste de premier ministre.",
-          "tags": [],
-          "sourceIds": [
-            "S-L02-MDA-MDAG"
-          ],
-          "date": "2026-12-17"
         }
       ]
     },
@@ -765,7 +811,7 @@
         {
           "id": "mda-risk-27",
           "title": "Risque : Adhésion européenne",
-          "summary": "Une transition gouvernementale retarde les décisions.",
+          "summary": "Un retard dans l’application des réformes ralentit les négociations.",
           "tags": [],
           "sourceIds": [
             "S-L02-MDA-MDACL"
@@ -877,8 +923,8 @@
           },
           {
             "id": "mda-swot-threats-48",
-            "title": "Incertitude gouvernementale",
-            "summary": "Une transition prolongée pourrait retarder les réformes.",
+            "title": "Essoufflement des réformes",
+            "summary": "Un ralentissement de l’application des réformes pourrait retarder l’adhésion.",
             "tags": [],
             "sourceIds": [
               "S-L02-MDA-MDACL",

@@ -1,6 +1,6 @@
 # Approche : corrections transversales (à traiter à la fin du chantier)
 
-Liste tenue au fil des lots. Ces points reviennent à l'identique dans presque toutes les fiches : on les corrige **une fois, pour toutes les fiches**, à la fin du chantier Approche, et non fiche par fiche. Aucun ne bloque l'import (ce sont des avertissements, pas des erreurs). Dernière mise à jour : lot 05 V1.1 (22/12/2026).
+Liste tenue au fil des lots. Ces points reviennent à l'identique dans presque toutes les fiches : on les corrige **une fois, pour toutes les fiches**, à la fin du chantier Approche, et non fiche par fiche. Aucun ne bloque l'import (ce sont des avertissements, pas des erreurs). Dernière mise à jour : 24/12/2026 (voir la section 7 : ce qui est corrigé).
 
 ## 1. Libellés non uniformes
 
@@ -56,3 +56,15 @@ Les 50 fiches en brouillon (lots 01, 02, 04, 05 et Afrique australe) sont publi�
 - **Sri Lanka et Maldives** : lien SAARC mort (404).
 - **Sri Lanka** : dette du programme FMI (97,6 %) au lieu du WEO (95,2 %).
 - **Laos** : écart calculé entre deux notions de dette différentes.
+
+## 7. Corrigé le 24/12/2026 (branche `approche-corrections-communes`)
+
+- **Libellés (section 1)** : ramenés à un seul par clé à la lecture (`lib/approche/labels.ts`), sans réécrire les fiches ; les prochains lots en profitent. Forme retenue : le nom de l'organisation (« OTAN », « OCDE »). Gardés volontairement, car ils ne disent pas la même chose : « Premier ministre » (là où le président dirige le gouvernement), « Capitale administrative », « Langue(s) » (langues nationales ou de travail).
+- **Projections 2026 et 2027 (section 2)** : l'année figure dans le libellé.
+- **Écart entre deux pourcentages (section 2)** : affiché en points. Laos et Sri Lanka : périmètres de dette distincts, plus aucun écart chiffré.
+- **Dette, sources relais (section 3)** : remplacées par le FMI pour DEU, GBR, KOR, LAO, MMR, MNG, THA ; valeurs identiques au WEO d'octobre 2026.
+- **Sri Lanka** : la tuile affiche le WEO (95,2 %), la mesure du programme FMI (97,6 %) passe dans « Autres sources ».
+- **Sri Lanka et Maldives** : lien SAARC mort remplacé par une note du ministère indien des Affaires étrangères (juin 2026).
+- **Moldavie** : Premier ministre Vasile Tofan (investi le 21 juillet 2026, en fonction le 21 décembre). L'article présenté comme datant du 17 décembre est du 11 juillet : la fiche annonçait à tort une crise gouvernementale en cours ; chronologie, risque et menace corrigés. Dette complétée (41,8 %, FMI).
+
+Reste ouvert : nature « projection » dans le schéma, topics non comparables, doublons de superficie, bloc « Vulnérabilités », dates des sources, tuiles de dette du Koweït et de la Géorgie antérieures au WEO d'octobre 2026, et 57 fiches sans tuile de dette alors que le FMI publie la valeur.
